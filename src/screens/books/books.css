@@ -1,0 +1,96 @@
+/* 책 목록 — 흰 바탕 · 화면 머리 → 위쪽 밑줄 탭 + 칩 막대(sticky) → 목록 제목 줄 → 박스 없는 행 / 표지 격자 */
+.books { flex: 1 0 auto; display: flex; box-sizing: border-box; width: 100%; max-width: var(--op-column-box); margin-inline: auto; padding: 0 var(--seed-dimension-x4) var(--seed-dimension-x6); }
+.books__col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+/* 막대 ↔ 목록 제목: 합계 면이 있으면 막대 아래 x4 · 목록 제목 줄 위 x4 (제목 ↔ 내용 단) */
+.books__col > .stat-summary { margin-top: var(--seed-dimension-x2); }
+.stat-summary + .books__listhead { margin-top: var(--seed-dimension-x2); }
+/* 개수 줄 + 보기 전환: 한 줄 높이 x10(40) — 머리와 함께 스크롤로 사라진다 (design-rules 0-1c) */
+.books__listhead { position: relative; z-index: 1; /* z: list-head — design-rules 0-10k */ /* z: list-head — design-rules 0-10k */ display: flex; align-items: center; justify-content: space-between; gap: var(--seed-dimension-x2); height: var(--seed-dimension-x10); margin: 0; }
+/* 오른쪽 묶음 = [「기록」 토글 —x4— 보기 버튼 둘] — 보기 버튼 둘은 늘 줄 오른쪽 끝(토글이 빠져도 움직이지 않는다 · design-rules 1-16 I) */
+.books__tools { display: flex; flex: none; align-items: center; gap: var(--seed-dimension-x4); margin-inline-start: auto; }
+/* 개수 문구 — 한 줄(줄바꿈 금지) · 켜짐 문구가 바뀔 때 옛 글 투명도 1 → 0(d3 · exit) → 새 글 0 → 1 + 아래에서 x1(d4 · enter). 숫자만 바뀔 때는 기존 숫자 페이드 */
+.books__count { flex: 0 1 auto; min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) backwards; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit); }
+.books__count[data-out] { opacity: 0; }
+.books__count[data-swap] { animation-name: count-in; }
+@keyframes count-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+/* ④ 상태 이름만 말줄임 — 꼬리(「 · 기록 있음 n권」)와 권수는 고정 */
+.books__count-clip-line { display: flex; min-width: 0; }
+.books__count-clip { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.books__count-tail { flex: none; white-space: pre; }
+/* 폭을 재는 숨은 글 */
+.books__probe { position: absolute; top: 0; left: 0; display: flex; flex-direction: column; align-items: flex-start; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; white-space: pre; }
+.books__list { display: flex; flex-direction: column; }
+.books__filter-hint { margin: calc(var(--seed-dimension-x4) * -1 + var(--seed-dimension-x1)) 0 0; max-width: calc(var(--seed-dimension-x16) * 5); text-wrap: balance; }
+.books__filter-empty { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x4); padding: var(--seed-dimension-x12) var(--seed-dimension-x4); text-align: center; word-break: keep-all; }
+
+/* 로딩: 실제 행 배치와 같은 모양의 스켈레톤 */
+.books__sk { display: flex; align-items: center; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x2) 0; }
+.books__sk .books__sk-cover { flex: none; display: block; width: var(--seed-dimension-x14); height: auto; aspect-ratio: 400 / 580; border-radius: var(--seed-radius-r1); }
+.books__sk-meta { flex: 1; display: flex; flex-direction: column; gap: var(--seed-dimension-x1); }
+
+.books__panel { display: none; }
+
+/* 지금 읽는 중 목록(books.reading-now · reading-now-empty) — 머리 ReadingNowBar 가 탭 막대 자리를 대신한다 (design-rules 0-1e) */
+.books[data-reading] .books__listwrap { position: relative; padding-top: var(--seed-dimension-x2); }
+/* 구성 줄(빌린 책 1권 이상) — 머리 바로 아래 · 왼쪽 = 제목 글자 왼쪽(뒤로 버튼 44 − 밖으로 x2 + 간격 x2) · 줄 아래 x3 + 행 안 위 x2 = 표지까지 20 (design-rules 1-12 F) */
+.books[data-reading][data-composition] .books__listwrap { padding-top: 0; }
+.reading-comp { margin: 0; padding: 0 0 var(--seed-dimension-x3) var(--seed-dimension-x10); }
+/* 빌린 책이 0권이 되는 순간 — 자리를 남기지 않고(아래 행은 FLIP 으로 올라온다) 같은 자리에서 투명도 + 위로 x1 로 사라진다 */
+.reading-comp--out { position: absolute; top: 0; left: 0; right: 0; pointer-events: none; animation: reading-comp-out var(--seed-duration-d4) var(--seed-timing-function-exit) both; }
+@keyframes reading-comp-out { to { opacity: 0; transform: translateY(calc(var(--seed-dimension-x1) * -1)); } }
+/* 들어갈 때: 오른쪽에서 x6 + 투명도 0 → 1 (d6 enter) · 나올 때: 오른쪽으로 x6 + 투명도 1 → 0 (d5 exit). 하단 탭바는 움직이지 않는다 */
+.books[data-reading] > .books__col { animation: reading-in var(--seed-duration-d6) var(--seed-timing-function-enter) backwards; }
+.books[data-reading][data-leaving] > .books__col { animation: reading-out var(--seed-duration-d5) var(--seed-timing-function-exit) forwards; pointer-events: none; }
+@keyframes reading-in { from { opacity: 0; transform: translateX(var(--seed-dimension-x6)); } }
+@keyframes reading-out { to { opacity: 0; transform: translateX(var(--seed-dimension-x6)); } }
+/* 행: 위 6개까지 아래 x2 에서 올라오며 나타남(d4 enter · 지연 d1 × 순번) */
+.books[data-reading] .book-card { animation-name: reading-row; }
+.books[data-reading] li:nth-child(n + 7) .book-card { animation-delay: calc(var(--seed-duration-d1) * 6); }
+@keyframes reading-row { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } to { opacity: 1; transform: none; } }
+/* 0권 안내: 머리 아래 x16 고정(세로 가운데 아님 — 목록이 사라져도 가운데로 점프하지 않는다) */
+.books[data-reading] .books__listwrap { display: flex; flex-direction: column; flex: 1 0 auto; }
+.books > .books__col > .books__listwrap > .empty-state.reading-empty { flex: 1 0 auto; justify-content: center; padding: var(--seed-dimension-x8) var(--seed-dimension-x6); animation: none; }
+/* 마지막 책이 빠진 뒤 안내가 교차해 들어옴: 투명도 0 → 1 + 아래 x2 → 0 (d5 enter · 지연 d3) */
+.books > .books__col > .books__listwrap > .empty-state.reading-empty--swap { animation: reading-empty-in var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d3) backwards; }
+@keyframes reading-empty-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } }
+@media (prefers-reduced-motion: reduce) {
+  .books[data-reading] > .books__col { animation-name: fade; }
+  .reading-comp--out { animation-name: reading-comp-out-fade; animation-duration: var(--seed-duration-d2); }
+  @keyframes reading-comp-out-fade { to { opacity: 0; } }
+  .books[data-reading][data-leaving] > .books__col { animation-name: reading-out-fade; }
+  @keyframes reading-out-fade { to { opacity: 0; } }
+  .books[data-reading] .book-card { animation-name: fade; }
+  .books > .books__col > .books__listwrap > .empty-state.reading-empty--swap { animation-name: fade; animation-delay: 0s; }
+}
+.books > .books__col > .empty-state { flex: 1; justify-content: center; padding-block: var(--seed-dimension-x8); }
+
+/* 세로 태블릿(768~): 목록 + 오른쪽 관리 패널 */
+@media (min-width: 768px) {
+  .books { max-width: none; margin-inline: 0; padding-inline: var(--seed-dimension-x6); }
+  /* 책 0권 · 오류: 패널 열 없이 단일 열(최대 폭 576 · 가운데) — 안내는 위에서 x16 아래에 앉고 열이 가운데로 들어온다 (1-1b) */
+  .books[data-single] { width: 100%; max-width: var(--op-column-box); margin-inline: auto; }
+  .books[data-single] > .books__col { animation: col-center var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+  .books[data-panel] { display: grid; grid-template-columns: minmax(0, 1fr) calc(var(--seed-dimension-x16) * 5); gap: var(--seed-dimension-x6); align-items: stretch; }
+  .books__panel {
+    display: flex; flex-direction: column; align-self: start; position: sticky; top: var(--seed-dimension-x4); box-sizing: border-box;
+    max-height: calc(100dvh - var(--seed-dimension-x4) - var(--seed-dimension-x4) - var(--seed-dimension-x1_5) - var(--seed-dimension-x10) - var(--seed-dimension-x1) - var(--seed-dimension-x0_5) - var(--seed-line-height-t1) - var(--seed-dimension-x2) - 1px - var(--seed-safe-area-bottom)); overflow-y: auto; scrollbar-width: none;
+    padding: var(--seed-dimension-x5) 0; background: var(--seed-color-bg-layer-default); border: 1px solid var(--seed-color-stroke-neutral-muted); border-radius: var(--seed-radius-r4);
+    mask-image: linear-gradient(var(--seed-color-bg-layer-default), var(--seed-color-bg-layer-default)), linear-gradient(to bottom, var(--seed-color-bg-layer-default), transparent);
+    mask-repeat: no-repeat; mask-position: top, bottom; mask-size: 100% 100%, 100% 0;
+    animation: fade-up var(--seed-duration-d4) var(--seed-timing-function-enter) both, panel-fade linear both; animation-timeline: auto, scroll(self block); animation-range: normal, calc(100% - var(--seed-dimension-x8)) 100%;
+  }
+  .books__panel::-webkit-scrollbar { display: none; }
+}
+@media (min-width: 768px) and (max-height: 820px) {
+  .books__panel { padding-block: var(--seed-dimension-x4); }
+}
+@media (min-width: 1024px) {
+  .books__panel { max-height: calc(100dvh - var(--seed-dimension-x16)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .books[data-single] > .books__col { animation-name: fade; }
+  .books__count { animation-name: fade; }
+  .books__count[data-swap] { animation-name: fade; }
+  .books__panel { animation-name: fade; }
+  .books__panel { animation-name: fade, panel-fade; }
+}

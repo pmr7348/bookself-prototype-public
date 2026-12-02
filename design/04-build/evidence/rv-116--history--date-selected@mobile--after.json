@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-116",
+  "phase": "after",
+  "screen": "history",
+  "state": "date-selected",
+  "overlay": null,
+  "url": "/history?state=date-selected",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ff110b69bc24662e5062a435094c902c4330a079657d345243ba20015a070be2",
+  "measuredAt": "2026-11-19T23:48:14.506Z",
+  "screenshot": "design/04-build/evidence/rv-116--history--date-selected@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=date-row]",
+      "index": 0,
+      "tag": "button.day-group__head",
+      "text": "11.01 토 돈의 흐름을 읽는 법",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 504,
+        "width": 359,
+        "height": 74
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 541
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 541
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=date-row]",
+      "index": 1,
+      "tag": "button.day-group__head",
+      "text": "10.19 일 2권 등록",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 578,
+        "width": 359,
+        "height": 74
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "li.day-group"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 615
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 615
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=date-row]",
+      "index": 2,
+      "tag": "button.day-group__head",
+      "text": "10.05 일 밤의 도서관 외 2권 31,800원",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 835.2,
+        "width": 359,
+        "height": 74
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 872.2
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 872.2
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

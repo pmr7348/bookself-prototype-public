@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-24",
+  "phase": "audit",
+  "screen": "history",
+  "state": "default",
+  "overlay": null,
+  "url": "/history?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7b7cb251ee1c464e1ce312cedc981b48036caafe608dd203586c17f8b78f1f68",
+  "measuredAt": "2026-11-10T14:11:18.208Z",
+  "screenshot": "design/04-build/evidence/rv-24--history--default@tablet--audit.png",
+  "elements": [
+    {
+      "selector": ".hist__summary, .stat-summary",
+      "index": 0,
+      "tag": "section.stat-summary",
+      "text": "2023.05부터 기록 중 총 13 권 정가 기준 누적 금액 203,90",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 64,
+        "width": 376,
+        "height": 177
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 152.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 152.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

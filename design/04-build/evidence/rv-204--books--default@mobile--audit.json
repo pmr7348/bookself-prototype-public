@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-204",
+  "phase": "audit",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:bbff6577bbff35e5618027be31ea48ebb03b6acb444cbb495bb64955d0446250",
+  "measuredAt": "2026-11-29T08:47:44.801Z",
+  "screenshot": "design/04-build/evidence/rv-204--books--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=shelf-count]",
+      "index": 0,
+      "tag": "span.list-header__num.op-display-number",
+      "text": "18",
+      "disabled": false,
+      "rect": {
+        "x": 84.9,
+        "y": 11,
+        "width": 29.5,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.list-header__num.op-display-number",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.main-topbar--default"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 90.9,
+            "y": 26
+          },
+          "rgb": "rgb(148, 149, 151)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 80.9,
+            "y": 26
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3
+      }
+    },
+    {
+      "selector": "[data-testid=main-topbar]",
+      "index": 0,
+      "tag": "header.main-topbar.main-topbar--default",
+      "text": "내 서재 18 권 지금 읽는 중 10권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 28
+          },
+          "rgb": "rgb(242, 183, 5)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.82
+      }
+    }
+  ]
+}

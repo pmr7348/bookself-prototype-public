@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "mtb",
+  "phase": "before",
+  "screen": "search",
+  "state": "default",
+  "overlay": null,
+  "url": "/search?state=default",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:6393b171dc4dfcff69bc894466c222eda457e34f429b25a255de2e215590b250",
+  "measuredAt": "2026-11-23T15:09:28.533Z",
+  "screenshot": "design/04-build/evidence/mtb--search--default@tablet-landscape--before.png",
+  "elements": [
+    {
+      "selector": ".search__field",
+      "index": 0,
+      "tag": "div.seed-text-input__root.seed-text-input__root--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 24,
+        "width": 732,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-text-input__root.seed-text-input__root--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.search__sticky"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 50
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 50
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

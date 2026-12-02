@@ -1,0 +1,46 @@
+/* 하단 탭바: 평평한 막대 · 라벨 · 가운데 원형 등록(막대 안 높이) — 높이 = 위 여백 + 아이콘 칸 + 라벨 줄 + 아래 여백 + 안전 영역 */
+.app-nav {
+  flex: none; box-sizing: border-box;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: var(--seed-dimension-x1_5) var(--seed-dimension-x1) calc(var(--seed-dimension-x2) + var(--seed-safe-area-bottom));
+  background: var(--seed-color-bg-layer-default); border-top: 1px solid var(--seed-color-stroke-neutral-muted);
+}
+.app-nav__item {
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: var(--seed-dimension-x0_5); min-width: 0; padding: 0; cursor: pointer; background: none; border: 0; -webkit-tap-highlight-color: transparent;
+  color: var(--seed-color-fg-neutral-muted);
+  transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), color var(--seed-duration-d3) var(--seed-timing-function-easing), background-color var(--seed-duration-d3) var(--seed-timing-function-easing);
+}
+.app-nav__item:active { transform: scale(0.94); }
+.app-nav__item:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x1) * -1); border-radius: var(--seed-radius-r3); }
+/* 현재 화면 = 채움 아이콘 + 진한 굵은 라벨 / 나머지 = 선 아이콘 + 회색 라벨 (초록 아님) */
+.app-nav__item[aria-current="page"] { color: var(--seed-color-fg-neutral); }
+.app-nav__item[aria-current="page"] .app-nav__label { font-weight: var(--seed-font-weight-bold); }
+/* 현재 탭 아이콘 등장 팝 */
+.app-nav__item[aria-current="page"] .app-nav__ico svg { animation: pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) both; animation-delay: var(--seed-duration-d3); }
+.app-nav__ico { display: grid; place-items: center; flex: none; width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); border-radius: var(--seed-radius-full); }
+.app-nav__ico svg { width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); }
+.app-nav__label { font-size: var(--seed-font-size-t1); line-height: var(--seed-line-height-t1); font-weight: var(--seed-font-weight-medium); white-space: nowrap; }
+/* 등록 = 초록 원(막대 안 · 다른 아이콘 칸과 같은 높이) · 라벨은 다른 탭과 같은 회색 */
+.app-nav__item[data-kind="scan"] .app-nav__ico { background: var(--seed-color-bg-brand-solid); color: var(--seed-color-fg-neutral-inverted); box-shadow: var(--seed-shadow-s2); transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.app-nav__item[data-kind="scan"]:active .app-nav__ico { background: var(--seed-color-bg-brand-solid-pressed); }
+
+/* 하위 화면: 모바일 · 768 은 탭바를 숨긴다 (뒤로 버튼으로 돌아감) · 1024 사이드바는 유지 (rv-28) */
+.app-nav[data-sub] { display: none; }
+
+/* 가로 태블릿(1024~): 왼쪽 사이드바 */
+@media (min-width: 1024px) {
+  .app-nav, .app-nav[data-sub] {
+    width: calc(var(--seed-dimension-x16) * 3); display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; gap: var(--seed-dimension-x1);
+    padding: var(--seed-dimension-x6) var(--seed-dimension-x3); border-top: 0; border-right: 1px solid var(--seed-color-stroke-neutral-muted);
+  }
+  .app-nav__item { flex: none; flex-direction: row; justify-content: flex-start; align-items: center; gap: var(--seed-dimension-x3); height: var(--seed-dimension-x12); padding: 0 var(--seed-dimension-x3); border-radius: var(--seed-radius-r3); }
+  .app-nav__ico { width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); }
+  .app-nav__item[aria-current="page"] { background: var(--seed-color-bg-neutral-weak); }
+  .app-nav__label { font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); }
+  /* 사이드바 「등록」 — 모바일 탭바와 같은 언어: 아이콘 원(32)만 초록 + 흰 아이콘 · 글자는 다른 칸과 같은 중립(design-rules 0-6h vd-08) · 초록 가로 면 없음 */
+  .app-nav__item[data-kind="scan"] { margin-top: var(--seed-dimension-x2); }
+  .app-nav__item[data-kind="scan"] .app-nav__ico { width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); margin: calc(var(--seed-dimension-x1) * -1); box-shadow: none; }
+  .app-nav__item[data-kind="scan"]:active .app-nav__ico { background: var(--seed-color-bg-brand-solid-pressed); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-nav__item:active { transform: none; }
+}

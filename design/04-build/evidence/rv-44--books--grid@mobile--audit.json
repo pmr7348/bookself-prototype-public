@@ -1,0 +1,335 @@
+{
+  "tool": "measure",
+  "tag": "rv-44",
+  "phase": "audit",
+  "screen": "books",
+  "state": "grid",
+  "overlay": null,
+  "url": "/books?state=grid",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:80c18b3763100a971917735bad2d40064cc69e5643950f88be43d26cf723223d",
+  "measuredAt": "2026-11-12T14:50:53.586Z",
+  "screenshot": "design/04-build/evidence/rv-44--books--grid@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".grid-card__ebook",
+      "index": 0,
+      "tag": "span.grid-card__ebook",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 297.1,
+        "y": 621.9,
+        "width": 12,
+        "height": 12
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.grid-card__ebook",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(85, 93, 109)",
+        "from": "span.seed-badge__root.seed-badge__root--size_medium"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 300.1,
+            "y": 627.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 293.1,
+            "y": 627.9
+          },
+          "rgb": "rgb(85, 93, 109)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 6.62,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".grid-card__ebook + *, .seed-badge__root",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "읽는 중",
+      "disabled": false,
+      "rect": {
+        "x": 22,
+        "y": 395.2,
+        "width": 43.1,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.grid-card__status",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 28,
+            "y": 405.2
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 18,
+            "y": 405.2
+          },
+          "rgb": "rgb(58, 119, 156)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 6.62,
+        "pixelSurfaceOnBackdrop": 1.35
+      }
+    },
+    {
+      "selector": ".grid-card__ebook + *, .seed-badge__root",
+      "index": 1,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "읽음",
+      "disabled": false,
+      "rect": {
+        "x": 256,
+        "y": 395.2,
+        "width": 31,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.grid-card__status",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 262,
+            "y": 405.2
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 252,
+            "y": 405.2
+          },
+          "rgb": "rgb(201, 64, 64)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 6.62,
+        "pixelSurfaceOnBackdrop": 1.35
+      }
+    },
+    {
+      "selector": ".grid-card__ebook + *, .seed-badge__root",
+      "index": 2,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "읽는 중",
+      "disabled": false,
+      "rect": {
+        "x": 22,
+        "y": 617.3,
+        "width": 43.1,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.grid-card__status",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 28,
+            "y": 627.3
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 18,
+            "y": 627.3
+          },
+          "rgb": "rgb(18, 24, 48)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 6.62,
+        "pixelSurfaceOnBackdrop": 2.65
+      }
+    },
+    {
+      "selector": ".grid-card__ebook + *, .seed-badge__root",
+      "index": 3,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "읽음",
+      "disabled": false,
+      "rect": {
+        "x": 139,
+        "y": 617.3,
+        "width": 31,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.grid-card__status",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 145,
+            "y": 627.3
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 135,
+            "y": 627.3
+          },
+          "rgb": "rgb(225, 217, 205)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 6.62,
+        "pixelSurfaceOnBackdrop": 4.73
+      }
+    },
+    {
+      "selector": ".grid-card__ebook + *, .seed-badge__root",
+      "index": 4,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "읽는 중",
+      "disabled": false,
+      "rect": {
+        "x": 256,
+        "y": 617.3,
+        "width": 59.1,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.grid-card__status",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 262,
+            "y": 627.3
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 252,
+            "y": 627.3
+          },
+          "rgb": "rgb(235, 235, 231)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 6.62,
+        "pixelSurfaceOnBackdrop": 5.54
+      }
+    },
+    {
+      "selector": ".grid-card__ebook + *, .seed-badge__root",
+      "index": 5,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "없지만 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 22,
+        "y": 839.3,
+        "width": 62.1,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.grid-card__status",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 28,
+            "y": 849.3
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 18,
+            "y": 849.3
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 6.62,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

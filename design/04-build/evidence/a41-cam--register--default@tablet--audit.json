@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "a41-cam",
+  "phase": "audit",
+  "screen": "register",
+  "state": "default",
+  "overlay": null,
+  "url": "/register?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c39a32728159467aa74a14e180613f7b432e4926dfa89db7ed363b1819b532a3",
+  "measuredAt": "2026-11-23T15:41:11.972Z",
+  "screenshot": "design/04-build/evidence/a41-cam--register--default@tablet--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=barcode-scanner]",
+      "index": 0,
+      "tag": "div.scanner",
+      "text": "책 뒷면 바코드를 사각형 안에 맞춰 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 768
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 384
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 772,
+            "y": 384
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".scanner__frame",
+      "index": 0,
+      "tag": "div.scanner__frame",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 107.5,
+        "y": 138.2,
+        "width": 552.9,
+        "height": 368.6
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.scanner__frame",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "div.scanner"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 113.5,
+            "y": 322.5
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 103.5,
+            "y": 322.5
+          },
+          "rgb": "rgb(42, 48, 56)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.28,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".scanner__hint",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t4Medium",
+      "text": "책 뒷면 바코드를 사각형 안에 맞춰 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 270.9,
+        "y": 733,
+        "width": 226.2,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "div.scanner"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 276.9,
+            "y": 742.5
+          },
+          "rgb": "rgb(161, 73, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 266.9,
+            "y": 742.5
+          },
+          "rgb": "rgb(42, 48, 56)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.23
+      }
+    },
+    {
+      "selector": "button:has-text('ISBN')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "ISBN 직접 입력",
+      "disabled": false,
+      "rect": {
+        "x": 96,
+        "y": 784,
+        "width": 576,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 102,
+            "y": 810
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 92,
+            "y": 810
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "nav >> nth=0",
+      "index": 0,
+      "tag": "nav.app-nav",
+      "text": "책 검색 등록 히스토리 마이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 948,
+        "width": 768,
+        "height": 76
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.app-nav__label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 986
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 772,
+            "y": 986
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

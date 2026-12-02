@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "a40-my",
+  "phase": "audit",
+  "screen": "my",
+  "state": "default",
+  "overlay": null,
+  "url": "/my?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:549f426fb384111a485f049c92c9e4ae87ca1938cc6d37c8db3b3c33946adb66",
+  "measuredAt": "2026-11-22T16:02:39.425Z",
+  "screenshot": "design/04-build/evidence/a40-my--my--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".profile-card",
+      "index": 0,
+      "tag": "section.profile-card",
+      "text": "민 민지 카카오 계정으로 로그인",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 62,
+        "width": 343,
+        "height": 102
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-avatar__fallback.seed-avatar__fallback--size_48",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 113
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 113
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".shelf-tiles",
+      "index": 0,
+      "tag": "div.shelf-tiles",
+      "text": "내 책 9 9 권 빌린 책 2 2 권 사고 싶은 책 3 3 권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 180,
+        "width": 343,
+        "height": 90
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 225
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 225
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=reading-link]",
+      "index": 0,
+      "tag": "a.shelf-reading",
+      "text": "지금 읽는 중 6 6 권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 278,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 302
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 302
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".my__group-title",
+      "index": 0,
+      "tag": "h2#menu-group-account.seed-list-header.seed-list-header--variant_mediumWeak",
+      "text": "계정 · 설정",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 358,
+        "width": 343,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "h2#menu-group-account.seed-list-header.seed-list-header--variant_mediumWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 367
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 367
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".my__group-title",
+      "index": 1,
+      "tag": "h2#menu-group-service.seed-list-header.seed-list-header--variant_mediumWeak",
+      "text": "서비스 · 약관",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 466,
+        "width": 343,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "h2#menu-group-service.seed-list-header.seed-list-header--variant_mediumWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 475
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 475
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    }
+  ]
+}

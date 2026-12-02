@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "vd-04",
+  "phase": "audit",
+  "screen": "register",
+  "state": "permission-denied",
+  "overlay": null,
+  "url": "/register?state=permission-denied",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:2f4dc6ceddc7ecc7e7bb4acb0904b37b4a86066ac76cc87226a8f2fb9532319c",
+  "measuredAt": "2026-11-29T01:02:25.912Z",
+  "screenshot": "design/04-build/evidence/vd-04--register--permission-denied@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=camera-help-button]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "카메라 다시 쓰기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 509,
+        "width": 343,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 527
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 527
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

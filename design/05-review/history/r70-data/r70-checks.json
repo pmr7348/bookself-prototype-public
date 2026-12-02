@@ -1,0 +1,102 @@
+{
+ "screen@mobile": {
+  "fold": "0",
+  "tight": true,
+  "focus": "memo-input",
+  "fieldTop": 294,
+  "fieldBottom": 440,
+  "h": 146,
+  "barTop": 444,
+  "bottomHit": "field",
+  "chipsBottom": 278,
+  "overflowY": 0
+ },
+ "screen@mobile-min": {
+  "fold": "0",
+  "tight": true,
+  "focus": "memo-input",
+  "fieldTop": 294,
+  "fieldBottom": 419,
+  "h": 125,
+  "barTop": 423,
+  "bottomHit": "field",
+  "chipsBottom": 278,
+  "overflowY": 0
+ },
+ "screen@tablet": {
+  "fold": "0",
+  "tight": false,
+  "focus": "memo-input",
+  "fieldTop": 306,
+  "fieldBottom": 630,
+  "h": 324,
+  "barTop": 634,
+  "bottomHit": "field",
+  "chipsBottom": 286,
+  "overflowY": 0
+ },
+ "screen@tablet-landscape": {
+  "fold": "3",
+  "tight": false,
+  "focus": "memo-input",
+  "fieldTop": 174,
+  "fieldBottom": 333,
+  "h": 159,
+  "barTop": 337,
+  "bottomHit": "field",
+  "chipsBottom": null,
+  "overflowY": 0
+ },
+ "panel@tablet-landscape": {
+  "fold": "3",
+  "tight": true,
+  "focus": "memo-input",
+  "fieldTop": 183,
+  "fieldBottom": 308,
+  "h": 125,
+  "barTop": 312,
+  "bottomHit": "field",
+  "chipsBottom": null,
+  "overflowY": 0
+ },
+ "panel-off@tablet-landscape": {
+  "fold": "0",
+  "tight": false,
+  "focus": "memo-input",
+  "fieldTop": 323,
+  "fieldBottom": 630,
+  "h": 307,
+  "barTop": 634,
+  "bottomHit": "field",
+  "chipsBottom": 303,
+  "overflowY": 0
+ },
+ "chips-nokb@1024": {
+  "fold": "0",
+  "tight": false,
+  "focus": null,
+  "fieldTop": 306,
+  "fieldBottom": 687,
+  "h": 381,
+  "barTop": 691,
+  "bottomHit": "field",
+  "chipsBottom": 286,
+  "overflowY": 0
+ },
+ "chips-nokb@375": {
+  "fold": "0",
+  "tight": false,
+  "focus": null,
+  "fieldTop": 306,
+  "fieldBottom": 731,
+  "h": 425,
+  "barTop": 735,
+  "bottomHit": "field",
+  "chipsBottom": 286,
+  "overflowY": 0
+ },
+ "normalBrowser": {
+  "toggle": false,
+  "standin": false
+ }
+}

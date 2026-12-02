@@ -1,0 +1,20 @@
+.empty-state { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x12) var(--seed-dimension-x6); text-align: center; text-wrap: balance; word-break: keep-all; animation: fade-up var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.empty-state[data-compact] { padding-block: var(--seed-dimension-x8); }
+.empty-state__art { animation: pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both; display: block; width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); height: auto; margin-bottom: var(--seed-dimension-x2); }
+.empty-state[data-compact] .empty-state__art { width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); }
+.empty-state__art-slot { width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); margin-bottom: var(--seed-dimension-x2); }
+.empty-state__art-slot .peak-art { width: 100%; height: 100%; }
+.empty-state__action { margin-top: var(--seed-dimension-x4); }
+@media (prefers-reduced-motion: reduce) { .empty-state, .empty-state__art { animation-name: fade; } }
+/* 상태 일러스트: 그림 ↔ 제목 x6 (margin x4 + gap x2 · design-rules 1-1e) */
+.empty-state__art-slot:has(.state-art) { margin-bottom: var(--seed-dimension-x4); }
+/* 첫 책 스캔 안내(books.first-scan): 그림은 200×140 hero 크기 — 120 슬롯을 풀고 그림 ↔ 제목 x6 (margin x4 + gap x2 · visual-spec HeroVisual.firstScanLayout) */
+.empty-state__art-slot:has(.hero-visual) { width: auto; height: auto; margin-bottom: var(--seed-dimension-x4); }
+
+/* 제목 ↔ 이유 x2 · 이유 ↔ 설명 x1(둘 다 t4 · 한 덩어리 두 줄로 읽힘 — design-rules 0-1e) */
+.empty-state__reason + p { margin-top: calc(var(--seed-dimension-x1) * -1); }
+
+/* 빈 · 오류 안내 묶음 (design-rules 0-6c) — 그림 120 하나 · 행동 버튼 폭 192(글이 길면 min-width 로만 늘어남) · 머리 아래 남는 높이의 세로 가운데(위 = 아래 · 낮으면 위 여백 x8 에서 시작해 스크롤) */
+.empty-state__action > :is(button, a) { min-width: calc(var(--seed-dimension-x16) * 3); justify-content: center; }
+.screen:has(> .empty-state:not([data-compact])) { display: flex; flex-direction: column; flex: 1 0 auto; }
+.screen > .empty-state:not([data-compact]) { flex: 1 0 auto; justify-content: center; padding-block: var(--seed-dimension-x8); }

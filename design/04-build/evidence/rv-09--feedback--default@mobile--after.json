@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-09",
+  "phase": "after",
+  "screen": "feedback",
+  "state": "default",
+  "overlay": null,
+  "url": "/feedback?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:cc0fed1dee24ebe56269ae69ed92157607f454bf7f2dfe72568a0d0ec4a6472c",
+  "measuredAt": "2026-11-10T13:11:40.893Z",
+  "screenshot": "design/04-build/evidence/rv-09--feedback--default@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=back]",
+      "index": 0,
+      "tag": "button.sub-bar__back",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 4,
+        "y": 4,
+        "width": 48,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.sub-bar__back",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sub-bar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 10,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 56,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".sub-bar",
+      "index": 0,
+      "tag": "div.sub-bar",
+      "text": "의견 남기기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell.shell--bare"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 28
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

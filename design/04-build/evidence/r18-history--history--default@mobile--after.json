@@ -1,0 +1,470 @@
+{
+  "tool": "measure",
+  "tag": "r18-history",
+  "phase": "after",
+  "screen": "history",
+  "state": "default",
+  "overlay": null,
+  "url": "/history?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:b47530ffe130d21d8944e621aa8746c2a9ddb15da8bc446a2697072a5463b32c",
+  "measuredAt": "2026-11-15T14:45:53.365Z",
+  "screenshot": "design/04-build/evidence/r18-history--history--default@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"year-insight-card\"]",
+      "index": 0,
+      "tag": "div.year-insight",
+      "text": "작년보다 6권 더 모았어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 311,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(230, 239, 235)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(230, 239, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 339
+          },
+          "rgb": "rgb(230, 239, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 339
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.55,
+        "surfaceOnBackdrop": 1.17,
+        "pixelSurfaceOnBackdrop": 1.17
+      }
+    },
+    {
+      "selector": ".year-bars__row[data-recent]",
+      "index": 0,
+      "tag": "button.year-bars__row",
+      "text": "2025 9권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 383,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 407
+          },
+          "rgb": "rgb(241, 241, 242)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.13
+      }
+    },
+    {
+      "selector": ".year-bars__row[data-recent] .year-bars__track",
+      "index": 0,
+      "tag": "span.year-bars__track",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 68,
+        "y": 400,
+        "width": 231,
+        "height": 14
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.year-bars__track",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 74,
+            "y": 407
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 64,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    },
+    {
+      "selector": ".year-bars__row[data-recent] .year-bars__track i",
+      "index": 0,
+      "tag": "i",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 68,
+        "y": 400,
+        "width": 207.9,
+        "height": 14
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "i",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.year-bars__track"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 74,
+            "y": 407
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 64,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 2.3,
+        "surfaceOnBackdrop": 6.74,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    },
+    {
+      "selector": ".year-bars__row:not([data-recent]) .year-bars__track i",
+      "index": 0,
+      "tag": "i",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 68,
+        "y": 448,
+        "width": 69.3,
+        "height": 14
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "i",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.year-bars__track"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 74,
+            "y": 455
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 64,
+            "y": 455
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 2.58,
+        "surfaceOnBackdrop": 6.01,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".year-bars__row:not([data-recent]) .year-bars__track i",
+      "index": 1,
+      "tag": "i",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 68,
+        "y": 496,
+        "width": 23.1,
+        "height": 14
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "i",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.year-bars__track"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 73.8,
+            "y": 503
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 64,
+            "y": 503
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 2.58,
+        "surfaceOnBackdrop": 6.01,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".year-bars__row[data-recent] .year-bars__count",
+      "index": 0,
+      "tag": "span.year-bars__count",
+      "text": "9권",
+      "disabled": false,
+      "rect": {
+        "x": 311,
+        "y": 397,
+        "width": 48,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 317,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 307,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"year-trigger\"]",
+      "index": 0,
+      "tag": "button.year-row__head",
+      "text": "2025년 147,400원 접기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 544,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 568
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 568
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=\"year-trigger\"]",
+      "index": 1,
+      "tag": "button.year-row__head",
+      "text": "2024년 46,500원 펼치기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 1045,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 1069
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 1069
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"year-trigger\"]",
+      "index": 2,
+      "tag": "button.year-row__head",
+      "text": "2023년 10,000원 펼치기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 1094,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 1118
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 1118
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

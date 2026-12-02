@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-109-nav",
+  "phase": "audit",
+  "screen": "my",
+  "state": "default",
+  "overlay": null,
+  "url": "/my?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:d8059bd6318d8f600973ecf72c53120d68b86e31667942007b2a5f13f52e9046",
+  "measuredAt": "2026-11-18T14:32:27.437Z",
+  "screenshot": "design/04-build/evidence/rv-109-nav--my--default@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": "nav",
+      "index": 0,
+      "tag": "nav.app-nav",
+      "text": "책 검색 등록 히스토리 마이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 724,
+        "width": 360,
+        "height": 76
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.app-nav__label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 762
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 762
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"go-terms\"]",
+      "index": 0,
+      "tag": "button.my__row",
+      "text": "이용약관",
+      "disabled": false,
+      "rect": {
+        "x": 17,
+        "y": 659.8,
+        "width": 326,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-list-item__title.seed-list-item__title--highlighted_false",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "ul.seed-box.my__menu"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 23,
+            "y": 687.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 13,
+            "y": 687.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

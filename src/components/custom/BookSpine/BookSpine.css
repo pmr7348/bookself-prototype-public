@@ -1,0 +1,38 @@
+/* 책등 한 권: 책 색(inline color · 데이터)에서 3톤 하드 스톱 · 외곽선 없음 · 윗모서리만 둥글게. CSS 에는 토큰만 */
+.spine { position: relative; flex: none; display: block; width: var(--seed-dimension-x3); height: var(--seed-dimension-x12); border-radius: var(--seed-radius-r0_5) var(--seed-radius-r0_5) 0 0; background: linear-gradient(to right, color-mix(in srgb, currentColor 88%, var(--seed-color-palette-static-white)) 0 var(--seed-dimension-x0_5), currentColor var(--seed-dimension-x0_5) 70%, color-mix(in srgb, currentColor 82%, var(--seed-color-palette-static-black)) 70% 100%); }
+.spine[data-w="0"] { width: var(--seed-dimension-x3); }
+.spine[data-w="1"] { width: var(--seed-dimension-x3_5); }
+.spine[data-w="2"] { width: var(--seed-dimension-x4); }
+.spine[data-tier="thin"][data-w="0"] { width: var(--seed-dimension-x1_5); }
+.spine[data-tier="thin"][data-w="1"] { width: var(--seed-dimension-x2); }
+.spine[data-tier="thin"][data-w="2"] { width: var(--seed-dimension-x2_5); }
+/* full 높이 4종 */
+.spine[data-v="full"][data-h="0"] { height: var(--seed-dimension-x8); }
+.spine[data-v="full"][data-h="1"] { height: var(--seed-dimension-x9); }
+.spine[data-v="full"][data-h="2"] { height: var(--seed-dimension-x10); }
+.spine[data-v="full"][data-h="3"] { height: var(--seed-dimension-x12); }
+/* 띠 한 줄 — 3권 중 1권꼴 (full · 일반 폭만) */
+.spine[data-band]::before { content: ""; position: absolute; inset-inline: 0; top: var(--seed-dimension-x3); height: var(--seed-dimension-x1); background: color-mix(in srgb, currentColor 55%, var(--seed-color-palette-static-white)); }
+.spine[data-tier="thin"]::before { display: none; }
+/* mini(접힌 띠) — 낮은 3종 · 평면 한 색 + 오른쪽 어두운 톤 */
+.spine[data-v="mini"] { border-radius: var(--seed-radius-r0_5) var(--seed-radius-r0_5) 0 0; background: linear-gradient(to right, currentColor 70%, color-mix(in srgb, currentColor 82%, var(--seed-color-palette-static-black)) 70% 100%); }
+.spine[data-v="mini"][data-h="0"] { height: var(--seed-dimension-x2); }
+.spine[data-v="mini"][data-h="1"] { height: var(--seed-dimension-x2_5); }
+.spine[data-v="mini"][data-h="2"] { height: var(--seed-dimension-x3); }
+/* 연한 표지(휘도 0.6 초과) — 1px 안쪽 테두리(왼쪽 · 위 · 오른쪽) + 오른쪽 어두운 톤 40% */
+.spine[data-light] { box-shadow: inset 1px 1px 0 0 var(--seed-color-stroke-neutral-muted), inset calc(1px * -1) 0 0 0 var(--seed-color-stroke-neutral-muted); }
+.spine[data-v="full"][data-light] { background: linear-gradient(to right, color-mix(in srgb, currentColor 88%, var(--seed-color-palette-static-white)) 0 var(--seed-dimension-x0_5), currentColor var(--seed-dimension-x0_5) 60%, color-mix(in srgb, currentColor 82%, var(--seed-color-palette-static-black)) 60% 100%); }
+.spine[data-v="mini"][data-light] { background: linear-gradient(to right, currentColor 60%, color-mix(in srgb, currentColor 82%, var(--seed-color-palette-static-black)) 60% 100%); }
+/* 기대어 선 책 — 개별 속성이라 낙하(transform)와 겹치지 않는다 */
+.spine[data-lean] { transform-origin: left bottom; rotate: -8deg; translate: var(--seed-dimension-x2) 0; }
+/* 위에서 떨어져 꽂힘(YearShelfAccordion 이 줄에 data-anim="drop" 을 줄 때만): 0% 위 x8 · 투명 → 50% 착지 → 72% 위 x1 튕김 → 100% 제자리 (450ms) */
+[data-anim="drop"] .spine[data-v="full"] { animation: spine-drop calc(var(--seed-duration-d6) * 1.5) linear backwards; }
+@keyframes spine-drop {
+  0% { transform: translateY(calc(var(--seed-dimension-x8) * -1)); opacity: 0; animation-timing-function: var(--seed-timing-function-exit-expressive); }
+  50% { transform: none; opacity: 1; animation-timing-function: var(--seed-timing-function-enter); }
+  72% { transform: translateY(calc(var(--seed-dimension-x1) * -1)); opacity: 1; animation-timing-function: var(--seed-timing-function-easing); }
+  100% { transform: none; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-anim="drop"] .spine[data-v="full"] { animation: fade var(--seed-duration-d2) linear backwards; animation-delay: 0s !important; }
+}

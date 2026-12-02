@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "r45-hl",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "return-toast-view",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:674a0ee5fb3b19b78527725712ce21355b1ea45b109e89ee8cdf8a1bbe21c5d8",
+  "measuredAt": "2026-11-22T14:20:25.260Z",
+  "screenshot": "design/04-build/evidence/r45-hl--books--default--return-toast-view@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=book-card-highlight]",
+      "index": 0,
+      "tag": "li",
+      "text": "작은 습관의 과학 정민재 매일북스 2021.11 없지만 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 289.2,
+        "width": 376,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 337.8
+          },
+          "rgb": "rgb(255, 212, 59)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 337.8
+          },
+          "rgb": "rgb(238, 239, 241)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.24
+      }
+    },
+    {
+      "selector": "[data-testid=return-toast]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "읽은 기록으로 남겼어요 되돌리기 내 책에서 보기",
+      "disabled": false,
+      "rect": {
+        "x": 152,
+        "y": 873,
+        "width": 464,
+        "height": 67
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 158,
+            "y": 906.5
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 148,
+            "y": 906.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

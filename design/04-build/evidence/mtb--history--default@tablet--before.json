@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "mtb",
+  "phase": "before",
+  "screen": "history",
+  "state": "default",
+  "overlay": null,
+  "url": "/history?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:6393b171dc4dfcff69bc894466c222eda457e34f429b25a255de2e215590b250",
+  "measuredAt": "2026-11-23T15:09:00.716Z",
+  "screenshot": "design/04-build/evidence/mtb--history--default@tablet--before.png",
+  "elements": [
+    {
+      "selector": ".hist__title",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "히스토리",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 16,
+        "width": 376,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 31
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 31
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".hist__title + *",
+      "index": 0,
+      "tag": "section.stat-summary",
+      "text": "총 등록 2023.05부터 기록 중 14 권 소장 책 정가 합계 123,",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 62,
+        "width": 376,
+        "height": 181
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 152.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 152.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

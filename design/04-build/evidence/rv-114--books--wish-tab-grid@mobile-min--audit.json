@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-114",
+  "phase": "audit",
+  "screen": "books",
+  "state": "wish-tab-grid",
+  "overlay": null,
+  "url": "/books?state=wish-tab-grid",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:96d2262ad90e1dcadb32f39873245f517d87927e9b7fd6ba5e1212d72a655b9a",
+  "measuredAt": "2026-11-19T14:53:52.291Z",
+  "screenshot": "design/04-build/evidence/rv-114--books--wish-tab-grid@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=card-store]",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "예스24",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 584,
+        "width": 104,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 593
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 593
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "[data-testid=card-store]",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "예스24",
+      "disabled": false,
+      "rect": {
+        "x": 128,
+        "y": 584,
+        "width": 104,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 134,
+            "y": 593
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 124,
+            "y": 593
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "[data-testid=card-store]",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "알라딘 검색",
+      "disabled": false,
+      "rect": {
+        "x": 240,
+        "y": 584,
+        "width": 104,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 246,
+            "y": 593
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 236,
+            "y": 593
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+ "tool": "playwright (prototype-builder · 1단계 수정 · 임시 스크립트는 세션 임시 폴더에만 두고 프로젝트에는 남기지 않음)",
+ "phase": "after",
+ "codeHash": "sha256:770e67027e6df24ba9de76e15fe20231c1bde9c43c7a56e101bdfcaa3722167f",
+ "measuredAt": "2026-11-28T02:48:49.232Z",
+ "server": "http://127.0.0.1:5853",
+ "what": "패널 테두리 왼쪽·오른쪽 바깥 → 내용 선 거리 (책 관리 · 메모 목록 · 메모 쓰기 세 단계) — review-2 R1 표와 같은 경로 5개",
+ "criteria": "높이 ≤ 820 에서 17 · > 820 에서 21 · 세 단계 같음 · 왼쪽 = 오른쪽 (design-rules 1-1f ①)",
+ "before": "md2-01--history-panel-memo-inset--audit.json (히스토리 등록 기록 메모 목록 · 쓰기 37/41 · 카드 폭 238~246)",
+ "steps": {
+  "histManage": "/history → (첫 날짜 첫 책 = 밑줄 긋는 오후로 응답 교체) 패널 책 관리",
+  "histMemoList": "+ .manage__memo",
+  "histMemoEdit": "+ memo-write-button",
+  "feed": "/history → 메모 보기 → 첫 피드 카드(패널)",
+  "booksManage": "/books → book-card-memos",
+  "booksMemoList": "+ .manage__memo",
+  "booksMemoEdit": "+ memo-write-button"
+ },
+ "rows": [
+  {
+   "w": 768,
+   "h": 720,
+   "histManage": {
+    "inL": 17,
+    "inR": 17
+   },
+   "histMemoList": {
+    "card": [
+     17,
+     17,
+     286
+    ],
+    "write": [
+     17,
+     17
+    ],
+    "backGlyphL": 17,
+    "titleBoxW": 121.7
+   },
+   "histMemoEdit": {
+    "input": [
+     17,
+     17
+    ],
+    "save": [
+     17,
+     17
+    ]
+   },
+   "feed": {
+    "in": [
+     17,
+     17
+    ]
+   },
+   "booksManage": {
+    "inL": 17,
+    "inR": 17
+   },
+   "booksMemoList": {
+    "card": [
+     17,
+     17,
+     286
+    ],
+    "backGlyphL": 17,
+    "titleBoxW": 121.7
+   },
+   "booksMemoEdit": {
+    "input": [
+     17,
+     17
+    ]
+   }
+  },
+  {
+   "w": 768,
+   "h": 900,
+   "histManage": {
+    "inL": 21,
+    "inR": 21
+   },
+   "histMemoList": {
+    "card": [
+     21,
+     21,
+     278
+    ],
+    "write": [
+     21,
+     21
+    ],
+    "backGlyphL": 21,
+    "titleBoxW": 121.7
+   },
+   "histMemoEdit": {
+    "input": [
+     21,
+     21
+    ],
+    "save": [
+     21,
+     21
+    ]
+   },
+   "feed": {
+    "in": [
+     21,
+     21
+    ]
+   },
+   "booksManage": {
+    "inL": 21,
+    "inR": 21
+   },
+   "booksMemoList": {
+    "card": [
+     21,
+     21,
+     278
+    ],
+    "backGlyphL": 21,
+    "titleBoxW": 121.7
+   },
+   "booksMemoEdit": {
+    "input": [
+     21,
+     21
+    ]
+   }
+  },
+  {
+   "w": 1024,
+   "h": 720,
+   "histManage": {
+    "inL": 17,
+    "inR": 17
+   },
+   "histMemoList": {
+    "card": [
+     17,
+     17,
+     286
+    ],
+    "write": [
+     17,
+     17
+    ],
+    "backGlyphL": 17,
+    "titleBoxW": 121.7
+   },
+   "histMemoEdit": {
+    "input": [
+     17,
+     17
+    ],
+    "save": [
+     17,
+     17
+    ]
+   },
+   "feed": {
+    "in": [
+     17,
+     17
+    ]
+   },
+   "booksManage": {
+    "inL": 17,
+    "inR": 17
+   },
+   "booksMemoList": {
+    "card": [
+     17,
+     17,
+     286
+    ],
+    "backGlyphL": 17,
+    "titleBoxW": 121.7
+   },
+   "booksMemoEdit": {
+    "input": [
+     17,
+     17
+    ]
+   }
+  },
+  {
+   "w": 1024,
+   "h": 900,
+   "histManage": {
+    "inL": 21,
+    "inR": 21
+   },
+   "histMemoList": {
+    "card": [
+     21,
+     21,
+     278
+    ],
+    "write": [
+     21,
+     21
+    ],
+    "backGlyphL": 21,
+    "titleBoxW": 121.7
+   },
+   "histMemoEdit": {
+    "input": [
+     21,
+     21
+    ],
+    "save": [
+     21,
+     21
+    ]
+   },
+   "feed": {
+    "in": [
+     21,
+     21
+    ]
+   },
+   "booksManage": {
+    "inL": 21,
+    "inR": 21
+   },
+   "booksMemoList": {
+    "card": [
+     21,
+     21,
+     278
+    ],
+    "backGlyphL": 21,
+    "titleBoxW": 121.7
+   },
+   "booksMemoEdit": {
+    "input": [
+     21,
+     21
+    ]
+   }
+  },
+  {
+   "w": 1280,
+   "h": 720,
+   "histManage": {
+    "inL": 17,
+    "inR": 17
+   },
+   "histMemoList": {
+    "card": [
+     17,
+     17,
+     286
+    ],
+    "write": [
+     17,
+     17
+    ],
+    "backGlyphL": 17,
+    "titleBoxW": 121.7
+   },
+   "histMemoEdit": {
+    "input": [
+     17,
+     17
+    ],
+    "save": [
+     17,
+     17
+    ]
+   },
+   "feed": {
+    "in": [
+     17,
+     17
+    ]
+   },
+   "booksManage": {
+    "inL": 17,
+    "inR": 17
+   },
+   "booksMemoList": {
+    "card": [
+     17,
+     17,
+     286
+    ],
+    "backGlyphL": 17,
+    "titleBoxW": 121.7
+   },
+   "booksMemoEdit": {
+    "input": [
+     17,
+     17
+    ]
+   }
+  },
+  {
+   "w": 1280,
+   "h": 900,
+   "histManage": {
+    "inL": 21,
+    "inR": 21
+   },
+   "histMemoList": {
+    "card": [
+     21,
+     21,
+     278
+    ],
+    "write": [
+     21,
+     21
+    ],
+    "backGlyphL": 21,
+    "titleBoxW": 121.7
+   },
+   "histMemoEdit": {
+    "input": [
+     21,
+     21
+    ],
+    "save": [
+     21,
+     21
+    ]
+   },
+   "feed": {
+    "in": [
+     21,
+     21
+    ]
+   },
+   "booksManage": {
+    "inL": 21,
+    "inR": 21
+   },
+   "booksMemoList": {
+    "card": [
+     21,
+     21,
+     278
+    ],
+    "backGlyphL": 21,
+    "titleBoxW": 121.7
+   },
+   "booksMemoEdit": {
+    "input": [
+     21,
+     21
+    ]
+   }
+  },
+  {
+   "w": 1440,
+   "h": 720,
+   "histManage": {
+    "inL": 17,
+    "inR": 17
+   },
+   "histMemoList": {
+    "card": [
+     17,
+     17,
+     286
+    ],
+    "write": [
+     17,
+     17
+    ],
+    "backGlyphL": 17,
+    "titleBoxW": 121.7
+   },
+   "histMemoEdit": {
+    "input": [
+     17,
+     17
+    ],
+    "save": [
+     17,
+     17
+    ]
+   },
+   "feed": {
+    "in": [
+     17,
+     17
+    ]
+   },
+   "booksManage": {
+    "inL": 17,
+    "inR": 17
+   },
+   "booksMemoList": {
+    "card": [
+     17,
+     17,
+     286
+    ],
+    "backGlyphL": 17,
+    "titleBoxW": 121.7
+   },
+   "booksMemoEdit": {
+    "input": [
+     17,
+     17
+    ]
+   }
+  },
+  {
+   "w": 1440,
+   "h": 1024,
+   "histManage": {
+    "inL": 21,
+    "inR": 21
+   },
+   "histMemoList": {
+    "card": [
+     21,
+     21,
+     278
+    ],
+    "write": [
+     21,
+     21
+    ],
+    "backGlyphL": 21,
+    "titleBoxW": 121.7
+   },
+   "histMemoEdit": {
+    "input": [
+     21,
+     21
+    ],
+    "save": [
+     21,
+     21
+    ]
+   },
+   "feed": {
+    "in": [
+     21,
+     21
+    ]
+   },
+   "booksManage": {
+    "inL": 21,
+    "inR": 21
+   },
+   "booksMemoList": {
+    "card": [
+     21,
+     21,
+     278
+    ],
+    "backGlyphL": 21,
+    "titleBoxW": 121.7
+   },
+   "booksMemoEdit": {
+    "input": [
+     21,
+     21
+    ]
+   }
+  }
+ ],
+ "revision": "lint-tokens 보정 뒤 다시 잼(--op-container-inset-x · .inset-column 래퍼 구조)"
+}

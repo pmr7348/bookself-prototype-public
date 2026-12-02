@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "r49-privacy",
+  "phase": "audit",
+  "screen": "legal",
+  "state": "default",
+  "overlay": "privacy-tab-addendum",
+  "url": "/legal?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ae6cf2c1cdc869a56fb7f8de18cd97cabcc3790e3fb4469f6d41915e25c54be6",
+  "measuredAt": "2026-11-25T07:47:47.790Z",
+  "screenshot": "design/04-build/evidence/r49-privacy--legal--default--privacy-tab-addendum@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=privacy-event-clause]",
+      "index": 0,
+      "tag": "section.legal__section",
+      "text": "7. 의견 남기기 이벤트 의견 남기기 이벤트에서 이용자가 의견 본문에 직",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 440,
+        "width": 343,
+        "height": 246
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 563
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 563
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=privacy-addendum]",
+      "index": 0,
+      "tag": "section.legal__section",
+      "text": "부칙 이 방침은 2026.11.26.부터 시행합니다.",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 710,
+        "width": 343,
+        "height": 54
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 737
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 737
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

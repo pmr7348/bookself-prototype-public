@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "md-24",
+  "phase": "audit",
+  "screen": "history",
+  "state": "memos",
+  "overlay": "memo-list-from-feed",
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f1d269aab7477918b05eed2a9805866eae3eaf476c8917b2e171224ae9196109",
+  "measuredAt": "2026-11-27T14:04:20.151Z",
+  "screenshot": "design/04-build/evidence/md-24--history--memos--memo-list-from-feed@tablet--audit.png",
+  "elements": [
+    {
+      "selector": ".hist__panel",
+      "index": 0,
+      "tag": "aside.hist__panel",
+      "text": "밑줄 긋는 오후 메모 12개 최근 쓴 순 첫 문장이 오래 남는다. 천천히",
+      "disabled": false,
+      "rect": {
+        "x": 424,
+        "y": 16,
+        "width": 320,
+        "height": 848
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.memo-bar__title-txt",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 430,
+            "y": 440
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 420,
+            "y": 440
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".hist__panel .memo-card__face >> nth=0",
+      "index": 0,
+      "tag": "div.memo-card__face",
+      "text": "첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생각이 들어서 하루",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 137,
+        "width": 278,
+        "height": 132
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 203
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 203
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".memo-feed-card >> nth=0",
+      "index": 0,
+      "tag": "li.memo-feed-card",
+      "text": "밑줄 긋는 오후 첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 126,
+        "width": 376,
+        "height": 155
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 203.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 203.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".hist__panel .memo-bar__title-txt",
+      "index": 0,
+      "tag": "span.memo-bar__title-txt",
+      "text": "밑줄 긋는 오후",
+      "disabled": false,
+      "rect": {
+        "x": 523.2,
+        "y": 29,
+        "width": 101.7,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.memo-bar__title-txt",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.memo-bar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 529.2,
+            "y": 41
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 519.2,
+            "y": 41
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

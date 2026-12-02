@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-03",
+  "phase": "audit",
+  "screen": "register",
+  "state": "bulk-select",
+  "overlay": "bulk-status-sheet",
+  "url": "/register?state=bulk-select",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:1772b0e5f75fd14bf7650d21dd725b96d49a53f8620924380fa619a413be0039",
+  "measuredAt": "2026-11-09T13:27:36.082Z",
+  "screenshot": "design/04-build/evidence/rv-03--register--bulk-select--bulk-status-sheet@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ":text-is('선택한 책의 상태')",
+      "index": 0,
+      "tag": "h2#_r_3_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "text": "선택한 책의 상태",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 678,
+        "width": 343,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_3_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 693
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 693
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "button:has-text('내 책 · 읽음')",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "내 책 · 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 708,
+        "width": 167.5,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 728
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 728
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-23",
+  "phase": "after",
+  "screen": "books",
+  "state": "empty",
+  "overlay": null,
+  "url": "/books?state=empty",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7b7cb251ee1c464e1ce312cedc981b48036caafe608dd203586c17f8b78f1f68",
+  "measuredAt": "2026-11-10T14:03:47.525Z",
+  "screenshot": "design/04-build/evidence/rv-23--books--empty@tablet--after.png",
+  "elements": [
+    {
+      "selector": ".books",
+      "index": 0,
+      "tag": "div.books",
+      "text": "책 읽는 책 내 책 빌린 책 살 책 서재가 비어 있어요 책장 앞에서 바코",
+      "disabled": false,
+      "rect": {
+        "x": 72,
+        "y": 0,
+        "width": 624,
+        "height": 948
+      },
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.sr-only",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 78,
+            "y": 474
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 68,
+            "y": 474
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

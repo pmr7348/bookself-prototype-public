@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <!-- Bookself 로고 표식 (바탕 없음) - 정사각 80 · 책등 4권이 선반 가운데(좌우 여유 같음) · 선반 아랫선 = 이미지 아래 끝(글자 바닥선에 맞춤) - books 머리 표식 (design-rules 0-3c · 2026-11-24 정리 라운드) -->
+  <rect x="6.5" y="22" width="14" height="52" rx="2" fill="#E2412F"/>
+  <rect x="23.5" y="6" width="16" height="68" rx="2" fill="#F2B705"/>
+  <rect x="42.5" y="28" width="13" height="46" rx="2" fill="#1E1E1E"/>
+  <rect x="58.5" y="14" width="15" height="60" rx="2" fill="#F08A24"/>
+  <rect x="27.5" y="16" width="8" height="2.5" rx="1" fill="#FFFFFF" opacity=".6"/>
+  <rect x="62.5" y="24" width="7" height="2.5" rx="1" fill="#FFFFFF" opacity=".6"/>
+  <rect x="4" y="74" width="72" height="6" rx="2" fill="#2E5E4E"/>
+</svg>

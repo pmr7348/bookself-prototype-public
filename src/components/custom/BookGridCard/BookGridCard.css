@@ -1,0 +1,50 @@
+/* =====================================================================================================
+   표지 격자 보기 — 열 수 = 격자 영역 너비 기준: 카드 최소 폭 x16 + x10(104) · 열 사이 x2 · 줄 사이 x4
+   360(328) 3열 104 · 375(343) 3열 109 · 768(목록 열 376) 3열 120 · 1024(목록 열 440) 4열 104 — 모바일 3열(≥104)보다 좁아지지 않는다
+   ===================================================================================================== */
+.grid-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--seed-dimension-x16) + var(--seed-dimension-x10)), 1fr)); column-gap: var(--seed-dimension-x2); row-gap: var(--seed-dimension-x4); }
+.grid-card { position: relative; min-width: 0; container-type: inline-size; animation: grid-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+@keyframes grid-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)) scale(0.96); } to { opacity: 1; transform: none; } }
+
+.grid-card__body { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); width: 100%; padding: 0; border: 0; border-radius: var(--seed-radius-r2); background: none; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.grid-card__body:active { transform: scale(0.97); }
+.grid-card__body:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x1); }
+.grid-card__media { position: relative; display: block; transition: transform var(--seed-duration-d3) var(--seed-timing-function-easing); }
+@media (hover: hover) { .grid-card__body:hover .grid-card__media { transform: translateY(calc(var(--seed-dimension-x0_5) * -1)); } }
+.grid-card__cover { width: 100%; }
+/* 표지 없는 자리(rv-145): 아이콘 = 자리 폭의 약 1/3(x9) · 왼쪽 책등 띠 x2 — 책 관리 창과 같은 비율 언어 */
+.grid-card__cover > .cover__none { background: linear-gradient(90deg, var(--seed-color-bg-neutral-weak-pressed) 0 var(--seed-dimension-x2), var(--seed-color-bg-neutral-weak) var(--seed-dimension-x2) 100%); }
+.grid-card__cover > .cover__none svg { width: var(--seed-dimension-x9); height: var(--seed-dimension-x9); }
+/* 고른 카드(태블릿 패널에 열린 책): 표지 둘레 2px 진한 선 */
+.grid-card__body[data-selected] .grid-card__media::after { content: ""; position: absolute; inset: calc(var(--seed-dimension-x1) * -1); border: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-neutral-contrast); border-radius: var(--seed-radius-r2); pointer-events: none; animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.grid-card__info { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); min-width: 0; }
+.grid-card__title, .grid-card__sub, .grid-card__store { display: block; max-width: 100%; }
+/* 살 책 카드: 정가 바로 아래 서점 이름 보조 글자(x0_5 · 한 줄 · 말줄임) — 제목 · 정가와 같은 왼쪽 기준선 */
+.vswap.grid-card__storeswap { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; }
+.grid-card__store { margin-top: calc(var(--seed-dimension-x0_5) - var(--seed-dimension-x1)); }
+
+/* 합친 배지: 표지 아래 왼쪽 모서리 · 한 줄 · 표지 폭을 넘으면 말줄임 — 표지 위쪽 제목 글자를 가리지 않는다 */
+.grid-card__badge { position: absolute; left: var(--seed-dimension-x1_5); bottom: var(--seed-dimension-x1_5); max-width: calc(100% - var(--seed-dimension-x3)); display: flex; pointer-events: none; z-index: 1; /* z: part-1 BookGridCard — design-rules 0-10k */ }
+.grid-card__badge > * { flex: 0 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* 살 책 카드는 오른쪽 아래가 구매 버튼 자리 — 배지가 버튼과 겹치지 않게 그만큼 좁힌다 */
+/* eBook 은 글자 대신 2D 아이콘(format-ebook.svg · currentColor) — 표시 x3 · 글자와 사이 x1 */
+.grid-card__ebook { display: inline-block; flex: none; width: var(--seed-dimension-x3); height: var(--seed-dimension-x3); background-color: currentColor; -webkit-mask: url("/assets/2d-claude/icons/format-ebook.svg") center / contain no-repeat; mask: url("/assets/2d-claude/icons/format-ebook.svg") center / contain no-repeat; vertical-align: middle; }
+.grid-card__status + .grid-card__ebook { margin-left: var(--seed-dimension-x1); }
+.grid-card[data-wish] .grid-card__badge { max-width: calc(100% - var(--seed-dimension-x1_5) - var(--seed-dimension-x2) - var(--seed-dimension-x8) - var(--seed-dimension-x1)); }
+
+/* 보기 전환 중: 표지는 JS 가 옮기고 나머지(글자 · 배지 · 구매 버튼)는 표지가 자리 잡을 즈음 나타난다 */
+.books__listwrap[data-morph] .grid-card { animation: none; }
+.books__listwrap[data-morph] .grid-card__info, .books__listwrap[data-morph] .grid-card__badge, .books__listwrap[data-morph] .grid-buy { animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; animation-delay: var(--seed-duration-d3); }
+.books__listwrap[data-morph] [data-cover] { z-index: 3; /* z: part-3 BookGridCard — design-rules 0-10k */ }
+
+@media (prefers-reduced-motion: reduce) {
+  .grid-card { animation-name: fade; animation-duration: var(--seed-duration-d2); animation-delay: 0s; }
+  .grid-card__body:active { transform: none; }
+  .grid-card__body:hover .grid-card__media { transform: none; }
+  .books__listwrap[data-morph] .grid-card__info, .books__listwrap[data-morph] .grid-card__badge, .books__listwrap[data-morph] .grid-buy { animation-duration: var(--seed-duration-d2); animation-delay: 0s; }
+}
+
+/* 저자 줄 + 한 줄 평 있음 표시(오른쪽 끝 · 표지 위가 아니라 정보 영역 · 간격 x1) — 저자가 표시 폭만큼 먼저 말줄임된다 (design-rules 1-13 E) */
+.grid-card__subrow { display: flex; align-items: center; gap: var(--seed-dimension-x1); min-width: 0; }
+.grid-card__subrow > .grid-card__sub { flex: 1 1 0; min-width: 0; }
+.grid-card__subrow > .one-mark { flex: none; }

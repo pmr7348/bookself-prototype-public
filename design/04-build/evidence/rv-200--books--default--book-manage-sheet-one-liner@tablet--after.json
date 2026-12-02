@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-200",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "book-manage-sheet-one-liner",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:feecb629ea165d06f4cbbed0ebd4f81a7a2f2ebf5d673c493c1bec6f2124f660",
+  "measuredAt": "2026-11-27T16:24:35.259Z",
+  "screenshot": "design/04-build/evidence/rv-200--books--default--book-manage-sheet-one-liner@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=one-liner-hint]",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "검색에서 한눈에 보이게 50자까지 쓸 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 759.4,
+        "width": 214,
+        "height": 36
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 777.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 777.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

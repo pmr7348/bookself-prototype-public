@@ -1,0 +1,381 @@
+{
+  "tool": "measure",
+  "tag": "mu-05m",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos",
+  "overlay": null,
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:74ec1a1cc3bee698e77631634c36807f88dd8ccf2a9096295b985f293c4bbafa",
+  "measuredAt": "2026-11-30T03:31:12.768Z",
+  "screenshot": "design/04-build/evidence/mu-05m--history--memos@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"memo-feed-group-multiday\"] [data-testid=\"memo-feed-card-date\"]",
+      "index": 0,
+      "tag": "span.mfg__rowdate",
+      "text": "11.29",
+      "disabled": false,
+      "rect": {
+        "x": 263.7,
+        "y": 607,
+        "width": 35.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__rowdate",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 269.7,
+            "y": 616
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 259.7,
+            "y": 616
+          },
+          "rgb": "rgb(230, 231, 233)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.12
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-group-multiday\"] [data-testid=\"memo-feed-card-date\"]",
+      "index": 1,
+      "tag": "span.mfg__rowdate",
+      "text": "11.27",
+      "disabled": false,
+      "rect": {
+        "x": 106.1,
+        "y": 701,
+        "width": 35.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__rowdate",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 112.1,
+            "y": 710
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 102.1,
+            "y": 710
+          },
+          "rgb": "rgb(242, 243, 244)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-group-multiday\"] [data-testid=\"memo-feed-card-date\"]",
+      "index": 2,
+      "tag": "span.mfg__rowdate",
+      "text": "11.25",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 773,
+        "width": 35.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__rowdate",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 782
+          },
+          "rgb": "rgb(228, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 782
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.05
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-group-multiday\"] .mfg__chapter",
+      "index": 0,
+      "tag": "span.mfg__chapter",
+      "text": "1부 느리게 읽는 사람들의 첫 번째 장",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 607,
+        "width": 184.9,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 616
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 616
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-group-multiday\"] .mfg__chapter",
+      "index": 1,
+      "tag": "span.mfg__chapter",
+      "text": "2장",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 701,
+        "width": 19.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36.8,
+            "y": 710
+          },
+          "rgb": "rgb(159, 165, 173)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 710
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.25
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-group-multiday\"] [data-testid=\"memo-feed-card-meta\"]",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "1부 느리게 읽는 사람들의 첫 번째 장 · 88쪽 · 11.29",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 607,
+        "width": 296,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 616
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 616
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-group-multiday\"] [data-testid=\"memo-feed-card-meta\"]",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "2장 · 134쪽 · 11.27",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 701,
+        "width": 296,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 710
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 710
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-group-multiday\"] [data-testid=\"memo-feed-card-meta\"]",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "11.25",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 773,
+        "width": 296,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__rowdate",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 782
+          },
+          "rgb": "rgb(228, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 782
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.05
+      }
+    }
+  ]
+}

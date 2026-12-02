@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-166",
+  "phase": "after",
+  "screen": "memo-edit",
+  "state": "draft-loaded",
+  "overlay": null,
+  "url": "/memo-edit?state=draft-loaded",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c71a112fea12a23c86d6261b39d27356d5525aadf852a358e48cbdbc6266f4af",
+  "measuredAt": "2026-11-27T00:02:05.508Z",
+  "screenshot": "design/04-build/evidence/rv-166--memo-edit--draft-loaded@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"memo-draft-loaded-line\"]",
+      "index": 0,
+      "tag": "div.seed-inline-banner__root.seed-inline-banner__root--variant_neutralWeak",
+      "text": "쓰던 메모를 불러왔어요 지우기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "width": 328,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-inline-banner__description.seed-inline-banner__description--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 84
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 84
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-draft-loaded-line\"] [class*=\"description\"]",
+      "index": 0,
+      "tag": "span.seed-inline-banner__description.seed-inline-banner__description--variant_neutralWeak",
+      "text": "쓰던 메모를 불러왔어요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 76,
+        "width": 127.8,
+        "height": 16
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-inline-banner__description.seed-inline-banner__description--variant_neutralWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-inline-banner__root.seed-inline-banner__root--variant_neutralWeak"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 84
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 84
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 15.49
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-draft-clear\"]",
+      "index": 0,
+      "tag": "button.seed-inline-banner__link.seed-inline-banner__link--variant_neutralWeak",
+      "text": "지우기",
+      "disabled": false,
+      "rect": {
+        "x": 291.7,
+        "y": 74.5,
+        "width": 36.3,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-inline-banner__link.seed-inline-banner__link--variant_neutralWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-inline-banner__root.seed-inline-banner__root--variant_neutralWeak"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 297.7,
+            "y": 84
+          },
+          "rgb": "rgb(224, 225, 225)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 287.7,
+            "y": 84
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.19
+      }
+    }
+  ]
+}

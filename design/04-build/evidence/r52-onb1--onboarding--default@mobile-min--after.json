@@ -1,0 +1,147 @@
+{
+  "tool": "measure",
+  "tag": "r52-onb1",
+  "phase": "after",
+  "screen": "onboarding",
+  "state": "default",
+  "overlay": null,
+  "url": "/onboarding?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:a9b5062932d2ee7bb9ed8a2b003215f1803cce8bd4cfc905a564126bfe7319b3",
+  "measuredAt": "2026-11-24T11:47:20.327Z",
+  "screenshot": "design/04-build/evidence/r52-onb1--onboarding--default@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=skip-onboarding]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "건너뛰기",
+      "disabled": false,
+      "rect": {
+        "x": 281.6,
+        "y": 4,
+        "width": 76.4,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 287.6,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 277.6,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=next-slide]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralSolid",
+      "text": "다음",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 696,
+        "width": 328,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.onb__primary-label",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 722
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 722
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/r52-onb1--onboarding--default@mobile-min--before.json",
+    "beforeCodeHash": "sha256:88ab17c39e24d11ecc351dc8f44e08941d30e7d8888151b8f349a8b5a4a8c2d0",
+    "changes": [
+      {
+        "element": "[data-testid=skip-onboarding][0]",
+        "field": "rect.x",
+        "before": 267.6,
+        "after": 281.6
+      },
+      {
+        "element": "[data-testid=skip-onboarding][0]",
+        "field": "fontWeight",
+        "before": "700",
+        "after": "500"
+      },
+      {
+        "element": "[data-testid=next-slide][0]",
+        "field": "rect.y",
+        "before": 732,
+        "after": 696
+      },
+      {
+        "element": "[data-testid=next-slide][0]",
+        "field": "backgroundColor",
+        "before": "rgb(46, 94, 78)",
+        "after": "rgb(42, 48, 56)"
+      },
+      {
+        "element": "[data-testid=next-slide][0]",
+        "field": "pixel.surface",
+        "before": "rgb(46, 94, 78)",
+        "after": "rgb(42, 48, 56)"
+      }
+    ]
+  }
+}

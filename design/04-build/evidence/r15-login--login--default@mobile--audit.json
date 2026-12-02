@@ -1,0 +1,200 @@
+{
+  "tool": "measure",
+  "tag": "r15-login",
+  "phase": "audit",
+  "screen": "login",
+  "state": "default",
+  "overlay": null,
+  "url": "/login?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:ebc4b1d05a56e8038cdc9afba4790fc0c73f2a339b37cc0464c4c599b14bd451",
+  "measuredAt": "2026-11-12T16:33:29.434Z",
+  "screenshot": "design/04-build/evidence/r15-login--login--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".kakao-btn__label",
+      "index": 0,
+      "tag": "span.kakao-btn__label",
+      "text": "카카오로 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 136.2,
+        "y": 644,
+        "width": 128.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "span.kakao-btn__label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0.85,
+      "backdrop": {
+        "color": "rgb(254, 229, 0)",
+        "from": "button.kakao-btn"
+      },
+      "surface": "rgb(254, 229, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 142.2,
+            "y": 656
+          },
+          "rgb": "rgb(37, 33, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 132.2,
+            "y": 656
+          },
+          "rgb": "rgb(254, 229, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 12.48,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 12.67
+      }
+    },
+    {
+      "selector": "[data-testid=google-login-button]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "text": "Google로 계속하기",
+      "disabled": true,
+      "rect": {
+        "x": 16,
+        "y": 694,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 720
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 720
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.5,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=kakao-login-button]",
+      "index": 0,
+      "tag": "button.kakao-btn",
+      "text": "카카오로 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 630,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "span.kakao-btn__label",
+      "backgroundColor": "rgb(254, 229, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(254, 229, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 656
+          },
+          "rgb": "rgb(254, 229, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 656
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 16.42,
+        "surfaceOnBackdrop": 1.28,
+        "pixelSurfaceOnBackdrop": 1.28
+      }
+    },
+    {
+      "selector": ".kakao-btn__row",
+      "index": 0,
+      "tag": "span.kakao-btn__row",
+      "text": "카카오로 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 110.2,
+        "y": 644,
+        "width": 154.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "span.kakao-btn__label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(254, 229, 0)",
+        "from": "button.kakao-btn"
+      },
+      "surface": "rgb(254, 229, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 116.2,
+            "y": 656
+          },
+          "rgb": "rgb(0, 0, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 106.2,
+            "y": 656
+          },
+          "rgb": "rgb(254, 229, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 16.42,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 16.42
+      }
+    }
+  ]
+}

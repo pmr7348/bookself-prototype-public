@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-108",
+  "phase": "audit",
+  "screen": "my",
+  "state": "default",
+  "overlay": null,
+  "url": "/my?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:d8059bd6318d8f600973ecf72c53120d68b86e31667942007b2a5f13f52e9046",
+  "measuredAt": "2026-11-18T14:33:13.115Z",
+  "screenshot": "design/04-build/evidence/rv-108--my--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"shelf-borrowed\"] .shelf-tile__dot",
+      "index": 0,
+      "tag": "span.shelf-tile__dot",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 146,
+        "y": 250.8,
+        "width": 8,
+        "height": 8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.shelf-tile__dot",
+      "backgroundColor": "rgb(212, 107, 18)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "a.shelf-tile"
+      },
+      "surface": "rgb(212, 107, 18)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 148,
+            "y": 254.8
+          },
+          "rgb": "rgb(212, 107, 18)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 142,
+            "y": 254.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.8,
+        "surfaceOnBackdrop": 3.55,
+        "pixelSurfaceOnBackdrop": 3.55
+      }
+    },
+    {
+      "selector": ".profile-card__provider",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t3Regular",
+      "text": "카카오 계정으로 로그인",
+      "disabled": false,
+      "rect": {
+        "x": 116,
+        "y": 119,
+        "width": 223,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.profile-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 122,
+            "y": 128
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 112,
+            "y": 128
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

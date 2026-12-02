@@ -1,0 +1,159 @@
+{
+  "tool": "playwright (ux-auditor 회차 2 · measure 와 같은 수준의 브라우저 측정)",
+  "phase": "audit",
+  "codeHash": "sha256:feecb629ea165d06f4cbbed0ebd4f81a7a2f2ebf5d673c493c1bec6f2124f660",
+  "measuredAt": "2026-11-27T17:28:01.437Z",
+  "steps": "/books → 내 책 → book-card-memos → memo-row → 메모 쓰기 → 입력 → 저장 → 600ms 뒤",
+  "rows": [
+    {
+      "w": 375,
+      "h": 812,
+      "toast": {
+        "x": 8,
+        "y": 607,
+        "w": 359,
+        "h": 44,
+        "right": 367
+      },
+      "writeBtn": {
+        "x": 16,
+        "y": 748,
+        "w": 343,
+        "h": 52,
+        "right": 359
+      },
+      "overlapWithWrite": {
+        "x": 343,
+        "y": 0
+      },
+      "cardX": 16,
+      "cardRight": 359,
+      "memoRowTitleColor": "rgb(26, 28, 32)"
+    },
+    {
+      "w": 600,
+      "h": 900,
+      "toast": {
+        "x": 68,
+        "y": 695,
+        "w": 464,
+        "h": 44,
+        "right": 532
+      },
+      "writeBtn": {
+        "x": 16,
+        "y": 836,
+        "w": 568,
+        "h": 52,
+        "right": 584
+      },
+      "overlapWithWrite": {
+        "x": 464,
+        "y": 0
+      },
+      "cardX": 16,
+      "cardRight": 584,
+      "memoRowTitleColor": "rgb(26, 28, 32)"
+    },
+    {
+      "w": 820,
+      "h": 1180,
+      "toast": {
+        "x": 178,
+        "y": 967,
+        "w": 464,
+        "h": 44,
+        "right": 642
+      },
+      "writeBtn": {
+        "x": 497,
+        "y": 963,
+        "w": 278,
+        "h": 52,
+        "right": 775
+      },
+      "overlapWithWrite": {
+        "x": 145,
+        "y": 44
+      },
+      "cardX": 497,
+      "cardRight": 775,
+      "memoRowTitleColor": "rgb(26, 28, 32)"
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "toast": {
+        "x": 376,
+        "y": 631,
+        "w": 464,
+        "h": 44,
+        "right": 840
+      },
+      "writeBtn": {
+        "x": 701,
+        "y": 647,
+        "w": 278,
+        "h": 52,
+        "right": 979
+      },
+      "overlapWithWrite": {
+        "x": 139,
+        "y": 28
+      },
+      "cardX": 701,
+      "cardRight": 979,
+      "memoRowTitleColor": "rgb(26, 28, 32)"
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "toast": {
+        "x": 504,
+        "y": 663,
+        "w": 464,
+        "h": 44,
+        "right": 968
+      },
+      "writeBtn": {
+        "x": 829,
+        "y": 679,
+        "w": 278,
+        "h": 52,
+        "right": 1107
+      },
+      "overlapWithWrite": {
+        "x": 139,
+        "y": 28
+      },
+      "cardX": 829,
+      "cardRight": 1107,
+      "memoRowTitleColor": "rgb(26, 28, 32)"
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "toast": {
+        "x": 584,
+        "y": 763,
+        "w": 464,
+        "h": 44,
+        "right": 1048
+      },
+      "writeBtn": {
+        "x": 909,
+        "y": 779,
+        "w": 278,
+        "h": 52,
+        "right": 1187
+      },
+      "overlapWithWrite": {
+        "x": 139,
+        "y": 28
+      },
+      "cardX": 909,
+      "cardRight": 1187,
+      "memoRowTitleColor": "rgb(26, 28, 32)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="#FFF4E0"/>
+<circle cx="210" cy="300" r="96" fill="#F28C38"/>
+<path d="M160 270 a60 60 0 0 1 90 -30" stroke="#FFB57A" stroke-width="10" fill="none" stroke-linecap="round"/>
+<ellipse cx="210" cy="306" rx="160" ry="34" fill="none" stroke="#2E5E4E" stroke-width="8" transform="rotate(-14 210 306)"/>
+<g fill="#F5B83D"><path d="M70 150l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/><path d="M330 120l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><circle cx="96" cy="430" r="4"/><circle cx="330" cy="440" r="3"/></g>
+<text x="40" y="90" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="34" font-weight="800" fill="#2B2B2B">우주를 여행하는</text>
+<text x="40" y="134" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="34" font-weight="800" fill="#2B2B2B">아이</text>
+<text x="40" y="540" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5A4A38">문소희 글·그림</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

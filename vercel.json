@@ -1,0 +1,5 @@
+{
+  "buildCommand": "npx tsc -b && npx vite build --mode supabase",
+  "outputDirectory": "dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}

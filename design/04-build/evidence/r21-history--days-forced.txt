@@ -1,0 +1,8 @@
+forced 2025: g=6 more=false less=false sel=09.03수 | 2024: g=0 more=false less=false sel= | 2023: g=0 more=false less=false sel=
+deselect 2025: g=6 more=false less=true sel= | 2024: g=0 more=false less=false sel= | 2023: g=0 more=false less=false sel=
+less 2025: g=3 more=true less=false sel= | 2024: g=0 more=false less=false sel= | 2023: g=0 more=false less=false sel=
+[
+  'true|2025년 9권 9권 147,400원',
+  'false|2024년 3권 3권 46,500원',
+  'false|2023년 1권 1권 10,000원'
+]

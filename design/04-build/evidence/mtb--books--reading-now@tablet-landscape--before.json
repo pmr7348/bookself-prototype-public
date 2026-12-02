@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "mtb",
+  "phase": "before",
+  "screen": "books",
+  "state": "reading-now",
+  "overlay": null,
+  "url": "/books?state=reading-now",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:6393b171dc4dfcff69bc894466c222eda457e34f429b25a255de2e215590b250",
+  "measuredAt": "2026-11-23T15:09:51.494Z",
+  "screenshot": "design/04-build/evidence/mtb--books--reading-now@tablet-landscape--before.png",
+  "elements": [
+    {
+      "selector": ".reading-bar",
+      "index": 0,
+      "tag": "div.sticky-head.reading-bar",
+      "text": "지금 읽는 중 6권",
+      "disabled": false,
+      "rect": {
+        "x": 208,
+        "y": 0,
+        "width": 456,
+        "height": 56
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 214,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 204,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

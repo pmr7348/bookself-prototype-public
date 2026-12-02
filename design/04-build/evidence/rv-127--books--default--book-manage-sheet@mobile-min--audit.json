@@ -1,0 +1,516 @@
+{
+  "tool": "measure",
+  "tag": "rv-127",
+  "phase": "audit",
+  "screen": "books",
+  "state": "default",
+  "overlay": "book-manage-sheet",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:738e4235b05cb0f081d9d1b3962e41e7022212eed4347805ffb626f5a03eb2d6",
+  "measuredAt": "2026-11-22T02:51:13.920Z",
+  "screenshot": "design/04-build/evidence/rv-127--books--default--book-manage-sheet@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=book-manage-sheet]",
+      "index": 0,
+      "tag": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left",
+      "text": "책 관리 바다가 보이는 부엌 이수아 파도출판 소유 상태 내 책 빌린 책 ",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 800
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_1_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 400
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 400
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=manage-topbar]",
+      "index": 0,
+      "tag": "div.manage-topbar",
+      "text": "책 관리",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_1_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 24
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 24
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".manage-topbar__title",
+      "index": 0,
+      "tag": "h2#_r_1_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "text": "책 관리",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 12,
+        "width": 360,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_1_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.manage-topbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 24
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 24
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=sheet-x]",
+      "index": 0,
+      "tag": "button.seed-bottom-sheet__closeButton.seed-bottom-sheet__closeButton--headerAlign_left",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 316,
+        "y": 10,
+        "width": 28,
+        "height": 28
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-bottom-sheet__closeButton.seed-bottom-sheet__closeButton--headerAlign_left",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.manage-topbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 322,
+            "y": 24
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 312,
+            "y": 24
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".manage__cover",
+      "index": 0,
+      "tag": "span.cover.manage__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 108,
+        "y": 72,
+        "width": 144,
+        "height": 208.8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.manage__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 114,
+            "y": 176.4
+          },
+          "rgb": "rgb(246, 222, 193)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 104,
+            "y": 176.4
+          },
+          "rgb": "rgb(250, 250, 250)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.25
+      }
+    },
+    {
+      "selector": ".manage__group",
+      "index": 0,
+      "tag": "section.manage__group",
+      "text": "소유 상태 내 책 빌린 책 살 책",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 382.8,
+        "width": 328,
+        "height": 66
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "h3.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 415.8
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 415.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": ".manage__group",
+      "index": 1,
+      "tag": "section.manage__group",
+      "text": "독서 상태 읽기 전 읽는 중 읽음 없지만 읽음 지난 평가 · 좋아요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 472.8,
+        "width": 328,
+        "height": 140
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "h3.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 542.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 542.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".manage__group",
+      "index": 2,
+      "tag": "section.manage__group",
+      "text": "형식 종이책 eBook",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 636.8,
+        "width": 328,
+        "height": 66
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "h3.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 669.8
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 669.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=sheet-close]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "완료",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 732,
+        "width": 328,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 758
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 758
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    },
+    {
+      "selector": ".manage-win .seed-bottom-sheet__footer",
+      "index": 0,
+      "tag": "div.seed-bottom-sheet__footer.seed-bottom-sheet__footer--headerAlign_left",
+      "text": "완료",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 720,
+        "width": 360,
+        "height": 80
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 760
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 760
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".manage-win .seed-bottom-sheet__body",
+      "index": 0,
+      "tag": "div.seed-bottom-sheet__body.seed-bottom-sheet__body--headerAlign_left",
+      "text": "바다가 보이는 부엌 이수아 파도출판 소유 상태 내 책 빌린 책 살 책 독",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 48,
+        "width": 360,
+        "height": 672
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.manage__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 384
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 384
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

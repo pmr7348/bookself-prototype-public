@@ -1,0 +1,81 @@
+/* 상태 일러스트 부분 모션 — transform · opacity(+ 선 그리기 2곳) 만 · SEED duration/timing 토큰만 (design-rules 1-1e · 8-2) */
+.state-art { display: block; width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); margin-inline: auto; animation: pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) var(--seed-duration-d3) both; }
+.state-art > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.success-stage .state-art { width: 100%; height: 100%; }
+.state-art :is(#tab, #lines-done, #line-now, #pencil, #page, #highlight, #frame, #spark, #cloud, #book, #alert, #question, #lens, #barcode, #bubble, #camera, #slash, #trail, #plane, #heart, #ribbon, #sparkles, #book-1, #book-2, #book-3) { transform-box: fill-box; transform-origin: center; }
+
+/* state--error: #cloud 내려앉음 → #book 자리잡음 → #alert 톡 */
+.state-art[data-art="state--error"] #cloud { animation: sa-cloud var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) var(--seed-duration-d3) both; }
+.state-art[data-art="state--error"] #book { animation: sa-fade var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="state--error"] #alert { animation: sa-pop-alert var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 3) both; }
+
+/* search--no-result: #book → #question 팝 → #lens 좌우 */
+.state-art[data-art="search--no-result"] #book { animation: sa-fade var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="search--no-result"] #question { animation: sa-pop-soft var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 2) both; }
+.state-art[data-art="search--no-result"] #lens { animation: sa-lens var(--seed-duration-d6) var(--seed-timing-function-easing) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 3) both; }
+
+/* register--not-found: #book → #barcode 나타남 → #bubble 톡(꼬리쪽 기준) */
+.state-art[data-art="register--not-found"] #book { animation: sa-fade var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="register--not-found"] #barcode { animation: sa-fade var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="register--not-found"] #bubble { transform-origin: 20% 100%; animation: sa-pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 3) both; }
+
+/* register--camera-denied: #book · #camera 자리잡음 → #slash 선 그리기 */
+.state-art[data-art="register--camera-denied"] :is(#book, #camera) { animation: sa-fade var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="register--camera-denied"] #slash path { stroke-dasharray: 1; animation: sa-draw var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 3) both; }
+
+/* register--bulk-done: #book-1 → #book-2 → #book-3 차례로 일어섬 → #ribbon 흔들림 → #sparkles (기울기는 SVG 속성 대신 CSS 로 유지) */
+.state-art[data-art="register--bulk-done"] #book-1 { transform-origin: 50% 100%; transform: rotate(-10deg); animation: sa-stand-1 var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d3) + var(--seed-duration-d1)) both; }
+.state-art[data-art="register--bulk-done"] #book-2 { animation: sa-stand-2 var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d3) + var(--seed-duration-d1) * 2) both; }
+.state-art[data-art="register--bulk-done"] #book-3 { transform-origin: 50% 100%; transform: rotate(10deg); animation: sa-stand-3 var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d3) + var(--seed-duration-d1) * 3) both; }
+.state-art[data-art="register--bulk-done"] #ribbon { transform-origin: 50% 0; animation: sa-wobble var(--seed-duration-d6) var(--seed-timing-function-easing) calc(var(--seed-duration-d3) + var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="register--bulk-done"] #sparkles { animation: sa-twinkle var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d3) + var(--seed-duration-d2) * 2) both; }
+
+/* feedback--sent: #plane 날아오름 + #trail 선 그리기 → #heart 톡 */
+.state-art[data-art="feedback--sent"] #plane { animation: sa-fly var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="feedback--sent"] #trail { animation: sa-trail var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="feedback--sent"] #heart { animation: sa-pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 3) both; }
+
+/* memo-list--empty (한 번 · 총 1.2초 안): 그림 등장 → #tab 올라옴 → #lines-done 위에서 아래로 차례 → #line-now 선 그리기 + #pencil 이 줄 끝을 따라 이동 (design-rules 8-2) */
+.state-art[data-art="memo-list--empty"] #tab { animation: sa-tab var(--seed-duration-d5) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) * 2) both; }
+.state-art[data-art="memo-list--empty"] #lines-done path { animation: sa-fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.state-art[data-art="memo-list--empty"] #lines-done path:nth-child(1) { animation-delay: calc(var(--seed-duration-d3) * 3); }
+.state-art[data-art="memo-list--empty"] #lines-done path:nth-child(2) { animation-delay: calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d1)); }
+.state-art[data-art="memo-list--empty"] #lines-done path:nth-child(3) { animation-delay: calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d1) * 2); }
+.state-art[data-art="memo-list--empty"] #lines-done path:nth-child(4) { animation-delay: calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d1) * 3); }
+.state-art[data-art="memo-list--empty"] #lines-done path:nth-child(5) { animation-delay: calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d1) * 4); }
+.state-art[data-art="memo-list--empty"] #lines-done path:nth-child(6) { animation-delay: calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d1) * 5); }
+.state-art[data-art="memo-list--empty"] #line-now { stroke-dasharray: 1; animation: sa-draw calc(var(--seed-duration-d6) * 2) var(--seed-timing-function-easing) calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d1) * 6) both; }
+.state-art[data-art="memo-list--empty"] #pencil { animation: sa-pencil calc(var(--seed-duration-d6) * 2) var(--seed-timing-function-easing) calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d1) * 6) both; }
+/* memo-edit--quote-coming (한 번 · 총 1.2초 안): #page → #highlight 왼쪽에서 오른쪽으로 칠해짐 → #frame 조여듦 → #camera 톡 → #spark 반짝 */
+.state-art[data-art="memo-edit--quote-coming"] #page { animation: sa-fade var(--seed-duration-d6) var(--seed-timing-function-enter) var(--seed-duration-d3) both; }
+.state-art[data-art="memo-edit--quote-coming"] #highlight { transform-origin: left center; animation: sa-paint var(--seed-duration-d6) var(--seed-timing-function-easing) calc(var(--seed-duration-d3) * 2) both; }
+.state-art[data-art="memo-edit--quote-coming"] #frame { animation: sa-squeeze var(--seed-duration-d5) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) * 3) both; }
+.state-art[data-art="memo-edit--quote-coming"] #camera { animation: sa-pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d2)) both; }
+.state-art[data-art="memo-edit--quote-coming"] #spark { animation: sa-spark var(--seed-duration-d5) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d2) * 3) both; }
+
+@keyframes sa-tab { from { opacity: 0; transform: translateY(var(--seed-dimension-x1_5)); } to { opacity: 1; transform: none; } }
+@keyframes sa-pencil { from { transform: translateX(calc(var(--seed-dimension-x4) * -1)); } to { transform: none; } }
+@keyframes sa-paint { from { opacity: 1; transform: scaleX(0); } to { opacity: 1; transform: scaleX(1); } }
+@keyframes sa-squeeze { from { opacity: 0; transform: scale(1.12); } to { opacity: 1; transform: none; } }
+@keyframes sa-spark { 0% { opacity: 0; transform: scale(0.8); } 55% { opacity: 1; } 100% { opacity: 0.6; transform: scale(1); } }
+@keyframes sa-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sa-cloud { from { opacity: 0; transform: translateY(calc(var(--seed-dimension-x1) * -1)); } to { opacity: 1; transform: none; } }
+@keyframes sa-pop { 0% { opacity: 0; transform: scale(0); } 60% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes sa-pop-alert { 0% { opacity: 0; transform: scale(0); } 60% { opacity: 1; transform: scale(1.15); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes sa-pop-soft { 0% { opacity: 0; transform: scale(0.6); } 60% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes sa-lens { 0% { transform: none; } 30% { transform: translateX(var(--seed-dimension-x1)); } 65% { transform: translateX(calc(var(--seed-dimension-x1) * -1)); } 100% { transform: none; } }
+@keyframes sa-draw { 0% { opacity: 0; stroke-dashoffset: 1; } 1% { opacity: 1; stroke-dashoffset: 1; } 100% { opacity: 1; stroke-dashoffset: 0; } }
+@keyframes sa-trail { from { opacity: 0; clip-path: inset(0 100% 0 0); } 1% { opacity: 1; } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+@keyframes sa-fly { from { opacity: 0; transform: translate(calc(var(--seed-dimension-x4) * -1), var(--seed-dimension-x4)); } to { opacity: 1; transform: none; } }
+@keyframes sa-stand-1 { from { opacity: 0; transform: rotate(-26deg); } to { opacity: 1; transform: rotate(-10deg); } }
+@keyframes sa-stand-2 { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } to { opacity: 1; transform: none; } }
+@keyframes sa-stand-3 { from { opacity: 0; transform: rotate(26deg); } to { opacity: 1; transform: rotate(10deg); } }
+@keyframes sa-wobble { 0% { opacity: 0; transform: rotate(0deg); } 10% { opacity: 1; } 30% { transform: rotate(-8deg); } 60% { transform: rotate(6deg); } 100% { opacity: 1; transform: rotate(0deg); } }
+@keyframes sa-twinkle { 0% { opacity: 0; transform: scale(0.5); } 55% { opacity: 1; transform: scale(1.2); } 100% { opacity: 1; transform: scale(1); } }
+
+/* 움직임 줄이기: 그룹 움직임을 모두 끄고 완성된 모습을 투명도만(d2)으로 */
+@media (prefers-reduced-motion: reduce) {
+  .state-art[data-art] :is(#lines-done path, #line-now) { animation: none; }
+  .state-art[data-art] { animation: fade var(--seed-duration-d2) both; animation-delay: 0s; }
+  .state-art[data-art] :is(#tab, #lines-done, #line-now, #pencil, #page, #highlight, #frame, #spark, #cloud, #book, #alert, #question, #lens, #barcode, #bubble, #camera, #trail, #plane, #heart, #ribbon, #sparkles, #book-1, #book-2, #book-3), .state-art[data-art] #slash path { animation: none; }
+}

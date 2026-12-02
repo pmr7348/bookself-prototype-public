@@ -1,0 +1,2991 @@
+{
+  "tool": "measure",
+  "tag": "mf2-expanded",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos-group-expanded",
+  "overlay": null,
+  "url": "/history?state=memos-group-expanded",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:a24f802fea1c0ad41b4caaecb84d87d4ad418b039c2e1da2b4fcf2e11decf98a",
+  "measuredAt": "2026-11-29T14:58:18.736Z",
+  "screenshot": "design/04-build/evidence/mf2-expanded--history--memos-group-expanded@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"memo-feed-month-head\"]",
+      "index": 0,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2026년 11월",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 0,
+        "width": 440,
+        "height": 35
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 17.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 17.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-month-head\"]",
+      "index": 1,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2026년 10월",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1312,
+        "width": 440,
+        "height": 35
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1329.5
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1329.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-month-head\"]",
+      "index": 2,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2026년 9월",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1919,
+        "width": 440,
+        "height": 35
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1936.5
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1936.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-feed-month-head\"]",
+      "index": 3,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2025년 12월",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 2106,
+        "width": 440,
+        "height": 35
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 2123.5
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 2123.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 0,
+      "tag": "section.mfg",
+      "text": "밑줄 긋는 오후 11.29 첫 문장이 오래 남는다. 천천히 읽어야 하는 ",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": -150,
+        "width": 440,
+        "height": 338
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 19
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 19
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 1,
+      "tag": "section.mfg",
+      "text": "밑줄 긋는 오후 11.25 걷는 속도로 읽으니 문장이 달라 보인다 3장 ",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 200,
+        "width": 440,
+        "height": 550
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 475
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 475
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 2,
+      "tag": "section.mfg",
+      "text": "읽다가 멈춘 문장들 11.21 바다 장면이 나올 때마다 소리가 들리는 것",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 762,
+        "width": 440,
+        "height": 128
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 826
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 826
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 3,
+      "tag": "section.mfg",
+      "text": "여름의 끝에서 11.17 빌린 책이라 접지 않고 포스트잇으로 표시했다 5",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 902,
+        "width": 440,
+        "height": 200
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1002
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1002
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 4,
+      "tag": "section.mfg",
+      "text": "도시의 새벽 지난 메모 11.08 읽기 전에 서점에서 훑어본 목차가 인상",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1114,
+        "width": 440,
+        "height": 174
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1201
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1201
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 5,
+      "tag": "section.mfg",
+      "text": "밑줄 긋는 오후 10.30 앞 장의 복선이 이 장에서 이어진다 4장 · ",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1347,
+        "width": 440,
+        "height": 128
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1411
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1411
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 6,
+      "tag": "section.mfg",
+      "text": "오래된 별의 노래 10.30 읽고 나서 한참 뒤에야 마지막 장면의 뜻이 ",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1487,
+        "width": 440,
+        "height": 128
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1551
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1551
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 7,
+      "tag": "section.mfg",
+      "text": "밑줄 긋는 오후 10.30 쪽수만 적어 둔 메모, 이 부분은 다시 읽어 ",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1627,
+        "width": 440,
+        "height": 128
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1691
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1691
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 8,
+      "tag": "section.mfg",
+      "text": "읽다가 멈춘 문장들 10.14 결말을 알고 다시 읽으면 처음 장면이 달리",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1767,
+        "width": 440,
+        "height": 128
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1831
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1831
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg",
+      "index": 9,
+      "tag": "section.mfg",
+      "text": "밑줄 긋는 오후 09.18 문장 사이의 여백이 책값의 반은 한다 5장 ·",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1954,
+        "width": 440,
+        "height": 128
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 2018
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 2018
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 0,
+      "tag": "button.mfg__head",
+      "text": "밑줄 긋는 오후 11.29",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": -150,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": -124
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": -124
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 1,
+      "tag": "button.mfg__head",
+      "text": "밑줄 긋는 오후 11.25",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 200,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 226
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 226
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 2,
+      "tag": "button.mfg__head",
+      "text": "읽다가 멈춘 문장들 11.21",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 762,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 788
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 788
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 3,
+      "tag": "button.mfg__head",
+      "text": "여름의 끝에서 11.17",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 902,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 928
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 928
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 4,
+      "tag": "button.mfg__head",
+      "text": "도시의 새벽 지난 메모 11.08",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1114,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1140
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1140
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 5,
+      "tag": "button.mfg__head",
+      "text": "밑줄 긋는 오후 10.30",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1347,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1373
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1373
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 6,
+      "tag": "button.mfg__head",
+      "text": "오래된 별의 노래 10.30",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1487,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1513
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1513
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 7,
+      "tag": "button.mfg__head",
+      "text": "밑줄 긋는 오후 10.30",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1627,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1653
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1653
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 8,
+      "tag": "button.mfg__head",
+      "text": "읽다가 멈춘 문장들 10.14",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1767,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1793
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1793
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__head",
+      "index": 9,
+      "tag": "button.mfg__head",
+      "text": "밑줄 긋는 오후 09.18",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1954,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1980
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1980
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 0,
+      "tag": "button.mfg__row",
+      "text": "첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생각이 들어서 하루",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": -98,
+        "width": 440,
+        "height": 94
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": -51
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": -51
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 1,
+      "tag": "button.mfg__row",
+      "text": "표지가 마음에 들어서 샀는데 첫 장부터 좋다 1장",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": -4,
+        "width": 440,
+        "height": 72
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 32
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 32
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 2,
+      "tag": "button.mfg__row",
+      "text": "3부에서 시간이 뒤섞이는 부분은 메모해 두고 다시 읽을 것. 인물 관계도",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 68,
+        "width": 440,
+        "height": 116
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 126
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 126
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 3,
+      "tag": "button.mfg__row",
+      "text": "걷는 속도로 읽으니 문장이 달라 보인다 3장 · 45쪽",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 252,
+        "width": 440,
+        "height": 72
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 288
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 288
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 4,
+      "tag": "button.mfg__row",
+      "text": "2부 도입의 긴 독백은 한 번에 읽지 말고 소리 내어 천천히 읽어 볼 것",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 324,
+        "width": 440,
+        "height": 116
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 382
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 382
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 5,
+      "tag": "button.mfg__row",
+      "text": "작가의 말을 먼저 읽을 걸 그랬다 프롤로그 · 20쪽",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 440,
+        "width": 440,
+        "height": 72
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 476
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 476
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 6,
+      "tag": "button.mfg__row",
+      "text": "친구에게 빌려주고 싶은 책. 돌려받으면 이 페이지부터 다시 읽자",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 512,
+        "width": 440,
+        "height": 46
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 535
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 535
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 7,
+      "tag": "button.mfg__row",
+      "text": "책날개의 작가 소개가 본문보다 길다 서문",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 558,
+        "width": 440,
+        "height": 72
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 594
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 594
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 8,
+      "tag": "button.mfg__row",
+      "text": "같은 장 안에서 인물 이름이 두 번 바뀌어 표시해 두었다 3장",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 630,
+        "width": 440,
+        "height": 72
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 666
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 666
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__row",
+      "index": 9,
+      "tag": "button.mfg__row",
+      "text": "바다 장면이 나올 때마다 소리가 들리는 것 같다 1장 · 33쪽",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 814,
+        "width": 440,
+        "height": 72
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 850
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 850
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__more",
+      "index": 0,
+      "tag": "button.mfg__more",
+      "text": "접기",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 702,
+        "width": 440,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 724
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 724
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "11.29",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": -131,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": -122
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": -122
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "11.25",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 219,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 228
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 228
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "11.21",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 781,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 790
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 790
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 3,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "11.17",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 921,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 930
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 930
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 4,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "11.08",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 1133,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 1142
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 1142
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 5,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "10.30",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 1366,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 1375
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 1375
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 6,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "10.30",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 1506,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 1515
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 1515
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 7,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "10.30",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 1646,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 1655
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 1655
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 8,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "10.14",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 1786,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 1795
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 1795
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__date",
+      "index": 9,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "09.18",
+      "disabled": false,
+      "rect": {
+        "x": 600.8,
+        "y": 1973,
+        "width": 39.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 606.8,
+            "y": 1982
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 596.8,
+            "y": 1982
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "2장",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": -34,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": -25
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": -25
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "1장",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 38,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 47
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 47
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "10장",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 154,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 163
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 163
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 3,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "3장 · 45쪽",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 294,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 303
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 303
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.01
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 4,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "7장 오래 남는 문장 모아 보기 노트 · 120쪽",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 410,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 419
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 419
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 5,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "프롤로그 · 20쪽",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 482,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 491
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 491
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.01
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 6,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "서문",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 600,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 609
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 609
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 7,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "3장",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 672,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 681
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 681
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.01
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 8,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "1장 · 33쪽",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 856,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 865
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 865
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__meta",
+      "index": 9,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "5장 · 64쪽",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 996,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 1005
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 1005
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "밑줄 긋는 오후",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": -131.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": -122
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": -122
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "밑줄 긋는 오후",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 218.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 228
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 228
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "읽다가 멈춘 문장들",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 780.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 790
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 790
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 3,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "여름의 끝에서",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 920.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 930
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 930
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 4,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "도시의 새벽",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 1132.5,
+        "width": 260.2,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 1142
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 1142
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 5,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "밑줄 긋는 오후",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 1365.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 1375
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 1375
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 6,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "오래된 별의 노래",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 1505.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 1515
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 1515
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 7,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "밑줄 긋는 오후",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 1645.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 1655
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 1655
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 8,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "읽다가 멈춘 문장들",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 1785.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 1795
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 1795
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__title",
+      "index": 9,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "밑줄 긋는 오후",
+      "disabled": false,
+      "rect": {
+        "x": 272,
+        "y": 1972.5,
+        "width": 320.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 278,
+            "y": 1982
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 268,
+            "y": 1982
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mfg__past",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "지난 메모",
+      "disabled": false,
+      "rect": {
+        "x": 540.2,
+        "y": 1132,
+        "width": 52.6,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 546.2,
+            "y": 1142
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 536.2,
+            "y": 1142
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

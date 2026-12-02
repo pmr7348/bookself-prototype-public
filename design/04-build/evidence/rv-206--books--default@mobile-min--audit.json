@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-206",
+  "phase": "audit",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:8a934c2bc965eb96faf65a0eb35bd73ebdcacd0792eca3bd07b89234b3375ac4",
+  "measuredAt": "2026-11-29T11:31:19.059Z",
+  "screenshot": "design/04-build/evidence/rv-206--books--default@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=reading-entry]",
+      "index": 0,
+      "tag": "a.reading-entry",
+      "text": "지금 읽는 중 10권",
+      "disabled": false,
+      "rect": {
+        "x": 222.8,
+        "y": 9.5,
+        "width": 121.2,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.main-topbar--default"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 228.8,
+            "y": 31.5
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 218.8,
+            "y": 31.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    }
+  ]
+}

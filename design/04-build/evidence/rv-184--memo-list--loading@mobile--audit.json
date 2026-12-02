@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-184",
+  "phase": "audit",
+  "screen": "memo-list",
+  "state": "loading",
+  "overlay": null,
+  "url": "/memo-list?state=loading",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:67d8f40a5aa0be566f081736c61d6192dc95d30267dddc9e899b5acda11da0e3",
+  "measuredAt": "2026-11-27T01:22:59.826Z",
+  "screenshot": "design/04-build/evidence/rv-184--memo-list--loading@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".seed-skeleton >> nth=2",
+      "index": 0,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 137,
+        "width": 309,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-skeleton__card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 148
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 148
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".seed-skeleton >> nth=3",
+      "index": 0,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 167,
+        "width": 284.3,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-skeleton__card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 178
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 178
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

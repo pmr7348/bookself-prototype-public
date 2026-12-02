@@ -1,0 +1,198 @@
+{
+  "tool": "measure",
+  "tag": "r48-head",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:29b7a527595d2972b57773fecc8763f1f338aea517e015d9c5a943a1c686375c",
+  "measuredAt": "2026-11-22T15:19:32.835Z",
+  "screenshot": "design/04-build/evidence/r48-head--books--default@tablet--after.png",
+  "elements": [
+    {
+      "selector": ".list-header__mark",
+      "index": 0,
+      "tag": "span.list-header__mark",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 13.5,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.list-header__mark",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 25.5
+          },
+          "rgb": "rgb(252, 235, 233)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 25.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    },
+    {
+      "selector": "[data-testid=shelf-count]",
+      "index": 0,
+      "tag": "span.list-header__num.op-display-number",
+      "text": "14",
+      "disabled": false,
+      "rect": {
+        "x": 100.9,
+        "y": 12.5,
+        "width": 29.5,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.list-header__num.op-display-number",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 106.9,
+            "y": 27.5
+          },
+          "rgb": "rgb(148, 149, 151)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 96.9,
+            "y": 27.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3
+      }
+    },
+    {
+      "selector": ".list-header",
+      "index": 0,
+      "tag": "header.list-header",
+      "text": "내 서재 14 권 지금 읽는 중 6권",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 0,
+        "width": 376,
+        "height": 56
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 28
+          },
+          "rgb": "rgb(252, 235, 233)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/r48-head--books--default@tablet--before.json",
+    "beforeCodeHash": "sha256:b1379db292c6c08529b2a34da4a98fb5e1eac22e46557f85fe5732005e136afa",
+    "changes": [
+      {
+        "element": ".list-header__mark[0]",
+        "field": "rect.width",
+        "before": 20,
+        "after": 24
+      },
+      {
+        "element": ".list-header__mark[0]",
+        "field": "rect.height",
+        "before": 20,
+        "after": 24
+      },
+      {
+        "element": ".list-header__mark[0]",
+        "field": "rect.y",
+        "before": 18,
+        "after": 13.5
+      },
+      {
+        "element": ".list-header__mark[0]",
+        "field": "pixel.surface",
+        "before": "rgb(226, 65, 47)",
+        "after": "rgb(252, 235, 233)"
+      },
+      {
+        "element": "[data-testid=shelf-count][0]",
+        "field": "rect.x",
+        "before": 92.9,
+        "after": 100.9
+      },
+      {
+        "element": ".list-header[0]",
+        "field": "pixel.surface",
+        "before": "rgb(226, 65, 47)",
+        "after": "rgb(252, 235, 233)"
+      }
+    ]
+  }
+}

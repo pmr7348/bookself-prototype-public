@@ -1,0 +1,200 @@
+{
+  "tool": "measure",
+  "tag": "r14-sheet-head",
+  "phase": "audit",
+  "screen": "books",
+  "state": "default",
+  "overlay": "book-manage-sheet",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:86f04fc4200c5f2cf4f2f6fbc3fe9cf23611d80c7efae93fa29d517fa929fc65",
+  "measuredAt": "2026-11-12T15:57:47.438Z",
+  "screenshot": "design/04-build/evidence/r14-sheet-head--books--default--book-manage-sheet@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": ".manage__head--col img, .manage__head--col [class*=cover]",
+      "index": 0,
+      "tag": "span.cover.manage__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 120,
+        "y": 104,
+        "width": 120,
+        "height": 174
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.manage__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 126,
+            "y": 191
+          },
+          "rgb": "rgb(246, 220, 190)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 116,
+            "y": 191
+          },
+          "rgb": "rgb(250, 250, 250)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.27
+      }
+    },
+    {
+      "selector": ".manage__head--col img, .manage__head--col [class*=cover]",
+      "index": 1,
+      "tag": "img",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 120,
+        "y": 104,
+        "width": 120,
+        "height": 174
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.cover.manage__cover"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 126,
+            "y": 191
+          },
+          "rgb": "rgb(246, 220, 190)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 116,
+            "y": 191
+          },
+          "rgb": "rgb(250, 250, 250)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.27
+      }
+    },
+    {
+      "selector": ".manage__head--col .manage__title",
+      "index": 0,
+      "tag": "h2#_r_1_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "text": "바다가 보이는 부엌",
+      "disabled": false,
+      "rect": {
+        "x": 57.6,
+        "y": 294,
+        "width": 244.8,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_1_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 63.6,
+            "y": 306
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 53.6,
+            "y": 306
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".manage__head--col .manage__sub",
+      "index": 0,
+      "tag": "p#_r_1_-description.seed-bottom-sheet__description.seed-bottom-sheet__description--headerAlign_left",
+      "text": "이수아 파도출판",
+      "disabled": false,
+      "rect": {
+        "x": 123.1,
+        "y": 326,
+        "width": 113.8,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 129.1,
+            "y": 337
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 119.1,
+            "y": 337
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

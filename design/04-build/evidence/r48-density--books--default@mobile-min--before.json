@@ -1,0 +1,471 @@
+{
+  "tool": "measure",
+  "tag": "r48-density",
+  "phase": "before",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:b1379db292c6c08529b2a34da4a98fb5e1eac22e46557f85fe5732005e136afa",
+  "measuredAt": "2026-11-22T15:18:02.902Z",
+  "screenshot": "design/04-build/evidence/r48-density--books--default@mobile-min--before.png",
+  "elements": [
+    {
+      "selector": ".book-card",
+      "index": 0,
+      "tag": "button.book-card",
+      "text": "바다가 보이는 부엌 이수아 읽는 중 지난 평가 좋아요",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 192,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 240.6
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 240.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": ".book-card",
+      "index": 1,
+      "tag": "button.book-card",
+      "text": "도시의 새벽 박지훈",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 289.2,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 337.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 337.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".book-card",
+      "index": 2,
+      "tag": "button.book-card",
+      "text": "마음의 지도 최은서 읽음 좋아요",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 386.4,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 435
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 435
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": ".book-card",
+      "index": 3,
+      "tag": "button.book-card",
+      "text": "접어 둔 페이지의 지도 한유진 읽는 중 지난 평가 어려워요",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 483.6,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 532.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 532.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".book-card",
+      "index": 4,
+      "tag": "button.book-card",
+      "text": "밤의 도서관 서윤하 읽는 중",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 580.8,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 629.3
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 629.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": ".book-card",
+      "index": 5,
+      "tag": "button.book-card",
+      "text": "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법 오",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 677.9,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 726.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 726.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".book-card",
+      "index": 6,
+      "tag": "button.book-card",
+      "text": "느리게 걷는 법 한도윤 읽는 중 eBook",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 775.1,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 823.7
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 823.7
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".book-card",
+      "index": 7,
+      "tag": "button.book-card",
+      "text": "오래된 별의 노래 노유진 없지만 읽음 좋아요",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 872.3,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 920.9
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 920.9
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".book-card",
+      "index": 8,
+      "tag": "button.book-card",
+      "text": "숲의 문장들 김하람",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 969.5,
+        "width": 344,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 1018.1
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 1018.1
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=app-nav]",
+      "index": 0,
+      "tag": "nav.app-nav",
+      "text": "책 검색 등록 히스토리 마이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 724,
+        "width": 360,
+        "height": 76
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.app-nav__label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 762
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 762
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

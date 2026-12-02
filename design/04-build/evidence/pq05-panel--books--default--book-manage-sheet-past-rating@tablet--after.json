@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "pq05-panel",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "book-manage-sheet-past-rating",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:eff70a6ef4e3370dbfe96b61674d9f3e494cb2f430239a1a207a2d648f5d581a",
+  "measuredAt": "2026-11-20T13:50:12.295Z",
+  "screenshot": "design/04-build/evidence/pq05-panel--books--default--book-manage-sheet-past-rating@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=past-rating-line]",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t3Regular",
+      "text": "지난 평가 · 어려워요",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 435.4,
+        "width": 278,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 444.4
+          },
+          "rgb": "rgb(217, 219, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 444.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.39
+      }
+    },
+    {
+      "selector": "[data-testid=status-done]",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "읽음",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 387.4,
+        "width": 135,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 407.4
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 407.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    }
+  ]
+}

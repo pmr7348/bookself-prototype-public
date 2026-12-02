@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "r31-dots",
+  "phase": "after",
+  "screen": "onboarding",
+  "state": "default",
+  "overlay": null,
+  "url": "/onboarding?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:e29f0db66810c88e3d967becdf6f187845a37b1b3ff997c0b5fb3feed8d8ed6f",
+  "measuredAt": "2026-11-17T15:50:21.577Z",
+  "screenshot": "design/04-build/evidence/r31-dots--onboarding--default@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".progress-dots__dot:not([data-current])",
+      "index": 0,
+      "tag": "span.progress-dots__dot",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 183.5,
+        "y": 720,
+        "width": 8,
+        "height": 8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.progress-dots__dot",
+      "backgroundColor": "rgb(134, 139, 148)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(134, 139, 148)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 185.5,
+            "y": 724
+          },
+          "rgb": "rgb(134, 139, 148)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 179.5,
+            "y": 724
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.98,
+        "surfaceOnBackdrop": 3.42,
+        "pixelSurfaceOnBackdrop": 3.42
+      }
+    },
+    {
+      "selector": ".progress-dots__dot:not([data-current])",
+      "index": 1,
+      "tag": "span.progress-dots__dot",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 199.5,
+        "y": 720,
+        "width": 8,
+        "height": 8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.progress-dots__dot",
+      "backgroundColor": "rgb(134, 139, 148)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(134, 139, 148)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 201.5,
+            "y": 724
+          },
+          "rgb": "rgb(134, 139, 148)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 195.5,
+            "y": 724
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.98,
+        "surfaceOnBackdrop": 3.42,
+        "pixelSurfaceOnBackdrop": 3.42
+      }
+    },
+    {
+      "selector": ".progress-dots__dot[data-current]",
+      "index": 0,
+      "tag": "span.progress-dots__dot",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 166.5,
+        "y": 719,
+        "width": 10,
+        "height": 10
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.progress-dots__dot",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 169,
+            "y": 724
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 162.5,
+            "y": 724
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 2.3,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    }
+  ]
+}

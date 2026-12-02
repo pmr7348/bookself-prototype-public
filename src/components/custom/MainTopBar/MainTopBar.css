@@ -1,0 +1,37 @@
+/* 메인 5화면 공통 상단 바 (design-rules 0-4) — 높이 x14 · 좌우 여백은 최상위 컨테이너(.screen · .books)가 한 번만 · 바 아래 구분선 · 그림자 없음 */
+.main-topbar--default { position: relative; }
+.main-topbar { flex: none; box-sizing: border-box; background: var(--seed-color-bg-layer-default); }
+.main-topbar__row { display: flex; align-items: center; gap: var(--seed-dimension-x2); }
+/* 글자 묶음: baseline 으로 맞춘 한 줄(줄 높이 t8 = 30)이 바 세로 가운데 — 넘치면 오른쪽 자리가 다음 줄(books 0-1a) */
+.main-topbar__text {
+  flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; align-content: center; justify-content: space-between;
+  column-gap: var(--seed-dimension-x3); row-gap: var(--seed-dimension-x1); min-height: var(--seed-dimension-x14);
+}
+.main-topbar__title { margin: 0; min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* 오른쪽 글자(register.queue 「n권 남음」) */
+.main-topbar__right { flex: none; white-space: nowrap; }
+
+/* 뒤로 변형: 위에 붙고(sticky) 붙은 순간에만 아래 1px 선(StickyHead) — 좌우는 화면 끝까지 칠한다 */
+.sticky-head.main-topbar--back { padding-bottom: 0; margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%); }
+/* 화면 좌우 여백은 768~ 에서 x6 (.screen 과 같다) */
+@media (min-width: 768px) { .sticky-head.main-topbar--back { margin-inline: calc(var(--seed-dimension-x6) * -1); padding-inline: var(--seed-dimension-x6); } }
+/* push 머리 A 꼴(design-rules 0-6a) — 눌림 48 × 48 · 글리프 x6 · 글리프 왼쪽 = 안 여백 선 · 제목 x = 선 + 40(뒤로 − x3 + 48 + 간격 x1) · 제목 18/700 · 높이 56 */
+.main-topbar--back .main-topbar__row { gap: var(--seed-dimension-x1); }
+.main-topbar__back {
+  flex: none; display: inline-grid; place-items: center; width: var(--seed-dimension-x12); height: var(--seed-dimension-x12);
+  margin-left: calc(var(--seed-dimension-x3) * -1); padding: 0; border: 0; border-radius: var(--seed-radius-r3); background: none; color: var(--seed-color-fg-neutral);
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), background-color var(--seed-duration-d3) var(--seed-timing-function-easing);
+}
+.main-topbar__back .glyph { width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); }
+.main-topbar__back:active { transform: scale(0.98); background: var(--seed-color-bg-neutral-weak); }
+@media (hover: hover) { .main-topbar__back:hover { background: var(--seed-color-bg-neutral-weak); } }
+.main-topbar__back:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
+
+/* 카메라 변형: 미리보기 위 가장자리에 겹침 · 반투명 면 · 흰 글자 */
+.main-topbar--camera { position: absolute; inset: 0 0 auto 0; z-index: 2; /* z: part-2 MainTopBar — design-rules 0-10k */ padding-inline: var(--seed-dimension-x4); background: var(--seed-color-bg-overlay); }
+/* 768~ 도 미리보기(576 열) 왼쪽 + x4 — 화면 여백 x6 이 아니다 (0-4d · rv-149) */
+/* 카메라가 꺼지는 순간(권한 거부 · 오류) 면 · 글자색이 일반 변형으로 투명도 교차 */
+.main-topbar--default, .main-topbar--camera { transition: background-color var(--seed-duration-d4) var(--seed-timing-function-enter); }
+.main-topbar--camera .main-topbar__title, .main-topbar--default .main-topbar__title { transition: color var(--seed-duration-d4) var(--seed-timing-function-enter); }
+@media (prefers-reduced-motion: reduce) { .main-topbar__back:active { transform: none; } }

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="100" viewBox="0 0 140 100" fill="none">
+  <!-- 마이 프로필 카드 오른쪽 아래 장식 · 우리 집 책장 한 칸 · 내 책(초록) · 빌린 책(주황·노랑, 기댄 한 권) · 살 책(연한 중립 + 빨강) — 온보딩 3장과 같은 세 무리 · 2D 평면 · 글자 없음 -->
+  <!-- 모션용 그룹: #shelf (정지) · #group-mine · #group-borrowed · #group-wish (차례로 올라옴) -->
+
+  <g id="shelf">
+    <ellipse cx="70" cy="94" rx="62" ry="3" fill="#1F2A26" fill-opacity=".07"/>
+    <rect x="6" y="80" width="128" height="8" rx="4" fill="#D9B892"/>
+    <rect x="6" y="85" width="128" height="3" rx="1.5" fill="#C9A27A"/>
+    <rect x="12" y="81.5" width="34" height="2" rx="1" fill="#FFFFFF" fill-opacity=".35"/>
+  </g>
+
+  <g id="group-mine">
+    <rect x="14" y="30" width="13" height="50" rx="3" fill="#2E5E4E"/>
+    <rect x="22" y="30" width="5" height="50" rx="2" fill="#1F4236"/>
+    <rect x="14" y="38" width="13" height="3" fill="#F5B83D"/>
+    <rect x="29" y="22" width="14" height="58" rx="3" fill="#3C7563"/>
+    <rect x="38" y="22" width="5" height="58" rx="2" fill="#2E5E4E"/>
+    <rect x="31.5" y="30" width="6" height="2.5" rx="1.25" fill="#F6F1E6" fill-opacity=".85"/>
+    <rect x="45" y="36" width="11" height="44" rx="3" fill="#1F4236"/>
+    <rect x="45" y="64" width="11" height="3" fill="#F5B83D"/>
+  </g>
+
+  <g id="group-borrowed">
+    <rect x="64" y="40" width="12" height="40" rx="3" fill="#F28C38"/>
+    <rect x="72" y="40" width="4" height="40" rx="2" fill="#DE7424"/>
+    <rect x="66.5" y="46" width="5" height="2" rx="1" fill="#FFF4E8" fill-opacity=".9"/>
+    <path d="M78 80l11-40a3 3 0 0 1 3.7-2.1l7 1.9a3 3 0 0 1 2.1 3.7L91 80Z" fill="#F5B83D"/>
+    <path d="M94 38.6l4.3 1.2a3 3 0 0 1 2.1 3.7L90 80h-5Z" fill="#E0A229" fill-opacity=".9"/>
+  </g>
+
+  <g id="group-wish">
+    <rect x="104" y="52" width="10" height="28" rx="3" fill="#E3DED5"/>
+    <rect x="110.5" y="52" width="3.5" height="28" rx="1.75" fill="#D3CDC2"/>
+    <rect x="116" y="44" width="10" height="36" rx="3" fill="#E5484D"/>
+    <rect x="122.5" y="44" width="3.5" height="36" rx="1.75" fill="#C9363B"/>
+    <rect x="118" y="50" width="5" height="2" rx="1" fill="#FFF1F1" fill-opacity=".85"/>
+  </g>
+</svg>

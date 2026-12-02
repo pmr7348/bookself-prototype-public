@@ -1,0 +1,36 @@
+.success-stage {
+  display: flex; flex-direction: column; justify-content: space-between; gap: var(--seed-dimension-x8); box-sizing: border-box; min-height: 100%;
+  padding: var(--seed-dimension-x12) var(--seed-dimension-spacing-x-global-gutter) calc(var(--seed-dimension-x6) + var(--seed-safe-area-bottom));
+  background: var(--seed-color-bg-layer-default);
+}
+.success-stage[data-overlay] { position: fixed; inset: 0; z-index: 10; /* z: screen-overlay — design-rules 0-10k */ /* z: screen-overlay — design-rules 0-10k */ animation: fade var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+.success-stage__body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--seed-dimension-x8); text-align: center; }
+.success-stage__art { position: relative; width: calc(var(--seed-dimension-x16) * 3); aspect-ratio: 1; }
+.success-stage__book { width: 100%; height: 100%; }
+.success-stage__badge {
+  position: absolute; right: calc(var(--seed-dimension-x3) * -1); bottom: var(--seed-dimension-x2); width: var(--seed-dimension-x16); height: var(--seed-dimension-x16);
+  filter: drop-shadow(0 var(--seed-dimension-x1) var(--seed-dimension-x2) var(--seed-color-bg-overlay-muted));
+  animation: stage-badge var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d6) + var(--seed-duration-d2) * 3) both;
+}
+.success-stage__badge-bg { fill: var(--seed-color-bg-neutral-inverted); }
+.success-stage__check { fill: none; stroke: var(--seed-color-fg-neutral-inverted); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; animation: stage-check var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d6) + var(--seed-duration-d2) * 3 + var(--seed-duration-d4)) both; }
+.success-stage__text { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); text-wrap: balance; animation: fade-up var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d6) * 2) both; }
+.success-stage__actions { display: flex; flex-direction: column; align-items: stretch; gap: var(--seed-dimension-x2); width: 100%; max-width: calc(var(--seed-dimension-x16) * 6); margin-inline: auto; }
+.success-stage__actions > button { width: 100%; }
+/* 2D 책 그룹 모션(PeakArt) → 배지(0 → 1.1 → 1) → 체크 선 그리기 */
+@keyframes stage-book { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+@keyframes stage-badge { 0% { opacity: 0; transform: scale(0); } 60% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes stage-check { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+/* 움직임 줄이기: 완성된 모습만 (투명도 페이드) */
+@media (prefers-reduced-motion: reduce) {
+  .success-stage__badge, .success-stage__text { animation: fade var(--seed-duration-d2) both; animation-delay: 0s; }
+  .success-stage__check { animation: none; stroke-dashoffset: 0; }
+}
+/* 일괄 완료: 그림 모션(지연 d3)이 끝난 뒤 배지 · 체크 */
+.success-stage[data-variant="bulk"] .success-stage__badge { animation-delay: calc(var(--seed-duration-d6) + var(--seed-duration-d2) * 3 + var(--seed-duration-d3)); }
+.success-stage[data-variant="bulk"] .success-stage__check { animation-delay: calc(var(--seed-duration-d6) + var(--seed-duration-d2) * 3 + var(--seed-duration-d4) + var(--seed-duration-d3)); }
+@media (prefers-reduced-motion: reduce) { .success-stage[data-variant="bulk"] .success-stage__badge { animation-delay: 0s; } }
+
+/* 보조 행동 바로 아래 안내 한 줄 — 보조와 x1 · 가운데 · 투명도만 들어온다(자리는 처음부터 잡혀 아래 줄이 밀리지 않는다) */
+.success-stage__note { margin: calc(var(--seed-dimension-x1) * -1) 0 0; text-align: center; text-wrap: balance; word-break: keep-all; animation: fade var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d6) both; }
+@media (prefers-reduced-motion: reduce) { .success-stage__note { animation-duration: var(--seed-duration-d2); } }

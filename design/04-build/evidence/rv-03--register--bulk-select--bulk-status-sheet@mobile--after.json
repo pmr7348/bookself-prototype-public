@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "rv-03",
+  "phase": "after",
+  "screen": "register",
+  "state": "bulk-select",
+  "overlay": "bulk-status-sheet",
+  "url": "/register?state=bulk-select",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:cc0fed1dee24ebe56269ae69ed92157607f454bf7f2dfe72568a0d0ec4a6472c",
+  "measuredAt": "2026-11-10T13:11:36.602Z",
+  "screenshot": "design/04-build/evidence/rv-03--register--bulk-select--bulk-status-sheet@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".sheet-title",
+      "index": 0,
+      "tag": "h2#_r_3_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "text": "선택한 책의 상태",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 662,
+        "width": 343,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_3_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 677
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 677
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".reg__choices > button",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "내 책 · 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 708,
+        "width": 167.5,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 728
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 728
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": ".reg__choices > button",
+      "index": 1,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "내 책 · 읽기 전",
+      "disabled": false,
+      "rect": {
+        "x": 191.5,
+        "y": 708,
+        "width": 167.5,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 197.5,
+            "y": 728
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 187.5,
+            "y": 728
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": ".reg__choices > button",
+      "index": 2,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "빌린 책 · 대여중",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 756,
+        "width": 167.5,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 776
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 776
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": ".reg__choices > button",
+      "index": 3,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "살 책",
+      "disabled": false,
+      "rect": {
+        "x": 191.5,
+        "y": 756,
+        "width": 167.5,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 197.5,
+            "y": 776
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 187.5,
+            "y": 776
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    }
+  ]
+}

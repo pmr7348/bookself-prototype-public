@@ -1,0 +1,405 @@
+import type { RequestHandler } from "msw";
+import { initialLibrary, resetDb, seedDrafts, withoutIds, findCatalog, QUEUE_IDS, initialMemos, feedMemos, manyYears, searchExtras, LONG_BODY, memoAgo, MEMO_BOOK } from "./data/db";
+import { draftStore } from "../lib/memoDraft";
+import type { Memo } from "../lib/types";
+import type { Book } from "../lib/types";
+import { inTab } from "../lib/labels";
+import {
+  authError, authPending, authSession,
+  bulkRegisterError,
+  documentsOk, feedbackDraft,
+  historyError, historyOk, historyPending,
+  isbnError, isbnOk, isbnPending,
+  lastQuery, libraryError, libraryOk, libraryPending,
+  meDeleteError, meError, meOk, mePending,
+  memoContext, memoCreateError, memoFeedError, memoFeedExpanded, memoFeedFarError, memoFeedFarPending, memoFeedJumped, memoFeedMoreError, memoFeedMoreLoading, memoFeedOk, memoFeedPending, memoFeedScrolled, memoMonthsError, memoMonthsPending, memoSearchContext, memoSearchError, memoSearchOk, memoSearchPending, memosError, memosOk, memosPending,
+  registerSession,
+  searchExtError, searchExtNone, searchExtPending, searchExtStore, searchExtStrict,
+  searchIdle, searchLibError, searchLibNone, searchLibPending, searchLibStore, searchLibStrict,
+  shelfError, shelfOk,
+  yes24FillFound,
+} from "./handlers";
+
+// screen id → state id → 그 상태를 만드는 msw 핸들러
+// 모든 화면×필수 상태는 /{screen-id}?state={state-id} 로 열린다 (check-coverage · capture 가 이 주소로 들어온다)
+/** 챕터 칩 모의 데이터 — 앞에서부터 최근 고친 순으로 한 메모씩(같은 글이 없게) */
+const chapterSet = (chapters: string[]): Memo[] => chapters.map((chapter, i) => ({ id: `m-031-c${i + 1}`, bookId: MEMO_BOOK.memos, body: `${chapter} 읽다가 남긴 메모`, chapter, page: null, writtenAt: memoAgo(i + 1, 10) }));
+
+/** 최근 검색어 5개 — 가장 긴 것은 한 줄을 넘는 길이(말줄임 확인 · design-rules 0-10c) */
+const RECENT_SEED = ["문장", "밑줄 친 문장", "서점", "바다", "느리게 읽는 사람들의 첫 번째 장에서 이야기한 마흔 가지 방법 가운데 아침에 일찍 일어나기"];
+
+export const scenarios = {
+  // 장 내용은 기기 안에서만 정해진다(?state= 가 시작 장) — 불러올 데이터는 없고, 나간 뒤 로그인 화면이 묻는 계정 확인 응답만 건다
+  onboarding: {
+    default: [authSession],
+    "slide-2": [authSession],
+    "slide-3": [authSession],
+    "replay-slide-3": [authSession],
+  },
+  login: {
+    default: [authSession],
+    terms: [authSession],
+    loading: [authPending],
+    error: [authError],
+  },
+  books: {
+    default: [libraryOk],
+    loading: [libraryPending],
+    "first-scan": [libraryOk],
+    empty: [libraryOk],
+    error: [libraryError],
+    "tab-empty": [libraryOk],
+    // 지금 읽는 중 목록(내 책 · 읽는 중 먼저 → 빌린 책 · 대여중) · 0권 안내
+    "reading-now": [libraryOk],
+    "reading-now-empty": [libraryOk],
+    "filter-empty": [libraryOk],
+    scrolled: [libraryOk],
+    "wish-tab": [libraryOk],
+    grid: [libraryOk],
+    "wish-tab-grid": [libraryOk],
+    // 내 책 탭 · 「기록 있음」 칩 — 한 줄 평 · 메모가 지금 쓸 수 있는 책만 (design-rules 1-16 I)
+    "filter-record": [libraryOk],
+    // 상태 칩 「읽는 중」 + 「기록」 토글이 함께 걸림(AND) · 토글 켜진 채 스크롤로 개수 줄이 가려짐(칩 줄 끝 「기록 ✕」)
+    "filter-record-with-status": [libraryOk],
+    "filter-record-scrolled": [libraryOk],
+    "filter-record-empty": [libraryOk],
+  },
+  search: {
+    default: [searchIdle, searchLibStrict, searchExtStrict],
+    loading: [lastQuery("고전"), searchLibPending, searchExtPending],
+    results: [lastQuery("고전"), searchLibStore, searchExtStore],
+    "results-not-owned": [lastQuery("고전"), searchLibStore, searchExtStore],
+    "results-first-register": [lastQuery("첫등록"), searchLibStore, searchExtStore],
+    // 검색어 「한줄평」 — 「서재에 있는 책」 카드 한 줄 평 줄(한 줄 · 두 줄 · 없음 · 지난 한 줄 평은 안 보임 · design-rules 1-13 D)
+    "results-one-liner": [lastQuery("한줄평"), searchLibStore, searchExtStore],
+    empty: [lastQuery("없는책"), searchLibNone, searchExtNone],
+    // 서재 결과 3권 + 외부(카카오 · 예스24) 조회만 실패 — 서재 탭이 열리고 안내 줄 + 「서재에 없는 책」 권수 「–」
+    "results-partial-error": [lastQuery("고전"), searchLibStore, searchExtError],
+    // 서재 조회까지 실패 — 화면 전체 오류
+    error: [lastQuery("고전"), searchLibError, searchExtError],
+  },
+  register: {
+    default: [registerSession, isbnOk],
+    "permission-denied": [registerSession, isbnOk],
+    loading: [registerSession, isbnPending],
+    queue: [registerSession, isbnOk],
+    "first-success": [registerSession, isbnOk],
+    "bulk-select": [registerSession, isbnOk],
+    "bulk-done": [registerSession, isbnOk],
+    // 일괄 등록에 이미 서재에 있는 책이 섞임 — 새로 넣은 책 + 건너뜀 안내
+    "bulk-done-partial": [registerSession, isbnOk],
+    // 일괄 등록 요청이 실패 — 선택 · 상태는 그대로, 안내 + 다시 시도(다시 눌러도 계속 실패)
+    "bulk-error": [registerSession, isbnOk, bulkRegisterError],
+    "not-found": [registerSession, isbnOk],
+    "already-registered": [registerSession, isbnOk],
+    error: [registerSession, isbnError],
+  },
+  history: {
+    default: [historyOk],
+    "date-selected": [historyOk],
+    loading: [historyPending],
+    empty: [historyOk],
+    error: [historyError],
+    // 「메모」 보기 — 시작 보기는 history 응답이 정하고(seed), 카드는 모아 보기 응답이 준다 (design-rules 1-16)
+    memos: [historyOk, memoFeedOk],
+    "memos-one": [historyOk, memoFeedOk],
+    "memos-long": [historyOk, memoFeedOk],
+    "memos-empty": [historyOk, memoFeedOk],
+    // 두 번째 월 구간 안으로 스크롤한 모습 · 5개 이상 묶음을 펼친 모습 — 시작 모습은 응답(start)이 정한다
+    "memos-scrolled": [historyOk, memoFeedScrolled],
+    "memos-group-expanded": [historyOk, memoFeedExpanded],
+    "memos-loading": [historyOk, memoFeedPending],
+    "memos-error": [historyOk, memoFeedError],
+    "memos-loading-more": [historyOk, memoFeedMoreLoading],
+    "memos-more-error": [historyOk, memoFeedMoreError],
+    // 달 바로 가기 — 먼 달 이동을 마친 모습 · 달 목록 불러오는 중 · 실패 · 먼 달로 가는 중 · 이동 실패 (시트를 연 뒤 모습은 겹침 캡처가 증거 · screens.json (13))
+    "memos-month-jumped": [historyOk, memoFeedJumped],
+    // 오래 · 많이 쓴 경우 — 4년치 약 1,500개 · 첫 쪽은 최근 달 일부 · 먼 달은 그 달부터 받는다
+    "memos-many-years": [historyOk, memoFeedOk],
+    "memos-month-loading": [historyOk, memoFeedOk, memoMonthsPending],
+    "memos-month-error": [historyOk, memoFeedOk, memoMonthsError],
+    "memos-month-jump-loading": [historyOk, memoFeedFarPending],
+    "memos-month-jump-error": [historyOk, memoFeedFarError],
+    // 메모 찾기 — 검색이 열린 채 시작한다 · 검색어는 ?q= 로 덮어쓸 수 있다 · 막(keyboard)은 키보드가 올라온 모습에만 (design-rules 0-10b)
+    "memo-search-recent": [historyOk, memoFeedOk, memoSearchContext({ open: true, keyboard: true, recent: RECENT_SEED }), memoSearchOk],
+    "memo-search-recent-none": [historyOk, memoFeedOk, memoSearchContext({ open: true, keyboard: true, recent: [] }), memoSearchOk],
+    "memo-search-loading": [historyOk, memoFeedOk, memoSearchContext({ open: true, keyboard: true, query: "문장" }), memoSearchPending],
+    "memo-search-typing": [historyOk, memoFeedOk, memoSearchContext({ open: true, keyboard: true, query: "문장" }), memoSearchOk],
+    "memo-search-results": [historyOk, memoFeedOk, memoSearchContext({ open: true, query: "문장" }), memoSearchOk],
+    "memo-search-results-long": [historyOk, memoFeedOk, memoSearchContext({ open: true, query: "문장 노트" }), memoSearchOk],
+    "memo-search-results-past": [historyOk, memoFeedOk, memoSearchContext({ open: true, query: "서점" }), memoSearchOk],
+    "memo-search-empty": [historyOk, memoFeedOk, memoSearchContext({ open: true, keyboard: true, query: "없는낱말" }), memoSearchOk],
+    "memo-search-error": [historyOk, memoFeedOk, memoSearchContext({ open: true, keyboard: true, query: "문장" }), memoSearchError],
+    "memo-search-loading-more": [historyOk, memoFeedOk, memoSearchContext({ open: true, query: "문장" }), memoSearchOk],
+    "memo-search-more-error": [historyOk, memoFeedOk, memoSearchContext({ open: true, query: "문장" }), memoSearchOk],
+  },
+  my: {
+    default: [meOk, shelfOk],
+    loading: [mePending, shelfOk],
+    error: [meError, shelfOk],
+    // 서재 0권 — 숫자 0 그대로 + 보조 링크 (seeds: my.shelf-empty)
+    "shelf-empty": [meOk, shelfOk],
+    // 권수 요청만 실패 — 요약 영역만 오류, 프로필 · 메뉴는 그대로
+    "summary-error": [meOk, shelfError],
+  },
+  // 메모 — 어느 책 · 어떤 입력으로 시작하는지는 memo-context 응답이 정한다 (seeds: memo-list.* · memo-edit.*)
+  "memo-list": {
+    default: [memoContext, memosOk],
+    loading: [memoContext, memosPending],
+    empty: [memoContext, memosOk],
+    "empty-draft": [memoContext, memosOk],
+    error: [memoContext, memosError],
+    one: [memoContext, memosOk],
+    "sort-position": [memoContext, memosOk],
+    "long-memo": [memoContext, memosOk],
+    "past-memos": [memoContext, memosOk],
+    "draft-line": [memoContext, memosOk],
+  },
+  "memo-edit": {
+    default: [memoContext, memosOk],
+    typing: [memoContext, memosOk],
+    "chapter-prefilled": [memoContext, memosOk],
+    "chapter-chips": [memoContext, memosOk],
+    "chapter-chips-match": [memoContext, memosOk],
+    // 「다음 장」 제안 칩 — 미리 채운 값이 「n장」 꼴 · 앞 글이 있는 꼴 · 다음 장이 이미 있는 책 (design-rules 0-9f)
+    "chapter-next": [memoContext, memosOk],
+    "chapter-next-part": [memoContext, memosOk],
+    "chapter-next-exists": [memoContext, memosOk],
+    "chapter-limit": [memoContext, memosOk],
+    "keyboard-open": [memoContext, memosOk],
+    "near-limit": [memoContext, memosOk],
+    editing: [memoContext, memosOk],
+    "draft-loaded": [memoContext, memosOk],
+    "draft-conflict": [memoContext, memosOk],
+    "save-error": [memoContext, memosOk, memoCreateError],
+  },
+  settings: {
+    default: [meOk],
+    // 이 계정의 쓰던 메모 보관 글 3개가 있는 기기 — 로그아웃 확인 창 (그중 하나는 사고 싶은 책으로 숨긴 책의 글)
+    "memo-drafts": [meOk],
+  },
+  feedback: {
+    default: [feedbackDraft],
+    filled: [feedbackDraft],
+    sent: [feedbackDraft],
+  },
+  about: {
+    default: [documentsOk],
+  },
+  legal: {
+    default: [documentsOk],
+  },
+} satisfies Record<string, Record<string, RequestHandler[]>>;
+
+/** 상태가 아니라 같은 상태 위에 얹는 응답 변형 — 주소 `?variant=withdraw-error` 로 연다 (화면 코드는 모른다 · 응답만 다르다) */
+export const variants: Record<string, RequestHandler[]> = {
+  // 회원탈퇴 요청이 실패 → 오류 토스트 (settings.default 위에 얹는다)
+  "settings.withdraw-error": [meOk, meDeleteError],
+  // 외부 조회가 오래 걸리는 모습 — 서재 결과는 먼저 보이고 「서재에 없는 책」 권수 자리가 로딩 점 · 탭 안은 스켈레톤 (search.results 위에 얹는다)
+  "search.external-loading": [lastQuery("고전"), searchLibStore, searchExtPending],
+  // 책 관리 창을 연 채 예스24 상품 링크가 채워지는 모습(books · search · history 어느 화면 위에든 얹는다) — 기본 모의는 「찾지 못함」이라 이 변형으로만 본다
+  "books.yes24-found": [yes24FillFound],
+  "search.yes24-found": [yes24FillFound],
+  "history.yes24-found": [yes24FillFound],
+};
+
+/** 같은 상태 위에 얹는 시작 데이터 변형 — 주소 `?variant=` (상태 id 는 늘지 않는다). 지금 읽는 중 목록에서 빌린 책이 없는 모습(구성 줄 없음 · 0-1e) */
+export const variantSeeds: Record<string, () => void> = {
+  // 머리 줄 줄이기 단계 확인용(measure) — 기록 있는 책이 1,234권인 서재. 빌린 책 탭(기준 문구 「빌린 책 · 기록 있음 1,234권」) · 내 책 「없지만 읽음」 칩(「없지만 읽음 · 기록 있음 1,234권」)
+  "books.record-many-borrowed": () => recordMany("borrowed"),
+  "books.record-many-rno": () => recordMany("rno"),
+  // 4~5자리 읽는 중 진입점 숫자(쉼표) 확인용(measure) — 읽는 중인 책이 1,234권 · 12,345권
+  "books.reading-1234": () => readingMany(1234),
+  "books.reading-12345": () => readingMany(12345),
+  "books.reading-own-only": () => resetDb({ library: initialLibrary().filter((b) => b.ownership !== "borrowed") }),
+};
+
+function readingMany(n: number) {
+  const tpl = initialLibrary().find((b) => b.ownership === "own")!;
+  resetDb({ library: Array.from({ length: n }, (_, i): Book => ({ ...tpl, id: `reading-${n}-${i}`, title: `읽는 중 책 ${i + 1}`, ownership: "own", status: "reading", rating: null })) });
+}
+
+/** 기록 있는 책이 1,234권인 모의 서재 — 머리 줄 폭 계산(design-rules 1-16 I)을 가장 긴 문구로 확인한다 */
+function recordMany(kind: "borrowed" | "rno") {
+  const tpl = initialLibrary().find((b) => b.ownership === "own")!;
+  const books: Book[] = Array.from({ length: 1234 }, (_, i) => ({ ...tpl, id: `many-${kind}-${i}`, title: `기록이 있는 책 ${i + 1}`, ownership: kind === "borrowed" ? "borrowed" : "own", status: kind === "borrowed" ? "renting" : "read_not_owned", rating: null, oneLiner: kind === "rno" ? "다시 읽고 싶다" : null }));
+  const memos: Memo[] = kind === "borrowed" ? books.map((b, i) => ({ id: `m-many-${i}`, bookId: b.id, body: "반납 전에 옮겨 적어 둘 문장", chapter: null, page: null, writtenAt: memoAgo(1, 9) })) : [];
+  resetDb({ library: books, memos, view: kind === "borrowed" ? { tab: "borrowed", filter: null, scrolled: false, record: true } : { tab: "own", filter: "read_not_owned", scrolled: false, record: true } });
+}
+
+const WISH_IDS = ["97911942113702", "97911942115074", "97911942116444"];
+const queueOf = (ids: string[]): Book[] => ids.map((id) => findCatalog(id)!);
+
+/** 응답만으로 정해지지 않는 시작 데이터 — 그 상태의 서재 · 등록 세션 초깃값 (키: "화면.상태") */
+export const seeds: Record<string, () => void> = {
+  // 등록 이력 없음(계정 기준) 0권 = 첫 책 스캔 안내 · 이력 있는 0권(모두 지움) = 서재가 비어 있어요
+  "books.first-scan": () => resetDb({ library: [], hadHistory: false }),
+  "books.empty": () => resetDb({ library: [], hadHistory: true }),
+  "books.tab-empty": () => resetDb({ library: initialLibrary().filter((b) => b.ownership !== "borrowed"), view: { tab: "borrowed", filter: null, scrolled: false } }),
+  // 읽는 중인 내 책 · 대여중인 빌린 책이 0권 — 다른 책은 그대로(내 책 탭 · 사고 싶은 책 탭에는 책이 있다)
+  "books.reading-now-empty": () => resetDb({ library: initialLibrary().filter((b) => !inTab(b, "reading")) }),
+  "books.filter-empty": () => resetDb({ library: initialLibrary().filter((b) => !(b.ownership === "own" && b.status === "reading")), view: { tab: "own", filter: "reading", scrolled: false } }),
+  "books.scrolled": () => resetDb({ view: { tab: "own", filter: null, scrolled: true } }),
+  "books.wish-tab": () => resetDb({ view: { tab: "wish", filter: null, scrolled: false } }),
+  "books.grid": () => resetDb({ view: { tab: "own", filter: null, scrolled: false } }),
+  "books.wish-tab-grid": () => resetDb({ view: { tab: "wish", filter: null, scrolled: false } }),
+  "books.filter-record": () => resetDb({ view: { tab: "own", filter: null, scrolled: false, record: true } }),
+  "books.filter-record-with-status": () => resetDb({ view: { tab: "own", filter: "reading", scrolled: false, record: true } }),
+  // 기록 있는 책이 여러 권(목록이 개수 줄 아래로 스크롤될 만큼) — 아직 기록이 없는 읽는 중 · 읽음 · 없지만 읽음 책마다 메모를 하나씩 더한다
+  "books.filter-record-scrolled": () => {
+    const base = initialMemos();
+    const lib = initialLibrary();
+    const have = new Set(base.map((m) => m.bookId));
+    const extra = lib.filter((b) => b.ownership === "own" && b.status !== "before" && !have.has(b.id) && !b.oneLiner).map((b, i): Memo => ({ id: `m-scroll-${i}`, bookId: b.id, body: "천천히 다시 읽어 볼 대목", chapter: null, page: null, writtenAt: memoAgo(i + 1, 9) }));
+    resetDb({ library: lib, memos: [...base, ...extra], view: { tab: "own", filter: null, scrolled: true, record: true } });
+  },
+  // 기록이 한 권도 없는 서재 — 한 줄 평 · 메모를 모두 비운다
+  "books.filter-record-empty": () => resetDb({ memos: [], library: initialLibrary().map((b) => ({ ...b, oneLiner: null })), view: { tab: "own", filter: null, scrolled: false, record: true } }),
+
+  // 서점에서 본 책: 서재에는 내 책 · 빌린 책만 있고 살 책으로 담을 책은 아직 없다
+  "search.results": () => resetDb({ library: withoutIds(WISH_IDS), searchPick: ["97911942100009", "97911942101372", "97911942104111"], lastQuery: "고전" }),
+  // 서재에 있는 책 0권 · 없는 책 있음 → 「서재에 없는 책」 탭이 기본
+  "search.results-not-owned": () => resetDb({ library: withoutIds(WISH_IDS), searchPick: [], lastQuery: "고전" }),
+  // 서재 결과 3권 · 외부 조회 실패 — 서재에 있는 책 탭이 열린다
+  "search.results-partial-error": () => resetDb({ library: withoutIds(WISH_IDS), searchPick: ["97911942100009", "97911942101372", "97911942104111"], lastQuery: "고전" }),
+  // 등록 0권 사용자
+  "search.results-first-register": () => resetDb({ library: [], hadHistory: false, lastQuery: "첫등록" }),
+
+  "register.permission-denied": () => resetDb({ register: { camera: "denied", pendingIsbn: null, phase: "scan", bulkCount: 0 } }),
+  "register.loading": () => resetDb({ register: { camera: "ready", pendingIsbn: "9788912345678", phase: "scan", bulkCount: 0 } }),
+  "register.queue": () => resetDb({ library: withoutIds(WISH_IDS), queue: queueOf(QUEUE_IDS), register: { camera: "ready", pendingIsbn: null, phase: "queue", bulkCount: 0 } }),
+  "register.first-success": () => resetDb({ library: [], hadHistory: false, register: { camera: "ready", pendingIsbn: null, phase: "first-success", bulkCount: 1 } }),
+  "register.bulk-select": () => resetDb({ library: withoutIds(WISH_IDS), queue: queueOf(QUEUE_IDS), register: { camera: "ready", pendingIsbn: null, phase: "bulk-select", bulkCount: 0 } }),
+  // 방금 일괄 등록한 3권 — 되돌리면 이 책들이 등록 대기로 돌아온다 (묶음 번호 bulk-seed 로만)
+  "register.bulk-done": () =>
+    resetDb({ register: { camera: "ready", pendingIsbn: null, phase: "bulk-done", bulkCount: 3, bulkSkipped: 0, bulkBatchId: "bulk-seed" }, bulks: [{ id: "bulk-seed", addedIds: QUEUE_IDS, firstBefore: false, undone: false }] }),
+  // 3권을 골랐으나 1권은 이미 서재에 있어 건너뜀 — 새로 넣은 2권만 되돌리기 대상
+  "register.bulk-done-partial": () =>
+    resetDb({ register: { camera: "ready", pendingIsbn: null, phase: "bulk-done", bulkCount: 2, bulkSkipped: 1, bulkBatchId: "bulk-seed" }, bulks: [{ id: "bulk-seed", addedIds: QUEUE_IDS.slice(0, 2), firstBefore: false, undone: false }] }),
+  // 일괄 선택 화면 + 등록 실패 안내(선택 3권 · 상태 「내 책 · 읽음」 그대로)
+  "register.bulk-error": () => resetDb({ library: withoutIds(WISH_IDS), queue: queueOf(QUEUE_IDS), register: { camera: "ready", pendingIsbn: null, phase: "bulk-error", bulkCount: 0 } }),
+  "register.not-found": () => resetDb({ register: { camera: "ready", pendingIsbn: "9780000000000", phase: "scan", bulkCount: 0 } }),
+  // 이미 서재에 있는 책 = 읽음 + 한 줄 평이 있는 책 — 책 관리 창이 현재 값(평가 · 한 줄 평 채워진 칸)으로 열린다 (design-rules 1-13 F)
+  "register.already-registered": () => resetDb({ register: { camera: "ready", pendingIsbn: "97911942109596", phase: "scan", bulkCount: 0 } }),
+  "register.error": () => resetDb({ register: { camera: "ready", pendingIsbn: "9788912345678", phase: "scan", bulkCount: 0 } }),
+
+  // 가입 직후 0권 — 등록 이력 없음(칸을 누르면 books.first-scan)
+  "my.shelf-empty": () => resetDb({ library: [], hadHistory: false }),
+
+  // 고른 날짜에 한 줄 평이 있는 책(읽음 · 없지만 읽음) 두 권이 함께 있다 — 날짜 행의 표시(record-mark) · 창의 칸을 보인다
+  "history.date-selected": () =>
+    resetDb({ historySelected: "2025-10-19", library: initialLibrary().map((b) => (b.id === "97911942109596" || b.id === "97911942112332" ? { ...b, registeredAt: "2025-10-19" } : b)) }),
+  "history.empty": () => resetDb({ library: [] }),
+  // 모아 보기 — 「메모」 보기로 시작한다 (응답 view)
+  "history.memos": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-one": () => resetDb({ historyView: "memos", memos: feedMemos().filter((m) => m.id === "mf-031-2") }),
+  // 본문이 길어 3줄 말줄임이 걸리는 줄(맨 위)이 섞인 여럿 — 중간의 긴 줄(memo-feed-card-deep)도 그대로 있다
+  "history.memos-long": () =>
+    resetDb({ historyView: "memos", memos: [...feedMemos(), { id: "m-031-long", bookId: MEMO_BOOK.memos, body: LONG_BODY, chapter: "8장", page: 87, writtenAt: new Date(Date.now() - 30_000).toISOString() } satisfies Memo] }),
+  "history.memos-empty": () => resetDb({ historyView: "memos", memos: [] }),
+  "history.memos-scrolled": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-group-expanded": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-loading": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-error": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  // 첫 묶음 2줄 + 이어 불러오는 중 / 이어 불러오기 실패
+  "history.memos-loading-more": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-more-error": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-many-years": () => {
+    const many = manyYears();
+    resetDb({ historyView: "memos", library: [...initialLibrary(), ...many.books], memos: many.memos });
+  },
+  "history.memos-month-jumped": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-month-loading": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-month-error": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-month-jump-loading": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-month-jump-error": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  // 메모 찾기 — 모아 보기 데이터 + 찾기 확인용 메모 (db.ts searchExtras)
+  ...Object.fromEntries(
+    ["recent", "recent-none", "loading", "typing", "results", "results-long", "results-past", "empty", "error", "loading-more", "more-error"].map((k) => [`history.memo-search-${k}`, () => resetDb({ historyView: "memos", memos: [...feedMemos(), ...searchExtras()] })]),
+  ),
+
+  // ── 메모 ──
+  "memo-list.default": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
+  "memo-list.loading": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
+  "memo-list.error": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
+  "memo-list.one": () => resetDb({ memos: initialMemos().filter((m) => m.bookId !== MEMO_BOOK.memos || m.id.endsWith("-2")), memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
+  "memo-list.sort-position": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "position" } }),
+  "memo-list.long-memo": () =>
+    resetDb({
+      memos: [...initialMemos().filter((m) => m.bookId !== MEMO_BOOK.memos || m.id.endsWith("-2") || m.id.endsWith("-4")), { id: "m-031-long", bookId: MEMO_BOOK.memos, body: LONG_BODY, chapter: "8장", page: 87, writtenAt: memoAgo(0, 8) } satisfies Memo],
+      memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" },
+    }),
+  "memo-list.past-memos": () =>
+    resetDb({
+      memos: [...initialMemos(), { id: "m-308-3", bookId: MEMO_BOOK.past, body: "읽기 시작하면 첫 장을 소리 내어 읽어 볼 것", chapter: null, page: null, writtenAt: memoAgo(41, 10) } satisfies Memo],
+      memoContext: { bookId: MEMO_BOOK.past, sort: "recent" },
+    }),
+  "memo-list.empty": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent" } }),
+  // 마지막 메모를 지운 뒤 모습 — 저장한 메모 0개 + 이 책의 새 메모 쓰던 글 하나(쓰던 글 몇 줄 + 마지막으로 고친 날)
+  "memo-list.empty-draft": () => {
+    resetDb({ memoContext: { bookId: MEMO_BOOK.draftOnly, sort: "recent" } });
+  },
+  // 여럿 + 새 메모 쓰던 메모 줄 + 고치던 메모 카드 하나에 「쓰던 글」 표시
+  "memo-list.draft-line": () => {
+    resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } });
+    seedDrafts(() => {
+      draftStore.put(MEMO_BOOK.memos, draftStore.NEW, { body: "마지막 장을 읽고 나서 처음 장면이 떠올랐다\n그 장면에서 주인공이 하던 말을 옮겨 적어 두기", page: "", updatedAt: memoAgo(2, 21) });
+      draftStore.put(MEMO_BOOK.memos, "m-031-4", { body: "걷는 속도로 읽으니 문장이 달라 보인다. 같은 문단을 두 번 읽었다", chapter: "3장", page: "45", updatedAt: memoAgo(1, 20), baseWrittenAt: initialMemos().find((m) => m.id === "m-031-4")!.writtenAt });
+    });
+  },
+  // 챕터가 하나도 없는 책(메모 0개) — 위치 줄 · 본문만 있고 보조 줄 · 칩 줄이 없다
+  "memo-edit.default": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent" } }),
+  "memo-edit.typing": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", prefill: { body: "표지가 마음에 들어서 샀는데", chapter: "3장", page: "12" } } }),
+  // 이 책에 챕터가 적힌 메모 둘 — 새 메모 챕터 칸이 마지막 챕터로 미리 채워지고(본문 빈 칸) 칩 둘 · 첫 칩이 선택됨
+  "memo-edit.chapter-prefilled": () => resetDb({ memoContext: { bookId: MEMO_BOOK.borrowed, sort: "recent" } }),
+  // 챕터 여섯(표기가 섞임 · 최근 고친 순) — 칩은 4개만 · 「프롤로그」 · 가장 오래된 「4장」은 칩 밖 · 20자 챕터 칩은 최대 폭에서 말줄임
+  //   미리 채운 「3장」의 다음 장 「4장」이 칩 4개 밖에 이미 있어 다음 장 칩은 나오지 않는다(칩 줄이 이 상태의 원래 모습 그대로)
+  "memo-edit.chapter-chips": () =>
+    resetDb({
+      memos: [...initialMemos().filter((m) => m.bookId !== MEMO_BOOK.memos), ...chapterSet(["3장", "제2장", "2부 1장", "7장 오래 남는 문장 모아 보기 노트", "프롤로그", "4장"])],
+      memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" },
+    }),
+  // 「다음 장」 — 마지막 메모 챕터 「3장」(미리 채움) · 4장은 아직 없다 → 칩 줄 맨 앞 「+ 4장 │ ✓ 3장 · 2장 · 1장」
+  "memo-edit.chapter-next": () =>
+    resetDb({ memos: [...initialMemos().filter((m) => m.bookId !== MEMO_BOOK.memos), ...chapterSet(["3장", "2장", "1장"])], memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
+  // 앞 글이 있는 꼴 — 「제3장」 → 「제4장」(가장 흔한 표기가 경계)
+  "memo-edit.chapter-next-part": () =>
+    resetDb({ memos: [...initialMemos().filter((m) => m.bookId !== MEMO_BOOK.memos), ...chapterSet(["제3장", "제2장", "프롤로그"])], memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
+  // 다음 장이 이미 있다 — 「3장」 다음 장이 「04장」(앞 0 무시 · 같은 장) 으로 적혀 있어 다음 장 칩 · 구분선이 없다
+  "memo-edit.chapter-next-exists": () =>
+    resetDb({ memos: [...initialMemos().filter((m) => m.bookId !== MEMO_BOOK.memos), ...chapterSet(["3장", "04장", "2장"])], memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
+  // 챕터 칸에 「3」을 직접 입력하는 중 — 첫 숫자가 같은 「제3장」 · 「3장」 칩이 맨 앞으로 올라온다
+  "memo-edit.chapter-chips-match": () =>
+    resetDb({
+      memos: [...initialMemos().filter((m) => m.bookId !== MEMO_BOOK.memos), ...chapterSet(["프롤로그", "2장", "제3장", "3장"])],
+      memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", prefill: { body: "", chapter: "3", page: "" }, focus: "chapter" },
+    }),
+  // 챕터 칸이 20자에 닿아 더 입력되지 않는다 — 한도 줄 · 본문 몇 줄 · 저장 활성
+  "memo-edit.chapter-limit": () =>
+    resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", prefill: { body: "한 장이 이렇게 길 줄은 몰랐다.\n그래도 끝까지 읽어 볼 생각이다", chapter: "7장 오래 남는 문장 모아 보기 노트", page: "" } } }),
+  // 화면 키보드가 올라온 모습 — 본문 포커스 · 글 몇 줄 · 앱이 키보드 자리를 흉내 낸다(칩 줄은 한 줄 그대로 · 챕터는 미리 채움)
+  "memo-edit.keyboard-open": () =>
+    resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", prefill: { body: "표지가 마음에 들어서 샀는데 첫 장부터 좋다.\n하루에 한 장씩 읽으며 밑줄을 긋고 있다.\n오늘은 둘째 장의 마지막 문단이 오래 남았다", page: "" }, focus: "body", keyboard: true } }),
+  "memo-edit.near-limit": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", prefill: { body: LONG_BODY.slice(0, 960), chapter: "3장", page: "87" } } }),
+  "memo-edit.editing": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", edit: "m-031-4" } }),
+  "memo-edit.draft-loaded": () => {
+    resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } });
+    seedDrafts(() => draftStore.put(MEMO_BOOK.memos, draftStore.NEW, { body: "마지막 장을 읽고 나서 처음 장면이 떠올랐다\n그 장면에서 주인공이 하던 말을 옮겨 적어 두기", chapter: "10장", page: "148", updatedAt: memoAgo(2, 21) }));
+  },
+  // 고치던 메모가 그 사이 지워진 보관 글 — 충돌(원래 메모 없음)
+  "memo-edit.draft-conflict": () => {
+    resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", edit: "m-031-gone" } });
+    seedDrafts(() => draftStore.put(MEMO_BOOK.memos, "m-031-gone", { body: "이 메모는 다른 기기에서 지워졌지만 글은 여기 남아 있다", chapter: "3장", page: "33", updatedAt: memoAgo(3, 21), baseWrittenAt: memoAgo(9, 10) }));
+  },
+  "memo-edit.save-error": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", prefill: { body: "표지가 마음에 들어서 샀는데 첫 장부터 좋다", chapter: "3장", page: "12" }, autoSave: true } }),
+  // 이 계정의 쓰던 메모 3개 — 새 메모(읽는 중 책) · 고치던 메모 · 사고 싶은 책으로 숨긴 책의 글(화면에서는 볼 수 없다)
+  "settings.memo-drafts": () => {
+    resetDb();
+    seedDrafts(() => draftStore.put("97911942113702", draftStore.NEW, { body: "사고 싶은 책으로 바꾸기 전에 쓰던 글", page: "", updatedAt: memoAgo(5, 21) }));
+  },
+
+  "login.terms": () => resetDb({ auth: { status: "pending-terms", provider: "kakao" } }),
+
+  "feedback.filled": () => resetDb({ feedback: { text: "책등 색으로 책을 모아 볼 수 있으면 좋겠어요", sent: false } }),
+  "feedback.sent": () => resetDb({ feedback: { text: "", sent: true } }),
+};

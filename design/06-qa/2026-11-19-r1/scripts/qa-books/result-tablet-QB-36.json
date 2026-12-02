@@ -1,0 +1,50 @@
+{
+ "QB-36": [
+  [
+   "gap 0",
+   {
+    "first": "바다가 보이는 부엌",
+    "list0": [
+     "바다가 보이는 부엌",
+     "밤의 도서관",
+     "느리게 걷는 법"
+    ],
+    "after": {
+     "바다가 보이는 부엌": "done",
+     "밤의 도서관": "done",
+     "느리게 걷는 법": "reading"
+    },
+    "panel": "느리게 걷는 법",
+    "list": [
+     "느리게 걷는 법"
+    ]
+   }
+  ],
+  [
+   "2nd-click-fail",
+   "TimeoutError: locator.click: Timeout 1000ms exceeded.\nCall l"
+  ],
+  [
+   "gap 150",
+   {
+    "first": "느리게 걷는 법",
+    "list0": [
+     "느리게 걷는 법"
+    ],
+    "after": {
+     "느리게 걷는 법": "done"
+    },
+    "panel": null,
+    "list": []
+   }
+  ],
+  [
+   "EXCEPTION",
+   "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"status-done\"]')\u001b[22m\n"
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ]
+}

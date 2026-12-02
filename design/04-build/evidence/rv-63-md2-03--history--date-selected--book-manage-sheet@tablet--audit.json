@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-63-md2-03",
+  "phase": "audit",
+  "screen": "history",
+  "state": "date-selected",
+  "overlay": "book-manage-sheet",
+  "url": "/history?state=date-selected",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:770e67027e6df24ba9de76e15fe20231c1bde9c43c7a56e101bdfcaa3722167f",
+  "measuredAt": "2026-11-28T02:57:03.163Z",
+  "screenshot": "design/04-build/evidence/rv-63-md2-03--history--date-selected--book-manage-sheet@tablet--audit.png",
+  "elements": [
+    {
+      "selector": "aside.hist__panel",
+      "index": 0,
+      "tag": "aside.hist__panel",
+      "text": "완료 마음의 지도 최은서 온기 2023.02 소유 상태 내 책 빌린 책 ",
+      "disabled": false,
+      "rect": {
+        "x": 424,
+        "y": 16,
+        "width": 320,
+        "height": 864
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.manage__done",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 430,
+            "y": 448
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 420,
+            "y": 448
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".manage__title",
+      "index": 0,
+      "tag": "h2.manage__title",
+      "text": "마음의 지도",
+      "disabled": false,
+      "rect": {
+        "x": 573,
+        "y": 37,
+        "width": 150,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.manage__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.hist__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 579,
+            "y": 49
+          },
+          "rgb": "rgb(255, 226, 157)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 569,
+            "y": 49
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.26
+      }
+    },
+    {
+      "selector": ".manage__cover >> nth=0",
+      "index": 0,
+      "tag": "span.cover.manage__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 37,
+        "width": 112,
+        "height": 162.4
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.manage__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.hist__panel"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 118.2
+          },
+          "rgb": "rgb(214, 69, 69)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 118.2
+          },
+          "rgb": "rgb(250, 250, 250)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 4.19
+      }
+    }
+  ]
+}

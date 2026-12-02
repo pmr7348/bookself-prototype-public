@@ -1,0 +1,291 @@
+{
+  "tool": "measure",
+  "tag": "r53-step",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "return-record-step-filled",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f3b77f5bf44be3bc2003e0aa1b2a3d8f697bd38123fe5e7c933cbb1f359533e0",
+  "measuredAt": "2026-11-24T13:44:50.783Z",
+  "screenshot": "design/04-build/evidence/r53-step--books--default--return-record-step-filled@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"return-record-submit\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "남기기",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 564.2,
+        "width": 278,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 590.2
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 590.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    },
+    {
+      "selector": "[data-testid=\"return-record-skip\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "건너뛰기",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 620.2,
+        "width": 278,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 640.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 640.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"return-record-title\"]",
+      "index": 0,
+      "tag": "h2#return-record-title.rec__title",
+      "text": "어떤 책이었나요?",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 77,
+        "width": 278,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#return-record-title.rec__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 92
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 92
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"return-record-done-line\"]",
+      "index": 0,
+      "tag": "div.rec__done",
+      "text": "반납을 마쳤어요. 아래 기록은 건너뛰어도 돼요",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 37,
+        "width": 278,
+        "height": 24
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 49
+          },
+          "rgb": "rgb(193, 195, 197)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 49
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.77
+      }
+    },
+    {
+      "selector": "[data-testid=\"return-record-book\"]",
+      "index": 0,
+      "tag": "ul.rec__book",
+      "text": "작은 습관의 과학 정민재",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 141,
+        "width": 278,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 189.6
+          },
+          "rgb": "rgb(255, 212, 59)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 189.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.43
+      }
+    },
+    {
+      "selector": "[data-testid=\"one-liner-field\"]",
+      "index": 0,
+      "tag": "section.manage__group.manage__one",
+      "text": "한 줄 평 검색에서 한눈에 보이게 50자까지 쓸 수 있어요 36자 남음",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 352.2,
+        "width": 278,
+        "height": 164
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "h3.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 434.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 434.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

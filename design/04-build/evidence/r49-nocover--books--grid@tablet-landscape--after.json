@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "r49-nocover",
+  "phase": "after",
+  "screen": "books",
+  "state": "grid",
+  "overlay": null,
+  "url": "/books?state=grid",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:1a3d496713506a5ce0bf161eed44983163fd15f7702b5057c6f9ea03335971ce",
+  "measuredAt": "2026-11-22T15:45:52.660Z",
+  "screenshot": "design/04-build/evidence/r49-nocover--books--grid@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": ".grid-card__cover > .cover__none >> nth=0",
+      "index": 0,
+      "tag": "span.cover__none",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 328,
+        "y": 192,
+        "width": 104,
+        "height": 150.8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "span.cover__none",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.cover.grid-card__cover"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 334,
+            "y": 267.4
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 324,
+            "y": 267.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.11,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    },
+    {
+      "selector": ".grid-card__cover > .cover__none svg >> nth=0",
+      "index": 0,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 362,
+        "y": 249.4,
+        "width": 36,
+        "height": 36
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.cover.grid-card__cover"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 368,
+            "y": 267.4
+          },
+          "rgb": "rgb(134, 139, 148)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 358,
+            "y": 267.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.11,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.11
+      }
+    }
+  ]
+}

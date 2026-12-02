@@ -1,0 +1,27 @@
+{
+  "stack": "vite",
+  "brandFile": "src/styles/brand.css",
+  "projectVars": {
+    "--op-brand-solid": "src/styles/brand.css",
+    "--op-brand-solid-pressed": "src/styles/brand.css",
+    "--op-brand-weak": "src/styles/brand.css",
+    "--op-brand-weak-pressed": "src/styles/brand.css",
+    "--op-brand-contrast": "src/styles/brand.css",
+    "--op-brand-stroke-weak": "src/styles/brand.css",
+    "--op-critical": "src/styles/brand.css",
+    "--op-kakao-container": "src/styles/brand.css",
+    "--op-kakao-symbol": "src/styles/brand.css",
+    "--op-kakao-label": "src/styles/brand.css",
+    "--op-spine-1": "src/styles/brand.css",
+    "--op-spine-2": "src/styles/brand.css",
+    "--op-spine-3": "src/styles/brand.css",
+    "--op-spine-4": "src/styles/brand.css",
+    "--op-spine-5": "src/styles/brand.css",
+    "--op-spine-6": "src/styles/brand.css",
+    "--op-spine-3-dot": "src/styles/brand.css",
+    "--op-container-inset-x": "src/styles/base.css",
+    "--op-column-box": "src/styles/base.css",
+    "--op-feed-sticky-h": "src/styles/base.css",
+    "--op-search-head-h": "src/styles/base.css"
+  }
+}

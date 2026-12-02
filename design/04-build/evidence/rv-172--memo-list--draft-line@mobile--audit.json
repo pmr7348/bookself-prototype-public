@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-172",
+  "phase": "audit",
+  "screen": "memo-list",
+  "state": "draft-line",
+  "overlay": null,
+  "url": "/memo-list?state=draft-line",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ac45694564bb6032cd03438637b3bcaacec618679a7abda676adc863798a8c89",
+  "measuredAt": "2026-11-26T16:45:57.526Z",
+  "screenshot": "design/04-build/evidence/rv-172--memo-list--draft-line@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-card-draft-mark]",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "쓰던 글",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 693,
+        "width": 43.2,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 703
+          },
+          "rgb": "rgb(225, 227, 230)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 703
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.29
+      }
+    }
+  ]
+}

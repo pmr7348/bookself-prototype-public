@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "mf-budget",
+  "phase": "after",
+  "screen": "history",
+  "state": "memo-search-typing",
+  "overlay": null,
+  "url": "/history?state=memo-search-typing",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:173d22e25599a985cafd0336dc2bde205a255dabe58648f39406e9a1c393df5d",
+  "measuredAt": "2026-11-30T06:57:32.887Z",
+  "screenshot": "design/04-build/evidence/mf-budget--history--memo-search-typing@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-search-input]",
+      "index": 0,
+      "tag": "input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 262,
+        "y": 6,
+        "width": 342,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.msb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 268,
+            "y": 28
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 258,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=memo-search-count]",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "메모 14개",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 64,
+        "width": 53,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.msb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 73
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 73
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-search-keyboard-pad]",
+      "index": 0,
+      "tag": "div.kb-stand-in",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 384,
+        "width": 1024,
+        "height": 384
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.kb-stand-in",
+      "backgroundColor": "rgb(238, 239, 241)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(238, 239, 241)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 576
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 1028,
+            "y": 576
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=memo-search-group-head]",
+      "index": 0,
+      "tag": "button.mfg__head",
+      "text": "밑줄 긋는 오후 11.28–11.30 11월 28일부터 30일까지",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 134,
+        "width": 440,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 160
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 160
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-search-card-first]",
+      "index": 0,
+      "tag": "button.mfg__row",
+      "text": "첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생각이 들어서 하루",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 186,
+        "width": 440,
+        "height": 94
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 233
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 233
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

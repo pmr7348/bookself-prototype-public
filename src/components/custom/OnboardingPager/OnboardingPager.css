@@ -1,0 +1,63 @@
+/* 온보딩 틀 — 머리 줄(건너뛰기) · 트랙(장 3개) · 하단(진행 점 + 주 행동). 값은 SEED 토큰만 (visual-spec onboarding) */
+.onb { box-sizing: border-box; display: flex; flex-direction: column; width: 100%; height: 100%; max-width: calc(var(--seed-dimension-x16) * 9); margin-inline: auto; padding-inline: var(--seed-dimension-x4); background: var(--seed-color-bg-layer-default); }
+.onb__head { display: flex; justify-content: flex-end; align-items: center; flex: none; height: var(--seed-dimension-x14); }
+.onb__skip { transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.onb__skip[data-hidden] { opacity: 0; pointer-events: none; }
+/* 건너뛰기 — 가벼운 글자 버튼(ghost small · medium · muted). 보이는 글자 오른쪽 끝이 좌우 여백선에 서고 눌림 면만 선 밖으로 x3_5(눌림 높이 48 · 폭 48 이상) */
+.onb__skip-btn { min-width: var(--seed-dimension-x12); min-height: var(--seed-dimension-x12); margin-right: calc(var(--seed-dimension-x3_5) * -1); color: var(--seed-color-fg-neutral-muted); font-size: var(--seed-font-size-t4); font-weight: var(--seed-font-weight-medium); }
+
+.onb__view { flex: 1; min-height: 0; overflow: hidden; touch-action: pan-y; outline: none; cursor: grab; }
+.onb__view[data-dragging] { cursor: grabbing; user-select: none; }
+.onb__view:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
+/* 세 장을 한 줄에 나란히 — 같은 칸 높이(가장 큰 장 기준)라 점 · 버튼이 장마다 움직이지 않는다 */
+.onb__track { display: grid; grid-auto-flow: column; grid-auto-columns: 100%; grid-template-rows: 1fr auto auto 1fr; height: 100%; transition: transform var(--seed-duration-d6) var(--seed-timing-function-easing); will-change: transform; }
+.onb__view[data-dragging] .onb__track { transition: none; }
+/* 끌다 놓았는데 그대로면 제자리 복귀 d5 */
+.onb__view[data-snap] .onb__track { transition-duration: var(--seed-duration-d5); }
+.onb__slide { grid-row: 1 / span 4; display: grid; grid-template-rows: subgrid; justify-items: center; min-width: 0; padding-bottom: calc(var(--seed-dimension-x4) * 2); text-align: center; }
+.onb__slide > :first-child { grid-row: 2; }
+.onb__copy { grid-row: 3; align-self: start; margin-top: var(--seed-dimension-x8); display: flex; flex-direction: column; gap: var(--seed-dimension-x2); animation: onb-copy var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d2) both; }
+.onb__title { text-wrap: balance; }
+/* 항목 · 항목 사이에서만 줄바꿈 · 제목 칸은 실제 줄 수만큼의 높이(두 줄 고정 폐기) — 제목 ↔ 설명은 늘 x2. 장 사이 높이 차이는 설명 아래 빈 자리로 간다: 세 장이 트랙의 같은 행(subgrid)을 나눠 써서 일러스트 · 제목 시작 높이가 같다 (design-rules 0-2d · rv-137) */
+.onb__item { white-space: nowrap; }
+.onb__body { text-wrap: balance; }
+@keyframes onb-copy { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } to { opacity: 1; transform: none; } }
+
+/* 하단: 진행 점 → x5 → 버튼 슬롯(52 고정) → x3 → 약관 안내 한 줄 → 아래 x6 + 안전 영역 (design-rules 1-12 C) */
+.onb__foot { display: flex; flex-direction: column; flex: none; padding-bottom: calc(var(--seed-dimension-x6) + var(--seed-safe-area-bottom)); }
+.onb__foot > .progress-dots { margin-bottom: var(--seed-dimension-x5); }
+.onb__slot { display: grid; height: var(--seed-dimension-x13); }
+.onb__slot > * { grid-area: 1 / 1; align-self: center; min-width: 0; }
+.onb__primary { width: 100%; height: var(--seed-dimension-x13); }
+.onb__primary-label { display: inline-block; animation: fade var(--seed-duration-d3) var(--seed-timing-function-enter) both; }
+/* 카카오 48 은 슬롯(52) 세로 가운데 — 안내와의 간격이 x3 이 되도록 슬롯 아래 간격에서 위아래 x0_5 를 던다 */
+.onb__note { margin: calc(var(--seed-dimension-x3) - var(--seed-dimension-x0_5)) 0 0; min-height: var(--seed-line-height-t3); text-align: center; text-wrap: balance; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit); opacity: 0; }
+
+/* 장 사이 교차 — 나가는 쪽은 즉시 inert · 먼저 투명해지고, 들어오는 쪽은 지연 뒤 올라온다. 색을 보간하지 않는다 (transform · opacity 만) */
+.onb__next { transition: opacity var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d2); }
+.onb__foot[data-last] .onb__next { opacity: 0; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit); }
+/* 다시 보기는 마지막 장에서도 「다 봤어요」가 그대로 보인다 */
+.onb[data-mode="replay"] .onb__foot[data-last] .onb__next { opacity: 1; }
+.onb__kakao { opacity: 0; transform: translateY(var(--seed-dimension-x1)); transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit), transform 0s linear var(--seed-duration-d3); }
+.onb__foot[data-last] .onb__kakao { opacity: 1; transform: none; transition: opacity var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d2), transform var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d2); }
+.onb__foot[data-last] .onb__note { opacity: 1; transition: opacity var(--seed-duration-d4) var(--seed-timing-function-enter) var(--seed-duration-d3); }
+
+/* 상태 주소(?state=)로 연 화면 — 등장 · 장 넘김 모션 없음 */
+.onb[data-still] .onb__copy { animation: none; }
+.onb[data-still] .onb__track { transition: none; }
+.onb[data-still] .onb__foot * { transition: none; }
+
+@media (min-width: 768px) {
+  .onb { padding-inline: var(--seed-dimension-x6); }
+  /* 아래 묶음(점 · 버튼 · 안내)만 로그인과 같은 384 폭 · 열 가운데 (design-rules 1-12 C · rv-153) */
+  .onb__foot { width: 100%; max-width: calc(var(--seed-dimension-x16) * 6); margin-inline: auto; }
+}
+/* 움직임 줄이기 — 트랙 이동 · 문구 올라옴 없이 장 교체는 투명도만 (끌기는 사용자 조작이라 그대로) */
+@media (prefers-reduced-motion: reduce) {
+  .onb__track { transition: none; }
+  .onb__slide { opacity: 0; transition: opacity var(--seed-duration-d2) var(--seed-timing-function-enter); }
+  .onb__slide[data-current] { opacity: 1; }
+  .onb__copy { animation: none; }
+  /* 버튼 교차는 이동 없이 투명도만 d2 · 지연 없음 */
+  .onb__next, .onb__foot[data-last] .onb__next, .onb__kakao, .onb__foot[data-last] .onb__kakao, .onb__note, .onb__foot[data-last] .onb__note { transform: none; transition: opacity var(--seed-duration-d2) var(--seed-timing-function-enter); }
+}

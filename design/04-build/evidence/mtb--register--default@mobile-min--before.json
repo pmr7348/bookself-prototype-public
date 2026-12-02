@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "mtb",
+  "phase": "before",
+  "screen": "register",
+  "state": "default",
+  "overlay": null,
+  "url": "/register?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:6393b171dc4dfcff69bc894466c222eda457e34f429b25a255de2e215590b250",
+  "measuredAt": "2026-11-23T15:08:18.695Z",
+  "screenshot": "design/04-build/evidence/mtb--register--default@mobile-min--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=barcode-scanner]",
+      "index": 0,
+      "tag": "div.scanner",
+      "text": "책 뒷면 바코드를 사각형 안에 맞춰 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "width": 328,
+        "height": 328
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 180
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 180
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

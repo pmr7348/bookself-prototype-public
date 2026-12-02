@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- history year summary · 2D 피크 일러스트 · 쌓인 책 4권 · TDS 이모지형 평면 2~3톤 -->
+  <!-- 모션용 그룹: #book-1(맨 아래) ~ #book-4(맨 위) · #ribbon · #sparkles (아래부터 차례로 쌓이는 연출) -->
+  <ellipse cx="60" cy="104" rx="40" ry="4" fill="#1F2A26" fill-opacity=".08"/>
+
+  <g id="book-1">
+    <rect x="18" y="82" width="84" height="18" rx="5" fill="#2E5E4E"/>
+    <rect x="18" y="82" width="84" height="5" rx="2.5" fill="#3C7563"/>
+    <rect x="26" y="86" width="70" height="11" rx="3" fill="#F6F1E6"/>
+    <rect x="26" y="89" width="70" height="1.5" fill="#E2D8C6"/>
+    <rect x="26" y="93" width="70" height="1.5" fill="#E2D8C6"/>
+  </g>
+
+  <g id="book-2">
+    <rect x="24" y="64" width="78" height="18" rx="5" fill="#E5484D"/>
+    <rect x="24" y="64" width="78" height="5" rx="2.5" fill="#EE6A6E"/>
+    <rect x="32" y="68" width="64" height="11" rx="3" fill="#F6F1E6"/>
+    <rect x="32" y="71" width="64" height="1.5" fill="#E2D8C6"/>
+    <rect x="32" y="75" width="64" height="1.5" fill="#E2D8C6"/>
+  </g>
+
+  <g id="book-3">
+    <rect x="16" y="46" width="80" height="18" rx="5" fill="#2F3438"/>
+    <rect x="16" y="46" width="80" height="5" rx="2.5" fill="#454B50"/>
+    <rect x="24" y="50" width="66" height="11" rx="3" fill="#F6F1E6"/>
+    <rect x="24" y="53" width="66" height="1.5" fill="#E2D8C6"/>
+    <rect x="24" y="57" width="66" height="1.5" fill="#E2D8C6"/>
+  </g>
+
+  <g id="book-4">
+    <rect x="22" y="28" width="78" height="18" rx="5" fill="#F5B83D"/>
+    <rect x="22" y="28" width="78" height="5" rx="2.5" fill="#F8CB66"/>
+    <rect x="30" y="32" width="64" height="11" rx="3" fill="#F6F1E6"/>
+    <rect x="30" y="35" width="64" height="1.5" fill="#E2D8C6"/>
+    <rect x="30" y="39" width="64" height="1.5" fill="#E2D8C6"/>
+    <rect x="86" y="29" width="8" height="2.5" rx="1.25" fill="#FFFFFF" fill-opacity=".35"/>
+  </g>
+
+  <g id="ribbon">
+    <path d="M70 40h8v18l-4-3.5-4 3.5V40Z" fill="#E0A229"/>
+    <path d="M74 40h4v18l-4-3.5V40Z" fill="#C98B17"/>
+  </g>
+
+  <g id="sparkles">
+    <path d="M104 12c.6 3.4 2.6 5.4 6 6-3.4.6-5.4 2.6-6 6-.6-3.4-2.6-5.4-6-6 3.4-.6 5.4-2.6 6-6Z" fill="#F5B83D"/>
+    <circle cx="14" cy="30" r="2.5" fill="#F5B83D" fill-opacity=".6"/>
+  </g>
+</svg>

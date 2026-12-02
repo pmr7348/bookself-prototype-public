@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-26",
+  "phase": "audit",
+  "screen": "register",
+  "state": "default",
+  "overlay": null,
+  "url": "/register?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7b7cb251ee1c464e1ce312cedc981b48036caafe608dd203586c17f8b78f1f68",
+  "measuredAt": "2026-11-10T14:11:04.084Z",
+  "screenshot": "design/04-build/evidence/rv-26--register--default@tablet--audit.png",
+  "elements": [
+    {
+      "selector": ".scanner",
+      "index": 0,
+      "tag": "div.scanner",
+      "text": "책 뒷면 바코드를 사각형 안에 맞춰 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 96,
+        "y": 16,
+        "width": 576,
+        "height": 576
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 102,
+            "y": 304
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 92,
+            "y": 304
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": ".reg__direct",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "ISBN 직접 입력",
+      "disabled": false,
+      "rect": {
+        "x": 96,
+        "y": 608,
+        "width": 576,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 102,
+            "y": 634
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 92,
+            "y": 634
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

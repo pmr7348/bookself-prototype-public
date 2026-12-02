@@ -1,0 +1,126 @@
+{
+ "tool": "playwright-script(visualViewport 흉내)",
+ "note": "visualViewport 높이를 H 로 덮어 키보드 위 높이 흉내 · 칸 포커스 뒤 700ms",
+ "wraps": {
+  "mobile-min": {
+   "height": 54,
+   "lineHeight": 18,
+   "lines": [
+    "이벤트12월 31일까지 GitHub 이메일을 적으면 하네스에",
+    "초대해요. 초대에만 쓰고 내년 1월 31일에 지워요. 디스코드로도",
+    "전달돼요. 안 적어도 돼요"
+   ]
+  },
+  "mobile": {
+   "height": 54,
+   "lineHeight": 18,
+   "lines": [
+    "이벤트12월 31일까지 GitHub 이메일을 적으면 하네스에 초대해요.",
+    "초대에만 쓰고 내년 1월 31일에 지워요. 디스코드로도 전달돼요.",
+    "안 적어도 돼요"
+   ]
+  },
+  "tablet": {
+   "height": 36,
+   "lineHeight": 18,
+   "lines": [
+    "이벤트12월 31일까지 GitHub 이메일을 적으면 하네스에 초대해요. 초대에만 쓰고 내년 1월 31일에 지워요.",
+    "디스코드로도 전달돼요. 안 적어도 돼요"
+   ]
+  },
+  "tablet-landscape": {
+   "height": 36,
+   "lineHeight": 18,
+   "lines": [
+    "이벤트12월 31일까지 GitHub 이메일을 적으면 하네스에 초대해요. 초대에만 쓰고 내년 1월 31일에 지워요.",
+    "디스코드로도 전달돼요. 안 적어도 돼요"
+   ]
+  }
+ },
+ "kb": [
+  {
+   "H": 366,
+   "mainScrollTop": 0,
+   "mainClient": 366,
+   "mainScrollH": 374,
+   "short": true,
+   "shellH": 366,
+   "textareaH": 128,
+   "blockTop": 116,
+   "blockBottom": 271,
+   "barTop": 289,
+   "gap": 18,
+   "textareaGap": 45,
+   "scroll60": {
+    "scrollTop": 8,
+    "blockTop": 108,
+    "blockBottom": 263,
+    "barTop": 289,
+    "gapAboveBar": 26
+   }
+  },
+  {
+   "H": 367,
+   "mainScrollTop": 0,
+   "mainClient": 367,
+   "mainScrollH": 375,
+   "short": true,
+   "shellH": 367,
+   "textareaH": 128,
+   "blockTop": 116,
+   "blockBottom": 271,
+   "barTop": 290,
+   "gap": 19,
+   "textareaGap": 46,
+   "scroll60": {
+    "scrollTop": 8,
+    "blockTop": 108,
+    "blockBottom": 263,
+    "barTop": 290,
+    "gapAboveBar": 27
+   }
+  },
+  {
+   "H": 368,
+   "mainScrollTop": 0,
+   "mainClient": 368,
+   "mainScrollH": 436,
+   "short": false,
+   "shellH": 368,
+   "textareaH": 192,
+   "blockTop": 116,
+   "blockBottom": 335,
+   "barTop": 291,
+   "gap": -44,
+   "textareaGap": -17,
+   "scroll60": {
+    "scrollTop": 60,
+    "blockTop": 56,
+    "blockBottom": 275,
+    "barTop": 291,
+    "gapAboveBar": 16
+   }
+  },
+  {
+   "H": 369,
+   "mainScrollTop": 0,
+   "mainClient": 369,
+   "mainScrollH": 436,
+   "short": false,
+   "shellH": 369,
+   "textareaH": 192,
+   "blockTop": 116,
+   "blockBottom": 335,
+   "barTop": 292,
+   "gap": -43,
+   "textareaGap": -16,
+   "scroll60": {
+    "scrollTop": 60,
+    "blockTop": 56,
+    "blockBottom": 275,
+    "barTop": 292,
+    "gapAboveBar": 17
+   }
+  }
+ ]
+}

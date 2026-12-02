@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-23",
+  "phase": "after",
+  "screen": "history",
+  "state": "error",
+  "overlay": null,
+  "url": "/history?state=error",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7b7cb251ee1c464e1ce312cedc981b48036caafe608dd203586c17f8b78f1f68",
+  "measuredAt": "2026-11-10T14:04:20.912Z",
+  "screenshot": "design/04-build/evidence/rv-23--history--error@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": ".hist",
+      "index": 0,
+      "tag": "div.screen.hist",
+      "text": "히스토리 기록을 불러오지 못했어요 잠시 후 다시 시도해 주세요 다시 시도",
+      "disabled": false,
+      "rect": {
+        "x": 296,
+        "y": 0,
+        "width": 624,
+        "height": 351
+      },
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t9Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 302,
+            "y": 175.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 292,
+            "y": 175.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

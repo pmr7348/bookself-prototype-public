@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Bookself 앱 아이콘 — 높이가 다른 책등 4권(빨강 · 노랑 · 검정 · 주황) + 선반 (PRD 9장 로고) -->
+  <rect width="128" height="128" rx="28" fill="#F4F6F5"/>
+  <rect x="28" y="44" width="14" height="52" rx="2" fill="#E2412F"/>
+  <rect x="45" y="30" width="16" height="66" rx="2" fill="#F2B705"/>
+  <rect x="64" y="50" width="13" height="46" rx="2" fill="#1E1E1E"/>
+  <rect x="80" y="38" width="15" height="58" rx="2" fill="#F08A24"/>
+  <rect x="49" y="40" width="8" height="2.5" rx="1" fill="#FFFFFF" opacity=".6"/>
+  <rect x="84" y="48" width="7" height="2.5" rx="1" fill="#FFFFFF" opacity=".6"/>
+  <rect x="22" y="96" width="84" height="6" rx="2" fill="#2E5E4E"/>
+</svg>

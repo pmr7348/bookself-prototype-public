@@ -1,0 +1,57 @@
+{
+ "motion": {
+  "spineDropDuration": 449.99999999999994,
+  "plateDuration": 250,
+  "plateDelays": [
+   0,
+   100,
+   200
+  ],
+  "maxEnd": 905.55,
+  "spineCount": 13,
+  "lastSpineDelay": 455.55
+ },
+ "reduced": [
+  {
+   "name": "fade",
+   "dur": 100,
+   "delay": 0
+  },
+  {
+   "name": "fade",
+   "dur": 100,
+   "delay": 0
+  },
+  {
+   "name": "fade",
+   "dur": 100,
+   "delay": 0
+  },
+  {
+   "name": "fade",
+   "dur": 100,
+   "delay": 0
+  }
+ ],
+ "press": {
+  "scrollBefore": 0,
+  "scrollY": 0,
+  "focusIsRowButton": true,
+  "focusedText": "2024년46,500원",
+  "expanded": [
+   "true",
+   "true",
+   "false"
+  ],
+  "headTop": 16
+ },
+ "pressed": {
+  "transform": "matrix(0.99, 0, 0, 0.99, 0, 0)",
+  "opacity": "0.7"
+ },
+ "loading": {
+  "shelves": 3,
+  "spines": 18,
+  "anyDrop": false
+ }
+}

@@ -1,0 +1,323 @@
+[
+ {
+  "id": "T1",
+  "title": "읽는 중인 책에 첫 메모 남기기",
+  "size": "mobile",
+  "steps": [
+   {
+    "name": "서재",
+    "ms": 2089,
+    "file": "T1-mobile-00-서재.png",
+    "err": null
+   },
+   {
+    "name": "메모 없는 읽는 중 책 열기",
+    "ms": 692,
+    "file": "T1-mobile-01-메모 없는 읽는 중 책 열기.png",
+    "err": null
+   },
+   {
+    "name": "책 관리 창에서 메모 줄 찾기",
+    "ms": 954,
+    "file": "T1-mobile-02-책 관리 창에서 메모 줄 찾기.png",
+    "err": null
+   },
+   {
+    "name": "메모 쓰기 화면",
+    "ms": 601,
+    "file": "T1-mobile-03-메모 쓰기 화면.png",
+    "err": null
+   },
+   {
+    "name": "챕터 · 쪽수 · 본문 입력",
+    "ms": 563,
+    "file": "T1-mobile-04-챕터 · 쪽수 · 본문 입력.png",
+    "err": null
+   },
+   {
+    "name": "저장",
+    "ms": 618,
+    "file": "T1-mobile-05-저장.png",
+    "err": null
+   }
+  ],
+  "taps": 6,
+  "swipes": 1,
+  "notes": [
+   "책 관리 창에서 메모 줄까지 넘긴 횟수 1",
+   "챕터 칸 처음 값: 「」"
+  ],
+  "ok": true
+ },
+ {
+  "id": "T2",
+  "title": "같은 책 다음 장 이어 쓰기 (미리 채움 · 칩)",
+  "size": "mobile",
+  "steps": [
+   {
+    "name": "책 관리 창 메모 줄 → 목록",
+    "ms": 581,
+    "file": "T2-mobile-00-책 관리 창 메모 줄 → 목록.png",
+    "err": null
+   },
+   {
+    "name": "다시 메모 쓰기",
+    "ms": 577,
+    "file": "T2-mobile-01-다시 메모 쓰기.png",
+    "err": null
+   },
+   {
+    "name": "미리 채운 챕터 · 칩 확인",
+    "ms": 506,
+    "file": "T2-mobile-02-미리 채운 챕터 · 칩 확인.png",
+    "err": null
+   },
+   {
+    "name": "2장으로 바꿔 쓰고 저장",
+    "ms": 668,
+    "file": "T2-mobile-03-2장으로 바꿔 쓰고 저장.png",
+    "err": null
+   }
+  ],
+  "taps": 5,
+  "swipes": 0,
+  "notes": [
+   "첫 메모 저장 뒤 돌아온 곳: 책 관리 창(메모 1)",
+   "미리 채운 챕터: 「1장」 · 보조 줄 보임 true",
+   "칩: 1장"
+  ],
+  "ok": true
+ },
+ {
+  "id": "T3",
+  "title": "한 책 메모를 장 순서대로 다시 읽기",
+  "size": "mobile",
+  "steps": [
+   {
+    "name": "메모가 많은 책 목록",
+    "ms": 1483,
+    "file": "T3-mobile-00-메모가 많은 책 목록.png",
+    "err": null
+   },
+   {
+    "name": "정렬 열기",
+    "ms": 590,
+    "file": "T3-mobile-01-정렬 열기.png",
+    "err": null
+   },
+   {
+    "name": "위치 순 고르기",
+    "ms": 30557,
+    "file": "T3-mobile-02-위치 순 고르기.png",
+    "err": "locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded."
+   },
+   {
+    "name": "위치 순 목록 확인",
+    "ms": 510,
+    "file": "T3-mobile-03-위치 순 목록 확인.png",
+    "err": null
+   }
+  ],
+  "taps": 1,
+  "swipes": 0,
+  "notes": [
+   "막힘: 위치 순 고르기 — locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.",
+   "위치 순 첫 6개 메타: 2장\n·\n2026.11.30 | 1장\n·\n2026.11.29 | 10장\n·\n2026.11.27 | 3장\n·\n45쪽\n·\n2026.11.24 | 프롤로그\n·\n20쪽\n·\n2026.11.21 | 2026.11.18"
+  ],
+  "ok": false
+ },
+ {
+  "id": "T5",
+  "title": "메모 고치기 · 지우기 · 되돌리기",
+  "size": "mobile",
+  "steps": [
+   {
+    "name": "목록 다시",
+    "ms": 1443,
+    "file": "T5-mobile-00-목록 다시.png",
+    "err": null
+   },
+   {
+    "name": "첫 메모 누르기",
+    "ms": 1018,
+    "file": "T5-mobile-01-첫 메모 누르기.png",
+    "err": null
+   },
+   {
+    "name": "본문 고쳐 저장",
+    "ms": 1216,
+    "file": "T5-mobile-02-본문 고쳐 저장.png",
+    "err": null
+   },
+   {
+    "name": "지우기 찾기",
+    "ms": 3507,
+    "file": "T5-mobile-03-지우기 찾기.png",
+    "err": null
+   },
+   {
+    "name": "지우기 확인 · 되돌리기 토스트",
+    "ms": 516,
+    "file": "T5-mobile-04-지우기 확인 · 되돌리기 토스트.png",
+    "err": null
+   },
+   {
+    "name": "되돌리기",
+    "ms": 544,
+    "file": "T5-mobile-05-되돌리기.png",
+    "err": null
+   }
+  ],
+  "taps": 6,
+  "swipes": 6,
+  "notes": [
+   "메모 카드를 누르면 열리는 것: 고치기 화면",
+   "고친 뒤 목록 맨 위 메모: 「첫 문장이 오래 남는다. 천천히 읽어야 하는」 (처음 쓴 순이라 제자리여야 함)",
+   "고치기 화면에서 지우기 버튼까지 넘긴 횟수 -1",
+   "확인 창 없이 바로 지움 · 되돌리기 토스트로 복구"
+  ],
+  "ok": true
+ },
+ {
+  "id": "T4",
+  "title": "지난 기록에서 특정 메모 찾기 (히스토리 · 메모)",
+  "size": "mobile",
+  "steps": [
+   {
+    "name": "히스토리 메모 피드",
+    "ms": 1439,
+    "file": "T4-mobile-00-히스토리 메모 피드.png",
+    "err": null
+   },
+   {
+    "name": "4a 「인물 관계도」 메모 (최근)",
+    "ms": 545,
+    "file": "T4-mobile-01-4a 「인물 관계도」 메모 (최근).png",
+    "err": null
+   },
+   {
+    "name": "4b 10월 「결말을 알고 다시」 메모",
+    "ms": 1338,
+    "file": "T4-mobile-02-4b 10월 「결말을 알고 다시」 메모.png",
+    "err": null
+   },
+   {
+    "name": "4c 접힌 묶음 속 「친구에게 빌려주고」 메모",
+    "ms": 2330,
+    "file": "T4-mobile-03-4c 접힌 묶음 속 「친구에게 빌려주고」 메모.png",
+    "err": null
+   },
+   {
+    "name": "4d 메모 눌러 그 책 목록으로",
+    "ms": 643,
+    "file": "T4-mobile-04-4d 메모 눌러 그 책 목록으로.png",
+    "err": null
+   },
+   {
+    "name": "4d 뒤로 · 자리 · 펼침 유지",
+    "ms": 30566,
+    "file": "T4-mobile-05-4d 뒤로 · 자리 · 펼침 유지.png",
+    "err": "locator.waitFor: Timeout 30000ms exceeded."
+   },
+   {
+    "name": "4e 단어로 찾기 시도",
+    "ms": 517,
+    "file": "T4-mobile-06-4e 단어로 찾기 시도.png",
+    "err": null
+   },
+   {
+    "name": "4f 맨 끝(2025년 12월)까지",
+    "ms": 2308,
+    "file": "T4-mobile-07-4f 맨 끝(2025년 12월)까지.png",
+    "err": null
+   },
+   {
+    "name": "4g 탭 다시 눌러 맨 위",
+    "ms": 1479,
+    "file": "T4-mobile-08-4g 탭 다시 눌러 맨 위.png",
+    "err": null
+   }
+  ],
+  "taps": 4,
+  "swipes": 7,
+  "notes": [
+   "4a 넘긴 횟수 0 (첫 화면에 있음 = 0)",
+   "4b 넘긴 횟수 3 · 그때 붙은 월 머리: 2026년 10월",
+   "4c 접힌 상태에서 화면에 보임: false (문서 안 존재 0)",
+   "4c 「더 보기」까지 넘긴 횟수 1 · 버튼 글: 「3개 더 보기」",
+   "4c 펼친 뒤 보임: true",
+   "4d 들어간 화면 강조 카드 있음: true",
+   "막힘: 4d 뒤로 · 자리 · 펼침 유지 — locator.waitFor: Timeout 30000ms exceeded.",
+   "4e 메모 피드 안 검색 입력: 0개 · 앱 검색 탭은 책 검색 전용",
+   "4f 2025년 12월까지 넘긴 횟수 3 · 월 머리를 눌러 달 이동: 기능 없음",
+   "4g 탭 다시 누른 뒤 스크롤 0"
+  ],
+  "ok": false,
+  "scrollBefore": 568
+ },
+ {
+  "id": "T6",
+  "title": "기록 남긴 책만 골라 보기",
+  "size": "mobile",
+  "steps": [
+   {
+    "name": "서재",
+    "ms": 1459,
+    "file": "T6-mobile-00-서재.png",
+    "err": null
+   },
+   {
+    "name": "기록 토글",
+    "ms": 30537,
+    "file": "T6-mobile-01-기록 토글.png",
+    "err": "locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded."
+   }
+  ],
+  "taps": 0,
+  "swipes": 0,
+  "notes": [
+   "막힘: 기록 토글 — locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded."
+  ],
+  "ok": false
+ },
+ {
+  "id": "T7",
+  "title": "태블릿에서 지난 메모 훑고 고치기",
+  "size": "tablet",
+  "steps": [
+   {
+    "name": "히스토리 메모",
+    "ms": 1958,
+    "file": "T7-tablet-00-히스토리 메모.png",
+    "err": null
+   },
+   {
+    "name": "첫 메모 누르기 → 오른쪽 패널",
+    "ms": 1385,
+    "file": "T7-tablet-01-첫 메모 누르기 → 오른쪽 패널.png",
+    "err": null
+   },
+   {
+    "name": "패널에서 메모 고치기",
+    "ms": 650,
+    "file": "T7-tablet-02-패널에서 메모 고치기.png",
+    "err": null
+   },
+   {
+    "name": "묶음 머리 누르기",
+    "ms": 2320,
+    "file": "T7-tablet-03-묶음 머리 누르기.png",
+    "err": null
+   }
+  ],
+  "taps": 3,
+  "swipes": 0,
+  "notes": [
+   "피드 줄 0 · 패널 카드 13 · 같은 글이 양쪽에 0개",
+   "패널 메타 예: 2장\n·\n2026.11.30 | 1장\n·\n2026.11.30 (피드는 묶음 머리 「월.일」)",
+   "패널 안 고치기 화면 열림 · 피드는 왼쪽에 그대로 보임 false",
+   "머리 누름 → 패널 강조 카드 false (맨 위 · 강조 없음이 계약)"
+  ],
+  "ok": true
+ }
+]

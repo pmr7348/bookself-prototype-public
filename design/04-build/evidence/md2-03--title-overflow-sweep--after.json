@@ -1,0 +1,517 @@
+{
+ "tool": "playwright (prototype-builder · 1단계 수정 · 임시 스크립트는 세션 임시 폴더에만 두고 프로젝트에는 남기지 않음)",
+ "phase": "after",
+ "codeHash": "sha256:770e67027e6df24ba9de76e15fe20231c1bde9c43c7a56e101bdfcaa3722167f",
+ "measuredAt": "2026-11-28T02:48:49.277Z",
+ "server": "http://127.0.0.1:5853",
+ "what": "긴 제목 4종(일본어 · 띄어쓰기 없는 영어 · 띄어쓰기 없는 한국어 · 띄어쓰기 있는 긴 한국어 + 저자 · 출판사도 같은 꼴) × 375 · 1280 × 책 목록 패널/시트 · 히스토리 패널/시트 · 검색 → 책 관리(가운데 창/시트). 앱이 받은 모의 응답을 브라우저 안에서 고쳐 넣었다(fetch 가로채기)",
+ "criteria": "over = 제목 · 저자 · 출판사 상자가 책 관리 안 여백 선(본문 칸 안쪽)을 넘은 px · scrollOver = scrollWidth − clientWidth · clipByContainer = 패널/창 테두리에서 잘린 px — 모두 0",
+ "before": "md2-02--title-overflow-sweep--audit.json (패널 일본어 124 · 영어 283 · 한국어 277 · 시트 49 · 47 · 가운데 창 61 · 58 넘침)",
+ "rows": [
+  {
+   "tag": "ja",
+   "w": 375,
+   "screen": "books",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 320,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 320,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ja",
+   "w": 375,
+   "screen": "history",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 320,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 320,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ja",
+   "w": 375,
+   "screen": "search",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 320,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 320,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ja",
+   "w": 1280,
+   "screen": "books",
+   "title": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ja",
+   "w": 1280,
+   "screen": "history",
+   "title": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ja",
+   "w": 1280,
+   "screen": "search",
+   "title": {
+    "over": 0,
+    "w": 432,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 320,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 320,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "en",
+   "w": 375,
+   "screen": "books",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "en",
+   "w": 375,
+   "screen": "history",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "en",
+   "w": 375,
+   "screen": "search",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "en",
+   "w": 1280,
+   "screen": "books",
+   "title": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "en",
+   "w": 1280,
+   "screen": "history",
+   "title": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "en",
+   "w": 1280,
+   "screen": "search",
+   "title": {
+    "over": 0,
+    "w": 432,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 428.7,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 350.4,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ko",
+   "w": 375,
+   "screen": "books",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 331.9,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 304.2,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ko",
+   "w": 375,
+   "screen": "history",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 331.9,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 304.2,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ko",
+   "w": 375,
+   "screen": "search",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 331.9,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 304.2,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ko",
+   "w": 1280,
+   "screen": "books",
+   "title": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ko",
+   "w": 1280,
+   "screen": "history",
+   "title": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "ko",
+   "w": 1280,
+   "screen": "search",
+   "title": {
+    "over": 0,
+    "w": 432,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 331.9,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 304.2,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "koSp",
+   "w": 375,
+   "screen": "books",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 59.3,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 73.2,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "koSp",
+   "w": 375,
+   "screen": "history",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 59.3,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 73.2,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "koSp",
+   "w": 375,
+   "screen": "search",
+   "title": {
+    "over": 0,
+    "w": 343,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 59.3,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 73.2,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "koSp",
+   "w": 1280,
+   "screen": "books",
+   "title": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "koSp",
+   "w": 1280,
+   "screen": "history",
+   "title": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 174,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  },
+  {
+   "tag": "koSp",
+   "w": 1280,
+   "screen": "search",
+   "title": {
+    "over": 0,
+    "w": 432,
+    "scrollOver": 0
+   },
+   "line0": {
+    "over": 0,
+    "w": 59.3,
+    "scrollOver": 0
+   },
+   "line1": {
+    "over": 0,
+    "w": 73.2,
+    "scrollOver": 0
+   },
+   "clipByContainer": 0
+  }
+ ],
+ "revision": "lint-tokens 보정 뒤 다시 잼(--op-container-inset-x · .inset-column 래퍼 구조)"
+}

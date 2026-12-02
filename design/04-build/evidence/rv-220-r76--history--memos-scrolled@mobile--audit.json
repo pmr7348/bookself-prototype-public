@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-220-r76",
+  "phase": "audit",
+  "screen": "history",
+  "state": "memos-scrolled",
+  "overlay": null,
+  "url": "/history?state=memos-scrolled",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:07b41a1dc770f59292174d7f7e9666cc91716f1c5864084f7a3fd10910deea08",
+  "measuredAt": "2026-11-30T08:01:37.844Z",
+  "screenshot": "design/04-build/evidence/rv-220-r76--history--memos-scrolled@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".mk-month__search",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 319,
+        "y": 2,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.memo-feed__month-head"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 325,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 315,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

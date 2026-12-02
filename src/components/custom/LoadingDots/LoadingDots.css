@@ -1,0 +1,8 @@
+/* 점 3개(x1 · 사이 x1) — 차례로 투명도 오르내림(주기 d6 · 점 사이 d2 어긋남) · 숫자가 오면 부르는 쪽이 d4 로 지운다 */
+.loading-dots { display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); height: var(--seed-line-height-t5); }
+.loading-dots > i { display: block; width: var(--seed-dimension-x1); height: var(--seed-dimension-x1); border-radius: 50%; background: var(--seed-color-fg-neutral-subtle); animation: loading-dot var(--seed-duration-d6) var(--seed-timing-function-easing) infinite alternate both; }
+.loading-dots > i:nth-child(2) { animation-delay: var(--seed-duration-d2); }
+.loading-dots > i:nth-child(3) { animation-delay: calc(var(--seed-duration-d2) * 2); }
+@keyframes loading-dot { from { opacity: 0.25; } to { opacity: 1; } }
+/* 움직임 줄이기: 세 점 고정 · 투명도 한 값 */
+@media (prefers-reduced-motion: reduce) { .loading-dots > i { animation: none; opacity: 0.6; } }

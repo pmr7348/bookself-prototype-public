@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-08",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "return-toast",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:cc0fed1dee24ebe56269ae69ed92157607f454bf7f2dfe72568a0d0ec4a6472c",
+  "measuredAt": "2026-11-10T13:11:31.354Z",
+  "screenshot": "design/04-build/evidence/rv-08--books--default--return-toast@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=list-count]",
+      "index": 0,
+      "tag": "h2.seed-text.seed-text--textStyle_t6Bold",
+      "text": "빌린 책 1권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 181.2,
+        "width": 82.3,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 193.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 193.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=shelf-count]",
+      "index": 0,
+      "tag": "p.list-header__num.num",
+      "text": "13 권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 41.2,
+        "width": 61.5,
+        "height": 42
+      },
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 62.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 62.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

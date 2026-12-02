@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none">
+  <!-- books shelf header · 2D 스타일(평면 2톤 · 외곽선 없음) · B안 머리 그림 -->
+  <ellipse cx="100" cy="131" rx="86" ry="4" fill="#1F2A26" fill-opacity=".07"/>
+  <!-- 선반 -->
+  <rect x="14" y="112" width="172" height="10" rx="5" fill="#D9B892"/>
+  <rect x="14" y="118" width="172" height="4" rx="2" fill="#C9A27A"/>
+  <!-- 책등: 빨강 -->
+  <rect x="28" y="46" width="18" height="66" rx="2.5" fill="#E5484D"/>
+  <rect x="40" y="46" width="6" height="66" rx="2" fill="#C9363B"/>
+  <rect x="28" y="56" width="18" height="3" fill="#FFF1F1" fill-opacity=".85"/>
+  <rect x="28" y="100" width="18" height="3" fill="#FFF1F1" fill-opacity=".85"/>
+  <!-- 노랑 -->
+  <rect x="48" y="30" width="20" height="82" rx="2.5" fill="#F5B83D"/>
+  <rect x="62" y="30" width="6" height="82" rx="2" fill="#E0A229"/>
+  <rect x="52" y="40" width="10" height="10" rx="5" fill="#FFF6E0" fill-opacity=".9"/>
+  <!-- 검정 -->
+  <rect x="70" y="38" width="17" height="74" rx="2.5" fill="#2F3438"/>
+  <rect x="82" y="38" width="5" height="74" rx="2" fill="#1E2225"/>
+  <rect x="70" y="94" width="17" height="5" fill="#F5B83D"/>
+  <!-- 숲 초록 -->
+  <rect x="89" y="52" width="16" height="60" rx="2.5" fill="#2E5E4E"/>
+  <rect x="100" y="52" width="5" height="60" rx="2" fill="#244B3E"/>
+  <rect x="89" y="62" width="16" height="2.5" fill="#F6F1E6" fill-opacity=".8"/>
+  <!-- 주황 (기대어 선 책) -->
+  <g transform="rotate(-16 124 112)">
+    <rect x="124" y="46" width="16" height="66" rx="2.5" fill="#F28C38"/>
+    <rect x="135" y="46" width="5" height="66" rx="2" fill="#DE7424"/>
+    <rect x="124" y="56" width="16" height="3" fill="#FFF4E8" fill-opacity=".85"/>
+  </g>
+  <!-- 눕힌 책 두 권 -->
+  <rect x="150" y="100" width="34" height="12" rx="2.5" fill="#F6F1E6"/>
+  <rect x="150" y="108" width="34" height="4" rx="1.5" fill="#E6DCC8"/>
+  <rect x="153" y="88" width="28" height="12" rx="2.5" fill="#E5484D"/>
+  <rect x="153" y="96" width="28" height="4" rx="1.5" fill="#C9363B"/>
+  <!-- 반짝임 -->
+  <path d="M164 46c.5 3 2.2 4.7 5.2 5.2-3 .5-4.7 2.2-5.2 5.2-.5-3-2.2-4.7-5.2-5.2 3-.5 4.7-2.2 5.2-5.2Z" fill="#F5B83D"/>
+  <circle cx="178" cy="66" r="2" fill="#F5B83D" fill-opacity=".6"/>
+</svg>

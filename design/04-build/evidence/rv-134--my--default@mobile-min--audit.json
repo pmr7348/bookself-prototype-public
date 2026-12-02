@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-134",
+  "phase": "audit",
+  "screen": "my",
+  "state": "default",
+  "overlay": null,
+  "url": "/my?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:8bd48368fde06ce18484650225817dc70eaa68c33265e9c2884d6b9505cb092d",
+  "measuredAt": "2026-11-22T13:40:01.600Z",
+  "screenshot": "design/04-build/evidence/rv-134--my--default@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=shelf-wish]",
+      "index": 0,
+      "tag": "a.shelf-tile",
+      "text": "사고 싶은 책 3 3 권",
+      "disabled": false,
+      "rect": {
+        "x": 233.3,
+        "y": 146,
+        "width": 90.7,
+        "height": 64
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.profile-card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 239.3,
+            "y": 178
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 229.3,
+            "y": 178
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=shelf-wish] .shelf-tile__label",
+      "index": 0,
+      "tag": "span.shelf-tile__label",
+      "text": "사고 싶은 책",
+      "disabled": false,
+      "rect": {
+        "x": 233.3,
+        "y": 146,
+        "width": 90.7,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.profile-card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 239.3,
+            "y": 155
+          },
+          "rgb": "rgb(229, 72, 77)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 229.3,
+            "y": 155
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.55
+      }
+    },
+    {
+      "selector": "[data-testid=reading-link]",
+      "index": 0,
+      "tag": "a.shelf-reading",
+      "text": "지금 읽는 중 6 6 권",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 223,
+        "width": 288,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.profile-card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 247
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 247
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

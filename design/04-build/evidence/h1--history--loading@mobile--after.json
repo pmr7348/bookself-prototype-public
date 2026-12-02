@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "h1",
+  "phase": "after",
+  "screen": "history",
+  "state": "loading",
+  "overlay": null,
+  "url": "/history?state=loading",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4fafd5b85da67307b93a62bf15773d4903ec7dfbf384aca70824f82a759e89b8",
+  "measuredAt": "2026-11-28T16:00:31.616Z",
+  "screenshot": "design/04-build/evidence/h1--history--loading@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=main-topbar]",
+      "index": 0,
+      "tag": "header.main-topbar.hist__head",
+      "text": "히스토리",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "tool": "playwright (ux-auditor 회차 2 · measure 와 같은 수준의 브라우저 측정)",
+  "phase": "audit",
+  "codeHash": "sha256:feecb629ea165d06f4cbbed0ebd4f81a7a2f2ebf5d673c493c1bec6f2124f660",
+  "measuredAt": "2026-11-27T17:16:33.631Z",
+  "title": "UX(ユ-ザ-.エクスペリエンス)虎の巻 ユ-ザ-満足度を向上する設計開発テクニック",
+  "author": null,
+  "steps": "/history (첫 책 = 밑줄 긋는 오후 응답에 제목 교체 · 저자 · 출판사 없음) → 오른쪽 책 관리 패널",
+  "results": {
+    "1280x720": {
+      "panel": {
+        "x": 808,
+        "right": 1128,
+        "pad": "16px"
+      },
+      "contentRight": 1111,
+      "title": {
+        "x": 937,
+        "y": 33,
+        "w": 298,
+        "h": 72,
+        "right": 1235,
+        "text": "UX(ユ-ザ-.エクスペリエンス)虎の巻 ユ-ザ-満足度を向上する設計開発テクニック",
+        "pad": "0px",
+        "font": "18px/24px 700",
+        "color": "rgb(26, 28, 32)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "clientW": 298,
+        "scrollW": 298,
+        "offsetW": 298
+      },
+      "headTxt": {
+        "x": 937,
+        "right": 1111,
+        "w": 174
+      },
+      "chipRightMax": 1111,
+      "overflows": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "text": "UX(ユ-ザ-.エクスペリエンス)虎の巻 ユ-ザ-満足度を向上する設計開発テクニ",
+          "x": 937,
+          "right": 1235,
+          "clipBox": "hist__panel",
+          "clipContentRight": 1111,
+          "over": 124,
+          "scrollW": 298,
+          "clientW": 298,
+          "wb": "keep-all",
+          "ow": "break-word"
+        }
+      ]
+    },
+    "1024x768": {
+      "panel": {
+        "x": 680,
+        "right": 1000,
+        "pad": "16px"
+      },
+      "contentRight": 983,
+      "title": {
+        "x": 809,
+        "y": 33,
+        "w": 298,
+        "h": 72,
+        "right": 1107,
+        "text": "UX(ユ-ザ-.エクスペリエンス)虎の巻 ユ-ザ-満足度を向上する設計開発テクニック",
+        "pad": "0px",
+        "font": "18px/24px 700",
+        "color": "rgb(26, 28, 32)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "clientW": 298,
+        "scrollW": 298,
+        "offsetW": 298
+      },
+      "headTxt": {
+        "x": 809,
+        "right": 983,
+        "w": 174
+      },
+      "chipRightMax": 983,
+      "overflows": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "text": "UX(ユ-ザ-.エクスペリエンス)虎の巻 ユ-ザ-満足度を向上する設計開発テクニ",
+          "x": 809,
+          "right": 1107,
+          "clipBox": "hist__panel",
+          "clipContentRight": 983,
+          "over": 124,
+          "scrollW": 298,
+          "clientW": 298,
+          "wb": "keep-all",
+          "ow": "break-word"
+        }
+      ]
+    },
+    "768x1024": {
+      "panel": {
+        "x": 424,
+        "right": 744,
+        "pad": "20px"
+      },
+      "contentRight": 723,
+      "title": {
+        "x": 573,
+        "y": 37,
+        "w": 298,
+        "h": 72,
+        "right": 871,
+        "text": "UX(ユ-ザ-.エクスペリエンス)虎の巻 ユ-ザ-満足度を向上する設計開発テクニック",
+        "pad": "0px",
+        "font": "18px/24px 700",
+        "color": "rgb(26, 28, 32)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "clientW": 298,
+        "scrollW": 298,
+        "offsetW": 298
+      },
+      "headTxt": {
+        "x": 573,
+        "right": 723,
+        "w": 150
+      },
+      "chipRightMax": 723,
+      "overflows": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "text": "UX(ユ-ザ-.エクスペリエンス)虎の巻 ユ-ザ-満足度を向上する設計開発テクニ",
+          "x": 573,
+          "right": 871,
+          "clipBox": "hist__panel",
+          "clipContentRight": 723,
+          "over": 148,
+          "scrollW": 298,
+          "clientW": 298,
+          "wb": "keep-all",
+          "ow": "break-word"
+        }
+      ]
+    }
+  }
+}

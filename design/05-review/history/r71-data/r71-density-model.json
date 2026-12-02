@@ -1,0 +1,20 @@
+{
+ "note": "옛 카드 모델(카드 = 86 + 본문 줄 수 x 22 · 카드 사이 12 · HEAD 캡처 history--memos-one@mobile 의 카드 130 = 86 + 2줄 44 에서 얻음)과 지금 묶음 피드를 같은 모의 데이터 17줄로 비교 · 브라우저에서 본문 폭만 옛 글 칸 폭으로 바꿔 줄 수를 셈(앱 코드 변경 없음)",
+ "result": {
+  "360": {
+   "oldFirstScreenFull": 4,
+   "oldListH": 2358,
+   "newListH": 2704
+  },
+  "375": {
+   "oldFirstScreenFull": 4,
+   "oldListH": 2358,
+   "newListH": 2660
+  },
+  "768": {
+   "oldFirstScreenFull": 6,
+   "oldListH": 2248,
+   "newListH": 2594
+  }
+ }
+}

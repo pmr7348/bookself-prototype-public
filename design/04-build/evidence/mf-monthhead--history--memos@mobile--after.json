@@ -1,0 +1,471 @@
+{
+  "tool": "measure",
+  "tag": "mf-monthhead",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos",
+  "overlay": null,
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:173d22e25599a985cafd0336dc2bde205a255dabe58648f39406e9a1c393df5d",
+  "measuredAt": "2026-11-30T06:57:07.983Z",
+  "screenshot": "design/04-build/evidence/mf-monthhead--history--memos@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".mk-month__btn",
+      "index": 0,
+      "tag": "button.mk-month__btn",
+      "text": "2026년 11월",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 62,
+        "width": 109.4,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.memo-feed__month-head"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 84
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 84
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mk-month__btn",
+      "index": 1,
+      "tag": "button.mk-month__btn",
+      "text": "2026년 10월",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 1750,
+        "width": 111.6,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.memo-feed__month-head"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 1772
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 1772
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mk-month__btn",
+      "index": 2,
+      "tag": "button.mk-month__btn",
+      "text": "2026년 9월",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 2384,
+        "width": 105.7,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.memo-feed__month-head"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 2406
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 2406
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mk-month__btn",
+      "index": 3,
+      "tag": "button.mk-month__btn",
+      "text": "2025년 12월",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 2576,
+        "width": 111.2,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.memo-feed__month-head"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 2598
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 2598
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".mk-month__btn",
+      "index": 4,
+      "tag": "button.mk-month__btn",
+      "text": "2025년 6월",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 2790,
+        "width": 105.4,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.memo-feed__month-head"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 2812
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 2812
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-month-head]",
+      "index": 0,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2026년 11월",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 62,
+        "width": 343,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 84
+          },
+          "rgb": "rgb(190, 240, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 84
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.23
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-month-head]",
+      "index": 1,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2026년 10월",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 1750,
+        "width": 343,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 1772
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 1772
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-month-head]",
+      "index": 2,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2026년 9월",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 2384,
+        "width": 343,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 2406
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 2406
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-month-head]",
+      "index": 3,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2025년 12월",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 2576,
+        "width": 343,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 2598
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 2598
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-month-head]",
+      "index": 4,
+      "tag": "div.sticky-head.memo-feed__month-head",
+      "text": "2025년 6월",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 2790,
+        "width": 343,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 2812
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 2812
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

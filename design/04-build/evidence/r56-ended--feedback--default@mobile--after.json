@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "r56-ended",
+  "phase": "after",
+  "screen": "feedback",
+  "state": "default",
+  "overlay": null,
+  "url": "/feedback?state=default&variant=event-ended",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:fb29eaede8bdb18d4294015e48dbdf7d4076794912a2a526c8c11bd9434d87ac",
+  "measuredAt": "2026-11-25T06:23:34.399Z",
+  "screenshot": "design/04-build/evidence/r56-ended--feedback--default@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=feedback-field]",
+      "index": 0,
+      "tag": "textarea#field:_r_0_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 72,
+        "width": 343,
+        "height": 192
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "textarea#field:_r_0_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 168
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 168
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

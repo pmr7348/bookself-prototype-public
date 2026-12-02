@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "rv-118",
+  "phase": "audit",
+  "screen": "register",
+  "state": "bulk-error",
+  "overlay": null,
+  "url": "/register?state=bulk-error",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ff110b69bc24662e5062a435094c902c4330a079657d345243ba20015a070be2",
+  "measuredAt": "2026-11-19T23:55:07.517Z",
+  "screenshot": "design/04-build/evidence/rv-118--register--bulk-error@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": ".seed-page-banner__root, [class*=page-banner]",
+      "index": 0,
+      "tag": "div.seed-page-banner__root.seed-page-banner__root--tone_warning",
+      "text": "책을 등록하지 못했어요고른 책은 그대로 있으니 잠시 후 다시 시도해 주세",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 80,
+        "width": 328,
+        "height": 60
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__title.seed-page-banner__title--tone_warning",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.reg__sticky"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 110
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 110
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.07,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    },
+    {
+      "selector": ".seed-page-banner__root, [class*=page-banner]",
+      "index": 1,
+      "tag": "div.seed-page-banner__content.seed-page-banner__content--tone_warning",
+      "text": "책을 등록하지 못했어요고른 책은 그대로 있으니 잠시 후 다시 시도해 주세",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 90,
+        "width": 296,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__title.seed-page-banner__title--tone_warning",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-page-banner__root.seed-page-banner__root--tone_warning"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 110
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 110
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-page-banner__root, [class*=page-banner]",
+      "index": 2,
+      "tag": "div.seed-page-banner__body.seed-page-banner__body--tone_warning",
+      "text": "책을 등록하지 못했어요고른 책은 그대로 있으니 잠시 후 다시 시도해 주세",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 90,
+        "width": 296,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__title.seed-page-banner__title--tone_warning",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-page-banner__root.seed-page-banner__root--tone_warning"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 110
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 110
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-page-banner__root, [class*=page-banner]",
+      "index": 3,
+      "tag": "span.seed-page-banner__title.seed-page-banner__title--tone_warning",
+      "text": "책을 등록하지 못했어요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 92,
+        "width": 133.9,
+        "height": 16
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__title.seed-page-banner__title--tone_warning",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-page-banner__root.seed-page-banner__root--tone_warning"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 100
+          },
+          "rgb": "rgb(117, 177, 204)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 100
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.2
+      }
+    },
+    {
+      "selector": ".seed-page-banner__root, [class*=page-banner]",
+      "index": 4,
+      "tag": "span.seed-page-banner__description.seed-page-banner__description--tone_warning",
+      "text": "고른 책은 그대로 있으니 잠시 후 다시 시도해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 92,
+        "width": 225.5,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__description.seed-page-banner__description--tone_warning",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-page-banner__root.seed-page-banner__root--tone_warning"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 110
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 110
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

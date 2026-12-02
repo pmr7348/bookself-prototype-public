@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-23",
+  "phase": "after",
+  "screen": "history",
+  "state": "empty",
+  "overlay": null,
+  "url": "/history?state=empty",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7b7cb251ee1c464e1ce312cedc981b48036caafe608dd203586c17f8b78f1f68",
+  "measuredAt": "2026-11-10T14:04:13.810Z",
+  "screenshot": "design/04-build/evidence/rv-23--history--empty@tablet--after.png",
+  "elements": [
+    {
+      "selector": ".hist",
+      "index": 0,
+      "tag": "div.screen.hist",
+      "text": "히스토리 총 0 권 정가 기준 누적 금액 0원 아직 기록이 없어요 책을 ",
+      "disabled": false,
+      "rect": {
+        "x": 72,
+        "y": 0,
+        "width": 624,
+        "height": 650
+      },
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t9Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 78,
+            "y": 325
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 68,
+            "y": 325
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "r2-memo-feed",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos",
+  "overlay": null,
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:67d8f40a5aa0be566f081736c61d6192dc95d30267dddc9e899b5acda11da0e3",
+  "measuredAt": "2026-11-27T01:18:00.437Z",
+  "screenshot": "design/04-build/evidence/r2-memo-feed--history--memos@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".memo-feed-card__cover >> nth=0",
+      "index": 0,
+      "tag": "span.cover.memo-feed-card__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 143,
+        "width": 40,
+        "height": 58
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.memo-feed-card__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 172
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 172
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-card-first]",
+      "index": 0,
+      "tag": "button.memo-feed-card__face",
+      "text": "밑줄 긋는 오후 첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 126,
+        "width": 343,
+        "height": 155
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 203.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 203.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-past-mark]",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "지난 메모",
+      "disabled": false,
+      "rect": {
+        "x": 85,
+        "y": 1960,
+        "width": 52.7,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 91,
+            "y": 1970
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 81,
+            "y": 1970
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-past-mark]",
+      "index": 1,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "지난 메모",
+      "disabled": false,
+      "rect": {
+        "x": 85,
+        "y": 2228,
+        "width": 52.7,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 91,
+            "y": 2238
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 81,
+            "y": 2238
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

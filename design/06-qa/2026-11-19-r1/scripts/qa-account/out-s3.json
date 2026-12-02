@@ -1,0 +1,147 @@
+[
+  {
+    "id": "QA-11",
+    "path": "/settings",
+    "row": "연동 계정\n카카오로 연동됨",
+    "tabbarVisible": false,
+    "backIcon": "/my",
+    "confirmShown": false,
+    "afterLogout": "/login",
+    "loginShows": true,
+    "backAfterLogout": "http://localhost:5183/login",
+    "backAfterLogoutScreen": "책장을 넘어, 나만의 기록\n\n스캔 한 번으로 등록하고 소유와 독서를 따로 기록해요\n\n카카오로 계속하기\nGoo",
+    "protectedAfterLogout": "/login",
+    "protectedHistory": "/login",
+    "protectedSettings": "/settings",
+    "settingsBody": "설정\n연동 계정\n카카오로 연동됨\n로그아웃\n회원탈퇴",
+    "protectedFeedback": "/feedback"
+  },
+  {
+    "id": "QA-12",
+    "dialog": "회원탈퇴를 진행할까요?\n\n서재의 책 기록이 모두 사라지고 되돌릴 수 없어요\n\n취소\n회원탈퇴",
+    "btnCount": 2,
+    "cancelStyle": "rgb(243, 244, 245) / rgb(26, 28, 32)",
+    "confirmStyle": "rgb(235, 0, 59) / rgb(255, 255, 255)",
+    "withdrawBtnStyle": "rgba(255, 255, 255, 0) / rgb(26, 28, 32)",
+    "afterCancel": {
+      "open": false,
+      "path": "/settings"
+    },
+    "afterBack": {
+      "open": false,
+      "path": "/settings"
+    },
+    "afterEsc": false,
+    "subBackAfterDialogs": "/my",
+    "afterConfirm": "/login",
+    "toast": "회원탈퇴를 마쳤어요",
+    "seen": "1",
+    "backAfterWithdraw": "http://localhost:5183/settings",
+    "backAfterWithdrawScreen": "설정\n연동 계정\n카카오로 연동됨\n로그아웃\n회원탈퇴\n회원탈퇴를 마쳤어요",
+    "back2AfterWithdraw": "/login",
+    "termsUncheckedAgain": true,
+    "rejoin": {
+      "path": "/books",
+      "firstScan": true
+    },
+    "rootAfterWithdraw": "/login"
+  },
+  {
+    "id": "QA-13",
+    "path": "/settings?state=default&variant=withdraw-error",
+    "dialogOpen": false,
+    "toast": "회원탈퇴를 마치지 못했어요. 서재 기록은 그대로 있으니 잠시 후 다시 시도해 주세요",
+    "retryDialog": true,
+    "confirmEnabled": true
+  },
+  {
+    "id": "QA-14",
+    "empty": {
+      "disabled": true,
+      "label": "작성 완료",
+      "tabbar": false
+    },
+    "spaces": {
+      "disabled": true,
+      "label": "작성 완료"
+    },
+    "filled": {
+      "disabled": false,
+      "label": "작성 완료"
+    },
+    "draftAfterReturn": "",
+    "draftAfterReload": "",
+    "lsDraft": null,
+    "sendingDisabled": true,
+    "sentBody": "{\"text\":\"앞뒤 공백 확인\"}",
+    "sent": "의견을 보냈어요\n\n보내 주셔서 고마워요\n\n마이로 돌아가기\n의견 하나 더 남기기",
+    "backFromSent": "/my",
+    "reopenAfterSent": {
+      "sentState": false,
+      "value": ""
+    },
+    "writeAnother": {
+      "path": "/feedback",
+      "value": "",
+      "disabled": true
+    },
+    "backToMy": "/my",
+    "browserBackAfterBackToMy": {
+      "path": "/feedback",
+      "sent": false
+    }
+  },
+  {
+    "id": "QA-15",
+    "about": {
+      "path": "/about",
+      "text": "책장을 넘어, 나만의 기록\n\nBookself는 책을 많이 가진 사람을 위",
+      "replayBtn": true
+    },
+    "aboutBrowserBack": "/my",
+    "terms": {
+      "path": "/legal?tab=terms",
+      "sel": "true",
+      "first": "제1조 목적\n\n이 약관은 Bookself(이하 서비스)"
+    },
+    "switched": {
+      "path": "/legal?tab=terms",
+      "sel": "true",
+      "first": "1. 수집하는 항목\n\n서비스는 연동 계정의 종류, 닉네"
+    },
+    "backFromLegal": "/my",
+    "privacy": {
+      "path": "/legal?tab=privacy",
+      "sel": "true"
+    },
+    "reloadAfterSwitch": {
+      "path": "/legal?tab=privacy",
+      "terms": null
+    }
+  },
+  {
+    "id": "QA-16",
+    "path": "/onboarding?replay=1",
+    "skipLabel": "닫기",
+    "closeLabel": "다 봤어요",
+    "back1": {
+      "path": "/onboarding?replay=1",
+      "slide": 2
+    },
+    "back2": {
+      "path": "/onboarding?replay=1",
+      "slide": 1
+    },
+    "back3": "/about",
+    "afterClose": "/about",
+    "backAfterClose": "/my",
+    "afterSkip": "/about",
+    "aboutBackAfterSkip": "/my",
+    "seen": "1"
+  },
+  {
+    "id": "QA-16b",
+    "seenAfterReplayEnd": null,
+    "afterClose": "/about"
+  }
+]

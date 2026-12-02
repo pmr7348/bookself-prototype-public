@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "md-30",
+  "phase": "audit",
+  "screen": "books",
+  "state": "default",
+  "overlay": "book-manage-sheet-memo-row",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f1d269aab7477918b05eed2a9805866eae3eaf476c8917b2e171224ae9196109",
+  "measuredAt": "2026-11-27T14:04:16.990Z",
+  "screenshot": "design/04-build/evidence/md-30--books--default--book-manage-sheet-memo-row@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=status-reading], [data-testid=status-reading-now], .manage [aria-pressed=true] >> nth=0",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "내 책",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 374,
+        "width": 109,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 394
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 394
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": ".manage__memo",
+      "index": 0,
+      "tag": "button.manage__memo",
+      "text": "메모 12",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 666,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 692
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 692
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".manage__memo-count",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t5Medium",
+      "text": "12",
+      "disabled": false,
+      "rect": {
+        "x": 298.9,
+        "y": 681,
+        "width": 20.1,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "button.manage__memo"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 303.9,
+            "y": 692
+          },
+          "rgb": "rgb(51, 53, 57)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 294.9,
+            "y": 692
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 11.16
+      }
+    }
+  ]
+}

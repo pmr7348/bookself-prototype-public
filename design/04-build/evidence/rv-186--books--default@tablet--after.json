@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-186",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ad5d6b698274f542c85ec5ee2041090f0e514425687e8764e30beca53a734504",
+  "measuredAt": "2026-11-27T01:53:36.233Z",
+  "screenshot": "design/04-build/evidence/rv-186--books--default@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=filter-record]",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "기록 있음",
+      "disabled": false,
+      "rect": {
+        "x": 296.2,
+        "y": 108,
+        "width": 103.8,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.filter-bar__sticky"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 302.2,
+            "y": 126
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 292.2,
+            "y": 126
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": "[data-testid=filter-bar-scroll]",
+      "index": 0,
+      "tag": "div.filter-bar__scroll",
+      "text": "전체 읽기 전 읽는 중 읽음 없지만 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 108,
+        "width": 255.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.filter-bar__sticky"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 126
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 126
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=filter-bar-scroll] > button >> nth=0",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "전체",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 108,
+        "width": 52.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.filter-bar__sticky"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 126
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 126
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

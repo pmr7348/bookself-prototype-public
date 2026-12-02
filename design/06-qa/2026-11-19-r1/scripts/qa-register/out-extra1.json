@@ -1,0 +1,43 @@
+{
+ "QR-12b": {
+  "cardAfterChange": "밤의 도서관 서윤하 내 책 읽는 중",
+  "shotStale": "evidence/register/QR-12-stale-after-change.png",
+  "sheetReopen": "밤의 도서관 서윤하 달빛문고 소유 상태 내 책 빌린 책 살 책 독서 상태 읽기 전 읽는 중 읽음 없지만 읽음 형식 종이책 eBook 삭제 완료",
+  "reopenPressed": [
+   "내 책",
+   "읽는 중",
+   "종이책"
+  ],
+  "sheetAfterDelete": "밤의 도서관 서윤하 달빛문고 소유 상태 내 책 빌린 책 살 책 독서 상태 읽기 전 읽는 중 읽음 없지만 읽음 형식 종이책 eBook 삭제 완료",
+  "toasts": [
+   "저장하지 못했어요\n다시 시도"
+  ],
+  "shotGhost": "evidence/register/QR-12-ghost-edit.png",
+  "api": [],
+  "errors": [
+   "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ "QR-11b": {
+  "firstToastGone": true,
+  "secondOpensUnregisteredSheet": "새벽 세 시의 서점 백지우 골목출판 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책",
+  "toastAfterSecond": [],
+  "entry": "등록 대기 1권",
+  "shot": "evidence/register/QR-11-second-same-isbn.png"
+ },
+ "QR-13b": {
+  "shot": "evidence/register/QR-13-after-nav.png",
+  "state": {
+   "scanner": true,
+   "loading": 0,
+   "entry": true
+  },
+  "clickErr": "TimeoutError: locator.click: Timeout 4000ms exceeded. | Call log: | \u001b[2m  - waiting for getByTestId('isbn-entry-button')\u001b[22m | \u001b[2m    - locator resolved to <button data-testid=\"isbn-entry-button\" class=\"seed-action-button seed-action-button--variant_neutralWeak seed-action-button--size_large seed-action-button--layout_withText seed-action-button--size_large-layout_withText seed-scale-feedback reg__direct\">ISBN 직접 입력</button>\u001b[22m | \u001b[2m  - attempting click action\u001b[22m | \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m | \u001b[2m      - element is visible, enabled and stable\u001b[22m | \u001b[2m      - scrolling into view if needed\u001b[22m",
+  "fillErr": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('isbn-input')\u001b[22m\n",
+  "submitErr": "TimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('isbn-submit')\u001b[22m\n",
+  "after": {
+   "sheet": true,
+   "err": false
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "r53-list-mark",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f3b77f5bf44be3bc2003e0aa1b2a3d8f697bd38123fe5e7c933cbb1f359533e0",
+  "measuredAt": "2026-11-24T13:45:08.898Z",
+  "screenshot": "design/04-build/evidence/r53-list-mark--books--default@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"one-liner-mark\"]",
+      "index": 0,
+      "tag": "span.one-mark",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 186.7,
+        "y": 450.5,
+        "width": 18,
+        "height": 18
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.one-mark",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 191.2,
+            "y": 459.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 182.7,
+            "y": 459.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"one-liner-mark\"]",
+      "index": 1,
+      "tag": "span.one-mark",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 218,
+        "y": 936.4,
+        "width": 18,
+        "height": 18
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.one-mark",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222.5,
+            "y": 945.4
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 214,
+            "y": 945.4
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".book-card__meta:has([data-testid=\"one-liner-mark\"])",
+      "index": 0,
+      "tag": "span.book-card__meta",
+      "text": "읽음 좋아요",
+      "disabled": false,
+      "rect": {
+        "x": 84,
+        "y": 447.5,
+        "width": 120.7,
+        "height": 24
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 90,
+            "y": 459.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 80,
+            "y": 459.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".book-card__meta:has([data-testid=\"one-liner-mark\"])",
+      "index": 1,
+      "tag": "span.book-card__meta",
+      "text": "없지만 읽음 좋아요",
+      "disabled": false,
+      "rect": {
+        "x": 84,
+        "y": 933.4,
+        "width": 152,
+        "height": 24
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 90,
+            "y": 945.4
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 80,
+            "y": 945.4
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

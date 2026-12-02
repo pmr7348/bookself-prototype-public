@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "r47-notice",
+  "phase": "audit",
+  "screen": "feedback",
+  "state": "default",
+  "overlay": null,
+  "url": "/feedback?state=default",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:1a5e6a8dc8000c34da539ad81e8595ab2709492a1dc01173fb2f617829d7992a",
+  "measuredAt": "2026-11-25T06:33:26.059Z",
+  "screenshot": "design/04-build/evidence/r47-notice--feedback--default@tablet-landscape--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=feedback-event-notice]",
+      "index": 0,
+      "tag": "p#feedback-event-notice.seed-text.seed-text--textStyle_t3Regular",
+      "text": "이벤트GitHub 이메일을 적으면 12월 31일까지 하네스에 초대해요. ",
+      "disabled": false,
+      "rect": {
+        "x": 320,
+        "y": 72,
+        "width": 576,
+        "height": 36
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 326,
+            "y": 90
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 316,
+            "y": 90
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=feedback-field]",
+      "index": 0,
+      "tag": "textarea#field:_r_0_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 320,
+        "y": 116,
+        "width": 576,
+        "height": 192
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "textarea#field:_r_0_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 326,
+            "y": 212
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 316,
+            "y": 212
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-field__description",
+      "index": 0,
+      "tag": "span#field:_r_0_:description.seed-field__description",
+      "text": "내용을 입력하면 작성 완료를 누를 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 322,
+        "y": 316,
+        "width": 238.9,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "span#field:_r_0_:description.seed-field__description",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 328,
+            "y": 325.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 318,
+            "y": 325.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.42,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=submit-feedback]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "작성 완료",
+      "disabled": true,
+      "rect": {
+        "x": 320,
+        "y": 704,
+        "width": 576,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-action"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 326,
+            "y": 730
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 316,
+            "y": 730
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

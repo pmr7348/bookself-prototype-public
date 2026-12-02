@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "r29-sumerr",
+  "phase": "audit",
+  "screen": "my",
+  "state": "summary-error",
+  "overlay": null,
+  "url": "/my?state=summary-error",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:d591b3cd6dec28f62a991f1d05819835637f2de36b154f24f11bbcdc8a8e84b8",
+  "measuredAt": "2026-11-18T14:54:52.334Z",
+  "screenshot": "design/04-build/evidence/r29-sumerr--my--summary-error@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": ".profile-card__face",
+      "index": 0,
+      "tag": "div.profile-card__face",
+      "text": "민 민지 카카오 계정으로 로그인",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 62,
+        "width": 328,
+        "height": 102
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-avatar__fallback.seed-avatar__fallback--size_48",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 113
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 113
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".profile-card__art",
+      "index": 0,
+      "tag": "span.profile-card__art",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 244,
+        "y": 81.6,
+        "width": 88,
+        "height": 62.8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.profile-card__art",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.profile-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 250,
+            "y": 113
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 240,
+            "y": 113
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

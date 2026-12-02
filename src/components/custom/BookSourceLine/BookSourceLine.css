@@ -1,0 +1,21 @@
+/* 책 관리 창 출처 한 줄 — 보조 글자(t3 · medium · muted) · 왼쪽 정렬 · 높이 x12 · 위 간격 x4 (flex gap x6 을 덜어 낸다) */
+.source-line { display: flex; align-items: center; justify-content: flex-start; min-height: var(--seed-dimension-x12); margin-top: calc(var(--seed-dimension-x4) - var(--seed-dimension-x6)); min-width: 0; }
+.source-line__link, .source-line > .source-line__text { display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); max-width: 100%; min-width: 0; color: var(--seed-color-fg-neutral-muted); font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-medium); text-decoration: underline; text-underline-offset: var(--seed-dimension-x0_5); }
+.source-line__link { position: relative; -webkit-tap-highlight-color: transparent; transition: color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.source-line__text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* 글자만(plain): 밑줄 · 화살표 · 호버 · 눌림 없음 — 자리 · 높이 · 글자 크기는 링크 줄과 같다 */
+.source-line[data-variant="plain"] > .source-line__text { text-decoration: none; }
+.source-line__arrow { display: inline-flex; flex: none; width: var(--seed-dimension-x3); height: var(--seed-dimension-x3); transition: transform var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.source-line__arrow .glyph { width: 100%; height: 100%; }
+.source-line__link:active { color: var(--seed-color-fg-neutral); }
+.source-line__link:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); border-radius: var(--seed-radius-r1); }
+@media (hover: hover) {
+  .source-line__link:hover { color: var(--seed-color-fg-neutral); }
+  .source-line__link:hover .source-line__arrow { transform: translateX(var(--seed-dimension-x0_5)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .source-line__link:hover .source-line__arrow { transform: none; }
+}
+
+/* 눌림 영역 46(보이는 18 + 위아래 x3_5 · 줄 높이 48 안 · design-rules 0-6e) */
+.source-line__link::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x3_5) * -1); }

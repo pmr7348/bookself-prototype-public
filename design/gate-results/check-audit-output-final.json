@@ -1,0 +1,13 @@
+{
+  "script": "check-audit-output-final",
+  "gate": "P5 audit final",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-30T21:00:46+09:00"
+}

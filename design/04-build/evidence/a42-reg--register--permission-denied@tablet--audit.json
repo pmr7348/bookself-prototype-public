@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "a42-reg",
+  "phase": "audit",
+  "screen": "register",
+  "state": "permission-denied",
+  "overlay": null,
+  "url": "/register?state=permission-denied",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4f2d119f357e30e883f13c820404041692a2476e56a4288714c7a874482bd6f0",
+  "measuredAt": "2026-11-24T10:54:46.051Z",
+  "screenshot": "design/04-build/evidence/a42-reg--register--permission-denied@tablet--audit.png",
+  "elements": [
+    {
+      "selector": ".main-topbar__title",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "등록",
+      "disabled": false,
+      "rect": {
+        "x": 96,
+        "y": 13,
+        "width": 38,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.main-topbar--default"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 102,
+            "y": 28
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 92,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=isbn-input]",
+      "index": 0,
+      "tag": "input#field:_r_5_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 96,
+        "y": 326,
+        "width": 576,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "input#field:_r_5_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 102,
+            "y": 352
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 92,
+            "y": 352
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

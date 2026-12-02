@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "rv-185",
+  "phase": "audit",
+  "screen": "history",
+  "state": "memos",
+  "overlay": "memo-list-past-from-feed",
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:67d8f40a5aa0be566f081736c61d6192dc95d30267dddc9e899b5acda11da0e3",
+  "measuredAt": "2026-11-27T01:23:08.066Z",
+  "screenshot": "design/04-build/evidence/rv-185--history--memos--memo-list-past-from-feed@tablet--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-feed-past-mark]",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "지난 메모",
+      "disabled": false,
+      "rect": {
+        "x": 93,
+        "y": 581,
+        "width": 52.7,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "button.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 99,
+            "y": 591
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 89,
+            "y": 591
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-feed-past-mark]",
+      "index": 1,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "지난 메모",
+      "disabled": false,
+      "rect": {
+        "x": 93,
+        "y": 827,
+        "width": 52.7,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 99,
+            "y": 837
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 89,
+            "y": 837
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".memo-feed-card__face[data-selected]",
+      "index": 0,
+      "tag": "button.memo-feed-card__face",
+      "text": "도시의 새벽 읽기 전에 서점에서 훑어본 목차가 인상적이었다 지난 메모 2",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 487,
+        "width": 376,
+        "height": 133
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 553.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 553.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".memo-feed-card__face[data-selected] .memo-feed-card__title",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "도시의 새벽",
+      "disabled": false,
+      "rect": {
+        "x": 93,
+        "y": 504,
+        "width": 290,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "button.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 99,
+            "y": 513.5
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 89,
+            "y": 513.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 15.49
+      }
+    }
+  ]
+}

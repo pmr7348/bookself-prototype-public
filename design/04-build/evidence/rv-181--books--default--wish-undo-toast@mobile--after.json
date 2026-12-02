@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-181",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "wish-undo-toast",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:67d8f40a5aa0be566f081736c61d6192dc95d30267dddc9e899b5acda11da0e3",
+  "measuredAt": "2026-11-27T01:18:30.618Z",
+  "screenshot": "design/04-build/evidence/rv-181--books--default--wish-undo-toast@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=wish-undo-toast]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "사고 싶은 책으로 바꾸고 형식 · 평가를 지웠어요 되돌리기",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 680,
+        "width": 359,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 704
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

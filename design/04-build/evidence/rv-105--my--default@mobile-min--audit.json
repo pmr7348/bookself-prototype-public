@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-105",
+  "phase": "audit",
+  "screen": "my",
+  "state": "default",
+  "overlay": null,
+  "url": "/my?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:d8059bd6318d8f600973ecf72c53120d68b86e31667942007b2a5f13f52e9046",
+  "measuredAt": "2026-11-18T14:33:19.760Z",
+  "screenshot": "design/04-build/evidence/rv-105--my--default@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": ".profile-card__provider",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t3Regular",
+      "text": "카카오 계정으로 로그인",
+      "disabled": false,
+      "rect": {
+        "x": 116,
+        "y": 119,
+        "width": 208,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.profile-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 122,
+            "y": 128
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 112,
+            "y": 128
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

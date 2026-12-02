@@ -1,0 +1,180 @@
+{
+  "tool": "measure",
+  "tag": "mtb",
+  "phase": "after",
+  "screen": "search",
+  "state": "default",
+  "overlay": null,
+  "url": "/search?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c39a32728159467aa74a14e180613f7b432e4926dfa89db7ed363b1819b532a3",
+  "measuredAt": "2026-11-23T15:24:10.921Z",
+  "screenshot": "design/04-build/evidence/mtb--search--default@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=main-topbar]",
+      "index": 0,
+      "tag": "header.main-topbar.main-topbar--default",
+      "text": "검색",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 328,
+        "height": 56
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 28
+          },
+          "rgb": "rgb(254, 254, 254)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": "[data-testid=main-topbar] h1",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "검색",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 13,
+        "width": 38,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.main-topbar--default"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 28
+          },
+          "rgb": "rgb(254, 254, 254)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": ".search__field",
+      "index": 0,
+      "tag": "div.seed-text-input__root.seed-text-input__root--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "width": 276,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-text-input__root.seed-text-input__root--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.search__sticky"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 90
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 90
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/mtb--search--default@mobile-min--before.json",
+    "beforeCodeHash": "sha256:6393b171dc4dfcff69bc894466c222eda457e34f429b25a255de2e215590b250",
+    "changes": [
+      {
+        "element": "[data-testid=main-topbar][0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": "[data-testid=main-topbar] h1[0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": ".search__field[0]",
+        "field": "rect.y",
+        "before": 24,
+        "after": 64
+      }
+    ]
+  }
+}

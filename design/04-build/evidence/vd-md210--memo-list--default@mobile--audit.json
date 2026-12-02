@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "vd-md210",
+  "phase": "audit",
+  "screen": "memo-list",
+  "state": "default",
+  "overlay": null,
+  "url": "/memo-list?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:2f4dc6ceddc7ecc7e7bb4acb0904b37b4a86066ac76cc87226a8f2fb9532319c",
+  "measuredAt": "2026-11-29T01:02:54.449Z",
+  "screenshot": "design/04-build/evidence/vd-md210--memo-list--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-count]",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Medium",
+      "text": "메모 12개",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 79,
+        "width": 53.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 88
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 88
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-sort-button]",
+      "index": 0,
+      "tag": "button#_r_4_.seed-action-button.seed-action-button--variant_ghost",
+      "text": "최근 쓴 순",
+      "disabled": false,
+      "rect": {
+        "x": 267.7,
+        "y": 70,
+        "width": 99.3,
+        "height": 36
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-sort-btn__txt",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 273.7,
+            "y": 88
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 263.7,
+            "y": 88
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

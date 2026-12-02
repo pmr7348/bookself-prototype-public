@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-156",
+  "phase": "audit",
+  "screen": "register",
+  "state": "already-registered",
+  "overlay": "book-manage-sheet-one-liner",
+  "url": "/register?state=already-registered",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f3b77f5bf44be3bc2003e0aa1b2a3d8f697bd38123fe5e7c933cbb1f359533e0",
+  "measuredAt": "2026-11-24T13:51:22.959Z",
+  "screenshot": "design/04-build/evidence/rv-156--register--already-registered--book-manage-sheet-one-liner@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=one-liner-field]",
+      "index": 0,
+      "tag": "section.manage__group.manage__one",
+      "text": "한 줄 평 검색에서 한눈에 보이게 50자까지 쓸 수 있어요 32자 남음",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 790.8,
+        "width": 343,
+        "height": 124
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "h3.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 852.8
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 852.8
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=sheet-close]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "완료",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 744,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 770
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 770
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    }
+  ]
+}

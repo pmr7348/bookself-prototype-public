@@ -1,0 +1,73 @@
+{
+  "phase": "after",
+  "at": "2026-11-25T13:48:18.692Z",
+  "cr02": {
+    "errorToastVisible": 1,
+    "returnToastVisible": 0,
+    "afterRetryReturnToast": 1,
+    "log": [
+      {
+        "m": "PUT",
+        "url": "/api/books/view",
+        "body": "{\"tab\":\"borrowed\",\"filter\":null}",
+        "t": 1655
+      },
+      {
+        "m": "POST",
+        "url": "/api/books/97911942104111/return",
+        "body": "{\"read\":true,\"format\":\"paper\"}",
+        "t": 1868
+      },
+      {
+        "m": "PATCH",
+        "url": "/api/books/97911942104111",
+        "body": "{\"rating\":null,\"oneLiner\":\"새로 남긴 한 줄 평\"}",
+        "t": 2004
+      },
+      {
+        "note": "PATCH 실패 주입"
+      },
+      {
+        "m": "PATCH",
+        "url": "/api/books/97911942104111",
+        "body": "{\"rating\":null,\"oneLiner\":\"새로 남긴 한 줄 평\"}",
+        "t": 3285
+      },
+      {
+        "m": "POST",
+        "url": "/api/books/restore",
+        "body": "{\"id\":\"97911942104111\",\"title\":\"작은 습관의 과학\",\"author\":\"정민재\",\"publisher\":\"매일북스\",\"pubDate\":\"2021.11\",\"price\":17500,\"coverUrl\":\"/mock/covers/tiny-habits.png\",\"link\":\"https://search.daum.net/search?w=bookpage&q=97911942104111\",\"source\":\"yes24\",\"yes24Link\":\"https://www.yes24.com/Product/Goods/136550083\",\"ownership\":\"borrowed\",\"status\":\"renting\",\"format\":\"paper\",\"rating\":null,\"registeredAt\":\"2025-10-19\",\"coverColor\":\"#FFD43B\",\"oneLiner\":\"새로 남긴 한 줄 평\",\"oneLinerUpdatedAt\":null}",
+        "t": 4516
+      }
+    ],
+    "lastWriteBody": "{\"id\":\"97911942104111\",\"title\":\"작은 습관의 과학\",\"author\":\"정민재\",\"publisher\":\"매일북스\",\"pubDate\":\"2021.11\",\"price\":17500,\"coverUrl\":\"/mock/covers/tiny-habits.png\",\"link\":\"https://search.daum.net/search?w=bookpage&q=97911942104111\",\"source\":\"yes24\",\"yes24Link\":\"https://www.yes24.com/Product/Goods/136550083\",\"ownership\":\"borrowed\",\"status\":\"renting\",\"format\":\"paper\",\"rating\":null,\"registeredAt\":\"2025-10-19\",\"coverColor\":\"#FFD43B\",\"oneLiner\":\"새로 남긴 한 줄 평\",\"oneLinerUpdatedAt\":null}",
+    "lastWriteHasNewText": true
+  },
+  "cr01": {
+    "sheetOpen": 0,
+    "recordStep": 0,
+    "returnToast": 1,
+    "log": [
+      {
+        "m": "PUT",
+        "url": "/api/books/view",
+        "body": "{\"tab\":\"borrowed\",\"filter\":null}",
+        "t": 690
+      },
+      {
+        "m": "POST",
+        "url": "/api/books/97911942104111/return",
+        "body": "{\"read\":true,\"format\":\"paper\"}",
+        "t": 904
+      }
+    ]
+  },
+  "cr06": {
+    "original": "가갇갎강개갣갪갱갸갿걆걍걔걛걢걩거걷걾겅게겓겚겡겨겯겶경계곋곒곙고곧곮공과괃괊광괘괟괦괭괴괻굂굉교굗",
+    "value": "가갇갎강개갣갪갱갸갿걆걍걔걛걢걩거걷걾겅게겓겚겡겨겯겶경계곋곒곙고곧곮공과괃괊광괘괟괦괭괴괻굂굉교굗",
+    "unchanged": true,
+    "lastCharKept": true,
+    "length": 50,
+    "caret": 10
+  }
+}

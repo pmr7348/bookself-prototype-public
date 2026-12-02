@@ -1,0 +1,881 @@
+[
+ {
+  "key": "books.default",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-chip__root",
+    "tid": "filter-bar-scroll",
+    "text": "전체",
+    "vis": [
+     56.2,
+     36
+    ],
+    "hit": [
+     57.2,
+     37
+    ],
+    "y": 108
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "filter-before",
+    "text": "읽기 전",
+    "vis": [
+     71.7,
+     36
+    ],
+    "hit": [
+     72.7,
+     37
+    ],
+    "y": 108
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "filter-reading",
+    "text": "읽는 중",
+    "vis": [
+     71.7,
+     36
+    ],
+    "hit": [
+     72.7,
+     37
+    ],
+    "y": 108
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "filter-done",
+    "text": "읽음",
+    "vis": [
+     56.2,
+     36
+    ],
+    "hit": [
+     57.2,
+     37
+    ],
+    "y": 108
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "filter-read-not-owned",
+    "text": "없지만 읽음",
+    "vis": [
+     95.9,
+     36
+    ],
+    "hit": [
+     96.9,
+     37
+    ],
+    "y": 108
+   },
+   {
+    "el": "button.record-toggle",
+    "tid": "filter-record-toggle",
+    "text": "기록",
+    "vis": [
+     64.2,
+     36
+    ],
+    "hit": [
+     73.2,
+     39
+    ],
+    "y": 154
+   },
+   {
+    "el": "button.view-toggle__btn",
+    "tid": "view-toggle-list",
+    "text": "목록으로 보기",
+    "vis": [
+     36,
+     36
+    ],
+    "hit": [
+     44,
+     39
+    ],
+    "y": 154
+   },
+   {
+    "el": "button.view-toggle__btn",
+    "tid": "view-toggle-grid",
+    "text": "격자로 보기",
+    "vis": [
+     36,
+     36
+    ],
+    "hit": [
+     45,
+     39
+    ],
+    "y": 154
+   }
+  ]
+ },
+ {
+  "key": "books.default.book-manage-sheet",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-own",
+    "text": "내 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 409
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-borrowed",
+    "text": "빌린 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 409
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-wish",
+    "text": "사고 싶은 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 409
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-before",
+    "text": "읽기 전",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     168.5,
+     41
+    ],
+    "y": 499
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-reading",
+    "text": "읽는 중",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     167.5,
+     41
+    ],
+    "y": 499
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-done",
+    "text": "읽음",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     168.5,
+     41
+    ],
+    "y": 547
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-read-not-owned",
+    "text": "없지만 읽음",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     167.5,
+     41
+    ],
+    "y": 547
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "format-paper",
+    "text": "종이책",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     168.5,
+     41
+    ],
+    "y": 663
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "format-ebook",
+    "text": "eBook",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     167.5,
+     41
+    ],
+    "y": 663
+   }
+  ]
+ },
+ {
+  "key": "books.wish-tab.book-manage-sheet",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "a.seed-action-button",
+    "tid": "buy-link",
+    "text": "구매",
+    "vis": [
+     50.5,
+     32
+    ],
+    "hit": [
+     51.5,
+     33
+    ],
+    "y": 363
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-own",
+    "text": "내 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 468
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-borrowed",
+    "text": "빌린 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 468
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-wish",
+    "text": "사고 싶은 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 468
+   },
+   {
+    "el": "a.source-line__link",
+    "tid": "book-source-kakao",
+    "text": "이 책 정보 · 카카오",
+    "vis": [
+     110.8,
+     18
+    ],
+    "hit": [
+     111.8,
+     19
+    ],
+    "y": 674
+   }
+  ]
+ },
+ {
+  "key": "books.tab-empty",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.tab-guide__btn",
+    "tid": "borrowed-guide-link",
+    "text": "다 읽고 반납하면 내 책에 남",
+    "vis": [
+     180.4,
+     18
+    ],
+    "hit": [
+     197.4,
+     27
+    ],
+    "y": 117
+   }
+  ]
+ },
+ {
+  "key": "search.default",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-action-button",
+    "tid": "scan-entry",
+    "text": "바코드로 검색",
+    "vis": [
+     44,
+     40
+    ],
+    "hit": [
+     45,
+     41
+    ],
+    "y": 70
+   },
+   {
+    "el": "button.seed-action-button",
+    "tid": "go-register-isbn",
+    "text": "ISBN으로 등록",
+    "vis": [
+     115,
+     40
+    ],
+    "hit": [
+     116,
+     41
+    ],
+    "y": 399
+   }
+  ]
+ },
+ {
+  "key": "search.results",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-action-button",
+    "tid": "scan-entry",
+    "text": "바코드로 검색",
+    "vis": [
+     44,
+     40
+    ],
+    "hit": [
+     45,
+     41
+    ],
+    "y": 70
+   }
+  ]
+ },
+ {
+  "key": "search.results-not-owned.book-manage-sheet",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-own",
+    "text": "내 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 405
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-borrowed",
+    "text": "빌린 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 405
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "status-wish",
+    "text": "사고 싶은 책",
+    "vis": [
+     109,
+     40
+    ],
+    "hit": [
+     110,
+     41
+    ],
+    "y": 405
+   },
+   {
+    "el": "a.source-line__link",
+    "tid": "book-source-yes24",
+    "text": "이 책 정보 · 예스24",
+    "vis": [
+     115.3,
+     18
+    ],
+    "hit": [
+     116.3,
+     19
+    ],
+    "y": 476
+   }
+  ]
+ },
+ {
+  "key": "register.default",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "register.queue",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-action-button",
+    "tid": "bulk-entry",
+    "text": "일괄 등록",
+    "vis": [
+     343,
+     40
+    ],
+    "hit": [
+     344,
+     41
+    ],
+    "y": 530
+   }
+  ]
+ },
+ {
+  "key": "register.bulk-select",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "label.seed-checkbox__root",
+    "tid": "select-all",
+    "text": "전체 선택",
+    "vis": [
+     79.9,
+     32
+    ],
+    "hit": [
+     80.9,
+     33
+    ],
+    "y": 64
+   },
+   {
+    "el": "label.seed-checkbox__root",
+    "tid": "bulk-checkbox",
+    "text": "",
+    "vis": [
+     20,
+     32
+    ],
+    "hit": [
+     21,
+     33
+    ],
+    "y": 143
+   },
+   {
+    "el": "label.seed-checkbox__root",
+    "tid": "bulk-checkbox",
+    "text": "",
+    "vis": [
+     20,
+     32
+    ],
+    "hit": [
+     21,
+     33
+    ],
+    "y": 228
+   },
+   {
+    "el": "label.seed-checkbox__root",
+    "tid": "bulk-checkbox",
+    "text": "",
+    "vis": [
+     20,
+     32
+    ],
+    "hit": [
+     21,
+     33
+    ],
+    "y": 314
+   }
+  ]
+ },
+ {
+  "key": "register.bulk-done",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-action-button",
+    "tid": "undo-toast",
+    "text": "되돌리기",
+    "vis": [
+     343,
+     40
+    ],
+    "hit": [
+     344,
+     41
+    ],
+    "y": 628
+   }
+  ]
+ },
+ {
+  "key": "register.permission-denied",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-action-button",
+    "tid": "camera-help-button",
+    "text": "카메라 다시 쓰기",
+    "vis": [
+     343,
+     36
+    ],
+    "hit": [
+     344,
+     37
+    ],
+    "y": 509
+   }
+  ]
+ },
+ {
+  "key": "history.default",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "history.memos",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "my.default",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "settings.default",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-action-button",
+    "tid": "logout-button",
+    "text": "로그아웃",
+    "vis": [
+     343,
+     40
+    ],
+    "hit": [
+     344,
+     41
+    ],
+    "y": 212
+   },
+   {
+    "el": "button.seed-action-button",
+    "tid": "withdraw-button",
+    "text": "회원탈퇴",
+    "vis": [
+     76.4,
+     36
+    ],
+    "hit": [
+     77.4,
+     37
+    ],
+    "y": 260
+   }
+  ]
+ },
+ {
+  "key": "feedback.default",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "legal.default",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "memo-list.default",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "memo-edit.chapter-chips",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "login.terms",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "label.seed-checkbox__root",
+    "tid": "terms-service",
+    "text": "이용약관(필수)",
+    "vis": [
+     110.1,
+     32
+    ],
+    "hit": [
+     111.1,
+     33
+    ],
+    "y": 191
+   },
+   {
+    "el": "button.seed-action-button",
+    "tid": "terms-view-service",
+    "text": "보기",
+    "vis": [
+     52.2,
+     36
+    ],
+    "hit": [
+     53.2,
+     37
+    ],
+    "y": 189
+   },
+   {
+    "el": "label.seed-checkbox__root",
+    "tid": "terms-privacy",
+    "text": "개인정보 처리방침(필수)",
+    "vis": [
+     162.1,
+     32
+    ],
+    "hit": [
+     163.1,
+     33
+    ],
+    "y": 243
+   },
+   {
+    "el": "button.seed-action-button",
+    "tid": "terms-view-privacy",
+    "text": "보기",
+    "vis": [
+     52.2,
+     36
+    ],
+    "hit": [
+     53.2,
+     37
+    ],
+    "y": 241
+   }
+  ]
+ },
+ {
+  "key": "onboarding.default",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "register.bulk-select.bulk-status-sheet",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.seed-chip__root",
+    "tid": "bulk-status-own-done",
+    "text": "내 책 · 읽음",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     168.5,
+     41
+    ],
+    "y": 708
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "bulk-status-own-before",
+    "text": "내 책 · 읽기 전",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     168.5,
+     41
+    ],
+    "y": 708
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "bulk-status-borrowed",
+    "text": "빌린 책 · 대여중",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     168.5,
+     41
+    ],
+    "y": 756
+   },
+   {
+    "el": "button.seed-chip__root",
+    "tid": "bulk-status-wish",
+    "text": "사고 싶은 책",
+    "vis": [
+     167.5,
+     40
+    ],
+    "hit": [
+     168.5,
+     41
+    ],
+    "y": 756
+   }
+  ]
+ },
+ {
+  "key": "books.default.delete-confirm",
+  "w": 375,
+  "h": 812,
+  "small": []
+ },
+ {
+  "key": "books.default.return-toast",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.tab-guide__btn",
+    "tid": "borrowed-guide-link",
+    "text": "다 읽고 반납하면 내 책에 남",
+    "vis": [
+     180.4,
+     18
+    ],
+    "hit": [
+     197.4,
+     27
+    ],
+    "y": 117
+   },
+   {
+    "el": "button.record-toggle",
+    "tid": "filter-record-toggle",
+    "text": "기록",
+    "vis": [
+     64.2,
+     36
+    ],
+    "hit": [
+     73.2,
+     39
+    ],
+    "y": 154
+   },
+   {
+    "el": "button.view-toggle__btn",
+    "tid": "view-toggle-list",
+    "text": "목록으로 보기",
+    "vis": [
+     36,
+     36
+    ],
+    "hit": [
+     44,
+     39
+    ],
+    "y": 154
+   },
+   {
+    "el": "button.view-toggle__btn",
+    "tid": "view-toggle-grid",
+    "text": "격자로 보기",
+    "vis": [
+     36,
+     36
+    ],
+    "hit": [
+     45,
+     39
+    ],
+    "y": 154
+   }
+  ]
+ }
+]

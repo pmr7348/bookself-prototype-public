@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "r2-panel-toast",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "panel-memo-saved-toast",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:584af5e53876f7a9ef4a3fe7bc987cb0283ac2ea7d5f8a18ad58473fea208a70",
+  "measuredAt": "2026-11-29T10:58:53.874Z",
+  "screenshot": "design/04-build/evidence/r2-panel-toast--books--default--panel-memo-saved-toast@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-saved-toast]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "메모를 저장했어요",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 786,
+        "width": 278,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 808
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 808
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=memo-action-bar]",
+      "index": 0,
+      "tag": "div.sticky-action.memo-flow__bar",
+      "text": "메모 쓰기",
+      "disabled": false,
+      "rect": {
+        "x": 425,
+        "y": 838.4,
+        "width": 318,
+        "height": 85
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 431,
+            "y": 880.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 421,
+            "y": 880.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-write-button]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "메모 쓰기",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 851.4,
+        "width": 278,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(37, 76, 63)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-action.memo-flow__bar"
+      },
+      "surface": "rgb(37, 76, 63)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 877.4
+          },
+          "rgb": "rgb(37, 76, 63)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 877.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 9.61,
+        "pixelSurfaceOnBackdrop": 9.61
+      }
+    }
+  ]
+}

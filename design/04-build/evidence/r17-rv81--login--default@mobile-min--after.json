@@ -1,0 +1,215 @@
+{
+  "tool": "measure",
+  "tag": "r17-rv81",
+  "phase": "after",
+  "screen": "login",
+  "state": "default",
+  "overlay": null,
+  "url": "/login?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:ebc4b1d05a56e8038cdc9afba4790fc0c73f2a339b37cc0464c4c599b14bd451",
+  "measuredAt": "2026-11-12T16:19:49.893Z",
+  "screenshot": "design/04-build/evidence/r17-rv81--login--default@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": ".kakao-btn__label",
+      "index": 0,
+      "tag": "span.kakao-btn__label",
+      "text": "카카오로 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 128.7,
+        "y": 632,
+        "width": 128.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "span.kakao-btn__label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0.85,
+      "backdrop": {
+        "color": "rgb(254, 229, 0)",
+        "from": "button.kakao-btn"
+      },
+      "surface": "rgb(254, 229, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 134.7,
+            "y": 644
+          },
+          "rgb": "rgb(37, 33, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 124.7,
+            "y": 644
+          },
+          "rgb": "rgb(254, 229, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 12.48,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 12.67
+      }
+    },
+    {
+      "selector": ".kakao-btn",
+      "index": 0,
+      "tag": "button.kakao-btn",
+      "text": "카카오로 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 618,
+        "width": 328,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "span.kakao-btn__label",
+      "backgroundColor": "rgb(254, 229, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(254, 229, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 644
+          },
+          "rgb": "rgb(254, 229, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 644
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 16.42,
+        "surfaceOnBackdrop": 1.28,
+        "pixelSurfaceOnBackdrop": 1.28
+      }
+    },
+    {
+      "selector": ".login__google button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "text": "Google로 계속하기",
+      "disabled": true,
+      "rect": {
+        "x": 16,
+        "y": 682,
+        "width": 328,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 708
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 708
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.5,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/r17-rv81--login--default@mobile-min--before.json",
+    "beforeCodeHash": "sha256:49ef34b67b8fc8166b06ff6264605904af9cbe1f78b789e1babf806ea0d5aa4a",
+    "changes": [
+      {
+        "element": ".kakao-btn__label[0]",
+        "field": "rect.width",
+        "before": 114.5,
+        "after": 128.6
+      },
+      {
+        "element": ".kakao-btn__label[0]",
+        "field": "rect.height",
+        "before": 16,
+        "after": 24
+      },
+      {
+        "element": ".kakao-btn__label[0]",
+        "field": "rect.x",
+        "before": 135.7,
+        "after": 128.7
+      },
+      {
+        "element": ".kakao-btn__label[0]",
+        "field": "rect.y",
+        "before": 636,
+        "after": 632
+      },
+      {
+        "element": ".kakao-btn__label[0]",
+        "field": "fontSize",
+        "before": "16px",
+        "after": "18px"
+      },
+      {
+        "element": ".kakao-btn__label[0]",
+        "field": "fontWeight",
+        "before": "500",
+        "after": "700"
+      },
+      {
+        "element": ".kakao-btn__label[0]",
+        "field": "pixel.surface",
+        "before": "rgb(126, 113, 0)",
+        "after": "rgb(37, 33, 0)"
+      },
+      {
+        "element": ".kakao-btn[0]",
+        "field": "fontSize",
+        "before": "16px",
+        "after": "18px"
+      },
+      {
+        "element": ".kakao-btn[0]",
+        "field": "fontWeight",
+        "before": "500",
+        "after": "700"
+      }
+    ]
+  }
+}

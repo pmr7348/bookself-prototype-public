@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv67-md210",
+  "phase": "audit",
+  "screen": "memo-list",
+  "state": "default",
+  "overlay": null,
+  "url": "/memo-list?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:9914844e4b4334cc5bfa2710b66074659cdc646114595e77eeef6bb7bd0166b8",
+  "measuredAt": "2026-11-29T03:22:46.765Z",
+  "screenshot": "design/04-build/evidence/rv67-md210--memo-list--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-count]",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "메모 12개",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 86.5,
+        "width": 57.3,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 96
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 96
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

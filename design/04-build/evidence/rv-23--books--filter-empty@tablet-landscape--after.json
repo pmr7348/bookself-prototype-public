@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-23",
+  "phase": "after",
+  "screen": "books",
+  "state": "filter-empty",
+  "overlay": null,
+  "url": "/books?state=filter-empty",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7b7cb251ee1c464e1ce312cedc981b48036caafe608dd203586c17f8b78f1f68",
+  "measuredAt": "2026-11-10T14:04:06.723Z",
+  "screenshot": "design/04-build/evidence/rv-23--books--filter-empty@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": ".books__panel",
+      "index": 0,
+      "tag": "aside.books__panel.panel-idle",
+      "text": "책을 고르면 여기서 관리해요 목록에서 책을 누르면 정보를 보고 상태를 바",
+      "disabled": false,
+      "rect": {
+        "x": 680,
+        "y": 16,
+        "width": 320,
+        "height": 190
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 686,
+            "y": 111
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 676,
+            "y": 111
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

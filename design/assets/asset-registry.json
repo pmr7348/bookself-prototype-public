@@ -1,0 +1,578 @@
+{
+  "$rule": "design/rules/asset-pipeline.md",
+  "owners": {
+    "claude-2d": {
+      "source": "design/assets/2d-claude/",
+      "output": "public/assets/2d-claude/"
+    },
+    "gpt": {
+      "source": "design/assets/3d-gpt/",
+      "output": "public/assets/3d-gpt/",
+      "tool": "codex exec (image_generation)",
+      "fallback": "figma (Figma MCP 이미지 생성 — 지피티/코덱스 토큰 소진 시, 사용자 결정)"
+    },
+    "blender": {
+      "source": "design/assets/3d-blender/",
+      "output": "public/assets/3d-blender/",
+      "tool": "Blender 5.2 + Blender MCP"
+    }
+  },
+  "mockData": {
+    "note": "가짜 목 데이터 — 책 · 저자 · 출판사 · ISBN · 표지 모두 지어낸 것. 실제 책 표지 이미지는 쓰지 않는다 (사용자 결정 2026-11-09)",
+    "data": "design/assets/mock-data/books.json",
+    "generator": "design/assets/mock-data/make-books.mjs",
+    "covers": {
+      "owner": "claude-2d",
+      "tool": "claude",
+      "source": "design/assets/2d-claude/src/covers/*.svg",
+      "output": "public/mock/covers/*.png (400×580)",
+      "generator": "design/assets/2d-claude/src/covers/make-covers.mjs · render-covers.mjs",
+      "count": 12,
+      "noCoverCase": "도시의 새벽 (coverUrl null — 자리 이미지 확인용)"
+    }
+  },
+  "assets": [
+    {
+      "id": "book-list--empty",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books:empty (A안 빈 상태 · src/preview/shared/Empty.tsx)"
+      ],
+      "purpose": "등록된 책이 없을 때 — 빈 책장 자리에 첫 책을 넣으라는 안내 (스타일 샘플)",
+      "spec": "160×160 · 투명 배경 · 정적",
+      "source": "design/assets/2d-claude/src/book-list--empty.svg",
+      "output": "public/assets/2d-claude/book-list--empty.svg",
+      "status": "ready",
+      "review": "2D 스타일 확정용 샘플(2026-11-08 사용자 확정) — 화면 확정 뒤 디테일 다듬어 ready · A안 빈 상태에 사용 — ready (2026-11-09, preview pv-16)"
+    },
+    {
+      "id": "register--success-book--3d",
+      "owner": "gpt",
+      "tool": "codex",
+      "screens": [
+        "register:success"
+      ],
+      "purpose": "첫 책 등록 성공 연출 — 피크 순간 (스타일 샘플)",
+      "spec": "표시 120×120 · 원본 1024×1024 · 투명 배경",
+      "source": "design/assets/3d-gpt/prompts/register--success-book.md · design/assets/3d-gpt/selected/register--success-book.png (inbox v2)",
+      "output": "public/assets/3d-gpt/register--success-book{,@2x,@3x}.webp (120 · 240 · 360)",
+      "status": "rejected",
+      "review": "v1 — 스타일 확정용 샘플(2026-11-08 사용자 확정). 형태·재질·조명·투명 배경 OK · 배지 연두색 · 여백 85% 는 프롬프트 기본 조건으로 반영(asset-pipeline.md). 실제 소스는 P2 뒤 배지 없이 다시 만든다 · v2 선택(2026-11-09 코디네이터 확인: 투명 배경 · 배지 없음 · 팔레트 준수 · 오브젝트 약 85% 높이 — 연출 크기 0.9→1 여유 있음) → webp 3종 ready. 코드 경로 .png → .webp 교체는 /build · 2026-11-10 rejected — 사용자 결정 \"서비스 컨셉은 2D\" (asset-pipeline 1-1 2D 전용). 같은 자리를 2D(claude-2d)로 교체"
+    },
+    {
+      "id": "books--shelf-header",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books:default (B안 머리)"
+      ],
+      "purpose": "B안 「나의 책장」 요약 머리의 선반 그림 — 확정 2D 스타일",
+      "spec": "200×140 · 투명 배경 · 정적",
+      "source": "design/assets/2d-claude/src/books--shelf-header.svg",
+      "output": "public/assets/2d-claude/books--shelf-header.svg",
+      "status": "retired",
+      "review": "A안 시안 검수 회차 3 PASS 뒤 ready (2026-11-09) · 2026-11-22 외부 리뷰 1라운드 to-be(브랜치 review-r1-library-restructure)에서 쓰지 않음 — as-is 비교 뒤 합의되면 retired · 2026-11-23 to-be 반영(사용자 합의)으로 앱에서 쓰지 않음 → retired"
+    },
+    {
+      "id": "icons--rating",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books (목록 카드 · 책 관리 창 평가 칩)",
+        "history"
+      ],
+      "purpose": "평가 감정 아이콘 3종 — 좋아요(활짝 웃음) · 어려워요(걱정 + 땀) · 싫어요(시큰둥). TDS 이모지형 2톤 컬러",
+      "spec": "24 격자 · 표시 16~24px · 칩 안 20px",
+      "source": "design/assets/2d-claude/src/icons/rating-{good,difficult,bad}.svg",
+      "output": "public/assets/2d-claude/icons/rating-{good,difficult,bad}.svg",
+      "status": "retired",
+      "review": "A안 시안 검수 회차 3 PASS 뒤 ready (2026-11-09) · 2026-11-23 to-be 반영(사용자 합의)으로 앱에서 쓰지 않음 → retired"
+    },
+    {
+      "id": "icons--nav",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "공통 하단 탭바 · 사이드바"
+      ],
+      "purpose": "내비 아이콘 세트 — 책 · 검색 · 스캔 · 히스토리 · 마이. 선(기본) / 채움(선택) 쌍 · currentColor",
+      "spec": "24 격자 · 선 1.8 · 둥근 끝 · 스캔은 채움 없음(주 행동 버튼 안에 흰색으로)",
+      "source": "design/assets/2d-claude/src/icons/nav-*.svg",
+      "output": "public/assets/2d-claude/icons/nav-*.svg",
+      "status": "ready",
+      "review": "A안 시안 검수 회차 3 PASS 뒤 ready (2026-11-09)"
+    },
+    {
+      "id": "login--hero--3d",
+      "owner": "gpt",
+      "tool": "codex",
+      "screens": [
+        "login:default",
+        "login:error"
+      ],
+      "purpose": "로그인 첫 화면 히어로 — 책이 꽂힌 선반 3D (피크 순간)",
+      "spec": "표시 200×140 · 원본 1536×1024 · 투명 배경 · 정지",
+      "source": "design/assets/3d-gpt/prompts/login--hero.md · design/assets/3d-gpt/selected/login--hero.png (inbox v1)",
+      "output": "public/assets/3d-gpt/login--hero{,@2x,@3x}.webp (200×140 · 400×280 · 600×420)",
+      "status": "rejected",
+      "review": "2026-11-09 요청 — P5 라운드 1 rv-07 · as-01. 정지 이미지라 지피티(asset-pipeline 1장 「애매하면」) · v1 선택(코디네이터 확인: 투명 배경 · 흰 바탕 합성에서 번짐 없음 · 글자/배지 없음 · 팔레트 준수) → webp 3종 ready. 코드 연결(HeroVisual posterSrc)은 /build · 2026-11-10 rejected — 사용자 결정 \"서비스 컨셉은 2D\" (asset-pipeline 1-1 2D 전용). 같은 자리를 2D(claude-2d)로 교체"
+    },
+    {
+      "id": "history--year-summary--3d",
+      "owner": "gpt",
+      "tool": "codex",
+      "screens": [
+        "history:default",
+        "history:date-selected"
+      ],
+      "purpose": "히스토리 연도 요약 3D 피크 슬롯 — 쌓인 책 더미",
+      "spec": "표시 120×120 · 원본 1024×1024 · 투명 배경 · 정지",
+      "source": "design/assets/3d-gpt/prompts/history--year-summary.md · design/assets/3d-gpt/selected/history--year-summary.png (inbox v1)",
+      "output": "public/assets/3d-gpt/history--year-summary{,@2x,@3x}.webp (120 · 240 · 360)",
+      "status": "rejected",
+      "review": "2026-11-09 요청 — design-rules 1-4절 3D 피크 슬롯. design-rules 는 블렌더로 적었으나 정지 이미지라 지피티로 (모션 필요 시 블렌더) · v1 선택(코디네이터 확인: register--success-book v2 와 같은 조명 · 재질 · 각도 · 투명 배경) → webp 3종 ready. 요약 면 2D 선반 자리 교체는 /build · 2026-11-10 rejected — 사용자 결정 \"서비스 컨셉은 2D\" (asset-pipeline 1-1 2D 전용). 같은 자리를 2D(claude-2d)로 교체"
+    },
+    {
+      "id": "register--success-book",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "first-success (register.first-success · search.results-first-register)"
+      ],
+      "purpose": "첫 책 등록 성공 연출 — 리본 달린 초록 책 (2D 피크 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#book · #ribbon · #sparkles · #book-n · #shelf)",
+      "source": "design/assets/2d-claude/src/register--success-book.svg",
+      "output": "public/assets/2d-claude/register--success-book.svg",
+      "status": "ready",
+      "review": "2026-11-10 코디네이터 제작 — TDS 이모지형 평면 2~3톤 · 외곽선 없음 · 기존 2D 세트(books--shelf-header · book-list--empty)와 같은 팔레트 · 렌더 확인"
+    },
+    {
+      "id": "login--hero",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "login:default · login:error (HeroVisual)"
+      ],
+      "purpose": "로그인 첫 화면 히어로 — 선반에 꽂힌 책들 (2D 피크 일러스트)",
+      "spec": "200×140 · 투명 배경 · SVG · 모션용 그룹 id(#book · #ribbon · #sparkles · #book-n · #shelf)",
+      "source": "design/assets/2d-claude/src/login--hero.svg",
+      "output": "public/assets/2d-claude/login--hero.svg",
+      "status": "ready",
+      "review": "2026-11-10 코디네이터 제작 — TDS 이모지형 평면 2~3톤 · 외곽선 없음 · 기존 2D 세트(books--shelf-header · book-list--empty)와 같은 팔레트 · 렌더 확인"
+    },
+    {
+      "id": "history--year-summary",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "history:default · history:date-selected (요약 면 피크 슬롯)"
+      ],
+      "purpose": "히스토리 연도 요약 — 쌓인 책 4권 (2D 피크 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#book · #ribbon · #sparkles · #book-n · #shelf)",
+      "source": "design/assets/2d-claude/src/history--year-summary.svg",
+      "output": "public/assets/2d-claude/history--year-summary.svg",
+      "status": "ready",
+      "review": "2026-11-10 코디네이터 제작 — TDS 이모지형 평면 2~3톤 · 외곽선 없음 · 기존 2D 세트(books--shelf-header · book-list--empty)와 같은 팔레트 · 렌더 확인"
+    },
+    {
+      "id": "search--start",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "search:default (검색 시작 빈 화면 틀 — design-rules 1-1c)"
+      ],
+      "purpose": "검색 시작 — 펼친 책 위 돋보기 (2D 빈 화면 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#book · #lens · #sparkles)",
+      "source": "design/assets/2d-claude/src/search--start.svg",
+      "output": "public/assets/2d-claude/search--start.svg",
+      "status": "ready",
+      "review": "2026-11-10 코디네이터 제작 — rules-builder 반송(rv-30) · TDS 이모지형 평면 2~3톤 · 기존 2D 세트 팔레트 · 렌더 확인"
+    },
+    {
+      "id": "state--error",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books · search · history · register 의 error 상태",
+        "history.memo-search-error (메모 검색 실패 · 2026-11-30 memo-find-r1)"
+      ],
+      "purpose": "오류 — 구름 아래 책 + 느낌표 (2D 상태 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#cloud · #book · #alert)",
+      "source": "design/assets/2d-claude/src/state--error.svg",
+      "output": "public/assets/2d-claude/state--error.svg",
+      "status": "ready",
+      "review": "2026-11-11 코디네이터 제작 (사용자 요청 — 그래픽 적재적소 추가) · 렌더 확인 · G5 확정 뒤 public 반영 + design-rules 배치 규칙(G3 재승인) 대기 · 2026-11-11 ready (public 반영 · design-rules 1-1e 배치)"
+    },
+    {
+      "id": "search--no-result",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "search.empty (결과 없음)",
+        "history.memo-search-empty (메모 검색 결과 없음 · 2026-11-30 memo-find-r1)"
+      ],
+      "purpose": "검색 결과 없음 — 물음표 책 + 돋보기 (2D 상태 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#book · #question · #lens)",
+      "source": "design/assets/2d-claude/src/search--no-result.svg",
+      "output": "public/assets/2d-claude/search--no-result.svg",
+      "status": "ready",
+      "review": "2026-11-11 코디네이터 제작 (사용자 요청 — 그래픽 적재적소 추가) · 렌더 확인 · G5 확정 뒤 public 반영 + design-rules 배치 규칙(G3 재승인) 대기 · 2026-11-11 ready (public 반영 · design-rules 1-1e 배치)"
+    },
+    {
+      "id": "register--not-found",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "register.not-found (바코드 조회 실패)"
+      ],
+      "purpose": "조회 실패 — 바코드 책 + 물음표 말풍선 (2D 상태 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#book · #barcode · #bubble)",
+      "source": "design/assets/2d-claude/src/register--not-found.svg",
+      "output": "public/assets/2d-claude/register--not-found.svg",
+      "status": "ready",
+      "review": "2026-11-11 코디네이터 제작 (사용자 요청 — 그래픽 적재적소 추가) · 렌더 확인 · G5 확정 뒤 public 반영 + design-rules 배치 규칙(G3 재승인) 대기 · 2026-11-11 ready (public 반영 · design-rules 1-1e 배치)"
+    },
+    {
+      "id": "register--camera-denied",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "register.permission-denied"
+      ],
+      "purpose": "카메라 권한 없음 — 빗금 카메라 + 책 (2D 상태 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#book · #camera · #slash)",
+      "source": "design/assets/2d-claude/src/register--camera-denied.svg",
+      "output": "public/assets/2d-claude/register--camera-denied.svg",
+      "status": "ready",
+      "review": "2026-11-11 코디네이터 제작 (사용자 요청 — 그래픽 적재적소 추가) · 렌더 확인 · G5 확정 뒤 public 반영 + design-rules 배치 규칙(G3 재승인) 대기 · 2026-11-11 ready (public 반영 · design-rules 1-1e 배치)"
+    },
+    {
+      "id": "register--bulk-done",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "register.bulk-done (피크 — 2D 체크 배지는 코드로 겹침)"
+      ],
+      "purpose": "일괄 등록 완료 — 나란히 선 책 세 권 + 리본 (2D 상태 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#book-1~3 · #ribbon · #sparkles)",
+      "source": "design/assets/2d-claude/src/register--bulk-done.svg",
+      "output": "public/assets/2d-claude/register--bulk-done.svg",
+      "status": "ready",
+      "review": "2026-11-11 코디네이터 제작 (사용자 요청 — 그래픽 적재적소 추가) · 렌더 확인 · G5 확정 뒤 public 반영 + design-rules 배치 규칙(G3 재승인) 대기 · 2026-11-11 ready (public 반영 · design-rules 1-1e 배치)"
+    },
+    {
+      "id": "feedback--sent",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "feedback.sent"
+      ],
+      "purpose": "의견 보내기 완료 — 하트 달린 종이비행기 (2D 상태 일러스트)",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#trail · #plane · #heart)",
+      "source": "design/assets/2d-claude/src/feedback--sent.svg",
+      "output": "public/assets/2d-claude/feedback--sent.svg",
+      "status": "ready",
+      "review": "2026-11-11 코디네이터 제작 (사용자 요청 — 그래픽 적재적소 추가) · 렌더 확인 · G5 확정 뒤 public 반영 + design-rules 배치 규칙(G3 재승인) 대기 · 2026-11-11 ready (public 반영 · design-rules 1-1e 배치)"
+    },
+    {
+      "id": "icons--format-ebook",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books.grid (합친 배지 안 eBook 표시 — pv-41)"
+      ],
+      "purpose": "eBook 형식 표시 아이콘 — 격자 배지에서 「eBook」 글자 대신 (배지 폭 줄이기)",
+      "spec": "24 격자 · 선 2 · 둥근 끝 · currentColor · 표시 12~16px · 기기 테두리 + 펼친 책",
+      "source": "design/assets/2d-claude/src/icons/format-ebook.svg",
+      "output": "public/assets/2d-claude/icons/format-ebook.svg",
+      "status": "ready",
+      "review": "2026-11-11 코디네이터 제작 — SEED 아이콘 패키지 미설치 · icons--nav 세트와 같은 규격 · 2026-11-12 다시 그림 (rv-44 — 문서·휴대폰으로 읽히고 표지 없음 그림과 비슷 → 가로 기기 테두리 안 펼친 책으로 · 선 1.8→2) · ready"
+    },
+    {
+      "id": "icons--kakao-symbol",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "login.default (카카오 로그인 버튼 심볼)",
+        "onboarding.slide-3 (소개 마지막 장 카카오 버튼 심볼 · 2026-11-24 리뷰 2라운드)"
+      ],
+      "purpose": "카카오 로그인 버튼의 말풍선 심볼 — 카카오 로그인 디자인 가이드(컨테이너 #FEE500 · 심볼 #000000 · 레이블 #000000 85%)에 맞춘 버튼 안 심볼",
+      "spec": "24 격자 · 채움 · currentColor(버튼에서 #000000) · 표시 18~20px",
+      "source": "design/assets/2d-claude/src/icons/kakao-symbol.svg",
+      "output": "public/assets/2d-claude/icons/kakao-symbol.svg",
+      "status": "ready",
+      "review": "2026-11-13 코디네이터 제작 (사용자 결정 — 애플 대신 카카오 로그인) · 실제 카카오 API 연동은 추후 · 연동 시 카카오 공식 리소스로 교체 가능"
+    },
+    {
+      "id": "app-icon--kakao",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "(앱 밖) 카카오 개발자 콘솔 앱 아이콘 · 카카오 로그인 동의 화면에 노출"
+      ],
+      "purpose": "카카오 비즈 앱 전환에 필요한 앱 아이콘 — PRD 9장 로고(높이가 다른 책등 4권 · 빨강 노랑 검정 주황) + 브랜드 초록 선반",
+      "spec": "128×128 PNG · 250KB 이하 · 정적",
+      "source": "design/assets/2d-claude/src/app-icon--kakao.svg",
+      "output": "design/assets/2d-claude/app-icon--kakao-128.png",
+      "status": "ready",
+      "review": "2026-11-17 코디네이터 제작 · 앱이 불러오지 않는 외부용이라 public/ 에 두지 않음"
+    },
+    {
+      "id": "onboarding--slide-1",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "onboarding.default"
+      ],
+      "purpose": "소개 1장 — 「그 책, 집에 있던가?」 서점 책장에서 책을 든 손 + 물음표",
+      "spec": "2D 플랫 · 외곽선 없음 · 2~3톤 · 앱 팔레트 · 모션용 그룹 id 분리 · 소개 영상(promo-video/02-assets/svg)과 같은 그림 언어",
+      "source": "design/assets/2d-claude/src/onboarding--slide-1.svg",
+      "output": "public/assets/2d-claude/onboarding--slide-1.svg",
+      "status": "ready",
+      "review": "2026-11-18 코디네이터 제작 — visual-spec screens.onboarding.illustrations 규격(viewBox · 그룹 id · 여백 12+) · 소개 영상과 같은 그림 언어"
+    },
+    {
+      "id": "onboarding--slide-2",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "onboarding.slide-2"
+      ],
+      "purpose": "소개 2장 — 책 뒷면 바코드를 비추는 스캔 장면 (꺾쇠 틀 · 스캔 라인)",
+      "spec": "2D 플랫 · 외곽선 없음 · 2~3톤 · 앱 팔레트 · 모션용 그룹 id 분리 · 소개 영상(promo-video/02-assets/svg)과 같은 그림 언어",
+      "source": "design/assets/2d-claude/src/onboarding--slide-2.svg",
+      "output": "public/assets/2d-claude/onboarding--slide-2.svg",
+      "status": "ready",
+      "review": "2026-11-18 코디네이터 제작 — visual-spec screens.onboarding.illustrations 규격(viewBox · 그룹 id · 여백 12+) · 소개 영상과 같은 그림 언어"
+    },
+    {
+      "id": "onboarding--slide-3",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "onboarding.slide-3"
+      ],
+      "purpose": "소개 3장 — 내 책 · 빌린 책 · 살 책 세 무리로 나뉜 책등",
+      "spec": "2D 플랫 · 외곽선 없음 · 2~3톤 · 앱 팔레트 · 모션용 그룹 id 분리 · 소개 영상(promo-video/02-assets/svg)과 같은 그림 언어",
+      "source": "design/assets/2d-claude/src/onboarding--slide-3.svg",
+      "output": "public/assets/2d-claude/onboarding--slide-3.svg",
+      "status": "ready",
+      "review": "2026-11-18 코디네이터 제작 — visual-spec screens.onboarding.illustrations 규격(viewBox · 그룹 id · 여백 12+) · 소개 영상과 같은 그림 언어"
+    },
+    {
+      "id": "books--first-scan",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books.first-scan"
+      ],
+      "purpose": "가입 직후 빈 서재 — 첫 책 스캔 안내 (빈 선반 + 바코드 스캔 아이콘 · 첫 책이 꽂힐 자리)",
+      "spec": "2D 플랫 · 외곽선 없음 · 2~3톤 · 앱 팔레트 · 모션용 그룹 id 분리 · 소개 영상(promo-video/02-assets/svg)과 같은 그림 언어",
+      "source": "design/assets/2d-claude/src/books--first-scan.svg",
+      "output": "public/assets/2d-claude/books--first-scan.svg",
+      "status": "ready",
+      "review": "2026-11-18 코디네이터 제작 — visual-spec screens.onboarding.illustrations 규격(viewBox · 그룹 id · 여백 12+) · 소개 영상과 같은 그림 언어"
+    },
+    {
+      "id": "my--profile-shelf",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "my.default"
+      ],
+      "purpose": "마이 프로필 카드 장식 — 우리 집 책장 한 칸 (내 책 · 빌린 책 · 살 책 세 무리 · 요약 3칸과 같은 구분)",
+      "spec": "2D 플랫 · 외곽선 없음 · 2~3톤 · 앱 팔레트 · 온보딩 3장과 같은 그림 언어 · 모션용 그룹 id 분리 · 장식(aria-hidden)",
+      "source": "design/assets/2d-claude/src/my--profile-shelf.svg",
+      "output": "public/assets/2d-claude/my--profile-shelf.svg",
+      "status": "ready",
+      "review": "2026-11-18 코디네이터 제작 — 온보딩 slide-3 팔레트 · 세 무리 구분 재사용 · 2026-11-22 외부 리뷰 1라운드 to-be(브랜치 review-r1-library-restructure)에서 쓰지 않음 — as-is 비교 뒤 합의되면 retired · 2026-11-22 사용자 결정: 마이 as-is 로 되돌림 → to-be 에서도 다시 사용"
+    },
+    {
+      "id": "my--profile-shelf-empty",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "my.shelf-empty"
+      ],
+      "purpose": "마이 프로필 카드 장식 0권 변형 — 빈 선반 + 세 무리 자리 점선 (rv-107 · 0권인데 책이 꽉 찬 그림 해소)",
+      "spec": "my--profile-shelf 와 같은 viewBox 140×100 · 같은 선반 · 같은 자리 · 세 무리 색을 옅게 · 모션용 그룹 id 분리 · aria-hidden",
+      "source": "design/assets/2d-claude/src/my--profile-shelf-empty.svg",
+      "output": "public/assets/2d-claude/my--profile-shelf-empty.svg",
+      "status": "ready",
+      "review": "2026-11-18 코디네이터 제작 — 검수 라운드 27 rv-107 · 2026-11-22 외부 리뷰 1라운드 to-be(브랜치 review-r1-library-restructure)에서 쓰지 않음 — as-is 비교 뒤 합의되면 retired · 2026-11-22 사용자 결정: 마이 as-is 로 되돌림 → to-be 에서도 다시 사용"
+    },
+    {
+      "id": "favicon",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "(앱 밖) 브라우저 탭 아이콘"
+      ],
+      "purpose": "랜딩(bookself-landing.vercel.app)과 같은 파비콘 — 사용자 결정 2026-11-20",
+      "spec": "SVG · 정적",
+      "source": "design/assets/2d-claude/src/favicon.svg",
+      "output": "public/assets/2d-claude/favicon.svg",
+      "status": "ready",
+      "review": "2026-11-20 코디네이터 · 랜딩 /assets/brand/app-icon.svg 와 같은 파일(해시 확인)"
+    },
+    {
+      "id": "og-image",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "(앱 밖) 카카오톡 등 링크 미리보기"
+      ],
+      "purpose": "랜딩과 같은 링크 미리보기 이미지 — 사용자 결정 2026-11-20",
+      "spec": "PNG · 정적",
+      "source": "design/assets/2d-claude/og-image.png",
+      "output": "public/assets/2d-claude/og-image.png",
+      "status": "ready",
+      "review": "2026-11-20 코디네이터 · 랜딩 /assets/media/og.png 와 같은 파일(해시 확인)"
+    },
+    {
+      "id": "font--bookself-display",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books 머리 권수 숫자 등 브랜드 강조 글자 (to-be 브랜딩 보강)"
+      ],
+      "purpose": "랜딩(bookself-landing)과 같은 브랜드 글꼴 Hahmlet 700 — 라틴(숫자) · 한글 서브셋 · 2026-11-22 외부 리뷰 1R to-be 브랜딩 보강",
+      "spec": "woff2 · OFL(HAHMLET-OFL.txt 동봉) · font-family \"Bookself Display\" · la = U+0000-00FF · ko = 한글 · U+00B7 · U+2026",
+      "source": "design/assets/fonts/",
+      "output": "public/assets/fonts/hahmlet-display-la-700.woff2 · hahmlet-display-ko-700.woff2",
+      "status": "ready",
+      "review": "2026-11-22 코디네이터 · 랜딩 앱 public/assets/fonts 에서 복사 (브랜치 review-r1-library-restructure)"
+    },
+    {
+      "id": "icons--rating-line",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books 목록 카드 · 책 관리 창 평가 칸 · history — 평가 표시 전 자리 (to-be)"
+      ],
+      "purpose": "평가 아이콘을 기능 아이콘 가족(단색 선 · currentColor · nav 와 같은 1.8 선)으로: 좋아요 = 엄지 위 · 어려워요 = 생각 구름 + 물음표 · 싫어요 = 엄지 아래 — 외부 리뷰 ③(아이콘이 장식처럼 보임) 대응 · 사용자 결정 2026-11-22 「제안대로」 · 시안 비교 design/07-feedback/2026-11-22-external-review/rating-icon-concepts-*.png",
+      "spec": "24×24 SVG · stroke currentColor 1.8 · 선택 칸에서는 흰색(currentColor) · 18px 표시",
+      "source": "design/assets/2d-claude/src/rating-line-{good,difficult,bad}.svg",
+      "output": "public/assets/2d-claude/icons/rating-line-{good,difficult,bad}.svg",
+      "status": "ready",
+      "review": "2026-11-22 코디네이터 제작 (브랜치 review-r1-library-restructure) · 기존 icons--rating(컬러 얼굴)은 as-is 로 남김 — 합의 뒤 retired"
+    },
+    {
+      "id": "logo-mark",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books 머리 「내 서재」 앞 표식 (to-be · design-rules 0-3c)"
+      ],
+      "purpose": "바탕 사각 없는 로고 표식 — favicon(앱 아이콘 타일)은 바탕이 있어 머리에서 무겁게 보임(코디네이터 캡처 확인 · 사용자 「시각 디테일 최우선」 2026-11-23)",
+      "spec": "정사각 80×80 viewBox · 책등 4권(빨강 · 노랑 · 검정 · 주황)이 선반 가운데 — 좌우 여유 같음(6.5 · 6.5) · 선반 아랫선 = 이미지 아래 끝(글자 바닥선 맞춤) · 표시 20×20",
+      "source": "design/assets/2d-claude/src/logo-mark.svg",
+      "output": "public/assets/2d-claude/logo-mark.svg",
+      "status": "ready",
+      "review": "2026-11-23 코디네이터 제작 (브랜치 review-r1-library-restructure) · 2026-11-24 정리 라운드 코디네이터 다시 그림 — 사용자 지적 「아이콘 크기 · 대칭」: 88×74 직사각에 책 묶음이 왼쪽으로 치우침(좌 6 · 우 11) → 정사각 · 가운데"
+    },
+    {
+      "id": "icons--one-liner-line",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books 목록 · 격자 카드(한 줄 평 있음 표시)",
+        "history 날짜별 목록",
+        "search 「서재에 있는 책」 카드 한 줄 평 줄 앞"
+      ],
+      "purpose": "한 줄 평이 있다는 작은 표시 — 글은 안 보이고 있음만 알림 · 로드맵 2-1 한 줄 평 (design-rules 1-13 · 2026-11-24)",
+      "spec": "24×24 SVG · stroke currentColor 1.8 · 둥근 끝 · rating-line-* 과 같은 선 무게 · 18px 표시 · 둥근 말풍선 윤곽 + 왼쪽 정렬 가로선 하나 + 아래 왼쪽 꼬리 · 채움 없음",
+      "source": "design/assets/2d-claude/src/one-liner-line.svg",
+      "output": "public/assets/2d-claude/icons/one-liner-line.svg",
+      "status": "ready",
+      "review": "2026-11-24 코디네이터 제작 (브랜치 one-line-review)"
+    },
+    {
+      "id": "memo-list--empty",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "memo-list.empty (메모 없음)"
+      ],
+      "purpose": "한 책의 첫 메모 전 — 펼친 책에 쓰는 중인 연필 · 쪽 표시 꼬리표(쪽수) · 「읽으면서 떠오른 생각을 남기는 곳」을 그림으로",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#book · #tab · #lines-done · #line-now 선 그리기 · #pencil 줄 끝 따라 이동) · 반복 목록이 아닌 빈 화면 한 곳",
+      "source": "design/assets/2d-claude/src/memo-list--empty.svg",
+      "output": "public/assets/2d-claude/memo-list--empty.svg",
+      "status": "ready",
+      "review": "2026-11-26 코디네이터 제작 (브랜치 feature-memo-2-2a · 사용자 「소스는 얼마든지 · 퀄리티 우선」) · 렌더 확인(흰 · 어두운 배경 · 18/48px) · 배치 규칙은 /rules(design-rules) 에서"
+    },
+    {
+      "id": "memo-edit--quote-coming",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "memo-edit 겹침: 문장 준비 중 안내 창"
+      ],
+      "purpose": "준비 중인 「문장 수집」 — 사진으로 책 한 쪽을 찍어 문장 한 줄만 골라 저장하는 모습(형광 한 줄 · 찍는 틀 · 카메라 배지) · 날짜 · 알림 약속 없이 무엇을 준비 중인지만",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#page · #highlight 왼→오 칠하기 · #frame 조여짐 · #camera 톡 등장 · #spark 반짝)",
+      "source": "design/assets/2d-claude/src/memo-edit--quote-coming.svg",
+      "output": "public/assets/2d-claude/memo-edit--quote-coming.svg",
+      "status": "ready",
+      "review": "2026-11-26 코디네이터 제작 (브랜치 feature-memo-2-2a · 사용자 「소스는 얼마든지 · 퀄리티 우선」) · 렌더 확인(흰 · 어두운 배경 · 18/48px) · 배치 규칙은 /rules(design-rules) 에서"
+    },
+    {
+      "id": "icons--memo-line",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books 책 관리 창 「메모 n」 · 「메모 쓰기」 · 「지난 메모 n」 줄"
+      ],
+      "purpose": "메모로 들어가는 줄의 머리 아이콘 — 모서리 접힌 종이 + 두 줄(한 줄 평 말풍선과 구분)",
+      "spec": "24×24 SVG · stroke currentColor 1.8 · 둥근 끝 · one-liner-line 과 같은 선 무게 · 채움 없음",
+      "source": "design/assets/2d-claude/src/memo-line.svg",
+      "output": "public/assets/2d-claude/icons/memo-line.svg",
+      "status": "ready",
+      "review": "2026-11-26 코디네이터 제작 (브랜치 feature-memo-2-2a · 사용자 「소스는 얼마든지 · 퀄리티 우선」) · 렌더 확인(흰 · 어두운 배경 · 18/48px) · 배치 규칙은 /rules(design-rules) 에서"
+    },
+    {
+      "id": "icons--memo-draft",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "memo-list.draft-line (목록 맨 위 「쓰던 메모」 줄)"
+      ],
+      "purpose": "이 기기에 보관한 쓰던 메모 — 종이 + 쓰는 중인 연필(끝나지 않은 글)",
+      "spec": "24×24 SVG · stroke currentColor 1.8 · memo-line 과 같은 종이 윤곽",
+      "source": "design/assets/2d-claude/src/memo-draft.svg",
+      "output": "public/assets/2d-claude/icons/memo-draft.svg",
+      "status": "ready",
+      "review": "2026-11-26 코디네이터 제작 (브랜치 feature-memo-2-2a · 사용자 「소스는 얼마든지 · 퀄리티 우선」) · 렌더 확인(흰 · 어두운 배경 · 18/48px) · 배치 규칙은 /rules(design-rules) 에서"
+    },
+    {
+      "id": "icons--record-mark",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books 목록 · 격자 카드 「기록 있음」(record-mark)",
+        "history 날짜별 목록"
+      ],
+      "purpose": "한 줄 평이나 메모가 있다는 작은 표시 하나 — 종이 한 장 + 책갈피 리본 + 글줄 둘(「기록해 둔 책」) · 도구(연필) 모양은 고치기 버튼으로 읽혀 쓰지 않음(검수 51 rv-175) · icons--one-liner-line 의 카드 표시 자리를 대체",
+      "spec": "24×24 SVG · stroke currentColor 1.8 · 18px 표시 · 면 없음 · 모서리 접힘 없음(memo-line 과 구분) · 위 오른쪽 책갈피 리본",
+      "source": "design/assets/2d-claude/src/record-mark.svg",
+      "output": "public/assets/2d-claude/icons/record-mark.svg",
+      "status": "ready",
+      "review": "2026-11-26 코디네이터 제작 (브랜치 feature-memo-2-2a · 사용자 「소스는 얼마든지 · 퀄리티 우선」) · 렌더 확인(흰 · 어두운 배경 · 18/48px) · 배치 규칙은 /rules(design-rules) 에서 · 2026-11-27 다시 그림(rv-175 · 연필+밑줄 → 종이+책갈피 리본+글줄 둘 · memo-line 접힌 종이와 겹치지 않게) · 렌더 확인(64 · 18px)"
+    },
+    {
+      "id": "icons--record-mark-filled",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "books 머리 줄 「기록」 토글 켜짐(filter-record-toggle · aria-pressed=true)",
+        "books filter-record-scrolled 「기록 ✕」(sticky-off)"
+      ],
+      "purpose": "「기록 있는 책만 보기」 필터가 켜졌다는 표시 — record-mark 와 같은 윤곽의 채운 모양(색만으로 알리지 않기 · 꺼짐 = record-mark 선 아이콘)",
+      "spec": "24×24 SVG · 종이 면 fill/stroke currentColor 1.8 · 안쪽 책갈피 · 글줄 둘은 style stroke:var(--icon-cutout,#fff) — 구현이 토글 면 색을 --icon-cutout 으로 넘겨 「비운 선」으로 보이게 · 20px 표시 · 인라인 SVG 로 써야 함(img 로는 currentColor · 변수 안 먹음)",
+      "source": "design/assets/2d-claude/src/record-mark-filled.svg",
+      "output": "public/assets/2d-claude/icons/record-mark-filled.svg",
+      "status": "ready",
+      "review": "2026-11-27 코디네이터 제작(rules-builder 요청 · 기록 토글 라운드) · 렌더 확인(꺼짐 선 / 켜짐 초록 옅은 면 / 켜짐 진한 중립 비교)"
+    }
+  ]
+}

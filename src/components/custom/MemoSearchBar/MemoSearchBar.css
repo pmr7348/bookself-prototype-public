@@ -1,0 +1,41 @@
+/* 메모 찾기 고정 머리 — 검색 줄 56 + 개수 칸 34 = --op-search-head-h (design-rules 0-10a · 0-10b) */
+.msb.sticky-head { z-index: 5; /* z: sticky-top — design-rules 0-10k */ /* z: sticky-top — design-rules 0-10k */ padding-bottom: 0; }
+.msb__inner { animation: msb-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.msb__inner[data-leaving] { animation: msb-out var(--seed-duration-d3) var(--seed-timing-function-exit) both; }
+/* 검색 줄 — 머리 줄과 같은 자리 · 같은 높이(56) · 입력 44 + 위아래 x1_5 */
+.msb__bar { box-sizing: border-box; display: flex; align-items: center; gap: var(--seed-dimension-x2); height: var(--seed-dimension-x14); padding-block: var(--seed-dimension-x1_5); }
+.msb__field-wrap { position: relative; flex: 1 1 0; min-width: 0; }
+.msb__field { width: 100%; min-height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); background: var(--seed-color-bg-neutral-weak); border: 0; border-radius: var(--seed-radius-r3); box-shadow: none; }
+.msb__field :is(input, [class*="field"]) { background: transparent; }
+.msb__field input { font-size: var(--seed-font-size-t5); font-weight: var(--seed-font-weight-regular); color: var(--seed-color-fg-neutral); padding-inline-end: var(--seed-dimension-x10); }
+/* 칸 안 지우기 — 오른쪽 끝 · 눌림 44 × 44(칸 높이 전체) · 글자가 있을 때만 */
+.msb__clear {
+  position: absolute; inset-block: 0; inset-inline-end: 0; display: grid; place-items: center; width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); margin: 0; padding: 0; border: 0; border-radius: var(--seed-radius-r2);
+  background: transparent; color: var(--seed-color-fg-neutral-subtle); cursor: pointer; -webkit-tap-highlight-color: transparent; animation: msb-fade var(--seed-duration-d2) var(--seed-timing-function-easing) both;
+}
+.msb__clear:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: 0; }
+.msb__clear-ico { display: inline-grid; place-items: center; width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+.msb__clear-ico svg { width: 100%; height: 100%; display: block; }
+/* 고쳐 치는 동안 입력 칸 안 지우기 자리 앞의 진행 표시 — --seed-duration-d6(0.3초) 뒤에만 나타난다(빠른 응답에서 깜박이지 않게) · 읽는 도구에는 알리지 않는다 */
+.msb__busy { position: absolute; inset-block: 0; inset-inline-end: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); display: grid; place-items: center; width: var(--seed-dimension-x6); pointer-events: none; opacity: 0; animation: msb-fade var(--seed-duration-d3) var(--seed-timing-function-easing) var(--seed-duration-d6) both; }
+/* 「닫기」 글자 버튼 — t4 Medium · 눌림 44 이상 */
+.msb__close.seed-action-button { flex: none; min-width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); min-height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); padding-inline: var(--seed-dimension-x2); font-size: var(--seed-font-size-t4); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral); }
+.msb__close:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: 0; }
+/* 개수 칸 — t3 줄 높이 + 위아래 x2 · 비어도 자리를 지킨다 · 글자 왼쪽 = 화면 여백 선 */
+.msb__count { box-sizing: border-box; display: flex; align-items: center; min-height: calc(var(--seed-line-height-t3) + var(--seed-dimension-x4)); padding-block: var(--seed-dimension-x2); }
+.msb__count-txt { font-variant-numeric: tabular-nums; }
+/* 모바일(< 768) — 붙은 머리의 바탕 면 · 선은 창 전폭 (월 머리와 같은 방식) */
+@media (max-width: 767px) {
+  .msb.sticky-head::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; translate: -50% 0; background: var(--seed-color-bg-layer-default); pointer-events: none; }
+  .msb.sticky-head::after { inset-inline: auto; left: 50%; width: 100vw; translate: -50% 0; }
+}
+@keyframes msb-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes msb-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes msb-fade { from { opacity: 0; } to { opacity: 1; } }
+/* 돋보기 쪽에서 펼쳐지는 느낌 — 입력 칸이 오른쪽 x4 에서 제자리로 */
+@keyframes msb-field-in { from { translate: var(--seed-dimension-x4) 0; } to { translate: 0 0; } }
+:root[data-instant] .msb__inner, :root[data-instant] .msb__field, :root[data-instant] .msb__clear { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .msb__field { animation: none; }
+  .msb__inner, .msb__inner[data-leaving] { animation-duration: var(--seed-duration-d2); }
+}

@@ -1,0 +1,605 @@
+{
+  "tool": "measure",
+  "tag": "rv-82",
+  "phase": "audit",
+  "screen": "history",
+  "state": "default",
+  "overlay": null,
+  "url": "/history?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:b47530ffe130d21d8944e621aa8746c2a9ddb15da8bc446a2697072a5463b32c",
+  "measuredAt": "2026-11-15T14:56:48.567Z",
+  "screenshot": "design/04-build/evidence/rv-82--history--default@tablet--audit.png",
+  "elements": [
+    {
+      "selector": ".year-bars__row[data-recent] .year-bars__track i",
+      "index": 0,
+      "tag": "i",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 400,
+        "width": 237.6,
+        "height": 14
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "i",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.year-bars__track"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 407
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 2.3,
+        "surfaceOnBackdrop": 6.74,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    },
+    {
+      "selector": ".year-bars__row:nth-child(2) .year-bars__track i",
+      "index": 0,
+      "tag": "i",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 448,
+        "width": 79.2,
+        "height": 14
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "i",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.year-bars__track"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 455
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 455
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 2.58,
+        "surfaceOnBackdrop": 6.01,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".year-bars__row:nth-child(2) .year-bars__track",
+      "index": 0,
+      "tag": "span.year-bars__track",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 448,
+        "width": 264,
+        "height": 14
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.year-bars__track",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 455
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 455
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".year-bars__row:nth-child(1)",
+      "index": 0,
+      "tag": "button.year-bars__row",
+      "text": "2025 9권",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 383,
+        "width": 376,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 407
+          },
+          "rgb": "rgb(241, 241, 242)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.13
+      }
+    },
+    {
+      "selector": ".year-bars__row:nth-child(1) .year-bars__count .num",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t4Bold",
+      "text": "9권",
+      "disabled": false,
+      "rect": {
+        "x": 378.7,
+        "y": 399,
+        "width": 21.3,
+        "height": 16
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 384,
+            "y": 407
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 374.7,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".year-bars__row:nth-child(2) .year-bars__count .num",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "3권",
+      "disabled": false,
+      "rect": {
+        "x": 379.1,
+        "y": 447,
+        "width": 20.9,
+        "height": 16
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 384.3,
+            "y": 455
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 375.1,
+            "y": 455
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".year-insight",
+      "index": 0,
+      "tag": "div.year-insight",
+      "text": "작년보다 6권 더 모았어요",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 311,
+        "width": 376,
+        "height": 56
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(230, 239, 235)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(230, 239, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 339
+          },
+          "rgb": "rgb(230, 239, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 339
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.55,
+        "surfaceOnBackdrop": 1.17,
+        "pixelSurfaceOnBackdrop": 1.17
+      }
+    },
+    {
+      "selector": ".year-insight__icon",
+      "index": 0,
+      "tag": "span.year-insight__icon",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 40,
+        "y": 323,
+        "width": 32,
+        "height": 32
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(46, 94, 78)",
+      "textFrom": "span.year-insight__icon",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(230, 239, 235)",
+        "from": "div.year-insight"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 46,
+            "y": 339
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 36,
+            "y": 339
+          },
+          "rgb": "rgb(230, 239, 235)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 1.17,
+        "pixelSurfaceOnBackdrop": 1.17
+      }
+    },
+    {
+      "selector": ".year-insight__text",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t4Medium",
+      "text": "작년보다 6권 더 모았어요",
+      "disabled": false,
+      "rect": {
+        "x": 84,
+        "y": 329.5,
+        "width": 140,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(230, 239, 235)",
+        "from": "div.year-insight"
+      },
+      "surface": "rgb(230, 239, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 90,
+            "y": 339
+          },
+          "rgb": "rgb(54, 57, 60)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 80,
+            "y": 339
+          },
+          "rgb": "rgb(230, 239, 235)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.55,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 9.91
+      }
+    },
+    {
+      "selector": ".hist__sec",
+      "index": 0,
+      "tag": "h2#hist-years-title.seed-text.seed-text--textStyle_t6Bold",
+      "text": "연도별 등록",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 271,
+        "width": 376,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#hist-years-title.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 283
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 283
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".year-row:first-child .year-row__stat",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t5Bold",
+      "text": "147,400원",
+      "disabled": false,
+      "rect": {
+        "x": 286.8,
+        "y": 557,
+        "width": 81.2,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 292.8,
+            "y": 568
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 282.8,
+            "y": 568
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".stat-summary",
+      "index": 0,
+      "tag": "section.stat-summary",
+      "text": "총 등록 2023.05부터 기록 중 13 권 정가 기준 누적 금액 203",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 62,
+        "width": 376,
+        "height": 177
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 150.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 150.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".year-bars",
+      "index": 0,
+      "tag": "div.year-bars",
+      "text": "2025 9권 2024 3권 2023 1권",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 383,
+        "width": 376,
+        "height": 144
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 455
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 455
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "mf-switch375",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos",
+  "overlay": null,
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:173d22e25599a985cafd0336dc2bde205a255dabe58648f39406e9a1c393df5d",
+  "measuredAt": "2026-11-30T06:57:48.077Z",
+  "screenshot": "design/04-build/evidence/mf-switch375--history--memos@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".hist__toggle",
+      "index": 0,
+      "tag": "div.seed-segmented-control__root.hist__toggle",
+      "text": "등록 기록 메모",
+      "disabled": false,
+      "rect": {
+        "x": 199.7,
+        "y": 8,
+        "width": 159.3,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.hist__toggle-lbl",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.hist__head"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 205.7,
+            "y": 28
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 195.7,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.97,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": ".hist__search-btn",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 151.7,
+        "y": 8,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.hist__head"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 157.7,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 147.7,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

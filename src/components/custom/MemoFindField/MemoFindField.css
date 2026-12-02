@@ -1,0 +1,16 @@
+/* 「메모 찾기」 검색 칸 — 목록 맨 위 · 높이 44 · 면 bg-neutral-weak · 열 폭 전체 (design-rules 0-10l ①) · 머리 줄 ↔ 칸 x1_5 · 칸 ↔ 첫 월 머리 x3 */
+.memo-find { box-sizing: border-box; height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); margin-bottom: var(--seed-dimension-x3); animation: memo-find-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.memo-find--slot { animation: none; }
+.memo-find__btn {
+  box-sizing: border-box; display: flex; align-items: center; gap: var(--seed-dimension-x2); width: 100%; height: 100%; margin: 0; padding: 0 var(--seed-dimension-x4); border: 0; border-radius: var(--seed-radius-r3);
+  background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral-muted); font: inherit; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing);
+}
+.memo-find__btn:active { background: var(--seed-color-bg-neutral-weak-pressed); transition-duration: var(--seed-duration-d1); }
+.memo-find__btn:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
+.memo-find__ico { flex: none; display: inline-grid; place-items: center; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.memo-find__ico svg { width: 100%; height: 100%; display: block; }
+.memo-find__txt { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@keyframes memo-find-in { from { opacity: 0; } to { opacity: 1; } }
+:root[data-instant] .memo-find { animation: none; }
+@media (prefers-reduced-motion: reduce) { .memo-find { animation-duration: var(--seed-duration-d2); } }

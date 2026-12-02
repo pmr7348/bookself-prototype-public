@@ -1,0 +1,2739 @@
+{
+ "tool": "mtb-probe(보조 · measure 외 baseline · 스크롤 · 밀도)",
+ "phase": "before",
+ "measuredAt": "2026-11-23T15:00:00.041Z",
+ "results": [
+  {
+   "screen": "books",
+   "state": "default",
+   "bar": {
+    "x": 16,
+    "y": 0,
+    "w": 343,
+    "h": 56,
+    "r": 359,
+    "b": 56
+   },
+   "title": {
+    "x": 80.89,
+    "y": 7.5,
+    "w": 29.48,
+    "h": 30,
+    "r": 110.38,
+    "b": 37.5
+   },
+   "titleBaseline": 32.5,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": 16,
+   "right": {
+    "x": 246.95,
+    "y": 6,
+    "w": 112.05,
+    "h": 44,
+    "r": 359,
+    "b": 50
+   },
+   "rightClickable": {
+    "x": 246.95,
+    "y": 6,
+    "w": 112.05,
+    "h": 44,
+    "r": 359,
+    "b": 50
+   },
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": {
+    "x": 16,
+    "y": 56,
+    "w": 343,
+    "h": 2,
+    "r": 359,
+    "b": 58
+   },
+   "nextClass": "sticky-head__sentinel",
+   "searchField": null,
+   "sticky": {
+    "x": 0,
+    "y": 56,
+    "w": 375,
+    "h": 96,
+    "r": 375,
+    "b": 152
+   },
+   "rows": [
+    {
+     "x": 16,
+     "y": 192,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 289.19
+    },
+    {
+     "x": 16,
+     "y": 289.19,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 386.38
+    },
+    {
+     "x": 16,
+     "y": 386.38,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 483.56
+    },
+    {
+     "x": 16,
+     "y": 483.56,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 580.75
+    },
+    {
+     "x": 16,
+     "y": 580.75,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 677.94
+    },
+    {
+     "x": 16,
+     "y": 677.94,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 775.13
+    },
+    {
+     "x": 16,
+     "y": 775.13,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 872.31
+    }
+   ],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 1157,
+   "viewport": "mobile",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 150,
+    "barBottom": -94,
+    "barTop": -150,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "books",
+   "state": "loading",
+   "viewport": "mobile",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/books?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "books",
+   "state": "error",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 52,
+    "r": 375,
+    "b": 52
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 736,
+   "viewport": "mobile",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "books",
+   "state": "reading-now",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 56,
+    "r": 375,
+    "b": 56
+   },
+   "rows": [
+    {
+     "x": 16,
+     "y": 64,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 161.19
+    },
+    {
+     "x": 16,
+     "y": 161.19,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 258.38
+    },
+    {
+     "x": 16,
+     "y": 258.38,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 355.56
+    },
+    {
+     "x": 16,
+     "y": 355.56,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 452.75
+    },
+    {
+     "x": 16,
+     "y": 452.75,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 549.94
+    },
+    {
+     "x": 16,
+     "y": 549.94,
+     "w": 343,
+     "h": 97.19,
+     "r": 359,
+     "b": 647.13
+    }
+   ],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 737,
+   "viewport": "mobile",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 1,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": false
+   }
+  },
+  {
+   "screen": "books",
+   "state": "empty",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 52,
+    "r": 375,
+    "b": 52
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 736,
+   "viewport": "mobile",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "search",
+   "state": "default",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": {
+    "x": 16,
+    "y": 24,
+    "w": 291,
+    "h": 52,
+    "r": 307,
+    "b": 76
+   },
+   "nextClass": "seed-text-input__root seed-text-input__r",
+   "searchField": {
+    "x": 16,
+    "y": 24,
+    "w": 291,
+    "h": 52,
+    "r": 307,
+    "b": 76
+   },
+   "sticky": {
+    "x": 0,
+    "y": 16,
+    "w": 375,
+    "h": 84,
+    "r": 375,
+    "b": 100
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 736,
+   "viewport": "mobile",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 16,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "search",
+   "state": "results",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": {
+    "x": 16,
+    "y": 24,
+    "w": 291,
+    "h": 52,
+    "r": 307,
+    "b": 76
+   },
+   "nextClass": "seed-text-input__root seed-text-input__r",
+   "searchField": {
+    "x": 16,
+    "y": 24,
+    "w": 291,
+    "h": 52,
+    "r": 307,
+    "b": 76
+   },
+   "sticky": {
+    "x": 0,
+    "y": 16,
+    "w": 375,
+    "h": 112,
+    "r": 375,
+    "b": 128
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 736,
+   "viewport": "mobile",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 16,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "register",
+   "state": "default",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": {
+    "x": 16,
+    "y": 16,
+    "w": 343,
+    "h": 343,
+    "r": 359,
+    "b": 359
+   },
+   "scrollH": 736,
+   "viewport": "mobile",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "permission-denied",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 736,
+   "viewport": "mobile",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "queue",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 736,
+   "viewport": "mobile",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "bulk-select",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 736,
+   "viewport": "mobile",
+   "errors": []
+  },
+  {
+   "screen": "history",
+   "state": "default",
+   "bar": null,
+   "title": {
+    "x": 16,
+    "y": 16,
+    "w": 343,
+    "h": 30,
+    "r": 359,
+    "b": 46
+   },
+   "titleBaseline": 39,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": {
+    "x": 16,
+    "y": 62,
+    "w": 343,
+    "h": 181,
+    "r": 359,
+    "b": 243
+   },
+   "nextClass": "stat-summary",
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 1054,
+   "viewport": "mobile",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 150,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": null,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "history",
+   "state": "loading",
+   "viewport": "mobile",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/history?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "my",
+   "state": "default",
+   "bar": null,
+   "title": {
+    "x": 16,
+    "y": 16,
+    "w": 343,
+    "h": 30,
+    "r": 359,
+    "b": 46
+   },
+   "titleBaseline": 39,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 736,
+    "w": 375,
+    "h": 76,
+    "r": 375,
+    "b": 812
+   },
+   "next": {
+    "x": 16,
+    "y": 62,
+    "w": 343,
+    "h": 659,
+    "r": 359,
+    "b": 721
+   },
+   "nextClass": "my__cols",
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": {
+    "x": 16,
+    "y": 492,
+    "w": 343,
+    "h": 229,
+    "r": 359,
+    "b": 721
+   },
+   "scanner": null,
+   "scrollH": 745,
+   "viewport": "mobile",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 9,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": null,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "my",
+   "state": "loading",
+   "viewport": "mobile",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/my?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "books",
+   "state": "default",
+   "bar": {
+    "x": 16,
+    "y": 0,
+    "w": 328,
+    "h": 56,
+    "r": 344,
+    "b": 56
+   },
+   "title": {
+    "x": 80.89,
+    "y": 7.5,
+    "w": 29.48,
+    "h": 30,
+    "r": 110.38,
+    "b": 37.5
+   },
+   "titleBaseline": 32.5,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": 16,
+   "right": {
+    "x": 231.95,
+    "y": 6,
+    "w": 112.05,
+    "h": 44,
+    "r": 344,
+    "b": 50
+   },
+   "rightClickable": {
+    "x": 231.95,
+    "y": 6,
+    "w": 112.05,
+    "h": 44,
+    "r": 344,
+    "b": 50
+   },
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": {
+    "x": 16,
+    "y": 56,
+    "w": 328,
+    "h": 2,
+    "r": 344,
+    "b": 58
+   },
+   "nextClass": "sticky-head__sentinel",
+   "searchField": null,
+   "sticky": {
+    "x": 0,
+    "y": 56,
+    "w": 360,
+    "h": 96,
+    "r": 360,
+    "b": 152
+   },
+   "rows": [
+    {
+     "x": 16,
+     "y": 192,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 289.19
+    },
+    {
+     "x": 16,
+     "y": 289.19,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 386.38
+    },
+    {
+     "x": 16,
+     "y": 386.38,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 483.56
+    },
+    {
+     "x": 16,
+     "y": 483.56,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 580.75
+    },
+    {
+     "x": 16,
+     "y": 580.75,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 677.94
+    },
+    {
+     "x": 16,
+     "y": 677.94,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 775.13
+    },
+    {
+     "x": 16,
+     "y": 775.13,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 872.31
+    }
+   ],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 1157,
+   "viewport": "mobile-min",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 150,
+    "barBottom": -94,
+    "barTop": -150,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "books",
+   "state": "loading",
+   "viewport": "mobile-min",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/books?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "books",
+   "state": "error",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 52,
+    "r": 360,
+    "b": 52
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 724,
+   "viewport": "mobile-min",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "books",
+   "state": "reading-now",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 56,
+    "r": 360,
+    "b": 56
+   },
+   "rows": [
+    {
+     "x": 16,
+     "y": 64,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 161.19
+    },
+    {
+     "x": 16,
+     "y": 161.19,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 258.38
+    },
+    {
+     "x": 16,
+     "y": 258.38,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 355.56
+    },
+    {
+     "x": 16,
+     "y": 355.56,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 452.75
+    },
+    {
+     "x": 16,
+     "y": 452.75,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 549.94
+    },
+    {
+     "x": 16,
+     "y": 549.94,
+     "w": 328,
+     "h": 97.19,
+     "r": 344,
+     "b": 647.13
+    }
+   ],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 737,
+   "viewport": "mobile-min",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 13,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": true
+   }
+  },
+  {
+   "screen": "books",
+   "state": "empty",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 52,
+    "r": 360,
+    "b": 52
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 724,
+   "viewport": "mobile-min",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "search",
+   "state": "default",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": {
+    "x": 16,
+    "y": 24,
+    "w": 276,
+    "h": 52,
+    "r": 292,
+    "b": 76
+   },
+   "nextClass": "seed-text-input__root seed-text-input__r",
+   "searchField": {
+    "x": 16,
+    "y": 24,
+    "w": 276,
+    "h": 52,
+    "r": 292,
+    "b": 76
+   },
+   "sticky": {
+    "x": 0,
+    "y": 16,
+    "w": 360,
+    "h": 84,
+    "r": 360,
+    "b": 100
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 724,
+   "viewport": "mobile-min",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 16,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "search",
+   "state": "results",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": {
+    "x": 16,
+    "y": 24,
+    "w": 276,
+    "h": 52,
+    "r": 292,
+    "b": 76
+   },
+   "nextClass": "seed-text-input__root seed-text-input__r",
+   "searchField": {
+    "x": 16,
+    "y": 24,
+    "w": 276,
+    "h": 52,
+    "r": 292,
+    "b": 76
+   },
+   "sticky": {
+    "x": 0,
+    "y": 16,
+    "w": 360,
+    "h": 112,
+    "r": 360,
+    "b": 128
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 724,
+   "viewport": "mobile-min",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 16,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "register",
+   "state": "default",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": {
+    "x": 16,
+    "y": 16,
+    "w": 328,
+    "h": 328,
+    "r": 344,
+    "b": 344
+   },
+   "scrollH": 724,
+   "viewport": "mobile-min",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "permission-denied",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 724,
+   "viewport": "mobile-min",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "queue",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 724,
+   "viewport": "mobile-min",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "bulk-select",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 724,
+   "viewport": "mobile-min",
+   "errors": []
+  },
+  {
+   "screen": "history",
+   "state": "default",
+   "bar": null,
+   "title": {
+    "x": 16,
+    "y": 16,
+    "w": 328,
+    "h": 30,
+    "r": 344,
+    "b": 46
+   },
+   "titleBaseline": 39,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": {
+    "x": 16,
+    "y": 62,
+    "w": 328,
+    "h": 181,
+    "r": 344,
+    "b": 243
+   },
+   "nextClass": "stat-summary",
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 1054,
+   "viewport": "mobile-min",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 150,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": null,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "history",
+   "state": "loading",
+   "viewport": "mobile-min",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/history?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "my",
+   "state": "default",
+   "bar": null,
+   "title": {
+    "x": 16,
+    "y": 16,
+    "w": 328,
+    "h": 30,
+    "r": 344,
+    "b": 46
+   },
+   "titleBaseline": 39,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 724,
+    "w": 360,
+    "h": 76,
+    "r": 360,
+    "b": 800
+   },
+   "next": {
+    "x": 16,
+    "y": 62,
+    "w": 328,
+    "h": 659,
+    "r": 344,
+    "b": 721
+   },
+   "nextClass": "my__cols",
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": {
+    "x": 16,
+    "y": 492,
+    "w": 328,
+    "h": 229,
+    "r": 344,
+    "b": 721
+   },
+   "scanner": null,
+   "scrollH": 745,
+   "viewport": "mobile-min",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 21,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": null,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "my",
+   "state": "loading",
+   "viewport": "mobile-min",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/my?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "books",
+   "state": "default",
+   "bar": {
+    "x": 24,
+    "y": 0,
+    "w": 376,
+    "h": 56,
+    "r": 400,
+    "b": 56
+   },
+   "title": {
+    "x": 88.89,
+    "y": 7.5,
+    "w": 29.48,
+    "h": 30,
+    "r": 118.38,
+    "b": 37.5
+   },
+   "titleBaseline": 32.5,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": 24,
+   "right": {
+    "x": 287.95,
+    "y": 6,
+    "w": 112.05,
+    "h": 44,
+    "r": 400,
+    "b": 50
+   },
+   "rightClickable": {
+    "x": 287.95,
+    "y": 6,
+    "w": 112.05,
+    "h": 44,
+    "r": 400,
+    "b": 50
+   },
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": {
+    "x": 24,
+    "y": 56,
+    "w": 376,
+    "h": 2,
+    "r": 400,
+    "b": 58
+   },
+   "nextClass": "sticky-head__sentinel",
+   "searchField": null,
+   "sticky": {
+    "x": 16,
+    "y": 56,
+    "w": 392,
+    "h": 96,
+    "r": 408,
+    "b": 152
+   },
+   "rows": [
+    {
+     "x": 24,
+     "y": 192,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 289.19
+    },
+    {
+     "x": 24,
+     "y": 289.19,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 386.38
+    },
+    {
+     "x": 24,
+     "y": 386.38,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 483.56
+    },
+    {
+     "x": 24,
+     "y": 483.56,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 580.75
+    },
+    {
+     "x": 24,
+     "y": 580.75,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 677.94
+    },
+    {
+     "x": 24,
+     "y": 677.94,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 775.13
+    },
+    {
+     "x": 24,
+     "y": 775.13,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 872.31
+    }
+   ],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 1157,
+   "viewport": "tablet",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 150,
+    "barBottom": -94,
+    "barTop": -150,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "books",
+   "state": "loading",
+   "viewport": "tablet",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/books?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "books",
+   "state": "error",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 88,
+    "y": 0,
+    "w": 592,
+    "h": 52,
+    "r": 680,
+    "b": 52
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "books",
+   "state": "reading-now",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 16,
+    "y": 0,
+    "w": 392,
+    "h": 56,
+    "r": 408,
+    "b": 56
+   },
+   "rows": [
+    {
+     "x": 24,
+     "y": 64,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 161.19
+    },
+    {
+     "x": 24,
+     "y": 161.19,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 258.38
+    },
+    {
+     "x": 24,
+     "y": 258.38,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 355.56
+    },
+    {
+     "x": 24,
+     "y": 355.56,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 452.75
+    },
+    {
+     "x": 24,
+     "y": 452.75,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 549.94
+    },
+    {
+     "x": 24,
+     "y": 549.94,
+     "w": 376,
+     "h": 97.19,
+     "r": 400,
+     "b": 647.13
+    }
+   ],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": false
+   }
+  },
+  {
+   "screen": "books",
+   "state": "empty",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 88,
+    "y": 0,
+    "w": 592,
+    "h": 52,
+    "r": 680,
+    "b": 52
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "search",
+   "state": "default",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": {
+    "x": 24,
+    "y": 24,
+    "w": 668,
+    "h": 52,
+    "r": 692,
+    "b": 76
+   },
+   "nextClass": "seed-text-input__root seed-text-input__r",
+   "searchField": {
+    "x": 24,
+    "y": 24,
+    "w": 668,
+    "h": 52,
+    "r": 692,
+    "b": 76
+   },
+   "sticky": {
+    "x": 24,
+    "y": 16,
+    "w": 720,
+    "h": 84,
+    "r": 744,
+    "b": 100
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 16,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "search",
+   "state": "results",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": {
+    "x": 24,
+    "y": 24,
+    "w": 668,
+    "h": 52,
+    "r": 692,
+    "b": 76
+   },
+   "nextClass": "seed-text-input__root seed-text-input__r",
+   "searchField": {
+    "x": 24,
+    "y": 24,
+    "w": 668,
+    "h": 52,
+    "r": 692,
+    "b": 76
+   },
+   "sticky": {
+    "x": 24,
+    "y": 16,
+    "w": 720,
+    "h": 112,
+    "r": 744,
+    "b": 128
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 16,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "register",
+   "state": "default",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": {
+    "x": 96,
+    "y": 16,
+    "w": 576,
+    "h": 576,
+    "r": 672,
+    "b": 592
+   },
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "permission-denied",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "queue",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "bulk-select",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": []
+  },
+  {
+   "screen": "history",
+   "state": "default",
+   "bar": null,
+   "title": {
+    "x": 24,
+    "y": 16,
+    "w": 376,
+    "h": 30,
+    "r": 400,
+    "b": 46
+   },
+   "titleBaseline": 39,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": {
+    "x": 24,
+    "y": 62,
+    "w": 376,
+    "h": 181,
+    "r": 400,
+    "b": 243
+   },
+   "nextClass": "stat-summary",
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 1148,
+   "viewport": "tablet",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 150,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": null,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "history",
+   "state": "loading",
+   "viewport": "tablet",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/history?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "my",
+   "state": "default",
+   "bar": null,
+   "title": {
+    "x": 96,
+    "y": 16,
+    "w": 576,
+    "h": 30,
+    "r": 672,
+    "b": 46
+   },
+   "titleBaseline": 39,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 948,
+    "w": 768,
+    "h": 76,
+    "r": 768,
+    "b": 1024
+   },
+   "next": {
+    "x": 96,
+    "y": 62,
+    "w": 576,
+    "h": 665,
+    "r": 672,
+    "b": 727
+   },
+   "nextClass": "my__cols",
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": {
+    "x": 96,
+    "y": 498,
+    "w": 576,
+    "h": 229,
+    "r": 672,
+    "b": 727
+   },
+   "scanner": null,
+   "scrollH": 948,
+   "viewport": "tablet",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": null,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "my",
+   "state": "loading",
+   "viewport": "tablet",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/my?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "books",
+   "state": "default",
+   "bar": {
+    "x": 216,
+    "y": 0,
+    "w": 440,
+    "h": 56,
+    "r": 656,
+    "b": 56
+   },
+   "title": {
+    "x": 280.89,
+    "y": 7.5,
+    "w": 29.48,
+    "h": 30,
+    "r": 310.38,
+    "b": 37.5
+   },
+   "titleBaseline": 32.5,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": 216,
+   "right": {
+    "x": 543.95,
+    "y": 6,
+    "w": 112.05,
+    "h": 44,
+    "r": 656,
+    "b": 50
+   },
+   "rightClickable": {
+    "x": 543.95,
+    "y": 6,
+    "w": 112.05,
+    "h": 44,
+    "r": 656,
+    "b": 50
+   },
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": {
+    "x": 216,
+    "y": 56,
+    "w": 440,
+    "h": 2,
+    "r": 656,
+    "b": 58
+   },
+   "nextClass": "sticky-head__sentinel",
+   "searchField": null,
+   "sticky": {
+    "x": 208,
+    "y": 56,
+    "w": 456,
+    "h": 96,
+    "r": 664,
+    "b": 152
+   },
+   "rows": [
+    {
+     "x": 216,
+     "y": 192,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 289.19
+    },
+    {
+     "x": 216,
+     "y": 289.19,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 386.38
+    },
+    {
+     "x": 216,
+     "y": 386.38,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 483.56
+    },
+    {
+     "x": 216,
+     "y": 483.56,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 580.75
+    },
+    {
+     "x": 216,
+     "y": 580.75,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 677.94
+    },
+    {
+     "x": 216,
+     "y": 677.94,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 775.13
+    },
+    {
+     "x": 216,
+     "y": 775.13,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 872.31
+    }
+   ],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 1157,
+   "viewport": "tablet-landscape",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 150,
+    "barBottom": -94,
+    "barTop": -150,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "books",
+   "state": "loading",
+   "viewport": "tablet-landscape",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/books?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "books",
+   "state": "error",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 312,
+    "y": 0,
+    "w": 592,
+    "h": 52,
+    "r": 904,
+    "b": 52
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "books",
+   "state": "reading-now",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 208,
+    "y": 0,
+    "w": 456,
+    "h": 56,
+    "r": 664,
+    "b": 56
+   },
+   "rows": [
+    {
+     "x": 216,
+     "y": 64,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 161.19
+    },
+    {
+     "x": 216,
+     "y": 161.19,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 258.38
+    },
+    {
+     "x": 216,
+     "y": 258.38,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 355.56
+    },
+    {
+     "x": 216,
+     "y": 355.56,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 452.75
+    },
+    {
+     "x": 216,
+     "y": 452.75,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 549.94
+    },
+    {
+     "x": 216,
+     "y": 549.94,
+     "w": 440,
+     "h": 97.19,
+     "r": 656,
+     "b": 647.13
+    }
+   ],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": false
+   }
+  },
+  {
+   "screen": "books",
+   "state": "empty",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": {
+    "x": 312,
+    "y": 0,
+    "w": 592,
+    "h": 52,
+    "r": 904,
+    "b": 52
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 0,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "search",
+   "state": "default",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": {
+    "x": 216,
+    "y": 24,
+    "w": 732,
+    "h": 52,
+    "r": 948,
+    "b": 76
+   },
+   "nextClass": "seed-text-input__root seed-text-input__r",
+   "searchField": {
+    "x": 216,
+    "y": 24,
+    "w": 732,
+    "h": 52,
+    "r": 948,
+    "b": 76
+   },
+   "sticky": {
+    "x": 216,
+    "y": 16,
+    "w": 784,
+    "h": 84,
+    "r": 1000,
+    "b": 100
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 16,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "search",
+   "state": "results",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": {
+    "x": 216,
+    "y": 24,
+    "w": 732,
+    "h": 52,
+    "r": 948,
+    "b": 76
+   },
+   "nextClass": "seed-text-input__root seed-text-input__r",
+   "searchField": {
+    "x": 216,
+    "y": 24,
+    "w": 732,
+    "h": 52,
+    "r": 948,
+    "b": 76
+   },
+   "sticky": {
+    "x": 216,
+    "y": 16,
+    "w": 784,
+    "h": 112,
+    "r": 1000,
+    "b": 128
+   },
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": 16,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "register",
+   "state": "default",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": {
+    "x": 320,
+    "y": 16,
+    "w": 576,
+    "h": 512,
+    "r": 896,
+    "b": 528
+   },
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "permission-denied",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "queue",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": []
+  },
+  {
+   "screen": "register",
+   "state": "bulk-select",
+   "bar": null,
+   "title": null,
+   "titleBaseline": null,
+   "titleStyle": null,
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": null,
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": []
+  },
+  {
+   "screen": "history",
+   "state": "default",
+   "bar": null,
+   "title": {
+    "x": 216,
+    "y": 16,
+    "w": 440,
+    "h": 30,
+    "r": 656,
+    "b": 46
+   },
+   "titleBaseline": 39,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": {
+    "x": 216,
+    "y": 62,
+    "w": 440,
+    "h": 181,
+    "r": 656,
+    "b": 243
+   },
+   "nextClass": "stat-summary",
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": null,
+   "scanner": null,
+   "scrollH": 1148,
+   "viewport": "tablet-landscape",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 150,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": null,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "history",
+   "state": "loading",
+   "viewport": "tablet-landscape",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/history?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+   "screen": "my",
+   "state": "default",
+   "bar": null,
+   "title": {
+    "x": 216,
+    "y": 16,
+    "w": 784,
+    "h": 30,
+    "r": 1000,
+    "b": 46
+   },
+   "titleBaseline": 39,
+   "titleStyle": {
+    "fontSize": "22px",
+    "fontWeight": "700",
+    "color": "rgb(26, 28, 32)",
+    "lineHeight": "30px"
+   },
+   "markLeft": null,
+   "right": null,
+   "rightClickable": null,
+   "nav": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 768,
+    "r": 192,
+    "b": 768
+   },
+   "next": {
+    "x": 216,
+    "y": 62,
+    "w": 784,
+    "h": 363,
+    "r": 1000,
+    "b": 425
+   },
+   "nextClass": "my__cols",
+   "searchField": null,
+   "sticky": null,
+   "rows": [],
+   "lastMenu": {
+    "x": 683.33,
+    "y": 196,
+    "w": 316.66,
+    "h": 229,
+    "r": 999.98,
+    "b": 425
+   },
+   "scanner": null,
+   "scrollH": 768,
+   "viewport": "tablet-landscape",
+   "errors": [],
+   "afterScroll": {
+    "scrollTop": 0,
+    "barBottom": null,
+    "barTop": null,
+    "stickyTop": null,
+    "barStuck": null
+   }
+  },
+  {
+   "screen": "my",
+   "state": "loading",
+   "viewport": "tablet-landscape",
+   "fail": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:5853/my?state=loading\", waiting until \"networkidle\"\u001b[22m\n"
+  }
+ ]
+}

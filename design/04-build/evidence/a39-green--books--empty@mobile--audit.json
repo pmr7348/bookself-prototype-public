@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "a39-green",
+  "phase": "audit",
+  "screen": "books",
+  "state": "empty",
+  "overlay": null,
+  "url": "/books?state=empty",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:e72a2a9eef73e1226690f281dc74c905076e414992b659ed321da050317c4e3b",
+  "measuredAt": "2026-11-22T15:34:21.539Z",
+  "screenshot": "design/04-build/evidence/a39-green--books--empty@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "main button, .empty-state button, [data-testid=go-register]",
+      "index": 0,
+      "tag": "button#tabs:own:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "text": "내 책",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 114.3,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button#tabs:own:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "main button, .empty-state button, [data-testid=go-register]",
+      "index": 1,
+      "tag": "button#tabs:borrowed:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "text": "빌린 책",
+      "disabled": false,
+      "rect": {
+        "x": 130.3,
+        "y": 0,
+        "width": 114.3,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button#tabs:borrowed:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 136.3,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 126.3,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "main button, .empty-state button, [data-testid=go-register]",
+      "index": 2,
+      "tag": "button#tabs:wish:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "text": "사고 싶은 책",
+      "disabled": false,
+      "rect": {
+        "x": 244.7,
+        "y": 0,
+        "width": 114.3,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button#tabs:wish:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 250.7,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 240.7,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "main button, .empty-state button, [data-testid=go-register]",
+      "index": 3,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "책 등록하기",
+      "disabled": false,
+      "rect": {
+        "x": 126.5,
+        "y": 465.5,
+        "width": 122,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 132.5,
+            "y": 491.5
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 122.5,
+            "y": 491.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    }
+  ]
+}

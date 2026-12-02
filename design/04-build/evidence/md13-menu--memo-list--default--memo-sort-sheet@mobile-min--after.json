@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "md13-menu",
+  "phase": "after",
+  "screen": "memo-list",
+  "state": "default",
+  "overlay": "memo-sort-sheet",
+  "url": "/memo-list?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:14c7bfa944c0c65d369b4bdab17c2db3d650b25b113d659b3147d7fa22c8adf0",
+  "measuredAt": "2026-11-27T16:08:29.857Z",
+  "screenshot": "design/04-build/evidence/md13-menu--memo-list--default--memo-sort-sheet@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-sort-sheet]",
+      "index": 0,
+      "tag": "div#_r_3_.seed-menu__content.seed-menu__content--size_medium",
+      "text": "최근 쓴 순 위치 순",
+      "disabled": false,
+      "rect": {
+        "x": 152,
+        "y": 110,
+        "width": 192,
+        "height": 112
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-menu-item__label.seed-menu-item__label--size_medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 158,
+            "y": 166
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 148,
+            "y": 166
+          },
+          "rgb": "rgb(213, 214, 216)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.45
+      }
+    },
+    {
+      "selector": "[data-testid=memo-sort-button]",
+      "index": 0,
+      "tag": "button#_r_4_.seed-action-button.seed-action-button--variant_ghost",
+      "text": "최근 쓴 순",
+      "disabled": false,
+      "rect": {
+        "x": 252.7,
+        "y": 70,
+        "width": 99.3,
+        "height": 36
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-sort-btn__txt",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 258.7,
+            "y": 88
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 248.7,
+            "y": 88
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-sort-option-recent]",
+      "index": 0,
+      "tag": "div.seed-menu-item__root.seed-menu-item__root--size_medium",
+      "text": "최근 쓴 순",
+      "disabled": false,
+      "rect": {
+        "x": 152,
+        "y": 118,
+        "width": 192,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-menu-item__label.seed-menu-item__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#_r_3_.seed-menu__content.seed-menu__content--size_medium"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 158,
+            "y": 142
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 148,
+            "y": 142
+          },
+          "rgb": "rgb(234, 235, 236)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.19
+      }
+    },
+    {
+      "selector": "[data-testid=memo-sort-option-position]",
+      "index": 0,
+      "tag": "div.seed-menu-item__root.seed-menu-item__root--size_medium",
+      "text": "위치 순",
+      "disabled": false,
+      "rect": {
+        "x": 152,
+        "y": 166,
+        "width": 192,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-menu-item__label.seed-menu-item__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#_r_3_.seed-menu__content.seed-menu__content--size_medium"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 158,
+            "y": 190
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 148,
+            "y": 190
+          },
+          "rgb": "rgb(234, 235, 236)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.19
+      }
+    }
+  ]
+}

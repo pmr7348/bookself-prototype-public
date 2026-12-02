@@ -1,0 +1,5 @@
+.legal { padding-top: var(--seed-dimension-x4); padding-bottom: var(--seed-dimension-x12); }
+.legal__tabs { margin-bottom: var(--seed-dimension-x6); }
+.legal__article { display: flex; flex-direction: column; gap: var(--seed-dimension-x6); text-wrap: pretty; animation: fade var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.legal__section { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+@media (prefers-reduced-motion: reduce) { .legal__article { animation-duration: var(--seed-duration-d2); } }

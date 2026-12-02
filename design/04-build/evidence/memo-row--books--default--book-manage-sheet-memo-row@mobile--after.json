@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "memo-row",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "book-manage-sheet-memo-row",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ac45694564bb6032cd03438637b3bcaacec618679a7abda676adc863798a8c89",
+  "measuredAt": "2026-11-26T16:36:44.042Z",
+  "screenshot": "design/04-build/evidence/memo-row--books--default--book-manage-sheet-memo-row@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"memo-row\"]",
+      "index": 0,
+      "tag": "button.manage__memo",
+      "text": "메모 6",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 666,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 692
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 692
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

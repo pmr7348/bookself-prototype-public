@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "a41-wishimg",
+  "phase": "audit",
+  "screen": "books",
+  "state": "wish-tab",
+  "overlay": null,
+  "url": "/books?state=wish-tab",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c39a32728159467aa74a14e180613f7b432e4926dfa89db7ed363b1819b532a3",
+  "measuredAt": "2026-11-23T15:41:52.917Z",
+  "screenshot": "design/04-build/evidence/a41-wishimg--books--wish-tab@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".list-header__mark",
+      "index": 0,
+      "tag": "span.list-header__mark",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 20,
+        "width": 16,
+        "height": 16
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.list-header__mark",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.main-topbar--default"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 20,
+            "y": 28
+          },
+          "rgb": "rgb(247, 203, 198)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.47
+      }
+    },
+    {
+      "selector": "img >> nth=0",
+      "index": 0,
+      "tag": "img",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 324,
+        "width": 56,
+        "height": 81.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.cover.book-card__cover"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 364.6
+          },
+          "rgb": "rgb(244, 241, 234)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 364.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.13
+      }
+    }
+  ]
+}

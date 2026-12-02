@@ -1,0 +1,106 @@
+{
+ "mobile": {
+  "loading": {
+   "title": 16,
+   "summaryTop": 62,
+   "summaryH": 177,
+   "secTop": 271,
+   "secH": 24,
+   "cardTop": 311,
+   "cardH": 56,
+   "accTop": 383,
+   "firstRow": 383,
+   "docH": 812
+  },
+  "default": {
+   "title": 16,
+   "summaryTop": 62,
+   "summaryH": 177,
+   "secTop": 271,
+   "secH": 24,
+   "cardTop": 311,
+   "cardH": 56,
+   "accTop": 383,
+   "firstRow": 383,
+   "docH": 812
+  }
+ },
+ "mobile-min": {
+  "loading": {
+   "title": 16,
+   "summaryTop": 62,
+   "summaryH": 177,
+   "secTop": 271,
+   "secH": 24,
+   "cardTop": 311,
+   "cardH": 56,
+   "accTop": 383,
+   "firstRow": 383,
+   "docH": 800
+  },
+  "default": {
+   "title": 16,
+   "summaryTop": 62,
+   "summaryH": 177,
+   "secTop": 271,
+   "secH": 24,
+   "cardTop": 311,
+   "cardH": 56,
+   "accTop": 383,
+   "firstRow": 383,
+   "docH": 800
+  }
+ },
+ "tablet": {
+  "loading": {
+   "title": 16,
+   "summaryTop": 62,
+   "summaryH": 177,
+   "secTop": 271,
+   "secH": 24,
+   "cardTop": 311,
+   "cardH": 56,
+   "accTop": 383,
+   "firstRow": 383,
+   "docH": 1024
+  },
+  "default": {
+   "title": 16,
+   "summaryTop": 62,
+   "summaryH": 177,
+   "secTop": 271,
+   "secH": 24,
+   "cardTop": 311,
+   "cardH": 56,
+   "accTop": 383,
+   "firstRow": 383,
+   "docH": 1024
+  }
+ },
+ "tablet-landscape": {
+  "loading": {
+   "title": 16,
+   "summaryTop": 62,
+   "summaryH": 177,
+   "secTop": 271,
+   "secH": 24,
+   "cardTop": 311,
+   "cardH": 56,
+   "accTop": 383,
+   "firstRow": 383,
+   "docH": 768
+  },
+  "default": {
+   "title": 16,
+   "summaryTop": 62,
+   "summaryH": 177,
+   "secTop": 271,
+   "secH": 24,
+   "cardTop": 311,
+   "cardH": 56,
+   "accTop": 383,
+   "firstRow": 383,
+   "docH": 768
+  }
+ }
+}

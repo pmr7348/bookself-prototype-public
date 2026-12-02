@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-102",
+  "phase": "audit",
+  "screen": "settings",
+  "state": "default",
+  "overlay": "withdraw-dialog",
+  "url": "/settings?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0540df8f3d8de285c30d6bf66d12cdc7ec36286caf51018645b4892ddff1f318",
+  "measuredAt": "2026-11-17T12:51:56.838Z",
+  "screenshot": "design/04-build/evidence/rv-102--settings--default--withdraw-dialog@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"withdraw-confirm\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_criticalSolid",
+      "text": "회원탈퇴",
+      "disabled": false,
+      "rect": {
+        "x": 42.8,
+        "y": 466,
+        "width": 289.5,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_criticalSolid",
+      "backgroundColor": "rgb(235, 0, 59)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium"
+      },
+      "surface": "rgb(235, 0, 59)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 48.8,
+            "y": 492
+          },
+          "rgb": "rgb(235, 0, 59)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 38.8,
+            "y": 492
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.57,
+        "surfaceOnBackdrop": 4.57,
+        "pixelSurfaceOnBackdrop": 4.57
+      }
+    }
+  ]
+}

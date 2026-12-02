@@ -1,0 +1,1371 @@
+{
+  "tool": "measure",
+  "tag": "e2-card-meta",
+  "phase": "after",
+  "screen": "memo-list",
+  "state": "default",
+  "overlay": null,
+  "url": "/memo-list?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:7c7cafe31bd19a91ae3c40a96cc371903beb4e059887b8cdb010c1cbd4bd5459",
+  "measuredAt": "2026-11-27T05:03:07.554Z",
+  "screenshot": "design/04-build/evidence/e2-card-meta--memo-list--default@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": ".memo-card__chapter",
+      "index": 0,
+      "tag": "span.memo-card__chapter",
+      "text": "2장",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 214,
+        "width": 19.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 37.8,
+            "y": 223
+          },
+          "rgb": "rgb(165, 170, 178)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 223
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.34
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 1,
+      "tag": "span.memo-card__chapter",
+      "text": "1장",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 314,
+        "width": 19.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 37.8,
+            "y": 323
+          },
+          "rgb": "rgb(172, 176, 184)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 323
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.17
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 2,
+      "tag": "span.memo-card__chapter",
+      "text": "10장",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 502,
+        "width": 27.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 511
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 511
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 3,
+      "tag": "span.memo-card__chapter",
+      "text": "3장",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 602,
+        "width": 19.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 37.8,
+            "y": 611
+          },
+          "rgb": "rgb(235, 236, 238)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 611
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.18
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 4,
+      "tag": "span.memo-card__chapter",
+      "text": "프롤로그",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 702,
+        "width": 45,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 711
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 711
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 5,
+      "tag": "span.memo-card__chapter",
+      "text": "7장 오래 남는 문장 모아 보기 노트",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1012,
+        "width": 168.7,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 1021
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1021
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 6,
+      "tag": "span.memo-card__chapter",
+      "text": "서문",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1112,
+        "width": 22.5,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38.6,
+            "y": 1121
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1121
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 7,
+      "tag": "span.memo-card__chapter",
+      "text": "3장",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1234,
+        "width": 19.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 37.8,
+            "y": 1243
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1243
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 8,
+      "tag": "span.memo-card__chapter",
+      "text": "4장",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1334,
+        "width": 19.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 37.8,
+            "y": 1343
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1343
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__chapter",
+      "index": 9,
+      "tag": "span.memo-card__chapter",
+      "text": "4장",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1434,
+        "width": 19.2,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 37.8,
+            "y": 1443
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1443
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 0,
+      "tag": "span.memo-card__rest",
+      "text": "· 2026.11.27",
+      "disabled": false,
+      "rect": {
+        "x": 52.2,
+        "y": 214,
+        "width": 80.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 58.2,
+            "y": 223
+          },
+          "rgb": "rgb(254, 254, 254)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 48.2,
+            "y": 223
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 1,
+      "tag": "span.memo-card__rest",
+      "text": "· 2026.11.26",
+      "disabled": false,
+      "rect": {
+        "x": 52.2,
+        "y": 314,
+        "width": 80.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 58.2,
+            "y": 323
+          },
+          "rgb": "rgb(254, 254, 254)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 48.2,
+            "y": 323
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 2,
+      "tag": "span.memo-card__rest",
+      "text": "· 2026.11.24",
+      "disabled": false,
+      "rect": {
+        "x": 60.2,
+        "y": 502,
+        "width": 80.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 66.2,
+            "y": 511
+          },
+          "rgb": "rgb(254, 254, 254)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 56.2,
+            "y": 511
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 3,
+      "tag": "span.memo-card__rest",
+      "text": "· 45쪽 · 2026.11.21",
+      "disabled": false,
+      "rect": {
+        "x": 52.2,
+        "y": 602,
+        "width": 117.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 58.2,
+            "y": 611
+          },
+          "rgb": "rgb(254, 254, 254)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 48.2,
+            "y": 611
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 4,
+      "tag": "span.memo-card__rest",
+      "text": "· 20쪽 · 2026.11.18",
+      "disabled": false,
+      "rect": {
+        "x": 78,
+        "y": 702,
+        "width": 117.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 84,
+            "y": 711
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 74,
+            "y": 711
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 5,
+      "tag": "span.memo-card__rest",
+      "text": "· 120쪽 · 2026.11.12",
+      "disabled": false,
+      "rect": {
+        "x": 201.7,
+        "y": 1012,
+        "width": 125.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 207.7,
+            "y": 1021
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 197.7,
+            "y": 1021
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 6,
+      "tag": "span.memo-card__rest",
+      "text": "· 2026.11.05",
+      "disabled": false,
+      "rect": {
+        "x": 55.5,
+        "y": 1112,
+        "width": 80.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 61.5,
+            "y": 1121
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 51.5,
+            "y": 1121
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 7,
+      "tag": "span.memo-card__rest",
+      "text": "· 2026.11.02",
+      "disabled": false,
+      "rect": {
+        "x": 52.2,
+        "y": 1234,
+        "width": 80.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 58.2,
+            "y": 1243
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 48.2,
+            "y": 1243
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 8,
+      "tag": "span.memo-card__rest",
+      "text": "· 80쪽 · 2026.10.31",
+      "disabled": false,
+      "rect": {
+        "x": 52.2,
+        "y": 1334,
+        "width": 117.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 58.2,
+            "y": 1343
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 48.2,
+            "y": 1343
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__rest",
+      "index": 9,
+      "tag": "span.memo-card__rest",
+      "text": "· 80쪽 · 2026.10.30",
+      "disabled": false,
+      "rect": {
+        "x": 52.2,
+        "y": 1434,
+        "width": 117.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__rest",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 58.2,
+            "y": 1443
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 48.2,
+            "y": 1443
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "2장 · 2026.11.27",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 214,
+        "width": 99.5,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 223
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 223
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "1장 · 2026.11.26",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 314,
+        "width": 99.5,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 323
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 323
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "10장 · 2026.11.24",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 502,
+        "width": 107.5,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 511
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 511
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 3,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "3장 · 45쪽 · 2026.11.21",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 602,
+        "width": 136.6,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 611
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 611
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 4,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "프롤로그 · 20쪽 · 2026.11.18",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 702,
+        "width": 162.3,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 711
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 711
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 5,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "2026.11.15",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 824,
+        "width": 70.5,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 833
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 833
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 6,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "7장 오래 남는 문장 모아 보기 노트 · 120쪽 · 2026.11.12",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1012,
+        "width": 294,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 1021
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1021
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 7,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "서문 · 2026.11.05",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1112,
+        "width": 102.8,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 1121
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1121
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 8,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "3장 · 2026.11.02",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1234,
+        "width": 99.5,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 1243
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1243
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".memo-card__date",
+      "index": 9,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "4장 · 80쪽 · 2026.10.31",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 1334,
+        "width": 136.6,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-card__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-card__face"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 1343
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 1343
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "script": "check-research",
+  "gate": "G1",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-30T00:32:21+09:00"
+}

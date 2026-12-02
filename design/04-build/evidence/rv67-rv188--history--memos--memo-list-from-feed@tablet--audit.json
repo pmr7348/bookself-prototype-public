@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv67-rv188",
+  "phase": "audit",
+  "screen": "history",
+  "state": "memos",
+  "overlay": "memo-list-from-feed",
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:9914844e4b4334cc5bfa2710b66074659cdc646114595e77eeef6bb7bd0166b8",
+  "measuredAt": "2026-11-29T03:21:09.596Z",
+  "screenshot": "design/04-build/evidence/rv67-rv188--history--memos--memo-list-from-feed@tablet--audit.png",
+  "elements": [
+    {
+      "selector": ".memo-bar__back",
+      "index": 0,
+      "tag": "button.memo-bar__back",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 433,
+        "y": 21,
+        "width": 48,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.memo-bar__back",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.memo-bar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 439,
+            "y": 45
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 429,
+            "y": 45
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".memo-bar",
+      "index": 0,
+      "tag": "header.memo-bar",
+      "text": "밑줄 긋는 오후",
+      "disabled": false,
+      "rect": {
+        "x": 425,
+        "y": 17,
+        "width": 318,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.memo-bar__title-txt",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 431,
+            "y": 45
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 421,
+            "y": 45
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

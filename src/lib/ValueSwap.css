@@ -1,0 +1,7 @@
+/* 값 교차 페이드 — 두 층이 한 칸(grid-area 1/1)에 겹쳐 자리가 움직이지 않는다 */
+.vswap { display: inline-grid; max-width: 100%; min-width: 0; }
+.vswap > * { grid-area: 1 / 1; min-width: 0; }
+.vswap__ghost { pointer-events: none; animation: vswap-out var(--seed-duration-d3) var(--seed-timing-function-exit) both; }
+.vswap__cur[data-live] { animation: vswap-in var(--seed-duration-d3) var(--seed-timing-function-enter) both; }
+@keyframes vswap-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes vswap-in { from { opacity: 0; } to { opacity: 1; } }

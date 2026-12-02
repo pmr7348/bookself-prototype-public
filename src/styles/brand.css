@@ -1,0 +1,88 @@
+/* 브랜드 색: PRD 9장 숲 초록 #2E5E4E — SEED 브랜드 변수 값만 덮어쓴다 (새 변수를 만들지 않는다) · design-rules.md 4절 */
+html:root[data-seed-color-mode] {
+  --op-brand-solid: #2e5e4e;
+  --op-brand-solid-pressed: #254c3f;
+  --op-brand-weak: #e6efeb;
+  --op-brand-weak-pressed: #d3e3dc;
+  --op-brand-contrast: #1f4236;
+  --op-brand-stroke-weak: #a9c6ba;
+  --op-critical: #eb003b;
+  /* 카카오 로그인 디자인 가이드 고정색 — KakaoLoginButton 안에서만 (design-rules 4절 색 예외) */
+  --op-kakao-container: #fee500;
+  --op-kakao-symbol: #000000;
+  --op-kakao-label: #000000;
+  /* 책등 대체 팔레트 6색 — 표지색이 없는 책(BookSpine) · 로고 팔레트 (design-rules 1-4 · rv-90) */
+  --op-spine-1: #e5484d;
+  --op-spine-2: #f5b83d;
+  --op-spine-3: #f28c38;
+  --op-spine-3-dot: #d46b12; /* 마이 요약 칸 빌린 책 점 전용 · 흰 면 위 3:1 이상(rv-108) */
+  --op-spine-4: #2a2d31;
+  --op-spine-5: #2e5e4e;
+  --op-spine-6: #2e3866;
+  --seed-color-bg-brand-solid: var(--op-brand-solid);
+  --seed-color-bg-brand-solid-pressed: var(--op-brand-solid-pressed);
+  --seed-color-bg-brand-weak: var(--op-brand-weak);
+  --seed-color-bg-brand-weak-pressed: var(--op-brand-weak-pressed);
+  --seed-color-fg-brand: var(--op-brand-solid);
+  --seed-color-fg-brand-contrast: var(--op-brand-contrast);
+  --seed-color-stroke-brand-solid: var(--op-brand-solid);
+  --seed-color-stroke-brand-weak: var(--op-brand-stroke-weak);
+  --seed-color-bg-critical-solid: var(--op-critical);
+  --seed-color-fg-critical: var(--op-critical);
+  /* 글꼴: Pretendard Variable 을 SEED 글꼴 맨 앞에 (main.tsx 가 pretendard 패키지 서브셋 CSS 를 불러온다) */
+  --seed-font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+}
+
+/* 스낵바 행동 글자(rv-01): SEED Snackbar 가 행동 글자에 fg-brand 를 써서 브랜드 초록이 되면 어두운 면 위 1.79:1 — 스낵바 범위에서만 값을 밝은 글자색으로 덮고
+   굵게 · 밑줄로 메시지와 구분 · 눌림 영역 높이 48(≥ 44) (카탈로그 밖 — design-rules 4 · 10절) */
+:root .seed-snackbar__root { --seed-color-fg-brand: var(--seed-color-fg-neutral-inverted); }
+:root .seed-snackbar__actionButton { min-height: var(--seed-dimension-x12); margin-block: calc(var(--seed-dimension-x2_5) * -1); padding-inline: var(--seed-dimension-x2); font-weight: var(--seed-font-weight-bold); text-decoration: underline; text-underline-offset: var(--seed-dimension-x0_5); }
+
+/* 1024~ 스낵바는 사이드바(폭 x16×3)를 뺀 본문 열 가운데에 (rv-35) — 사이드바(.app-nav)가 있는 화면에만 (로그인엔 없음 · rv-78) */
+@media (min-width: 1024px) {
+  :root:has(.app-nav) .seed-snackbar-region { left: calc(var(--seed-safe-area-left, 0px) + var(--seed-dimension-x16) * 3); right: var(--seed-safe-area-right, 0px); }
+}
+
+/* 행동이 둘인 토스트(design-rules 1-6): 글이 첫 줄 전폭 · 행동 둘이 둘째 줄 오른쪽(둘 사이 x4) — SEED 에 없는 배치라 줄바꿈만 맞춘다 */
+:root .seed-snackbar__root.toast-two { flex-wrap: wrap; }
+:root .seed-snackbar__root.toast-two > .seed-snackbar__content { flex: 1 1 100%; }
+.toast-two__actions { display: flex; flex: 1 1 100%; justify-content: flex-end; gap: var(--seed-dimension-x4); }
+
+/* 토스트 모션(motion.md · design-rules 8절): 들어옴 = 투명도 + 아래에서 x1 올라옴(d5 · enter) / 나감 = 투명도(d4 · exit) · 교체 때는 나가는 사본(.toast-ghost)이 같은 자리에서 사라지는 동안 새 토스트가 들어온다 */
+:root .seed-snackbar__root { animation-duration: var(--seed-duration-d5); --seed-enter-translate-y: var(--seed-dimension-x1); --seed-enter-scale: 1; }
+:root .seed-snackbar__root:not([data-open]) { animation-duration: var(--seed-duration-d4); --seed-exit-scale: 1; }
+.toast-ghost { position: fixed; z-index: 2147483647; /* z: toast — design-rules 0-10k */ /* z: toast — design-rules 0-10k */ margin: 0; pointer-events: none; animation: toast-ghost-out var(--seed-duration-d4) var(--seed-timing-function-exit) both; }
+@keyframes toast-ghost-out { from { opacity: 1; } to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  :root .seed-snackbar__root { animation-duration: var(--seed-duration-d2); --seed-enter-translate-y: 0; }
+}
+
+/* 토스트 영역은 누름을 가로채지 않는다 — 토스트 본체만 받는다 (rv-75 · 막대 위로 올린 토스트의 빈 영역이 주 버튼을 막던 것) */
+:root .seed-snackbar-region { pointer-events: none; }
+:root .seed-snackbar-region .seed-snackbar__root { pointer-events: auto; }
+
+/* 브랜드 글꼴(design-rules 0-3b · asset-registry font--bookself-display): 큰 숫자 자리에만 — la(숫자 · 라틴) · ko(한글 · · · …) 자체 호스팅 · 대체 글꼴로 바로 보이고(swap) 도착하면 바뀐다 */
+@font-face {
+  font-family: "Bookself Display";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/hahmlet-display-la-700.woff2") format("woff2");
+  unicode-range: U+0000-00B6, U+00B8-00FF;
+}
+@font-face {
+  font-family: "Bookself Display";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/hahmlet-display-ko-700.woff2") format("woff2");
+  unicode-range: U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7AF, U+D7B0-D7FF, U+00B7, U+2026;
+}
+/* 큰 숫자 조각 한 곳 — 줄 높이는 부모 글자 단이 고정한다(글꼴이 바뀌어도 높이 불변) · 한 굵기 글꼴이라 합성 굵기 끔 */
+.op-display-number {
+  font-family: "Bookself Display", var(--seed-font-family);
+  font-weight: var(--seed-font-weight-bold);
+  font-synthesis: none;
+  font-variant-numeric: tabular-nums;
+}
+

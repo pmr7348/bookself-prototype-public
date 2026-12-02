@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "r16-login",
+  "phase": "after",
+  "screen": "login",
+  "state": "default",
+  "overlay": null,
+  "url": "/login?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:35092ab65e297409d8ce4cf8080a01cb5e137ad36bacc07a1e2a5ae077d7ed0b",
+  "measuredAt": "2026-11-12T15:26:00.720Z",
+  "screenshot": "design/04-build/evidence/r16-login--login--default@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"kakao-login-button\"]",
+      "index": 0,
+      "tag": "button.kakao-btn",
+      "text": "카카오로 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 630,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "span.kakao-btn__label",
+      "backgroundColor": "rgb(254, 229, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(254, 229, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 656
+          },
+          "rgb": "rgb(254, 229, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 656
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 16.42,
+        "surfaceOnBackdrop": 1.28,
+        "pixelSurfaceOnBackdrop": 1.28
+      }
+    },
+    {
+      "selector": "[data-testid=\"google-login-button\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "text": "Google로 계속하기",
+      "disabled": true,
+      "rect": {
+        "x": 16,
+        "y": 694,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 720
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 720
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.5,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"google-coming-soon-badge\"]",
+      "index": 0,
+      "tag": "span#google-coming-soon.seed-badge__root.seed-badge__root--size_medium",
+      "text": "준비 중",
+      "disabled": false,
+      "rect": {
+        "x": 299.8,
+        "y": 710,
+        "width": 43.2,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 305.8,
+            "y": 720
+          },
+          "rgb": "rgb(167, 171, 180)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 295.8,
+            "y": 720
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 2.3
+      }
+    }
+  ]
+}

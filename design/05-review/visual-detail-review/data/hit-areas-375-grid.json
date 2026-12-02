@@ -1,0 +1,78 @@
+[
+ {
+  "key": "books.wish-tab-grid",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.view-toggle__btn",
+    "tid": "view-toggle-list",
+    "text": "목록으로 보기",
+    "vis": [
+     36,
+     36
+    ],
+    "hit": [
+     44,
+     42
+    ],
+    "y": 278
+   },
+   {
+    "el": "button.view-toggle__btn",
+    "tid": "view-toggle-grid",
+    "text": "격자로 보기",
+    "vis": [
+     36,
+     36
+    ],
+    "hit": [
+     45,
+     42
+    ],
+    "y": 278
+   }
+  ]
+ },
+ {
+  "key": "books.wish-tab",
+  "w": 375,
+  "h": 812,
+  "small": [
+   {
+    "el": "button.view-toggle__btn",
+    "tid": "view-toggle-list",
+    "text": "목록으로 보기",
+    "vis": [
+     36,
+     36
+    ],
+    "hit": [
+     44,
+     42
+    ],
+    "y": 278
+   },
+   {
+    "el": "button.view-toggle__btn",
+    "tid": "view-toggle-grid",
+    "text": "격자로 보기",
+    "vis": [
+     36,
+     36
+    ],
+    "hit": [
+     45,
+     42
+    ],
+    "y": 278
+   }
+  ]
+ },
+ {
+  "key": "history.date-selected",
+  "w": 375,
+  "h": 812,
+  "small": []
+ }
+]

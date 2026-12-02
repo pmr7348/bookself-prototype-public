@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "h1",
+  "phase": "after",
+  "screen": "history",
+  "state": "default",
+  "overlay": null,
+  "url": "/history?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4fafd5b85da67307b93a62bf15773d4903ec7dfbf384aca70824f82a759e89b8",
+  "measuredAt": "2026-11-28T16:00:26.653Z",
+  "screenshot": "design/04-build/evidence/h1--history--default@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=main-topbar]",
+      "index": 0,
+      "tag": "header.main-topbar.hist__head",
+      "text": "히스토리 등록 기록 메모",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 0,
+        "width": 376,
+        "height": 56
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=history-view-toggle]",
+      "index": 0,
+      "tag": "div.seed-segmented-control__root.hist__toggle",
+      "text": "등록 기록 메모",
+      "disabled": false,
+      "rect": {
+        "x": 192.7,
+        "y": 8,
+        "width": 207.3,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.hist__toggle-lbl",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.hist__head"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 198.7,
+            "y": 28
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 188.7,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.11,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=history-view-records]",
+      "index": 0,
+      "tag": "label.seed-segmented-control__item",
+      "text": "등록 기록",
+      "disabled": false,
+      "rect": {
+        "x": 196.7,
+        "y": 12,
+        "width": 99.6,
+        "height": 32
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.hist__toggle-lbl",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "from": "div.seed-segmented-control__root.hist__toggle"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 202.7,
+            "y": 28
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 192.7,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.11,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=history-view-memos]",
+      "index": 0,
+      "tag": "label.seed-segmented-control__item",
+      "text": "메모",
+      "disabled": false,
+      "rect": {
+        "x": 296.4,
+        "y": 12,
+        "width": 99.6,
+        "height": 32
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.hist__toggle-lbl",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "from": "div.seed-segmented-control__root.hist__toggle"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 302.4,
+            "y": 28
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 292.4,
+            "y": 28
+          },
+          "rgb": "rgb(42, 48, 56)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.97,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 11.99
+      }
+    },
+    {
+      "selector": "[data-testid=history-summary]",
+      "index": 0,
+      "tag": "section.stat-summary",
+      "text": "총 등록 2023.05부터 기록 중 18 권 소장 책 정가 합계 182,",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 62,
+        "width": 376,
+        "height": 181
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 152.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 152.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

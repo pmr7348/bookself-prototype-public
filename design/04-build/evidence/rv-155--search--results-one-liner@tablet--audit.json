@@ -1,0 +1,381 @@
+{
+  "tool": "measure",
+  "tag": "rv-155",
+  "phase": "audit",
+  "screen": "search",
+  "state": "results-one-liner",
+  "overlay": null,
+  "url": "/search?state=results-one-liner",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:328ba1471d28c8087fa4439ba782d55ee1aea09eed3f8e78f4d90fa2dccfd9f3",
+  "measuredAt": "2026-11-24T14:19:41.802Z",
+  "screenshot": "design/04-build/evidence/rv-155--search--results-one-liner@tablet--audit.png",
+  "elements": [
+    {
+      "selector": ".search__list > li .book-card__cover",
+      "index": 0,
+      "tag": "span.cover.book-card__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 192,
+        "width": 56,
+        "height": 81.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.book-card__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 232.6
+          },
+          "rgb": "rgb(239, 231, 218)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 232.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.23
+      }
+    },
+    {
+      "selector": ".search__list > li .book-card__cover",
+      "index": 1,
+      "tag": "span.cover.book-card__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 396,
+        "y": 192,
+        "width": 56,
+        "height": 81.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.book-card__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 402,
+            "y": 232.6
+          },
+          "rgb": "rgb(214, 69, 69)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 392,
+            "y": 232.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 4.38
+      }
+    },
+    {
+      "selector": ".search__list > li .book-card__cover",
+      "index": 2,
+      "tag": "span.cover.book-card__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 330,
+        "width": 56,
+        "height": 81.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.book-card__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 370.6
+          },
+          "rgb": "rgb(37, 26, 73)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 370.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 15.88
+      }
+    },
+    {
+      "selector": ".search__list > li .book-card__cover",
+      "index": 3,
+      "tag": "span.cover.book-card__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 396,
+        "y": 330,
+        "width": 56,
+        "height": 81.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.book-card__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 402,
+            "y": 370.6
+          },
+          "rgb": "rgb(24, 32, 63)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 392,
+            "y": 370.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 15.94
+      }
+    },
+    {
+      "selector": ".search__list > li .book-card__title",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t5Bold",
+      "text": "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법",
+      "disabled": false,
+      "rect": {
+        "x": 92,
+        "y": 192,
+        "width": 280,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 98,
+            "y": 203
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 88,
+            "y": 203
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".search__list > li .book-card__title",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t5Bold",
+      "text": "마음의 지도",
+      "disabled": false,
+      "rect": {
+        "x": 464,
+        "y": 192,
+        "width": 280,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 470,
+            "y": 203
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 460,
+            "y": 203
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".search__list > li .book-card__title",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t5Bold",
+      "text": "오래된 별의 노래",
+      "disabled": false,
+      "rect": {
+        "x": 92,
+        "y": 330,
+        "width": 280,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 98,
+            "y": 341
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 88,
+            "y": 341
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".search__list > li .book-card__title",
+      "index": 3,
+      "tag": "span.seed-text.seed-text--textStyle_t5Bold",
+      "text": "밤의 도서관",
+      "disabled": false,
+      "rect": {
+        "x": 464,
+        "y": 330,
+        "width": 280,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 470,
+            "y": 341
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 460,
+            "y": 341
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

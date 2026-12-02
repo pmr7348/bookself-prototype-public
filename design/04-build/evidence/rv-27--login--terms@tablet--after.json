@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-27",
+  "phase": "after",
+  "screen": "login",
+  "state": "terms",
+  "overlay": null,
+  "url": "/login?state=terms",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:2aabab2d1593913fa7e5f62e0bca8adc791d9fd1a33c5647ef210e96dbd69363",
+  "measuredAt": "2026-11-10T14:35:35.228Z",
+  "screenshot": "design/04-build/evidence/rv-27--login--terms@tablet--after.png",
+  "elements": [
+    {
+      "selector": ".login__terms",
+      "index": 0,
+      "tag": "div.login__terms",
+      "text": "약관에 동의해 주세요 전체 동의 이용약관(필수) 보기 개인정보 처리방침(",
+      "disabled": false,
+      "rect": {
+        "x": 96,
+        "y": 64,
+        "width": 576,
+        "height": 883
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 102,
+            "y": 505.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 92,
+            "y": 505.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".sticky-action button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "동의하고 가입하기",
+      "disabled": true,
+      "rect": {
+        "x": 96,
+        "y": 960,
+        "width": 576,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-action"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 102,
+            "y": 986
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 92,
+            "y": 986
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

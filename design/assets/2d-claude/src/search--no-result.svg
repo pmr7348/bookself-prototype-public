@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- search no result · 2D 일러스트 · 물음표 책 + 돋보기 · TDS 이모지형 평면 2~3톤 -->
+  <!-- 모션용 그룹: #book · #lens(좌우로 찾는 움직임) · #question -->
+  <ellipse cx="60" cy="106" rx="32" ry="4" fill="#1F2A26" fill-opacity=".07"/>
+
+  <g id="book">
+    <rect x="28" y="30" width="46" height="72" rx="6" fill="#F5B83D"/>
+    <rect x="28" y="30" width="8" height="72" rx="3" fill="#E0A229"/>
+    <path d="M36 94h38v2a6 6 0 0 1-6 6H36v-8Z" fill="#F6F1E6"/>
+    <rect x="66" y="36" width="4" height="18" rx="2" fill="#FFFFFF" fill-opacity=".3"/>
+  </g>
+
+  <g id="question">
+    <path d="M47 52c0-5.5 4.5-9 9.5-9s9.5 3.4 9.5 8.4c0 4-2.4 5.8-4.6 7.2-1.9 1.2-2.9 2-2.9 4.2v1.2" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="58.5" cy="73" r="3.2" fill="#FFFFFF"/>
+  </g>
+
+  <g id="lens">
+    <rect x="86" y="80" width="9" height="22" rx="4.5" transform="rotate(-40 90.5 91)" fill="#2F3438"/>
+    <circle cx="80" cy="74" r="15" fill="#2E5E4E"/>
+    <circle cx="80" cy="74" r="10" fill="#E8F2EE"/>
+    <path d="M74 69a7 7 0 0 1 6-3.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

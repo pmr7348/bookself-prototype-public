@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "vd-05",
+  "phase": "audit",
+  "screen": "settings",
+  "state": "default",
+  "overlay": null,
+  "url": "/settings?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:2f4dc6ceddc7ecc7e7bb4acb0904b37b4a86066ac76cc87226a8f2fb9532319c",
+  "measuredAt": "2026-11-29T01:01:35.641Z",
+  "screenshot": "design/04-build/evidence/vd-05--settings--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".sub-bar",
+      "index": 0,
+      "tag": "div.sub-bar",
+      "text": "설정",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 28
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".sub-bar h1",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t6Bold",
+      "text": "설정",
+      "disabled": false,
+      "rect": {
+        "x": 56,
+        "y": 16,
+        "width": 31.1,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sub-bar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 62,
+            "y": 28
+          },
+          "rgb": "rgb(232, 232, 233)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 52,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.22
+      }
+    }
+  ]
+}

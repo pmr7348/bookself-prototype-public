@@ -1,0 +1,563 @@
+{
+ "tool": "playwright (audit browser reproduction · ux-auditor)",
+ "tag": "r65-switch-rapid",
+ "phase": "audit",
+ "measuredAt": "2026-11-28T16:35:10.960Z",
+ "viewport": "360x800 · no-preference · data-instant 제거",
+ "results": {
+  "mouseRapid": [
+   {
+    "t": 1175,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": true,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 1194,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": true,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 1226,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": true,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 1269,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 1305,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 1324,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 1348,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 1368,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 1413,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1443,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1474,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1506,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1537,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1570,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1600,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1631,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1663,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1694,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1725,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1756,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1787,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1821,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1850,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1881,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 1912,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   }
+  ],
+  "keyRepeat6x40ms": [
+   {
+    "t": 2865,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "history-view-records"
+   },
+   {
+    "t": 2906,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 2929,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 2954,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 2975,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3006,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "memos",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3041,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3070,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3099,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3130,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3162,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3192,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3223,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3255,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3287,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3317,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3347,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3378,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3410,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3442,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3474,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3506,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3536,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3567,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3599,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3630,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3662,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3694,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3725,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   },
+   {
+    "t": 3756,
+    "checked": [
+     true,
+     false
+    ],
+    "branch": "records",
+    "out": false,
+    "focus": "BODY"
+   }
+  ]
+ }
+}

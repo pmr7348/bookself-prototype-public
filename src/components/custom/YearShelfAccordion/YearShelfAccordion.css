@@ -1,0 +1,68 @@
+/* 합친 선반 아코디언: 연도마다 한 줄 = 위 1px 선 → 머리(48) → 접힘 책등 띠 / 펼침 선반 → (펼침) 날짜 목록. 머리 + 띠/선반 = 버튼 하나 */
+.acc__list { margin: 0 0 var(--seed-dimension-x4); padding: 0; list-style: none; }
+.acc-row { border-top: 1px solid var(--seed-color-stroke-neutral-muted); }
+.acc-row__btn { scroll-margin-top: var(--seed-dimension-x4); display: block; width: 100%; box-sizing: border-box; padding: 0; background: none; border: 0; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), opacity var(--seed-duration-d2); }
+.acc-row__btn:active { transform: scale(0.99); opacity: 0.7; }
+.acc-row__btn:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); border-radius: var(--seed-radius-r2); }
+.acc-row--sk .acc-row__btn { cursor: default; }
+.acc-row--sk .acc-row__btn:active { transform: none; opacity: 1; }
+
+/* 머리: 연도 · 권수 … 금액 · 화살표 (높이 x12) */
+.acc-row__head { display: flex; align-items: center; gap: var(--seed-dimension-x2); min-height: var(--seed-dimension-x12); box-sizing: border-box; }
+.acc-row--sk .acc-row__head { justify-content: space-between; }
+.acc-row__count { position: relative; display: inline-flex; flex: none; }
+.acc-row__price { margin-left: auto; white-space: nowrap; }
+.acc-row__price + .acc-row__chev { margin-left: 0; }
+.acc-row__chev { margin-left: auto; display: inline-flex; flex: none; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); color: var(--seed-color-fg-neutral-muted); }
+.acc-row__chev .glyph { width: 100%; height: 100%; transition: transform var(--seed-duration-d5) var(--seed-timing-function-easing); }
+.acc-row[data-open] .acc-row__chev .glyph { transform: rotate(180deg); }
+
+/* 펼침 선반: 위 여백 x2 → 책등 칸(x12 · 바닥 정렬) → 판 → 아래 여백 x2 */
+.acc-shelf { display: block; width: fit-content; max-width: 100%; padding-block: var(--seed-dimension-x2); }
+.acc-row--sk .acc-shelf, .acc-row--sk .acc-strip { width: 100%; }
+.acc-shelf__spines { display: flex; align-items: flex-end; gap: var(--seed-dimension-x0_5); height: var(--seed-dimension-x12); padding-inline: var(--seed-dimension-x3); box-sizing: border-box; }
+.acc-shelf__plate { display: block; height: var(--seed-dimension-x1_5); border-radius: var(--seed-radius-r1); background: var(--seed-color-bg-neutral-weak-pressed); transform-origin: left center; }
+.acc-row[data-recent] .acc-shelf__plate { height: var(--seed-dimension-x2); background: var(--seed-color-bg-neutral-inverted); box-shadow: inset 0 var(--seed-dimension-x0_5) 0 color-mix(in srgb, var(--seed-color-bg-neutral-inverted) 72%, var(--seed-color-palette-static-white)); }
+.acc-shelf__plate--sk { background: var(--seed-color-bg-neutral-weak); box-shadow: none; }
+.acc-sk-spine { flex: none; border-radius: var(--seed-radius-r0_5) var(--seed-radius-r0_5) 0 0 !important; }
+
+/* 북엔드 ┘ (CSS) — 마지막 책등 오른쪽 · 발 x3 × x1_5(책 쪽으로 눕는다) + 세로 판 x1_5 × x9 (세로 판 오른쪽 40% 는 어두운 톤) · 색 fg-neutral-subtle · 책등과 x0_5(flex 간격).
+   판 길이 = 책등 칸의 앞 여백 x3 + 책 + 북엔드 + 꼬리 x3(칸 오른쪽 안 여백) — 가득 찬 줄은 열 폭 전체 */
+.acc-shelf__bookend { position: relative; flex: none; width: calc(var(--seed-dimension-x3) + var(--seed-dimension-x1_5)); height: var(--seed-dimension-x9); }
+.acc-shelf__bookend[data-lean] { margin-left: var(--seed-dimension-x2); }
+.acc-shelf__bookend::before { content: ""; position: absolute; right: 0; bottom: 0; width: var(--seed-dimension-x1_5); height: var(--seed-dimension-x9); border-radius: var(--seed-radius-r0_5) var(--seed-radius-r0_5) 0 0; background: linear-gradient(to right, var(--seed-color-fg-neutral-subtle) 60%, color-mix(in srgb, var(--seed-color-fg-neutral-subtle) 82%, var(--seed-color-palette-static-black)) 60% 100%); }
+.acc-shelf__bookend::after { content: ""; position: absolute; left: 0; bottom: 0; width: var(--seed-dimension-x3); height: var(--seed-dimension-x1_5); background: var(--seed-color-fg-neutral-subtle); }
+
+/* 접힘 띠: 띠 칸(x3 · 바닥 정렬) → 띠 판(x0_5) → 아래 여백 x2 */
+.acc-strip { display: block; width: fit-content; max-width: 100%; padding-bottom: var(--seed-dimension-x2); }
+.acc-strip__spines { display: flex; align-items: flex-end; gap: var(--seed-dimension-x0_5); height: var(--seed-dimension-x3); padding-inline: var(--seed-dimension-x3); box-sizing: border-box; }
+/* 띠 판도 펼친 선반 판과 같은 길이 — 북엔드 자리(x5) + 꼬리를 비워 둔다(기대어 선 책이 있는 줄은 x2 더) */
+.acc-strip__spines { padding-inline-end: calc(var(--seed-dimension-x5) + var(--seed-dimension-x3)); }
+.acc-strip__spines[data-lean] { padding-inline-end: calc(var(--seed-dimension-x5) + var(--seed-dimension-x3) + var(--seed-dimension-x2)); }
+.acc-strip__plate { display: block; height: var(--seed-dimension-x0_5); background: var(--seed-color-bg-neutral-weak-pressed); transform-origin: left center; }
+.acc-row[data-recent] .acc-strip__plate { background: var(--seed-color-bg-neutral-inverted); }
+.acc-strip__plate--sk { background: var(--seed-color-bg-neutral-weak); }
+
+/* 모션 — 줄이 보일 때 한 번 (data-anim 은 컴포넌트가 준다 · off = 완성 상태) */
+.acc-row[data-anim="wait"] > .acc-row__btn { opacity: 0; }
+.acc-row[data-anim="drop"] .acc-row__head,
+.acc-row[data-anim="enter"] .acc-row__head { animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) backwards; }
+.acc-row[data-anim="drop"] .acc-shelf__plate { animation: acc-plate var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) backwards; }
+.acc-row[data-anim="drop"] .acc-shelf__bookend { animation: fade var(--seed-duration-d3) linear backwards; }
+.acc-row[data-anim="enter"] .acc-strip__plate { animation: acc-plate var(--seed-duration-d4) var(--seed-timing-function-enter-expressive) backwards; }
+.acc-row[data-anim="enter"] .acc-strip__spines { animation: fade-up var(--seed-duration-d4) var(--seed-timing-function-enter) backwards; }
+.acc-row[data-anim="fade"] .acc-shelf,
+.acc-row[data-anim="fade"] .acc-strip { animation: fade-up var(--seed-duration-d4) var(--seed-timing-function-enter) backwards; }
+@keyframes acc-plate { from { transform: scaleX(0); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .acc-row__btn:active { transform: none; }
+  .acc-row__chev .glyph { transition: none; }
+  .acc-row[data-anim="drop"] .acc-row__head,
+  .acc-row[data-anim="enter"] .acc-row__head,
+  .acc-row[data-anim="drop"] .acc-shelf__plate,
+  .acc-row[data-anim="drop"] .acc-shelf__bookend,
+  .acc-row[data-anim="enter"] .acc-strip__plate,
+  .acc-row[data-anim="enter"] .acc-strip__spines,
+  .acc-row[data-anim="fade"] .acc-shelf,
+  .acc-row[data-anim="fade"] .acc-strip { animation: fade var(--seed-duration-d2) linear backwards; animation-delay: 0s !important; }
+}

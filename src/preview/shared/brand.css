@@ -1,0 +1,98 @@
+/* 시안용 공통 스타일 — 두 안이 같은 값을 쓴다 (브랜드 색 · 글꼴 · 표지 · 책 관리 창 · 앱 셸 뼈대는 방향이 아니다) */
+
+/* 브랜드 색: PRD 9장 숲 초록 #2E5E4E — SEED 브랜드 변수 값만 덮어쓴다 (새 변수를 만들지 않는다) */
+html:root[data-seed-color-mode] {
+  --seed-color-bg-brand-solid: #2e5e4e;
+  --seed-color-bg-brand-solid-pressed: #254c3f;
+  --seed-color-bg-brand-weak: #e6efeb;
+  --seed-color-bg-brand-weak-pressed: #d3e3dc;
+  --seed-color-fg-brand: #2e5e4e;
+  --seed-color-fg-brand-contrast: #1f4236;
+  --seed-color-stroke-brand-solid: #2e5e4e;
+  --seed-color-stroke-brand-weak: #a9c6ba;
+  --seed-color-bg-critical-solid: #eb003b;
+  --seed-color-fg-critical: #eb003b;
+  /* 글꼴: Pretendard Variable 을 맨 앞 (main.tsx 가 pretendard 패키지 CSS 를 불러온다) */
+  --seed-font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+}
+
+html, body { margin: 0; color: var(--seed-color-fg-neutral); font-family: var(--seed-font-family); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; }
+h1, h2, h3, p { margin: 0; }
+.num { font-variant-numeric: tabular-nums; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- 앱 셸 — 높이 100dvh 고정 · 본문만 내부 스크롤 · 내비는 셸 아래/왼쪽에 붙는다 ---------- */
+.shell {
+  position: relative; box-sizing: border-box; height: 100dvh; overflow: hidden;
+  max-width: var(--layout-content-max-width); margin-inline: auto;
+}
+.shell__main { height: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.shell__main::-webkit-scrollbar { display: none; }
+
+/* ---------- 표지 — 모든 목록에서 같은 비율(400:580) · 같은 모서리 · 안쪽 얇은 테두리 + 바깥 그림자(흰 표지 구분) ---------- */
+.cover {
+  position: relative; display: block; flex: none; aspect-ratio: 400 / 580; overflow: hidden;
+  border-radius: var(--seed-radius-r1); background: var(--seed-color-bg-neutral-weak); box-shadow: var(--seed-shadow-s1);
+}
+.cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cover::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--seed-color-stroke-neutral-muted); pointer-events: none; }
+.cover__none {
+  display: grid; place-items: center; width: 100%; height: 100%; color: var(--seed-color-fg-disabled);
+  background: linear-gradient(90deg, var(--seed-color-bg-neutral-weak-pressed) 0 6%, var(--seed-color-bg-neutral-weak) 6% 100%);
+}
+.cover__none svg { width: 36%; height: auto; }
+
+.empty { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x1); padding: var(--seed-dimension-x16) var(--seed-dimension-x4); text-align: center; }
+.empty img { margin-bottom: var(--seed-dimension-x3); }
+
+/* ---------- 소유 상태 분할 탭 — 선택은 브랜드 초록 채움 (Figma) ---------- */
+.seg.seed-segmented-control__root { background-color: var(--seed-color-bg-layer-default); box-shadow: inset 0 0 0 1px var(--seed-color-stroke-neutral-muted); }
+.seg .seed-segmented-control__item { min-width: 0; padding-inline: var(--seed-dimension-x2); min-height: var(--seed-dimension-x10); font-size: var(--seed-font-size-t4); font-weight: var(--seed-font-weight-medium); }
+.seg .seed-segmented-control__indicator { background-color: var(--seed-color-bg-brand-solid); box-shadow: none; transition-timing-function: var(--seed-timing-function-easing); }
+.seg .seed-segmented-control__item:is(:checked, [data-checked]) { color: var(--seed-color-fg-neutral-inverted); font-weight: var(--seed-font-weight-bold); background-color: transparent !important; box-shadow: none !important; }
+.seg .seed-segmented-control__item:not(:is(:checked, [data-checked])) { background-color: transparent !important; box-shadow: none !important; color: var(--seed-color-fg-neutral); }
+
+/* ---------- 책 관리 창 (시트 · 모달 · 패널 공용) ---------- */
+.mg-sheet, .mg-panel { display: flex; flex-direction: column; gap: var(--seed-dimension-x5); padding-bottom: var(--seed-dimension-x2); }
+.mg-head { position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x1_5); text-align: center; }
+.mg-cover { width: calc(var(--seed-dimension-x16) * 2); margin: var(--seed-dimension-x2) 0 var(--seed-dimension-x2_5); box-shadow: var(--seed-shadow-s2); }
+.mg-title { font-size: var(--seed-font-size-t6); line-height: var(--seed-line-height-t6); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); text-wrap: balance; }
+.mg-meta { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: var(--seed-dimension-x2); font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); color: var(--seed-color-fg-neutral-subtle); }
+.mg-meta i { width: 1px; height: var(--seed-dimension-x3); background: var(--seed-color-stroke-neutral-muted); }
+.mg-price { display: flex; align-items: baseline; gap: var(--seed-dimension-x1); margin-top: var(--seed-dimension-x2); }
+.mg-link { margin-left: var(--seed-dimension-x2); font-size: var(--seed-font-size-t4); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-informative); text-decoration: none; }
+.mg-trash {
+  position: absolute; top: 0; right: 0; display: grid; place-items: center; width: var(--seed-dimension-x12); height: var(--seed-dimension-x12);
+  border-radius: var(--seed-radius-r3); border: 1px solid var(--seed-color-stroke-neutral-muted); background: var(--seed-color-bg-layer-default); color: var(--seed-color-fg-neutral-subtle); cursor: pointer;
+  transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), background-color var(--seed-duration-d3) var(--seed-timing-function-easing);
+}
+.mg-trash:active { transform: scale(0.94); background: var(--seed-color-bg-neutral-weak); }
+.mg-trash:focus-visible { outline: 2px solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+.mg-controls { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); }
+.mg-group { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.mg-chips { display: flex; flex-wrap: wrap; gap: var(--seed-dimension-x2); }
+.mg-ico { display: inline-flex; flex: none; width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+.mg-ico svg { width: 100%; height: 100%; }
+/* 평가 칩: 한 줄 3칸 (줄바꿈 없음) — 「읽음」 계열을 고르는 순간 이 묶음이 나타난다 (위에서 내려오듯 들어오고 칩은 차례로) */
+.mg-chips--rate { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--seed-dimension-x1_5); }
+.mg-chips--rate > button { width: 100%; justify-content: center; gap: var(--seed-dimension-x1); padding-inline: var(--seed-dimension-x2); white-space: nowrap; }
+.mg-rate { animation: mg-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.mg-rate .mg-chips--rate > button { animation: mg-pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) both; animation-delay: calc(var(--seed-duration-d3) + var(--i, 0) * var(--seed-duration-d2)); }
+@keyframes mg-in { from { opacity: 0; transform: translateY(calc(var(--seed-dimension-x2) * -1)); } to { opacity: 1; transform: none; } }
+@keyframes mg-pop { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+
+/* ---------- 상태 필터 칩 줄 (「내 책」 탭) ---------- */
+.flt { display: flex; gap: var(--seed-dimension-x2); overflow-x: auto; scrollbar-width: none; padding-block: var(--seed-dimension-x0_5); animation: mg-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.flt::-webkit-scrollbar { display: none; }
+.flt > button { flex: none; }
+.empty--filtered { gap: var(--seed-dimension-x2); }
+.empty--filtered > button { margin-top: var(--seed-dimension-x2); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: var(--seed-duration-d2) !important; transition-duration: var(--seed-duration-d2) !important; }
+}
+
+/* rv-01 스낵바: 행동 글자(SEED 가 fg-brand 를 씀)가 어두운 면 위 초록으로 1.79:1 → 이 범위에서만 fg-brand 값을 밝은 글자색(fg-neutral-inverted)으로 덮는다 + 굵게 밑줄 · 터치 영역 48 (카탈로그 밖 — 사용자 확인) */
+.seed-snackbar__root { --seed-color-fg-brand: var(--seed-color-fg-neutral-inverted); }
+.seed-snackbar__actionButton { min-height: var(--seed-dimension-x12); margin-block: calc(var(--seed-dimension-x2_5) * -1); padding-inline: var(--seed-dimension-x2); text-decoration: underline; text-underline-offset: var(--seed-dimension-x0_5); }

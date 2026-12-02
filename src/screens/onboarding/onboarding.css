@@ -1,0 +1,2 @@
+/* 온보딩은 로그인 전 전체 화면 — 셸 본문이 높이를 그대로 채우고 안쪽 틀(OnboardingPager)이 열을 정한다 */
+.onb-screen { display: flex; flex-direction: column; overflow: hidden; }

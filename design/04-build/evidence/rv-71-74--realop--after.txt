@@ -1,0 +1,2 @@
+url http://127.0.0.1:5853/books own tab selected: true filter pressed: true
+{"btnClass":"seed-action-button seed-action-button--variant_neutralOutline seed-action-button--size_large seed-action-button--layout_withText seed-action-button--size_large-layout_withText seed-scale-feedback","btnBorder":"rgba(0, 0, 0, 0.063) 1px","btnColor":"rgb(26, 28, 32)","btnH":52,"capColor":"rgb(85, 93, 109)","capSize":"13px","capWeight":"400"}

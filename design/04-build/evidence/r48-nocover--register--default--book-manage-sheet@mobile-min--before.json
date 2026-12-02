@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "r48-nocover",
+  "phase": "before",
+  "screen": "register",
+  "state": "default",
+  "overlay": "book-manage-sheet",
+  "url": "/register?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:b1379db292c6c08529b2a34da4a98fb5e1eac22e46557f85fe5732005e136afa",
+  "measuredAt": "2026-11-22T15:17:42.775Z",
+  "screenshot": "design/04-build/evidence/r48-nocover--register--default--book-manage-sheet@mobile-min--before.png",
+  "elements": [
+    {
+      "selector": ".manage__cover",
+      "index": 0,
+      "tag": "span.cover.manage__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 108,
+        "y": 72,
+        "width": 144,
+        "height": 208.8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.manage__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 114,
+            "y": 176.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 104,
+            "y": 176.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".manage__cover .cover__none svg",
+      "index": 0,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 170,
+        "y": 166.4,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.cover.manage__cover"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 175,
+            "y": 176.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 166,
+            "y": 176.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.11,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".manage__title",
+      "index": 0,
+      "tag": "h2.manage__title",
+      "text": "새벽 세 시의 서점",
+      "disabled": false,
+      "rect": {
+        "x": 119.3,
+        "y": 296.8,
+        "width": 121.4,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.manage__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 125.3,
+            "y": 308.8
+          },
+          "rgb": "rgb(27, 29, 33)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 115.3,
+            "y": 308.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 16.88
+      }
+    }
+  ]
+}

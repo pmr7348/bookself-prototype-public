@@ -1,0 +1,74 @@
+{
+ "mobile": {
+  "display": "block",
+  "textWrap": "balance",
+  "wordBreak": "keep-all",
+  "box": {
+   "w": 279,
+   "h": 18,
+   "x": 16
+  },
+  "lines": [
+   {
+    "text": "검색에서 한눈에 보이게 50자까지 쓸 수 있어요",
+    "width": 237.3
+   }
+  ]
+ },
+ "mobile-min": {
+  "display": "block",
+  "textWrap": "balance",
+  "wordBreak": "keep-all",
+  "box": {
+   "w": 264,
+   "h": 18,
+   "x": 16
+  },
+  "lines": [
+   {
+    "text": "검색에서 한눈에 보이게 50자까지 쓸 수 있어요",
+    "width": 237.3
+   }
+  ]
+ },
+ "tablet": {
+  "display": "block",
+  "textWrap": "balance",
+  "wordBreak": "keep-all",
+  "box": {
+   "w": 214,
+   "h": 36,
+   "x": 445
+  },
+  "lines": [
+   {
+    "text": "검색에서 한눈에 보이게 ",
+    "width": 118.9
+   },
+   {
+    "text": "50자까지 쓸 수 있어요",
+    "width": 115.2
+   }
+  ]
+ },
+ "tablet-landscape": {
+  "display": "block",
+  "textWrap": "balance",
+  "wordBreak": "keep-all",
+  "box": {
+   "w": 222,
+   "h": 36,
+   "x": 697
+  },
+  "lines": [
+   {
+    "text": "검색에서 한눈에 보이게 ",
+    "width": 118.9
+   },
+   {
+    "text": "50자까지 쓸 수 있어요",
+    "width": 115.2
+   }
+  ]
+ }
+}

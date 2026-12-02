@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "r45-hl",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "return-toast-view",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:674a0ee5fb3b19b78527725712ce21355b1ea45b109e89ee8cdf8a1bbe21c5d8",
+  "measuredAt": "2026-11-22T14:20:22.184Z",
+  "screenshot": "design/04-build/evidence/r45-hl--books--default--return-toast-view@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=book-card-highlight]",
+      "index": 0,
+      "tag": "li",
+      "text": "작은 습관의 과학 정민재 없지만 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 289.2,
+        "width": 343,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 337.8
+          },
+          "rgb": "rgb(255, 212, 59)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 337.8
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.29
+      }
+    },
+    {
+      "selector": "[data-testid=toast-view-button]",
+      "index": 0,
+      "tag": "button.seed-snackbar__actionButton.seed-snackbar__actionButton--variant_default",
+      "text": "내 책에서 보기",
+      "disabled": false,
+      "rect": {
+        "x": 261.9,
+        "y": 680,
+        "width": 95.1,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-snackbar__actionButton.seed-snackbar__actionButton--variant_default",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "div.seed-snackbar__root.seed-snackbar__root--variant_default"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 267.9,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 257.9,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=return-toast]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "읽은 기록으로 남겼어요 되돌리기 내 책에서 보기",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 661,
+        "width": 359,
+        "height": 67
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 694.5
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 694.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

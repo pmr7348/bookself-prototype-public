@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-121",
+  "phase": "audit",
+  "screen": "register",
+  "state": "default",
+  "overlay": "already-in-queue-toast",
+  "url": "/register?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f42a3e7e614631040096a17cdb354678fd3eeb2e8e0d3ef24fbbc32243e2f03a",
+  "measuredAt": "2026-11-20T00:30:10.351Z",
+  "screenshot": "design/04-build/evidence/rv-121--register--default--already-in-queue-toast@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"already-in-queue-toast\"]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "이미 대기에 있어요 대기 확인하기",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 680,
+        "width": 359,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 704
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=\"already-in-queue-toast\"] button",
+      "index": 0,
+      "tag": "button.seed-snackbar__actionButton.seed-snackbar__actionButton--variant_default",
+      "text": "대기 확인하기",
+      "disabled": false,
+      "rect": {
+        "x": 265.2,
+        "y": 680,
+        "width": 91.8,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-snackbar__actionButton.seed-snackbar__actionButton--variant_default",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "div.seed-snackbar__root.seed-snackbar__root--variant_default"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 271.2,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 261.2,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-snackbar__root",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "이미 대기에 있어요 대기 확인하기",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 680,
+        "width": 359,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 704
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

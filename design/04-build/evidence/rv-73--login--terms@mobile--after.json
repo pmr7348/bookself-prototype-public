@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-73",
+  "phase": "after",
+  "screen": "login",
+  "state": "terms",
+  "overlay": null,
+  "url": "/login?state=terms",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:24f6bdebb474565c38aec1a82d012e8a39c19abdb946e0b4bd7b292afde01330",
+  "measuredAt": "2026-11-12T13:05:55.835Z",
+  "screenshot": "design/04-build/evidence/rv-73--login--terms@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"agree-and-signup\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "동의하고 가입하기",
+      "disabled": true,
+      "rect": {
+        "x": 16,
+        "y": 748,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-action"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 774
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 774
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

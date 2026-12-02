@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "r44-tabs",
+  "phase": "after",
+  "screen": "books",
+  "state": "wish-tab",
+  "overlay": null,
+  "url": "/books?state=wish-tab",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:d1e7460cfa94c50d5bc293339a03cc8304846301b5014609b9503c33ae38ce82",
+  "measuredAt": "2026-11-22T13:27:00.509Z",
+  "screenshot": "design/04-build/evidence/r44-tabs--books--wish-tab@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=tab-own]",
+      "index": 0,
+      "tag": "button#tabs:own:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "text": "내 책",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 48,
+        "width": 114.3,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button#tabs:own:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 70
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 70
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=tab-borrowed]",
+      "index": 0,
+      "tag": "button#tabs:borrowed:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "text": "빌린 책",
+      "disabled": false,
+      "rect": {
+        "x": 130.3,
+        "y": 48,
+        "width": 114.3,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button#tabs:borrowed:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 136.3,
+            "y": 70
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 126.3,
+            "y": 70
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=tab-wish]",
+      "index": 0,
+      "tag": "button#tabs:wish:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "text": "사고 싶은 책",
+      "disabled": false,
+      "rect": {
+        "x": 244.7,
+        "y": 48,
+        "width": 114.3,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button#tabs:wish:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 250.7,
+            "y": 70
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 240.7,
+            "y": 70
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".list-header",
+      "index": 0,
+      "tag": "header.list-header",
+      "text": "내 서재 14 권 지금 읽는 중 6권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 24
+          },
+          "rgb": "rgb(219, 220, 224)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 24
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.37
+      }
+    },
+    {
+      "selector": "[data-testid=reading-entry]",
+      "index": 0,
+      "tag": "a.reading-entry",
+      "text": "지금 읽는 중 6권",
+      "disabled": false,
+      "rect": {
+        "x": 247,
+        "y": 2,
+        "width": 112,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 253,
+            "y": 24
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 243,
+            "y": 24
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

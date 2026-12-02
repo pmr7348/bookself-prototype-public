@@ -1,0 +1,4 @@
+.about { padding-top: var(--seed-dimension-x4); padding-bottom: var(--seed-dimension-x12); }
+.about__article { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); text-wrap: pretty; }
+.about__divider { margin-block: var(--seed-dimension-x1); }
+.about__replay { width: 100%; margin-top: var(--seed-dimension-x8); }

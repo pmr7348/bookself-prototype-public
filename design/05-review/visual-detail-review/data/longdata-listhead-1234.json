@@ -1,0 +1,78 @@
+[
+ {
+  "rt": "books.default.filter-read-not-owned+filter-record-toggle",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many--books--default--filter-read-not-owned+filter-record-toggle@360x800.png",
+  "docOverflow": 0,
+  "over": [
+   {
+    "t": "전체",
+    "cls": "seed-chip__label",
+    "r": [
+     -40,
+     117,
+     40,
+     19
+    ],
+    "anc": "filter-bar__chips",
+    "ar": [
+     0,
+     360
+    ]
+   }
+  ],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "books.default.filter-reading+filter-record-toggle",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many--books--default--filter-reading+filter-record-toggle@360x800.png",
+  "docOverflow": 0,
+  "over": [
+   {
+    "t": "없지만 읽음",
+    "cls": "seed-chip__label",
+    "r": [
+     320,
+     117,
+     80,
+     19
+    ],
+    "anc": "filter-bar__chips",
+    "ar": [
+     0,
+     360
+    ]
+   }
+  ],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "books.default.filter-read-not-owned+filter-record-toggle",
+  "w": 414,
+  "h": 896,
+  "f": "shots/long-many--books--default--filter-read-not-owned+filter-record-toggle@414x896.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "books.default.filter-reading+filter-record-toggle",
+  "w": 414,
+  "h": 896,
+  "f": "shots/long-many--books--default--filter-reading+filter-record-toggle@414x896.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ }
+]

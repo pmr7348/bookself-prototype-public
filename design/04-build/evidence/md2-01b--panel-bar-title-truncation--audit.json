@@ -1,0 +1,63 @@
+{
+  "tool": "playwright (ux-auditor 회차 2 · measure 와 같은 수준의 브라우저 측정)",
+  "phase": "audit",
+  "codeHash": "sha256:feecb629ea165d06f4cbbed0ebd4f81a7a2f2ebf5d673c493c1bec6f2124f660",
+  "measuredAt": "2026-11-27T17:31:50.672Z",
+  "title": "이것이 UX/UI 디자인이다",
+  "rows": [
+    {
+      "path": "history 패널",
+      "h": 720,
+      "title": [
+        {
+          "cls": "memo-bar__title-txt",
+          "w": 162,
+          "sw": 182,
+          "cw": 162,
+          "text": "이것이 UX/UI 디자인이다",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "path": "books 패널",
+      "h": 720,
+      "title": [
+        {
+          "cls": "memo-bar__title-txt",
+          "w": 181.9375,
+          "sw": 182,
+          "cw": 182,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "path": "history 패널",
+      "h": 900,
+      "title": [
+        {
+          "cls": "memo-bar__title-txt",
+          "w": 154,
+          "sw": 182,
+          "cw": 154,
+          "text": "이것이 UX/UI 디자인이다",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "path": "books 패널",
+      "h": 900,
+      "title": [
+        {
+          "cls": "memo-bar__title-txt",
+          "w": 181.9375,
+          "sw": 182,
+          "cw": 182,
+          "truncated": false
+        }
+      ]
+    }
+  ]
+}

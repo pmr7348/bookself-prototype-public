@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-14",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "delete-confirm",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:cc0fed1dee24ebe56269ae69ed92157607f454bf7f2dfe72568a0d0ec4a6472c",
+  "measuredAt": "2026-11-10T13:11:34.013Z",
+  "screenshot": "design/04-build/evidence/rv-14--books--default--delete-confirm@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=delete-dialog] button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "취소",
+      "disabled": false,
+      "rect": {
+        "x": 42.8,
+        "y": 406,
+        "width": 289.5,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 48.8,
+            "y": 432
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 38.8,
+            "y": 432
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=delete-dialog] button",
+      "index": 1,
+      "tag": "button.seed-action-button.seed-action-button--variant_criticalSolid",
+      "text": "삭제",
+      "disabled": false,
+      "rect": {
+        "x": 42.8,
+        "y": 466,
+        "width": 289.5,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_criticalSolid",
+      "backgroundColor": "rgb(235, 0, 59)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium"
+      },
+      "surface": "rgb(235, 0, 59)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 48.8,
+            "y": 492
+          },
+          "rgb": "rgb(235, 0, 59)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 38.8,
+            "y": 492
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.57,
+        "surfaceOnBackdrop": 4.57,
+        "pixelSurfaceOnBackdrop": 4.57
+      }
+    },
+    {
+      "selector": "[data-testid=delete-dialog]",
+      "index": 0,
+      "tag": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium",
+      "text": "이 책을 삭제할까요? 목록과 히스토리에서 모두 사라지고 되돌릴 수 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 18.8,
+        "y": 270,
+        "width": 337.5,
+        "height": 272
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_2_-title.seed-content-dialog__title.seed-content-dialog__title--size_medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 24.8,
+            "y": 406
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 14.8,
+            "y": 406
+          },
+          "rgb": "rgb(139, 139, 139)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.41
+      }
+    }
+  ]
+}

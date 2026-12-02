@@ -1,0 +1,38 @@
+{
+  "tool": "playwright 스크립트(읽기만 · 서버 5853 · 코드 변경 없음) — 라운드 67 ux-auditor",
+  "bulkSelect375": {
+    "init": [false, false, false],
+    "clickRow0Title": [true, false, false],
+    "clickRow1RightEnd": [true, true, false],
+    "clickRow1BottomEdge": [true, false, false],
+    "selectedRowBefore": "rgb(243, 244, 245) (data-selected 행만)",
+    "rapid7ClicksRow2": { "before": false, "after": true },
+    "holdSpace10RepeatsRow0": { "before": true, "after": false },
+    "pageErrors": 0
+  },
+  "longTitles": {
+    "kinds": ["ja", "en(띄어쓰기 없음)", "ko(띄어쓰기 없음)", "ko(띄어쓰기 있음)"],
+    "register.queue": "360 · 1024 모두 제목 1줄 말줄임(ellipsis) · 높이 22 · 제목 오른쪽 끝 < 조작 자리 왼쪽 끝 · 가로 넘침 0",
+    "register.bulk-select": "360 · 1024 모두 제목 1줄 말줄임 · 행 밖 0 · 가로 넘침 0",
+    "regression360": "books.default · search.results · history.default · books.reading-now · books.wish-tab · books.grid 긴 제목(en · ko 띄어쓰기) 가로 넘침 0 · 화면 밖 글 0"
+  },
+  "count1234": {
+    "books.default@360": { "shelf-count(머리)": "1234", "reading-entry": "지금 읽는 중 685권", "list-count": "내 책 893권", "hOverflow": 0 },
+    "books.default@1024": { "shelf-count(머리)": "1234", "hOverflow": 0 },
+    "screenshot": "design/05-review/history/r67-data/books-head-1234@360.png"
+  },
+  "textZoom": {
+    "method": "html font-size 125% · 150% (SEED 글자 토큰이 rem 기준이라 실제 글자 키움과 같은 방향)",
+    "my.default@360 125%": "숫자 단계 3 · 숫자 · 「권」 · 라벨 모두 칸 안",
+    "my.default@360 150%": "숫자 단계 3 · 「권」 아래 줄 · 숫자 오른쪽 끝이 칸 테두리에 닿거나 1 넘음 · 「사고 싶은 책」 라벨이 칸 오른쪽 테두리 밖으로 나감(화면 안)",
+    "my.default@375 150%": "같은 꼴 — 「사고 싶은 책」 라벨 칸 밖",
+    "screenshot": "design/05-review/history/r67-data/my-shelf-textzoom150@360.png"
+  },
+  "panel": {
+    "768x1024 memo-list-from-feed": "패널 아랫선 ↔ 탭 막대 윗선 16",
+    "820x1180 memo-list-from-feed": "16",
+    "1024x768": "패널 아랫선 ↔ 화면 끝 48(그대로)"
+  },
+  "tabEmpty375": { "viewToggleVisible": true, "clickGrid": "aria-pressed list true→false · grid false→true · 안내 화면 그대로 · 기록 토글 없음" },
+  "memoEditChipRow": { "375": "줄 0~375 · 첫 칩 16", "640": "줄 8~632 · 첫 칩 24", "720": "줄 48~672 · 첫 칩 64", "767": "줄 71.5~695.5 · 첫 칩 87.5", "note": "첫 칩 = 열 선(규칙대로) · 줄 끝은 화면 끝이 아니라 열 상자 끝" }
+}

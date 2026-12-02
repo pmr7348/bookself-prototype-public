@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-73",
+  "phase": "after",
+  "screen": "register",
+  "state": "bulk-done",
+  "overlay": "bulk-undone-toast",
+  "url": "/register?state=bulk-done",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:2fff17f0e11e6ada2fe0e51f71c462e3a32dee91ec9055d566c6f8d0603afd63",
+  "measuredAt": "2026-11-12T13:06:29.147Z",
+  "screenshot": "design/04-build/evidence/rv-73--register--bulk-done--bulk-undone-toast@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"bulk-undone-toast\"]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "등록을 취소했어요",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 607,
+        "width": 359,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 629
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 629
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=\"sticky-action-bar\"]",
+      "index": 0,
+      "tag": "div.sticky-action",
+      "text": "상태 적용",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 659,
+        "width": 375,
+        "height": 77
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 697.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 697.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

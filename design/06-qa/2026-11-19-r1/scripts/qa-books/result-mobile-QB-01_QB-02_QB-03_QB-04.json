@@ -1,0 +1,366 @@
+{
+ "QB-01": [
+  [
+   "open",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-done",
+     "format-paper",
+     "rating-good"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "->borrowed",
+   {
+    "pressed": [
+     "ownership-borrowed",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": true,
+    "returnBtn": true
+   }
+  ],
+  [
+   "->wish",
+   {
+    "pressed": [
+     "ownership-wish"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "->own",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-done",
+     "format-paper",
+     "rating-good"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "db",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "good",
+    "br": false,
+    "at": "2024-12-08"
+   }
+  ],
+  [
+   "toast",
+   null
+  ],
+  [
+   "card",
+   "마음의 지도 최은서 읽음 좋아요"
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-02": [
+  [
+   "before",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "good",
+    "br": false,
+    "at": "2024-12-08"
+   }
+  ],
+  [
+   "db-after",
+   {
+    "o": "wish",
+    "s": null,
+    "f": null,
+    "r": null,
+    "br": false,
+    "at": "2024-12-08"
+   }
+  ],
+  [
+   "toast",
+   {
+    "id": "moved-out-toast",
+    "text": "살 책으로 바꾸고 독서 상태 · 형식 · 평가를 지웠어요 되돌리기 살 책에서 보기",
+    "buttons": [
+     "되돌리기",
+     "살 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "listcount",
+   "내 책 7권"
+  ],
+  [
+   "db-undo",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "good",
+    "br": false,
+    "at": "2024-12-08"
+   }
+  ],
+  [
+   "listcount-undo",
+   "내 책 8권"
+  ],
+  [
+   "card-undo",
+   "마음의 지도 최은서 읽음 좋아요"
+  ],
+  [
+   "wish-list",
+   [
+    "돈의 흐름을 읽는 법",
+    "우주를 여행하는 아이",
+    "생각의 정원"
+   ]
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-03": [
+  [
+   "before",
+   {
+    "o": "own",
+    "s": "reading",
+    "f": "ebook",
+    "r": null,
+    "br": false,
+    "at": "2025-10-05"
+   }
+  ],
+  [
+   "sheet",
+   {
+    "pressed": [
+     "ownership-borrowed",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": true,
+    "returnBtn": true
+   }
+  ],
+  [
+   "db",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2025-10-05"
+   }
+  ],
+  [
+   "toast",
+   {
+    "id": "moved-out-toast",
+    "text": "빌린 책으로 바꿨어요 빌린 책에서 보기",
+    "buttons": [
+     "빌린 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "borrowed-list",
+   [
+    "느리게 걷는 법",
+    "작은 습관의 과학",
+    "여름의 끝에서"
+   ],
+   "빌린 책 3권"
+  ],
+  [
+   "card",
+   "느리게 걷는 법 한도윤 대여중"
+  ],
+  [
+   "reading-list",
+   [
+    "바다가 보이는 부엌",
+    "밤의 도서관",
+    "느리게 걷는 법",
+    "작은 습관의 과학",
+    "여름의 끝에서"
+   ],
+   "읽는 책 5권"
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-04": [
+  [
+   "wish-head",
+   "살 책 3권",
+   "정가 합계 55,800 원"
+  ],
+  [
+   "sheet",
+   {
+    "pressed": [
+     "ownership-wish"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "sheet->own",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-before",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "db",
+   {
+    "o": "own",
+    "s": "before",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2025-11-01"
+   }
+  ],
+  [
+   "toast",
+   {
+    "id": "moved-out-toast",
+    "text": "내 책으로 바꿨어요 내 책에서 보기",
+    "buttons": [
+     "내 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "wish-head2",
+   "살 책 2권",
+   "정가 합계 37,000 원"
+  ],
+  [
+   "db2",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2025-10-19"
+   }
+  ],
+  [
+   "wish-head3",
+   "살 책 1권",
+   "정가 합계 22,000 원"
+  ],
+  [
+   "counts",
+   {
+    "own": 9,
+    "borrowed": 3,
+    "wish": 1,
+    "reading": 6,
+    "total": 13,
+    "wishSum": 22000
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ]
+}

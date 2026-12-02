@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="#FFD43B"/>
+<text x="34" y="150" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="84" font-weight="900" fill="#111" letter-spacing="-3">작은</text>
+<text x="34" y="240" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="84" font-weight="900" fill="#111" letter-spacing="-3">습관의</text>
+<text x="34" y="330" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="84" font-weight="900" fill="#111" letter-spacing="-3">과학</text>
+<g fill="#111"><circle cx="262" cy="372" r="3"/><circle cx="282" cy="372" r="3"/><circle cx="302" cy="372" r="3"/><circle cx="322" cy="372" r="3"/><circle cx="342" cy="372" r="3"/><circle cx="262" cy="392" r="3"/><circle cx="282" cy="392" r="3"/><circle cx="302" cy="392" r="3"/><circle cx="322" cy="392" r="3"/><circle cx="342" cy="392" r="3"/><circle cx="262" cy="412" r="3"/><circle cx="282" cy="412" r="3"/><circle cx="302" cy="412" r="3"/><circle cx="322" cy="412" r="3"/><circle cx="342" cy="412" r="3"/><circle cx="262" cy="432" r="3"/><circle cx="282" cy="432" r="3"/><circle cx="302" cy="432" r="3"/><circle cx="322" cy="432" r="3"/><circle cx="342" cy="432" r="3"/><circle cx="262" cy="452" r="3"/><circle cx="282" cy="452" r="3"/><circle cx="302" cy="452" r="3"/><circle cx="322" cy="452" r="3"/><circle cx="342" cy="452" r="7"/></g>
+<rect x="0" y="500" width="400" height="80" fill="#111"/>
+<text x="34" y="548" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" font-weight="700" fill="#FFD43B">정민재 지음</text>
+<text x="366" y="548" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="end">1% 매일 나아지는 법</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

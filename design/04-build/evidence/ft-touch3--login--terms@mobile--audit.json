@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "ft-touch3",
+  "phase": "audit",
+  "screen": "login",
+  "state": "terms",
+  "overlay": null,
+  "url": "/login?state=terms",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:634a536ca17bfc2623828289c56a871675f063f434f80a5dc7e4dba73d4dba41",
+  "measuredAt": "2026-11-11T12:40:41.099Z",
+  "screenshot": "design/04-build/evidence/ft-touch3--login--terms@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=terms-view-service]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "보기",
+      "disabled": false,
+      "rect": {
+        "x": 306.8,
+        "y": 189,
+        "width": 52.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 312.8,
+            "y": 207
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 302.8,
+            "y": 207
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "flow": "F7 · 첫 방문 (flows F7 · ft-03 · 07 · 10 · 15 · 22)",
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "date": "2026-11-11",
+  "method": "Playwright 실제 조작(클릭 · 입력 · 뒤로) — 개발 서버 http://localhost:5853 · msw",
+  "stepsPassed": "10/10",
+  "pageErrorsAndHttpFailures": [
+    "HTTP 401 /api/me",
+    "HTTP 401 /api/me"
+  ],
+  "steps": [
+    {
+      "step": "1 구글로 계속 → 약관",
+      "result": "통과"
+    },
+    {
+      "step": "2-3 약관 「보기」 → legal → 뒤로 = 체크 · 진행 상태 유지",
+      "result": "통과",
+      "이동": "/legal?tab=terms",
+      "돌아옴": "/login",
+      "가입버튼_활성": true
+    },
+    {
+      "step": "4 가입 → 새 계정은 빈 서재(books.empty · 13권이 아님)",
+      "result": "통과",
+      "주소": "/books",
+      "안내": "서재가 비어 있어요 책장 앞에서 바코드를 스캔해 첫 책을 등록해 보세요 첫 책 등록하기",
+      "이미지": "design/04-build/evidence/flow-r12--F7--01-empty.png"
+    },
+    {
+      "step": "5 「첫 책 등록하기」 → register",
+      "result": "통과",
+      "주소": "/register"
+    },
+    {
+      "step": "6 ISBN 입력 → 미등록 책 창(안내 한 줄 · 소유 칩 3 · 완료 없음 · X 한 곳)",
+      "result": "통과",
+      "창": "새벽 세 시의 서점 백지우 골목출판 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책",
+      "완료버튼": 0,
+      "X": 1,
+      "이미지": "design/04-build/evidence/flow-r12--F7--02-unregistered-sheet.png"
+    },
+    {
+      "step": "6 소유 칩(내 책)을 누르면 그 순간 등록 → 첫 등록 연출(first-success-stage)",
+      "result": "통과",
+      "연출": "서재의 첫 책이 생겼어요! 이어서 다음 책도 스캔해 보세요 계속 등록 목록에서 보기",
+      "이미지": "design/04-build/evidence/flow-r12--F7--03-first-success.png"
+    },
+    {
+      "step": "7 「계속 등록」 → 스캔 화면으로",
+      "result": "통과",
+      "주소": "/register"
+    },
+    {
+      "step": "ft-15 두 번째 책을 X 로 닫으면 대기에 담기고 queue-added-toast · 「등록 대기 1권」",
+      "result": "통과",
+      "토스트": "등록 대기에 담았어요 대기 확인하기",
+      "대기버튼": "등록 대기 1권",
+      "이미지": "design/04-build/evidence/flow-r12--F7--04-queue-added.png"
+    },
+    {
+      "step": "ft-07 마이 → 설정 → 탈퇴 → 로그인(replace) + withdrawn-toast · 뒤로를 눌러도 설정으로 돌아가지 않는다",
+      "result": "통과",
+      "탈퇴후": "/login",
+      "토스트": "회원탈퇴를 마쳤어요",
+      "뒤로후": "/login",
+      "설정화면_보임": 0,
+      "이미지": "design/04-build/evidence/flow-r12--F7--05-withdrawn.png"
+    },
+    {
+      "step": "ft-03 탈퇴 뒤 다시 가입해도 0권(books.empty)",
+      "result": "통과",
+      "안내": "서재가 비어 있어요 책장 앞에서 바코드를 스캔해 첫 책을 등록해 보세요 첫 책 등록하기"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "script": "check-phase",
+  "gate": "status",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-18T06:05:17+09:00"
+}

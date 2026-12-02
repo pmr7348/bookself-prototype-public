@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDE2E4"/><stop offset=".55" stop-color="#FAD2B8"/><stop offset="1" stop-color="#A9CBEA"/></linearGradient><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="url(#sg)"/>
+<g fill="#fff" fill-opacity=".55"><ellipse cx="110" cy="150" rx="80" ry="22"/><ellipse cx="150" cy="135" rx="50" ry="24"/><ellipse cx="300" cy="230" rx="70" ry="18"/><ellipse cx="270" cy="218" rx="40" ry="20"/></g>
+<rect y="400" width="400" height="2" fill="#fff" fill-opacity=".6"/>
+<text x="200" y="470" font-family="'Noto Serif KR','Nanum Myeongjo','Batang','AppleMyungjo',serif" font-size="38" font-weight="700" fill="#3E3150" text-anchor="middle">여름의 끝에서</text>
+<text x="200" y="506" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="400" fill="#5A4E6A" text-anchor="middle">윤채원 소설</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

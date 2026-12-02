@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "a39-green",
+  "phase": "audit",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:e72a2a9eef73e1226690f281dc74c905076e414992b659ed321da050317c4e3b",
+  "measuredAt": "2026-11-22T15:34:30.511Z",
+  "screenshot": "design/04-build/evidence/a39-green--books--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".seed-tabs__indicator",
+      "index": 0,
+      "tag": "div.seed-tabs__indicator.seed-tabs__indicator--triggerLayout_fill",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 98,
+        "width": 82.3,
+        "height": 2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-tabs__indicator.seed-tabs__indicator--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 99
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 99
+          },
+          "rgb": "rgb(239, 239, 239)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 14.84
+      }
+    },
+    {
+      "selector": ".filter-bar__chips > *:first-child",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_solid",
+      "text": "전체",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 108,
+        "width": 52.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.filter-bar__sticky"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 126
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 126
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": ".app-nav__item[data-kind=scan] .app-nav__ico",
+      "index": 0,
+      "tag": "span.app-nav__ico",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 165.5,
+        "y": 743,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.app-nav__ico",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "nav.app-nav"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 171.5,
+            "y": 765
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 161.5,
+            "y": 765
+          },
+          "rgb": "rgb(250, 250, 250)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.12
+      }
+    },
+    {
+      "selector": "[data-testid=shelf-count]",
+      "index": 0,
+      "tag": "span.list-header__num.op-display-number",
+      "text": "14",
+      "disabled": false,
+      "rect": {
+        "x": 92.9,
+        "y": 12.5,
+        "width": 29.5,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.list-header__num.op-display-number",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 98.9,
+            "y": 27.5
+          },
+          "rgb": "rgb(148, 149, 151)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 88.9,
+            "y": 27.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3
+      }
+    }
+  ]
+}

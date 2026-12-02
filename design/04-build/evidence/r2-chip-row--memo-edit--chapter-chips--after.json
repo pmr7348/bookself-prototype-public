@@ -1,0 +1,146 @@
+{
+ "tool": "playwright-adhoc",
+ "route": "memo-edit.chapter-chips",
+ "results": [
+  {
+   "win": 375,
+   "scroll": {
+    "x": 0,
+    "r": 375,
+    "w": 375,
+    "h": 44
+   },
+   "first": 16,
+   "posX": 16,
+   "body": {
+    "x": 16,
+    "r": 359,
+    "w": 343,
+    "h": 425
+   },
+   "more": true,
+   "sw": 464,
+   "cw": 375,
+   "docOverflow": 0,
+   "mask": "linear-gradient(to right, rgb(255, 255, 255) calc(100% - 24px), rgba(0, 0, 0, 0))",
+   "track": {
+    "x": 0,
+    "r": 463.609375,
+    "w": 463.609375,
+    "h": 44
+   }
+  },
+  {
+   "win": 600,
+   "scroll": {
+    "x": 0,
+    "r": 600,
+    "w": 600,
+    "h": 44
+   },
+   "first": 16,
+   "posX": 16,
+   "body": {
+    "x": 16,
+    "r": 584,
+    "w": 568,
+    "h": 425
+   },
+   "more": false,
+   "sw": 600,
+   "cw": 600,
+   "docOverflow": 0,
+   "mask": "none",
+   "track": {
+    "x": 0,
+    "r": 600,
+    "w": 600,
+    "h": 44
+   }
+  },
+  {
+   "win": 640,
+   "scroll": {
+    "x": 0,
+    "r": 640,
+    "w": 640,
+    "h": 44
+   },
+   "first": 24,
+   "posX": 24,
+   "body": {
+    "x": 24,
+    "r": 616,
+    "w": 592,
+    "h": 425
+   },
+   "more": false,
+   "sw": 640,
+   "cw": 640,
+   "docOverflow": 0,
+   "mask": "none",
+   "track": {
+    "x": 8,
+    "r": 632,
+    "w": 624,
+    "h": 44
+   }
+  },
+  {
+   "win": 720,
+   "scroll": {
+    "x": 0,
+    "r": 720,
+    "w": 720,
+    "h": 44
+   },
+   "first": 64,
+   "posX": 64,
+   "body": {
+    "x": 64,
+    "r": 656,
+    "w": 592,
+    "h": 425
+   },
+   "more": false,
+   "sw": 720,
+   "cw": 720,
+   "docOverflow": 0,
+   "mask": "none",
+   "track": {
+    "x": 48,
+    "r": 672,
+    "w": 624,
+    "h": 44
+   }
+  },
+  {
+   "win": 767,
+   "scroll": {
+    "x": 0,
+    "r": 767,
+    "w": 767,
+    "h": 44
+   },
+   "first": 87.5,
+   "posX": 87.5,
+   "body": {
+    "x": 87.5,
+    "r": 679.5,
+    "w": 592,
+    "h": 425
+   },
+   "more": false,
+   "sw": 767,
+   "cw": 767,
+   "docOverflow": 0,
+   "mask": "none",
+   "track": {
+    "x": 71.5,
+    "r": 695.5,
+    "w": 624,
+    "h": 44
+   }
+  }
+ ]
+}

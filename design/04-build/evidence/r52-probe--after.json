@@ -1,0 +1,259 @@
+{
+  "note": "r52 보조 측정 — measure 가 못 재는 값(교차 · 뒤로가기 · 줄 사라짐 시계열). Playwright 로 같은 코드 해시 아래에서 잼",
+  "yMatch": {
+    "360": {
+      "onboardingKakao": {
+        "y": 698,
+        "h": 48,
+        "bottom": 746
+      },
+      "loginKakao": {
+        "y": 698,
+        "h": 48,
+        "bottom": 746
+      },
+      "dy": 0,
+      "onboardingNote": {
+        "y": 758,
+        "h": 18,
+        "bottom": 776
+      },
+      "loginNote": {
+        "y": 758,
+        "h": 18,
+        "bottom": 776
+      },
+      "noteLines": {
+        "onboarding": 1,
+        "login": 1
+      },
+      "kakaoToNote": {
+        "onboarding": 12,
+        "login": 12
+      }
+    },
+    "375": {
+      "onboardingKakao": {
+        "y": 710,
+        "h": 48,
+        "bottom": 758
+      },
+      "loginKakao": {
+        "y": 710,
+        "h": 48,
+        "bottom": 758
+      },
+      "dy": 0,
+      "onboardingNote": {
+        "y": 770,
+        "h": 18,
+        "bottom": 788
+      },
+      "loginNote": {
+        "y": 770,
+        "h": 18,
+        "bottom": 788
+      },
+      "noteLines": {
+        "onboarding": 1,
+        "login": 1
+      },
+      "kakaoToNote": {
+        "onboarding": 12,
+        "login": 12
+      }
+    }
+  },
+  "backFlow": {
+    "entry": "http://localhost:5853/onboarding",
+    "loading": {
+      "url": "http://localhost:5853/login?from=onboarding",
+      "status": "계정을 확인하고 있어요"
+    },
+    "backTo": {
+      "url": "http://localhost:5853/onboarding",
+      "dotIndex": 2,
+      "kakaoVisible": true
+    },
+    "afterCancelLogin": {
+      "loginShowsKakao": 1,
+      "termsShown": 0
+    },
+    "fullKakao": {
+      "url": "http://localhost:5853/login?from=onboarding",
+      "termsShown": 1
+    }
+  },
+  "compositionTimeline": {
+    "returnOneOfTwo": [
+      {
+        "t": 1251,
+        "title": "지금 읽는 중 6권",
+        "comp": "내 책 4권 · 빌린 책 2권",
+        "outOpacity": null,
+        "outTranslateY": null,
+        "rows": 6,
+        "leavingCards": 0,
+        "firstRowTop": 87
+      },
+      {
+        "t": 1326,
+        "title": "지금 읽는 중 6권",
+        "comp": "내 책 4권 · 빌린 책 2권",
+        "outOpacity": null,
+        "outTranslateY": null,
+        "rows": 6,
+        "leavingCards": 1,
+        "firstRowTop": 87
+      },
+      {
+        "t": 1538,
+        "title": "지금 읽는 중 5권",
+        "comp": "내 책 4권 · 빌린 책 1권",
+        "outOpacity": null,
+        "outTranslateY": null,
+        "rows": 5,
+        "leavingCards": 0,
+        "firstRowTop": 87
+      }
+    ],
+    "returnLastBorrowed": [
+      {
+        "t": 4327,
+        "title": "지금 읽는 중 5권",
+        "comp": "내 책 4권 · 빌린 책 1권",
+        "outOpacity": null,
+        "outTranslateY": null,
+        "rows": 5,
+        "leavingCards": 0,
+        "firstRowTop": 87
+      },
+      {
+        "t": 4381,
+        "title": "지금 읽는 중 5권",
+        "comp": "내 책 4권 · 빌린 책 1권",
+        "outOpacity": null,
+        "outTranslateY": null,
+        "rows": 5,
+        "leavingCards": 1,
+        "firstRowTop": 87
+      },
+      {
+        "t": 4602,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 1,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, 0)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 87
+      },
+      {
+        "t": 4626,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0.98,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -0.0640798)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 87
+      },
+      {
+        "t": 4652,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0.89,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -0.45001)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 84
+      },
+      {
+        "t": 4675,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0.82,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -0.727362)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 81
+      },
+      {
+        "t": 4701,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0.65,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -1.39421)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 75
+      },
+      {
+        "t": 4726,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0.56,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -1.77338)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 72
+      },
+      {
+        "t": 4751,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0.35,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -2.60025)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 68
+      },
+      {
+        "t": 4776,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0.24,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -3.04302)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 67
+      },
+      {
+        "t": 4801,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -4)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 65
+      },
+      {
+        "t": 4825,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": 0,
+        "outTranslateY": "matrix(1, 0, 0, 1, 0, -4)",
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 64
+      },
+      {
+        "t": 4876,
+        "title": "지금 읽는 중 4권",
+        "comp": null,
+        "outOpacity": null,
+        "outTranslateY": null,
+        "rows": 4,
+        "leavingCards": 0,
+        "firstRowTop": 64
+      }
+    ]
+  },
+  "ownOnly": {
+    "title": "지금 읽는 중 4권",
+    "compositionLines": 0,
+    "rows": 4,
+    "firstRowTop": 64
+  }
+}

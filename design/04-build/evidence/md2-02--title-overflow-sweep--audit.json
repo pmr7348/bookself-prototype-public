@@ -1,0 +1,976 @@
+{
+  "tool": "playwright (ux-auditor 회차 2 · measure 와 같은 수준의 브라우저 측정)",
+  "phase": "audit",
+  "codeHash": "sha256:feecb629ea165d06f4cbbed0ebd4f81a7a2f2ebf5d673c493c1bec6f2124f660",
+  "measuredAt": "2026-11-27T17:23:25.948Z",
+  "titles": {
+    "JA": "UX(ユ-ザ-.エクスペリエンス)虎の巻 ユ-ザ-満足度を向上する設計開発テクニック",
+    "EN": "TheCompleteGuideToDesignSystems_SecondEdition-www.example.com/books/design",
+    "KO": "사용자경험설계를위한가장친절하고완벽한실무안내서개정증보판",
+    "KOs": "이것이 UX/UI 디자인이다 — 사용자 경험을 설계하는 사람들을 위한 가장 친절한 실무 안내서 개정증보판"
+  },
+  "method": "모의 응답의 모든 책 제목 교체(JA 는 저자 · 출판사 없음) · 화면마다 글자 요소의 오른쪽 끝을 가장 가까운 자르는 조상의 내용 상자 오른쪽과 비교",
+  "mobileSheetEN": {
+    "x": -48.4,
+    "y": 262,
+    "w": 456.8,
+    "h": 48,
+    "right": 408.4,
+    "text": "TheCompleteGuideToDesignSystems_SecondEdition-www.example.co",
+    "pad": "0px",
+    "font": "18px/24px 700",
+    "color": "rgb(26, 28, 32)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "clientW": 457,
+    "scrollW": 457,
+    "offsetW": 457
+  },
+  "searchDialogKO": {
+    "title": {
+      "x": 350.9,
+      "y": 294,
+      "w": 563.2,
+      "h": 24,
+      "right": 914.1,
+      "text": "사용자경험설계를위한가장친절하고완벽한실무안내서개정증보판",
+      "pad": "0px 56px",
+      "font": "18px/24px 700",
+      "color": "rgb(26, 28, 32)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "clientW": 563,
+      "scrollW": 563,
+      "offsetW": 563
+    },
+    "dialog": {
+      "x": 400,
+      "y": 80,
+      "w": 480,
+      "h": 640,
+      "right": 880,
+      "text": "사용자경험설계를위한가장친절하고완벽한실무안내서개정증보판 /  / 서윤하 / 달빛문고 /  / 소유 상태 / 내 책 / 빌린 책 / 사고 싶",
+      "pad": "0px",
+      "font": "16px/normal 400",
+      "color": "rgb(26, 28, 32)",
+      "bg": "rgb(255, 255, 255)",
+      "clientW": 480,
+      "scrollW": 480,
+      "offsetW": 480
+    }
+  },
+  "sweep": [
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "books list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "books grid",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "books manage",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "delete dialog",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "memo list (from manage)",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "memo edit",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "history records",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "memo feed",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "feed → memo list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "search results",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 375,
+      "surface": "search manage",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "books list",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 124,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "books grid",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 124,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "books manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 124,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "delete dialog",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 124,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "memo list (from manage)",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "memo edit",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "history records",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 124,
+          "clip": "hist__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "history manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 124,
+          "clip": "hist__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "memo feed",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "feed → memo list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "search results",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "JA",
+      "w": 1280,
+      "surface": "search manage",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "books list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "books grid",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "books manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 49.4,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "delete dialog",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 49.4,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "memo list (from manage)",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 49.4,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "memo edit",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 49.4,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "history records",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "memo feed",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "feed → memo list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "search results",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 375,
+      "surface": "search manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 49.4,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "books list",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 282.8,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "books grid",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 282.8,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "books manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 282.8,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "delete dialog",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 282.8,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "memo list (from manage)",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "memo edit",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "history records",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 282.8,
+          "clip": "hist__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "history manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 282.8,
+          "clip": "hist__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "memo feed",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "feed → memo list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "search results",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "EN",
+      "w": 1280,
+      "surface": "search manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "seed-content-dialog__title seed-content-dialog__title--size_",
+          "tid": "book-manage-sheet",
+          "over": 60.9,
+          "clip": "seed-content-dialog__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "books list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "books grid",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "books manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 46.6,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "delete dialog",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 46.6,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "memo list (from manage)",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 46.6,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "memo edit",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 46.6,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "history records",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "memo feed",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "feed → memo list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "search results",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 375,
+      "surface": "search manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 46.6,
+          "clip": "seed-bottom-sheet__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "books list",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 277.2,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "books grid",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 277.2,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "books manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 277.2,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "delete dialog",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 277.2,
+          "clip": "books__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "memo list (from manage)",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "memo edit",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "history records",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 277.2,
+          "clip": "hist__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "history manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "manage__title",
+          "tid": "book-manage-sheet",
+          "over": 277.2,
+          "clip": "hist__panel",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "memo feed",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "feed → memo list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "search results",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KO",
+      "w": 1280,
+      "surface": "search manage",
+      "n": 1,
+      "items": [
+        {
+          "cls": "seed-content-dialog__title seed-content-dialog__title--size_",
+          "tid": "book-manage-sheet",
+          "over": 58.1,
+          "clip": "seed-content-dialog__body",
+          "clipped": false,
+          "wb": "keep-all"
+        }
+      ]
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "books list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "books grid",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "books manage",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "delete dialog",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "memo list (from manage)",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "memo edit",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "history records",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "memo feed",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "feed → memo list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "search results",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 375,
+      "surface": "search manage",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "books list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "books grid",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "books manage",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "delete dialog",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "memo list (from manage)",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "memo edit",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "history records",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "history manage",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "memo feed",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "feed → memo list",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "search results",
+      "n": 0,
+      "items": []
+    },
+    {
+      "k": "KOs",
+      "w": 1280,
+      "surface": "search manage",
+      "n": 0,
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+vd-05|「뒤로 + 제목」 머리 줄 — 설정|settings--default@mobile
+vd-05|「뒤로 + 제목」 머리 줄 — 의견 보내기|feedback--default@mobile
+vd-05|「뒤로 + 제목」 머리 줄 — 지금 읽는 중|books--reading-now@mobile
+vd-05|「뒤로 + 제목」 머리 줄 — 메모 목록|memo-list--default@mobile
+vd-05|「뒤로 + 제목」 머리 줄 — 메모 쓰기|memo-edit--default@mobile
+vd-05|태블릿 패널 안 메모 목록 뒤로 줄|memo-list--default@tablet
+vd-06|확인 창 순서 — 로그아웃 (취소 위)|settings--memo-drafts--logout-dialog@mobile
+vd-07|빈 화면 — 책|books--empty@mobile
+vd-07|빈 화면 — 히스토리|history--empty@mobile
+vd-07|오류 화면 — 히스토리|history--error@mobile
+vd-07|오류 화면 — 마이|my--error@mobile
+vd-07|오류 화면 — 검색|search--error@mobile
+vd-07|오류 화면 — 등록|register--error@mobile
+vd-01·03|등록 대기 — 긴 제목 말줄임|register--queue@mobile
+vd-01·03|일괄 선택 — 행 전체 선택 · 말줄임|register--bulk-select@mobile
+vd-12|탭 빈 화면 — 보기 버튼|books--tab-empty@mobile
+vd-08·10|사이드바 「등록」 강조 (1024)|books--default@tablet-landscape
+vd-11|히스토리 태블릿 (768)|history--default@tablet
+vd-11|히스토리 메모 보기 (768)|history--memos@tablet
+rv-203|등록 카메라 — 폰 375|register--default@mobile
+rv-203|등록 카메라 — 폰 360|register--default@mobile-min
+rv-203|등록 카메라 — 태블릿 768|register--default@tablet

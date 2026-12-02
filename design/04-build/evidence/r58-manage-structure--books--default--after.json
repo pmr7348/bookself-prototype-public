@@ -1,0 +1,88 @@
+[
+ {
+  "flow": "one-liner",
+  "viewport": "mobile",
+  "found": true,
+  "scroller": "seed-bottom-sheet__body seed-bottom-sheet__body--headerAlign_left seed-bottom-sheet__body--skipAnimation_false",
+  "scrollerBottom": 732,
+  "fieldBottom": 915,
+  "footerButtons": [
+   {
+    "text": "완료",
+    "testid": "sheet-close",
+    "insideScroller": false,
+    "top": 744,
+    "position": "static"
+   }
+  ],
+  "mgn": "16px"
+ },
+ {
+  "flow": "one-liner",
+  "viewport": "mobile-min",
+  "found": true,
+  "scroller": "seed-bottom-sheet__body seed-bottom-sheet__body--headerAlign_left seed-bottom-sheet__body--skipAnimation_false",
+  "scrollerBottom": 720,
+  "fieldBottom": 915,
+  "footerButtons": [
+   {
+    "text": "완료",
+    "testid": "sheet-close",
+    "insideScroller": false,
+    "top": 732,
+    "position": "static"
+   }
+  ],
+  "mgn": "16px"
+ },
+ {
+  "flow": "record-step",
+  "viewport": "mobile",
+  "found": true,
+  "scroller": "seed-bottom-sheet__body seed-bottom-sheet__body--headerAlign_left seed-bottom-sheet__body--skipAnimation_false",
+  "scrollerBottom": 688,
+  "fieldBottom": 511,
+  "footerButtons": [
+   {
+    "text": "남기기",
+    "testid": "return-record-submit",
+    "insideScroller": false,
+    "top": 700,
+    "position": "static"
+   },
+   {
+    "text": "건너뛰기",
+    "testid": "return-record-skip",
+    "insideScroller": false,
+    "top": 756,
+    "position": "static"
+   }
+  ],
+  "mgn": "16px"
+ },
+ {
+  "flow": "record-step",
+  "viewport": "mobile-min",
+  "found": true,
+  "scroller": "seed-bottom-sheet__body seed-bottom-sheet__body--headerAlign_left seed-bottom-sheet__body--skipAnimation_false",
+  "scrollerBottom": 676,
+  "fieldBottom": 511,
+  "footerButtons": [
+   {
+    "text": "남기기",
+    "testid": "return-record-submit",
+    "insideScroller": false,
+    "top": 688,
+    "position": "static"
+   },
+   {
+    "text": "건너뛰기",
+    "testid": "return-record-skip",
+    "insideScroller": false,
+    "top": 744,
+    "position": "static"
+   }
+  ],
+  "mgn": "16px"
+ }
+]

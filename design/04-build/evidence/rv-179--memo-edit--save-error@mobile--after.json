@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-179",
+  "phase": "after",
+  "screen": "memo-edit",
+  "state": "save-error",
+  "overlay": null,
+  "url": "/memo-edit?state=save-error",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c71a112fea12a23c86d6261b39d27356d5525aadf852a358e48cbdbc6266f4af",
+  "measuredAt": "2026-11-27T00:02:21.623Z",
+  "screenshot": "design/04-build/evidence/rv-179--memo-edit--save-error@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"memo-save-error-line\"]",
+      "index": 0,
+      "tag": "div.seed-inline-banner__root.seed-inline-banner__root--variant_warningWeak",
+      "text": "저장하지 못했어요. 쓴 글은 이 기기에 남아 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "width": 343,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-inline-banner__description.seed-inline-banner__description--variant_warningWeak",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 84
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 84
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.07,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    }
+  ]
+}

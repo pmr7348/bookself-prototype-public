@@ -1,0 +1,150 @@
+/* 히스토리 — 흰 바탕 · 요약 면(화면의 면은 여기 한 곳) → 연도별 등록(비교 막대 + 연도 행 + 날짜 묶음) · 768~ 오른쪽 책 관리 패널 */
+.hist-wrap { flex: 1 0 auto; display: flex; }
+.hist-wrap > .hist { flex: 1; min-width: 0; }
+.hist { display: flex; flex-direction: column; padding-bottom: var(--seed-dimension-x8); }
+/* 머리 줄 — 「히스토리」 제목(왼쪽) + 같은 줄 오른쪽 끝 보기 스위치 · 줄 높이 x14(56) · 머리 줄 → 첫 면 x1_5 (제목 줄 아랫선 → 면 윗선 y 62 · design-rules 0-4a · 1-16 A) */
+.hist__head { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--seed-dimension-x3); margin-bottom: var(--seed-dimension-x1_5); }
+.hist__head-title { margin: 0; flex: 0 1 auto; min-width: 0; max-width: 100%; padding-block: calc((var(--seed-dimension-x14) - var(--seed-line-height-t8)) / 2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hist__years { margin-top: var(--seed-dimension-x8); }
+/* 보기 스위치(SEED SegmentedControl · 1-16 A) — 높이 40 = 칸 면 32 + 안 여백 4 사방 · 바깥 반경 20 / 선택 16 동심 · 두 칸 같은 폭 · 선택 면 진한 중립 · 비선택 글 muted */
+.hist__toggle { width: auto; margin: 0 0 0 auto; flex: none; max-width: 100%; }
+.hist__toggle .seed-segmented-control__item { position: relative; flex-wrap: nowrap; gap: var(--seed-dimension-x1); min-width: 0; min-height: var(--seed-dimension-x8); padding-inline: var(--seed-dimension-x3); padding-block: 0; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral-muted); transition: color var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.hist__toggle .seed-segmented-control__indicator { background-color: var(--seed-color-bg-neutral-inverted); box-shadow: none; }
+.hist__toggle .seed-segmented-control__item:is(:checked, [data-checked]) { color: var(--seed-color-fg-neutral-inverted); }
+/* 눌림 영역: 칸 면 32 + 위아래 x1_5 = 44 */
+.hist__toggle .seed-segmented-control__item::after { content: ""; position: absolute; inset-block: calc(var(--seed-dimension-x1_5) * -1); inset-inline: 0; }
+.hist__toggle-lbl { min-width: 0; white-space: nowrap; }
+.hist__toggle-ico { flex: none; display: inline-grid; place-items: center; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.hist__toggle-ico svg { width: 100%; height: 100%; display: block; }
+/* 줄이기 ② 단계 — 아이콘 빼기 (① · ③ 에서는 보인다) */
+.hist__head[data-noicon] .hist__toggle-ico { display: none; }
+/* 눌림 — 칸이 살짝 줄어든다(d1 눌림 · d3 복귀) · 선택 칸은 SEED 호버 · 눌림 면이 진한 면 위를 덮지 않게 투명 */
+.hist__toggle .seed-segmented-control__item:active { transform: scale(0.97); transition-duration: var(--seed-duration-d1); }
+.hist__toggle .seed-segmented-control__item:is(:checked, [data-checked]):is(:hover, :active, [data-hover], [data-active]) { background-color: transparent; box-shadow: none; }
+/* 포커스 링 — 칸 자신이 아니라 안의 숨은 입력이 focus-visible 이라 앱 전역 「:not(:focus-visible) 투명」 규칙이 링을 지운다 → 키보드로 옮겼을 때만(입력이 focus-visible) SEED 링 색을 되살린다 (0-5a) */
+.hist__head .hist__toggle .seed-segmented-control__item:has(:focus-visible) { outline-color: var(--seed-color-stroke-focus-ring); }
+:is(.hist__head[data-fresh], :root[data-instant]) .hist__toggle .seed-segmented-control__indicator { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .hist__toggle .seed-segmented-control__indicator { transition: none; }
+  .hist__toggle .seed-segmented-control__item:active { transform: none; }
+}
+/* 보기 내용 교체 — 나감 d3 exit → 들어옴 투명도 + x1 올라옴 d5 enter (세그먼트와 그 위 바는 움직이지 않는다) */
+.hist__content { display: flex; flex-direction: column; animation: hist-swap-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.hist__content[data-out] { animation: hist-swap-out var(--seed-duration-d3) var(--seed-timing-function-exit) both; pointer-events: none; }
+@keyframes hist-swap-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+@keyframes hist-swap-out { to { opacity: 0; } }
+:root[data-instant] .hist__content { animation: none; }
+@media (prefers-reduced-motion: reduce) { .hist__content, .hist__content[data-out] { animation-name: fade; animation-duration: var(--seed-duration-d2); } }
+
+/* 모아 보기 목록 — 월 구간(월 머리 + 묶음들)이 이어진 목록 · 묶음 사이 x3 · 월 구간 사이 x6(월 머리 안 위 x2 와 합쳐 글자 윗선까지 x8) (design-rules 0-8a) */
+.memo-feed { margin: 0; padding: 0; list-style: none; }
+.memo-feed__month { position: relative; margin: 0; padding: 0; list-style: none; }
+.memo-feed__month + .memo-feed__month { margin-top: var(--seed-dimension-x5); }
+.memo-feed__groups { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); }
+.memo-feed__month[data-leaving] { animation: mfg-out var(--seed-duration-d4) var(--seed-timing-function-exit) both; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .memo-feed__month[data-leaving] { animation: mfg-fade-out var(--seed-duration-d2) both; } }
+:root[data-instant] .memo-feed__month { animation: none !important; }
+.memo-feed__month[data-entering] > .sticky-head { animation: mfg-fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+/* 월 머리 — 면 · 띠 · 아이콘 · 개수 없이 바탕 위 글자 한 줄(t4 Regular fg-neutral) · StickyHead 문법 그대로(붙은 순간에만 아래 1px 선) · 높이 = 글 한 줄 + 위 x2 + 아래 x2 = --op-feed-sticky-h */
+.memo-feed__month-head { padding-top: var(--seed-dimension-x2); }
+.memo-feed__month-title { margin: 0; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-regular); color: var(--seed-color-fg-neutral); white-space: nowrap; }
+/* 모바일(< 768) — 붙은 머리의 바탕 면 · 선은 창 전폭(글자는 열 안) · 768 이상은 목록 열 폭 안 */
+@media (max-width: 767px) {
+  .memo-feed__month-head::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; translate: -50% 0; background: var(--seed-color-bg-layer-default); pointer-events: none; }
+  .memo-feed__month-head::after { inset-inline: auto; left: 50%; width: 100vw; translate: -50% 0; }
+}
+.memo-feed--sk { display: block; }
+.memo-feed--more { margin-top: var(--seed-dimension-x3); }
+.memo-feed__more-error { margin-top: var(--seed-dimension-x3); animation: fade var(--seed-duration-d3) var(--seed-timing-function-easing) both; }
+.memo-feed__more-error .seed-page-banner__root { border-radius: var(--seed-radius-r3); }
+.memo-feed__more-error .seed-page-banner__content { flex-wrap: nowrap; gap: var(--seed-dimension-x2); }
+.memo-feed__retry { position: relative; flex: none; white-space: nowrap; }
+.memo-feed__retry::after { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); translate: 0 -50%; }
+.memo-feed__sentinel { height: 1px; }
+/* 빈 · 오류 — 세그먼트 아래 x16 부터 (그림 · 글 · 버튼은 EmptyState 틀) */
+.hist--feed:has(.hist__feed-empty) { flex: 1 0 auto; }
+.hist--feed:has(.hist__feed-empty) > .hist__content { flex: 1 0 auto; }
+.hist__feed-empty.empty-state { flex: 1 0 auto; justify-content: center; padding-block: var(--seed-dimension-x8); }
+.hist--feed > .hist__content > .list-source-note { padding-bottom: 0; }
+/* 스크롤 앵커는 끈다 — 접기 · 이어 붙임의 자리 보정은 묶음이 직접 한다(같은 크기를 두 번 되감지 않게) */
+.shell__main:has(.memo-feed) { overflow-anchor: none; }
+.hist__sec-row { display: flex; align-items: baseline; justify-content: space-between; gap: var(--seed-dimension-x3); margin-bottom: var(--seed-dimension-x4); }
+.hist__sec { margin: 0; }
+.hist__scale { flex: none; white-space: nowrap; }
+
+
+/* 로딩: 요약 면 → 섹션 제목 → 해석 카드 → 연도 줄 3개(+ 날짜 줄 모양) — 실제 배치와 같은 순서 · 같은 높이 */
+.hist__sk-summary { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); padding: var(--seed-dimension-x6) var(--seed-dimension-x6) var(--seed-dimension-x5); background: var(--seed-color-bg-neutral-weak); border-radius: var(--seed-radius-r5); }
+.hist__sk-summary > :nth-child(3) { margin-top: var(--seed-dimension-x3); }
+.hist__sk-summary > :nth-child(4) { margin-top: calc(var(--seed-dimension-x0_5) * -1); }
+.hist__sk-card { display: block; margin-bottom: var(--seed-dimension-x4); }
+.hist__sk-day { display: flex; align-items: center; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x2) 0; }
+.hist__sk-day-txt { flex: 1; display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+
+.hist__panel { display: none; }
+@media (min-width: 768px) {
+  .hist-wrap[data-panel] { display: grid; grid-template-columns: minmax(0, 1fr) calc(var(--seed-dimension-x16) * 5); gap: var(--seed-dimension-x6); align-items: stretch; padding-inline: var(--seed-dimension-x6); }
+  .hist-wrap > .hist { padding-inline: 0; }
+  /* 패널은 내용 높이만큼만 선다(최소 높이 없음) · 넘치면 안에서 스크롤하고 아래 끝이 옅어져 이어짐을 알린다 */
+  .hist__panel {
+    display: flex; flex-direction: column; align-self: start; position: sticky; top: var(--seed-dimension-x4); box-sizing: border-box;
+    max-height: calc(100dvh - var(--seed-dimension-x4) - var(--seed-dimension-x4) - var(--seed-dimension-x1_5) - var(--seed-dimension-x10) - var(--seed-dimension-x1) - var(--seed-dimension-x0_5) - var(--seed-line-height-t1) - var(--seed-dimension-x2) - 1px - var(--seed-safe-area-bottom)); overflow-y: auto; scrollbar-width: none; margin-top: var(--seed-dimension-x4);
+    padding: var(--seed-dimension-x5) 0; background: var(--seed-color-bg-layer-default); border: 1px solid var(--seed-color-stroke-neutral-muted); border-radius: var(--seed-radius-r4);
+    mask-image: linear-gradient(var(--seed-color-bg-layer-default), var(--seed-color-bg-layer-default)), linear-gradient(to bottom, var(--seed-color-bg-layer-default), transparent);
+    mask-repeat: no-repeat; mask-position: top, bottom; mask-size: 100% 100%, 100% 0;
+    animation: fade-up var(--seed-duration-d4) var(--seed-timing-function-enter) both, panel-fade linear both; animation-timeline: auto, scroll(self block); animation-range: normal, calc(100% - var(--seed-dimension-x8)) 100%;
+  }
+  .hist__panel::-webkit-scrollbar { display: none; }
+}
+@media (min-width: 768px) and (max-height: 820px) { .hist__panel { padding-block: var(--seed-dimension-x4); } }
+/* 메모 화면을 담은 히스토리 패널의 높이(MemoFlow.css) — 책 목록 패널과 같은 식: 윗선 16 · 아랫선 = 탭 막대 윗선 − 16 (768~1023 · design-rules 0-6h vd-13) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  aside:has(> .memo-flow[data-variant="panel"], > .hist__panel-list:not([data-away]) > .memo-flow[data-variant="panel"]).hist__panel { height: calc(100dvh - var(--seed-dimension-x4) - var(--seed-dimension-x4) - var(--seed-dimension-x1_5) - var(--seed-dimension-x10) - var(--seed-dimension-x1) - var(--seed-dimension-x0_5) - var(--seed-line-height-t1) - var(--seed-dimension-x2) - 1px - var(--seed-safe-area-bottom)); }
+}
+@media (min-width: 1024px) { .hist__panel { max-height: calc(100dvh - var(--seed-dimension-x16)); } }
+@media (prefers-reduced-motion: reduce) { .hist__panel { animation-name: fade, panel-fade; } }
+
+/* 책 0권 · 불러오기 실패: 패널 열 없이 단일 열(최대 폭 576 · 가운데) — 안내는 위에서 x16 아래 (design-rules 1-1b) */
+.hist--col { width: 100%; max-width: var(--op-column-box); margin-inline: auto; }
+@media (min-width: 768px) { .hist--col { animation: col-center var(--seed-duration-d4) var(--seed-timing-function-enter) both; } }
+@media (prefers-reduced-motion: reduce) { .hist--col { animation-name: fade; } }
+
+/* ═════════ 메모 찾기 (design-rules 0-10) ═════════ */
+/* 머리 줄 오른쪽 묶음 — [돋보기 자리 40 + x2] + 보기 스위치 · 돋보기가 없어도 자리는 그대로(두 보기 모두 · 스위치 줄이기 판정이 같은 값 · usability:일관성) */
+.hist__head-right { display: flex; align-items: center; gap: var(--seed-dimension-x2); margin-left: auto; flex: none; max-width: 100%; }
+.hist__head-right .hist__toggle { margin: 0; }
+.hist__search-btn.seed-action-button { position: relative; width: var(--seed-dimension-x10); min-width: var(--seed-dimension-x10); height: var(--seed-dimension-x10); padding: 0; color: var(--seed-color-fg-neutral); }
+.hist__search-btn::after { content: ""; position: absolute; inset: calc(var(--seed-dimension-x0_5) * -2); }
+.hist__search-btn:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: 0; }
+/* 검색 중 — 머리 줄 안 내용이 투명도로 나가고(d3 exit) 검색 줄이 같은 자리 · 같은 높이로 이어받는다 · 피드는 지우지 않고 가린다(언마운트 없음) */
+.hist { position: relative; }
+.hist__head { transition: opacity var(--seed-duration-d4) var(--seed-timing-function-enter); }
+.hist__head[data-search] { position: absolute; opacity: 0; pointer-events: none; transition-duration: var(--seed-duration-d3); transition-timing-function: var(--seed-timing-function-exit); }
+.hist__content[data-hidden] { display: none; }
+/* 검색 본문 — 검색 머리(90) 아래 · 막(키보드) 높이만큼 아래 여백 */
+.memo-search { flex: 1 0 auto; display: flex; flex-direction: column; animation: msb-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.memo-search[data-leaving] { animation: msb-out var(--seed-duration-d3) var(--seed-timing-function-exit) both; pointer-events: none; }
+.memo-search__results { transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing); }
+/* 고쳐 치는 중 — 이전 결과를 그대로 두고 흐리게 · 눌림은 막지 않는다(그대로 옛 결과 메모로 열린다 · 흐림 투명도는 SEED 토큰이 없어 직접 숫자) */
+.memo-search__results[data-blur] { opacity: 0.4; }
+.memo-search .memo-feed--sk { padding-top: 0; }
+/* 최근 없음 안내 — 글자 한 덩어리(그림 · 버튼 없음) · 최대 두 줄 */
+.memo-search__hint { margin: var(--seed-dimension-x6) 0 0; word-break: keep-all; }
+/* 빈 · 오류 — 검색 머리 아래 · 막 위 남는 높이의 가운데 · 설명 줄 없는 짧은 묶음(그림 → x6 → 제목 → x6 → 행동 192) */
+.memo-search__center { flex: 1 0 auto; display: flex; align-items: center; justify-content: center; padding-block: var(--seed-dimension-x2); }
+.memo-search__center .empty-state { gap: 0; padding-block: 0; }
+.memo-search__center .empty-state__art-slot { margin-bottom: var(--seed-dimension-x6); }
+.memo-search__center .empty-state__action { margin-top: var(--seed-dimension-x6); }
+.memo-search__btn.seed-action-button { width: calc(var(--seed-dimension-x16) * 3); max-width: 100%; }
+/* 검색 결과 안 월 구간 — 월 머리는 검색 머리 바로 아래에 붙는다(top = --op-search-head-h) */
+.memo-feed--search .memo-feed__month-head.sticky-head { top: var(--op-search-head-h); }
+.memo-feed--search .memo-feed__month:first-child { margin-top: 0; }
+@media (prefers-reduced-motion: reduce) { .hist__head, .memo-search__results { transition-duration: var(--seed-duration-d2); } }
+:root[data-instant] .memo-search, :root[data-instant] .hist__head { animation: none; transition: none; }
+.hist__search-btn svg { width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); }
+/* 머리 줄이 스크롤로 사라진 동안 붙은 월 머리 오른쪽 끝 돋보기 — 같은 단추(몸 40 · 눌림 48 · 머리 상자 44 안) */
+.memo-feed__month-head .mk-month__search.seed-action-button { margin-left: auto; margin-right: 0; opacity: 1; transition: opacity var(--seed-duration-d4) var(--seed-timing-function-enter); }
+/* 머리 줄이 다시 보이면 사라진다(투명도만 · 이동 없음) — 눌림 면은 여백 선 밖으로 x2 번진다(::after) */
+.memo-feed__month-head .mk-month__search[data-hidden] { opacity: 0; pointer-events: none; transition-duration: var(--seed-duration-d3); transition-timing-function: var(--seed-timing-function-exit); }
+@media (prefers-reduced-motion: reduce) { .memo-feed__month-head .mk-month__search.seed-action-button { transition-duration: var(--seed-duration-d2); } }
+.memo-feed--up { margin-bottom: var(--seed-dimension-x3); }

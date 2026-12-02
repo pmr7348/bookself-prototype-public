@@ -1,0 +1,74 @@
+/* 검색 — 흰 바탕 · 박스 없는 책 행(책 목록과 같은 BookCard) · 768~ 2열 격자 (rv-10) */
+.search { position: relative; display: flex; flex-direction: column; padding-bottom: var(--seed-dimension-x8); }
+/* 검색창 + 결과 탭 한 막대(StickyHead) — 모바일은 화면 끝까지(full-bleed) · 768~ 는 콘텐츠 열 폭 안. 탭 바닥선이 막대 맨 아래 선이다 */
+.search__sticky { margin-inline: calc(50% - 50vw); padding-bottom: 0; }
+.search__bar { display: flex; align-items: center; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x2) max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)); }
+.search__sticky:not(:has(.search__tabs)) { padding-bottom: var(--seed-dimension-x4); }
+/* SEED Tabs 비활성 글자가 subtle(3.4:1)이라 이 범위에서만 muted(6.6:1)로 덮는다 (books 탭과 같은 결정) · 0권 권수만 흐리게 */
+.search__tabs .seed-tabs__trigger:not(:is([aria-selected="true"], [data-selected])) { color: var(--seed-color-fg-neutral-muted); }
+.search__tabs .seed-tabs__list { padding-inline: max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)); }
+.search__tabs [role="tab"] { gap: var(--seed-dimension-x1); }
+.search-tab__name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.search-tab__count { flex: none; animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; transition: color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.search-tab__count[data-zero] { color: var(--seed-color-fg-neutral-subtle); }
+.search__tabs [role="tab"]:hover .search-tab__count[data-zero] { color: var(--seed-color-fg-neutral-muted); }
+/* 결과 목록 — 탭 막대 ↔ 첫 카드 x4 · 탭을 바꾸면 내용이 페이드로 바뀐다 */
+.search__panel { margin-top: var(--seed-dimension-x4); animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.search__panel > .empty-state { padding-top: var(--seed-dimension-x12); }
+.search__field { flex: 1; min-width: 0; }
+.search__bar > button { flex: none; }
+/* 시작 화면: 다른 빈 화면과 같은 틀(그림 + 제목 + 설명 + 보조 버튼) · 단일 열 최대 폭 · 가운데 */
+.search__start { width: 100%; max-width: calc(var(--seed-dimension-x16) * 9); margin-inline: auto; box-sizing: border-box; }
+.search__list { display: flex; flex-direction: column; }
+.search__skeleton, .search__sk-grid { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); }
+.search__sk-grid { gap: 0; }
+.search__skeleton { margin-top: var(--seed-dimension-x4); }
+.search__sk-row { display: flex; align-items: center; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x2) 0; }
+.search__sk-cover { flex: none; width: var(--seed-dimension-x16); aspect-ratio: 400 / 580; overflow: hidden; border-radius: var(--seed-radius-r1); }
+.search__sk-meta { flex: 1; display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+@media (min-width: 768px) {
+  .search__sticky { margin-inline: 0; }
+  .search__bar, .search__tabs .seed-tabs__list { padding-inline: 0; }
+  .search__list, .search__sk-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--seed-dimension-x6); }
+}
+
+/* 검색 시작 안내 페이드아웃 — d4 · exit · 투명도만 (움직임 줄이기에서도 같음) */
+@keyframes start-out { from { opacity: 1; } to { opacity: 0; } }
+.search__start-wrap[data-leaving] { position: absolute; left: 0; right: 0; pointer-events: none; animation: start-out var(--seed-duration-d4) var(--seed-timing-function-exit) both; }
+/* 오류: 검색창 ↔ 그림 x16 하나 (design-rules 1-1e) — 막대 아래 여백(x2 + x4)과 EmptyState 위 여백(x10)을 합쳐 x16 */
+
+
+/* ── 예스24 연동: 외부 조회 일부 실패 안내 · 조회 중 (design-rules 1-7b) ── */
+/* 탭 바깥 안내 줄(고정 머리 안 · 검색창 ↔ 안내 x2 · 안내 ↔ 탭 x2) — 모바일은 화면 끝까지, 768~ 는 콘텐츠 열 폭 */
+.search__notice { padding-bottom: var(--seed-dimension-x2); animation: notice-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.search__notice[data-out] { animation: notice-out var(--seed-duration-d4) var(--seed-timing-function-exit) both; }
+.search__notice .seed-page-banner__root { padding-inline: max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)); }
+.search__notice .seed-page-banner__content { flex-wrap: nowrap; gap: var(--seed-dimension-x2); }
+.search__notice-title { animation: fade var(--seed-duration-d3) var(--seed-timing-function-easing) both; }
+.search__notice-btn, .search__notice-spin { flex: none; white-space: nowrap; }
+/* 다시 시도 버튼: 보이는 크기는 SEED 기본 그대로 · 눌림 영역만 진행 원 자리와 같은 48 로 넓힌다 (rv-115 · 피츠) */
+.search__notice-btn { position: relative; }
+.search__notice-btn::after { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); translate: 0 -50%; }
+/* 다시 시도 → 진행 원: 버튼 자리와 같은 높이를 지켜 줄이 움직이지 않는다 */
+.search__notice-spin { display: inline-flex; align-items: center; justify-content: center; min-height: var(--seed-dimension-x12); min-width: var(--seed-dimension-x12); margin-block: calc((var(--seed-dimension-x12) - var(--seed-line-height-t4)) * -0.5); animation: fade var(--seed-duration-d3) var(--seed-timing-function-easing) both; }
+@keyframes notice-in { from { opacity: 0; transform: translateY(calc(var(--seed-dimension-x1) * -1)); } to { opacity: 1; transform: none; } }
+@keyframes notice-out { from { opacity: 1; } to { opacity: 0; } }
+/* 실패 중 「서재에 없는 책」 권수 「–」 — muted · 같은 글자 크기 */
+.search-tab__count--failed { color: var(--seed-color-fg-neutral-muted); }
+/* 외부 조회 중 탭 안 스켈레톤: 모바일 3줄 · 768~ 2열 × 3줄 */
+.search__panel > .search__sk-grid { margin-top: 0; }
+.search__sk-grid > .search__sk-row:nth-child(n + 4) { display: none; }
+@media (min-width: 768px) { .search__sk-grid > .search__sk-row:nth-child(n + 4) { display: flex; } }
+@media (prefers-reduced-motion: reduce) {
+  .search__notice { animation: fade var(--seed-duration-d2) both; }
+  .search__notice-title, .search__notice-spin { animation-duration: var(--seed-duration-d2); }
+}
+.search__panel > .list-source-note { padding-top: var(--seed-dimension-x8); }
+/* 새 검색어의 결과를 기다리는 동안 이전 결과는 흐려지고 눌리지 않는다 */
+.search__panel[data-pending] { opacity: 0.5; pointer-events: none; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing); }
+
+/* 2열 격자(768~): 같은 줄 두 카드의 표지 · 제목 윗선을 맞춘다 — 한 줄 평 줄이 붙은 이웃 카드가 행을 늘려도 줄 없는 카드의 표지가 가운데로 내려가지 않게 위 맞춤 (design-rules 1-13D 「표지 맞춤」 · rv-155) */
+@media (min-width: 768px) {
+  .search__list .book-card { align-items: flex-start; }
+  .search__list .book-card .book-card__info { align-content: start; }
+}

@@ -1,0 +1,524 @@
+{
+ "QB-05": [
+  [
+   "open",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-before",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "reading",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-reading",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "db1",
+   {
+    "o": "own",
+    "s": "reading",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2024-12-22"
+   },
+   "도시의 새벽 박지훈 읽는 중"
+  ],
+  [
+   "done-sheet",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-done",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "db2",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "good",
+    "br": false,
+    "at": "2024-12-22"
+   },
+   "도시의 새벽 박지훈 읽음 좋아요"
+  ],
+  [
+   "unrate-sheet",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-done",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "db3",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2024-12-22"
+   },
+   "도시의 새벽 박지훈 읽음"
+  ],
+  [
+   "rated-then-reading-sheet",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-reading",
+     "format-paper",
+     "rating-bad"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "db4",
+   {
+    "o": "own",
+    "s": "reading",
+    "f": "paper",
+    "r": "bad",
+    "br": false,
+    "at": "2024-12-22"
+   },
+   "도시의 새벽 박지훈 읽는 중 싫어요"
+  ],
+  [
+   "db5",
+   {
+    "o": "own",
+    "s": "read_not_owned",
+    "f": "paper",
+    "r": "bad",
+    "br": false,
+    "at": "2024-12-22"
+   },
+   "도시의 새벽 박지훈 없지만 읽음 싫어요"
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-06": [
+  [
+   "before",
+   {
+    "o": "own",
+    "s": "read_not_owned",
+    "f": "paper",
+    "r": "good",
+    "br": false,
+    "at": "2023-05-02"
+   }
+  ],
+  [
+   "open",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-read-not-owned",
+     "format-paper",
+     "rating-good"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "ebook-sheet",
+   {
+    "pressed": [
+     "ownership-own",
+     "format-ebook",
+     "rating-good"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "db",
+   {
+    "o": "own",
+    "s": "read_not_owned",
+    "f": "ebook",
+    "r": "good",
+    "br": false,
+    "at": "2023-05-02"
+   }
+  ],
+  [
+   "card",
+   "오래된 별의 노래 노유진 없지만 읽음 eBook 좋아요"
+  ],
+  [
+   "filter-rno",
+   [
+    "오래된 별의 노래"
+   ]
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-07": [
+  [
+   "backdrop",
+   {
+    "open": false,
+    "db": {
+     "o": "own",
+     "s": "reading",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-07-30"
+    },
+    "url": "http://localhost:5181/books?state=default",
+    "expect": "reading"
+   }
+  ],
+  [
+   "x",
+   {
+    "open": false,
+    "db": {
+     "o": "own",
+     "s": "done",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-07-30"
+    },
+    "url": "http://localhost:5181/books?state=default",
+    "expect": "done"
+   }
+  ],
+  [
+   "esc",
+   {
+    "open": false,
+    "db": {
+     "o": "own",
+     "s": "before",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-07-30"
+    },
+    "url": "http://localhost:5181/books?state=default",
+    "expect": "before"
+   }
+  ],
+  [
+   "back",
+   {
+    "open": false,
+    "db": {
+     "o": "own",
+     "s": "reading",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-07-30"
+    },
+    "url": "http://localhost:5181/books?state=default",
+    "expect": "reading"
+   }
+  ],
+  [
+   "navtap",
+   {
+    "open": false,
+    "db": {
+     "o": "own",
+     "s": "done",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-07-30"
+    },
+    "url": "http://localhost:5181/books?state=default",
+    "expect": "done"
+   }
+  ],
+  [
+   "url-after-navtap",
+   "http://localhost:5181/books?state=default"
+  ],
+  [
+   "navigate-while-open",
+   {
+    "url": "http://localhost:5181/my",
+    "db": {
+     "o": "own",
+     "s": "done",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-07-30"
+    },
+    "sheet": false
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-08": [
+  [
+   "borrowed-before",
+   [
+    "작은 습관의 과학",
+    "여름의 끝에서"
+   ],
+   "빌린 책 2권"
+  ],
+  [
+   "sheet",
+   {
+    "pressed": [
+     "ownership-borrowed",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": true,
+    "returnBtn": true
+   }
+  ],
+  [
+   "db",
+   {
+    "o": "own",
+    "s": "read_not_owned",
+    "f": "paper",
+    "r": null,
+    "br": true,
+    "at": "2025-10-19"
+   }
+  ],
+  [
+   "toast",
+   {
+    "id": "return-toast",
+    "text": "내 책 · 없지만 읽음으로 남았어요 되돌리기 내 책에서 보기",
+    "buttons": [
+     "되돌리기",
+     "내 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "borrowed-after",
+   [
+    "여름의 끝에서"
+   ],
+   "빌린 책 1권"
+  ],
+  [
+   "after-view",
+   "내 책 2권",
+   [
+    "오래된 별의 노래",
+    "작은 습관의 과학"
+   ],
+   [
+    "없지만 읽음"
+   ]
+  ],
+  [
+   "card",
+   "작은 습관의 과학 정민재 없지만 읽음"
+  ],
+  [
+   "history",
+   {
+    "hit": [
+     "작은 습관의 과학 정민재 빌린 책 · 읽고 반납 17,500원"
+    ],
+    "summary": "총 등록 2023.05부터 기록 중 13 권 정가 기준 누적 금액 203,900원"
+   }
+  ],
+  [
+   "my",
+   {
+    "own": "내 책 9 9 권",
+    "borrowed": "빌린 책 1 1 권",
+    "wish": "살 책 3 3 권",
+    "reading": "읽는 책 4 4 권"
+   }
+  ],
+  [
+   "counts",
+   {
+    "own": 9,
+    "borrowed": 1,
+    "wish": 3,
+    "reading": 4,
+    "total": 13,
+    "wishSum": 55800
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-09": [
+  [
+   "db-undo",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2025-10-19"
+   }
+  ],
+  [
+   "borrowed-list",
+   [
+    "작은 습관의 과학",
+    "여름의 끝에서"
+   ],
+   "빌린 책 2권"
+  ],
+  [
+   "own-rno",
+   [
+    "오래된 별의 노래"
+   ]
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ]
+}

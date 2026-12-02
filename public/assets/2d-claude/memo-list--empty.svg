@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- memo-list empty · 2D 일러스트 · 펼친 책 + 쪽 표시 꼬리표 + 쓰는 중인 연필 · TDS 이모지형 평면 2~3톤 -->
+  <!-- 모션용 그룹: #book · #tab(살짝 올라옴) · #lines-done · #line-now(선 그리기) · #pencil(줄 끝을 따라 이동) -->
+  <ellipse cx="60" cy="104" rx="38" ry="4" fill="#1F2A26" fill-opacity=".07"/>
+
+  <g id="tab">
+    <rect x="84" y="26" width="9" height="16" rx="2.5" fill="#F08A3C"/>
+    <rect x="84" y="26" width="9" height="4" rx="2" fill="#FFFFFF" fill-opacity=".28"/>
+  </g>
+
+  <g id="book">
+    <rect x="13" y="40" width="94" height="58" rx="7" fill="#2E5E4E"/>
+    <rect x="13" y="88" width="94" height="10" rx="5" fill="#244A3E"/>
+    <path d="M19 40a4 4 0 0 1 4-4h33a4 4 0 0 1 4 4v52H19V40Z" fill="#EFE8D8"/>
+    <path d="M60 40a4 4 0 0 1 4-4h33a4 4 0 0 1 4 4v52H60V40Z" fill="#F6F1E6"/>
+    <rect x="58.5" y="38" width="3" height="54" rx="1.5" fill="#D9D0BC"/>
+    <path d="M19 86h41v6H19z" fill="#E4DCC8"/>
+    <path d="M60 86h41v6H60z" fill="#ECE5D3"/>
+  </g>
+
+  <g id="lines-done" stroke="#C4BCA9" stroke-width="3" stroke-linecap="round">
+    <path d="M26 50h27"/>
+    <path d="M26 58h22"/>
+    <path d="M26 66h26"/>
+    <path d="M26 74h16"/>
+    <path d="M67 50h27"/>
+    <path d="M67 58h23"/>
+  </g>
+  <path id="line-now" d="M67 66h15" stroke="#2E5E4E" stroke-width="3" stroke-linecap="round"/>
+
+  <g id="pencil">
+    <path d="M83.6 64.4 90 58l5.7 5.7-6.4 6.4-7.6 1.9 1.9-7.6Z" fill="#F6E3C4"/>
+    <path d="m81.7 72 1.9-7.6 1.5 1.5-1.1 4.6-2.3 1.5Z" fill="#E8CFA6"/>
+    <path d="m81.7 72 .9-3.6 2.7 2.7-3.6.9Z" fill="#2F3438"/>
+    <path d="m90 58 14.5-14.5a2 2 0 0 1 2.8 0l2.9 2.9a2 2 0 0 1 0 2.8L95.7 63.7 90 58Z" fill="#F5B83D"/>
+    <path d="m92.8 60.8 14.5-14.5 2.9 2.9-14.5 14.5-2.9-2.9Z" fill="#E0A229"/>
+    <path d="m104.5 43.5 2.8 2.8" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

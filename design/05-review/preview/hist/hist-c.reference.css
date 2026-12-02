@@ -1,0 +1,30 @@
+/* 시안 C 참고본 (2026-11-29 · 보관용 · 앱 코드 아님) — 원본 src/preview/hist-c/hist-c.css
+   주의: 파일 끝 @media (min-width: 768px) 블록(스위치 윗선 = 패널 윗선 y16 · 제목 8 아래)은 따르지 않는다 — 768 이상도 모바일과 같은 머리 줄(56 · 제목 y13~43 · 스위치 y8~48) · design-rules 1-16 A 「768 이상」 pc-164.
+   줄이기 ③(두 줄)에서 아이콘은 다시 보인다(원본은 data-noicon 이 ② 단계에만 걸리도록 해야 한다 — 시안은 ③ 에서도 아이콘을 뺐다). */
+/* 시안 C — 히스토리 머리 줄 (2026-11-28 · 사용자 안 · 버리는 코드)
+   모든 크기: 「히스토리」 제목(왼쪽) + 같은 줄 오른쪽 끝의 작은 두 칸 알약 스위치. 제목은 화면에 보인다. 값은 SEED 토큰만.
+   세로: 줄 높이 x14(56) · 스위치 높이 x10(40: 칸 면 32 + 안 여백 x1 사방) → 위아래 같은 여백 x2 · 제목 줄 상자(30)와 스위치가 같은 가운데.
+   768~: 스위치 윗선 = 오른쪽 책 관리 패널 윗선(x4) · 제목은 스위치 가운데에 맞춘다. */
+.hist-c__head { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--seed-dimension-x3); margin-bottom: var(--seed-dimension-x1_5); }
+.hist-c__title { margin: 0; flex: 0 1 auto; min-width: 0; max-width: 100%; padding-block: calc((var(--seed-dimension-x14) - var(--seed-line-height-t8)) / 2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hist-c__toggle { width: auto; margin: 0 0 0 auto; flex: none; max-width: 100%; }
+/* 스위치 마감 — 바깥 알약 반경 = 높이/2(20) · 선택 칸 반경 = 바깥 − 안 여백(16) · 안 여백 x1 사방 같음(SEED 루트 padding · 지시자 inset) · 두 칸 폭 같음(지시자가 칸 하나 폭만큼 미끄러지므로) */
+.hist-c__toggle .seed-segmented-control__item { position: relative; flex-wrap: nowrap; gap: var(--seed-dimension-x1); min-width: 0; min-height: var(--seed-dimension-x8); padding-inline: var(--seed-dimension-x3); font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-bold); transition: color var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+/* 눌림 영역: 칸 면 32 + 위아래 x1_5 = 44 */
+.hist-c__toggle .seed-segmented-control__item::after { content: ""; position: absolute; inset-block: calc(var(--seed-dimension-x1_5) * -1); inset-inline: 0; }
+.hist-c__lbl { min-width: 0; white-space: nowrap; }
+/* 아이콘 = 「기록」 토글과 같은 20 · 글자와 x1 */
+.hist-c__ico { flex: none; display: inline-grid; place-items: center; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.hist-c__ico svg { width: 100%; height: 100%; display: block; }
+.hist-c__head[data-noicon] .hist-c__ico { display: none; }
+/* 눌림 — 칸이 살짝 줄어든다(d1 눌림 · d3 복귀) · 선택 칸은 SEED 호버 · 눌림 면이 진한 면 위를 덮지 않게 투명 */
+.hist-c__toggle .seed-segmented-control__item:active { transform: scale(0.97); transition-duration: var(--seed-duration-d1); }
+.hist-c__toggle .seed-segmented-control__item:is(:checked, [data-checked]):is(:hover, :active, [data-hover], [data-active]) { background-color: transparent; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) {
+  .hist-c__toggle .seed-segmented-control__indicator { transition: none; }
+  .hist-c__toggle .seed-segmented-control__item:active { transform: none; }
+}
+@media (min-width: 768px) {
+  .hist-c__head { padding-top: var(--seed-dimension-x4); min-height: var(--seed-dimension-x14); box-sizing: border-box; align-content: flex-start; }
+  .hist-c__title { padding-block: calc((var(--seed-dimension-x10) - var(--seed-line-height-t8)) / 2); }
+}

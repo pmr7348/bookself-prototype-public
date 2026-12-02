@@ -1,0 +1,23 @@
+/* 보기 전환: 눌림 영역 44(보이는 x9 + 사방 x1) · 선택 = 움직이는 연회색 면 + 진한 아이콘 */
+.view-toggle { position: relative; display: flex; flex: none; gap: var(--seed-dimension-x2); }
+.view-toggle__ind { position: absolute; left: 0; top: 0; width: var(--seed-dimension-x9); height: var(--seed-dimension-x9); border-radius: var(--seed-radius-r2); background: var(--seed-color-bg-neutral-weak); pointer-events: none; transition: transform var(--seed-duration-d5) var(--seed-timing-function-easing); }
+.view-toggle[data-view="grid"] .view-toggle__ind { transform: translateX(calc(var(--seed-dimension-x9) + var(--seed-dimension-x2))); }
+.view-toggle__btn { position: relative; display: grid; place-items: center; width: var(--seed-dimension-x9); height: var(--seed-dimension-x9); padding: 0; border: 0; border-radius: var(--seed-radius-r2); background: none; cursor: pointer; color: var(--seed-color-fg-neutral-muted); -webkit-tap-highlight-color: transparent; transition: color var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.view-toggle__btn::after { content: ""; position: absolute; inset: calc(var(--seed-dimension-x1) * -1); }
+.view-toggle__btn[aria-pressed="true"] { color: var(--seed-color-fg-neutral); }
+.view-toggle__btn:active { transform: scale(0.9); }
+.view-toggle__btn:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+.view-toggle__btn .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+/* 0권 화면: 자리는 비우지 않고 안 보이게 — 사라짐 d3 · 나타남 d4 (visibility 는 사라짐 끝에 바뀐다) · 누름 · 낭독 없음 */
+.view-toggle { transition: opacity var(--seed-duration-d4) var(--seed-timing-function-enter), visibility 0s linear 0s; }
+.view-toggle[data-hidden] { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit), visibility 0s linear var(--seed-duration-d3); }
+/* 토글 ↔ 보기 버튼 구분선 — 아이콘만 형태에서만(간격 16 의 가운데 · 1 × 20 · 장식) */
+.view-toggle::before { content: ""; position: absolute; top: calc((var(--seed-dimension-x9) - var(--seed-dimension-x5)) / 2); left: calc(var(--seed-dimension-x2) * -1); width: 1px; height: var(--seed-dimension-x5); transform: translateX(-50%); background: var(--seed-color-stroke-neutral-weak); opacity: 0; pointer-events: none; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.view-toggle[data-divider]::before { opacity: 1; }
+@media (hover: hover) { .view-toggle__btn[aria-pressed="false"]:hover { color: var(--seed-color-fg-neutral); } }
+@media (prefers-reduced-motion: reduce) {
+  .view-toggle, .view-toggle[data-hidden] { transition-duration: var(--seed-duration-d2), 0s; }
+  .view-toggle[data-hidden] { transition-delay: 0s, var(--seed-duration-d2); }
+  .view-toggle__btn:active { transform: none; }
+  .view-toggle__ind { transition: none; }
+}

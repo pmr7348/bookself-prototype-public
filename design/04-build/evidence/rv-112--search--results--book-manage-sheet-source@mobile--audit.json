@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-112",
+  "phase": "audit",
+  "screen": "search",
+  "state": "results",
+  "overlay": "book-manage-sheet-source",
+  "url": "/search?state=results",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ff110b69bc24662e5062a435094c902c4330a079657d345243ba20015a070be2",
+  "measuredAt": "2026-11-19T23:54:38.547Z",
+  "screenshot": "design/04-build/evidence/rv-112--search--results--book-manage-sheet-source@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".source-line",
+      "index": 0,
+      "tag": "div.source-line",
+      "text": "이 책 정보 · 카카오",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 668.2,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.source-line__text",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 692.2
+          },
+          "rgb": "rgb(118, 124, 137)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 692.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.19
+      }
+    },
+    {
+      "selector": ".seed-bottom-sheet__footer button, [data-testid=book-manage-sheet] button.seed-action-button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "완료",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 744,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 770
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 770
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    }
+  ]
+}

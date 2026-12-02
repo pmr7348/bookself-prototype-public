@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="#F6DCBE"/>
+<circle cx="200" cy="350" r="56" fill="#F08A4B"/>
+<rect y="350" width="400" height="230" fill="#3E7FA6"/>
+<g stroke="#9CC4DA" stroke-width="3" stroke-linecap="round" stroke-opacity=".7"><path d="M60 392h60M210 410h90M110 440h50M250 470h70M80 500h40"/></g>
+<rect x="44" y="196" width="312" height="2" fill="#3A2A20" fill-opacity=".25"/>
+<text x="44" y="104" font-family="'Noto Serif KR','Nanum Myeongjo','Batang','AppleMyungjo',serif" font-size="42" font-weight="700" fill="#3A2A20">바다가 보이는</text>
+<text x="44" y="156" font-family="'Noto Serif KR','Nanum Myeongjo','Batang','AppleMyungjo',serif" font-size="42" font-weight="700" fill="#3A2A20">부엌</text>
+<text x="44" y="232" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="400" fill="#6B4F3C">이수아 에세이</text>
+<text x="356" y="556" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="400" fill="#E3F0F7" text-anchor="end" letter-spacing="2">파도출판</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

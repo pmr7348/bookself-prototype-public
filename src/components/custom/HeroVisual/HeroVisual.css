@@ -1,0 +1,48 @@
+.hero-visual { display: grid; place-items: center; width: 100%; aspect-ratio: 200 / 140; max-width: calc(var(--seed-dimension-x16) * 3 + var(--seed-dimension-x2)); margin-inline: auto; border-radius: var(--seed-radius-r4); }
+.hero-visual__art { width: 100%; aspect-ratio: 200 / 140; }
+
+/* ── 소스 id 로 그리는 그림(온보딩 · 첫 책 스캔) — 박스 크기 ── */
+.hero-visual[data-size="intro"] { max-width: 100%; width: calc(var(--seed-dimension-x16) * 4 + var(--seed-dimension-x6)); aspect-ratio: 7 / 6; }
+.hero-art { display: block; width: 100%; height: 100%; animation: pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both; }
+.hero-art > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.hero-art :is(#hand, #book, #question, #frame, #scanline, #hit, #scan-frame, #sparkles, #group-mine, #group-borrowed, #group-wish) { transform-box: fill-box; transform-origin: center; }
+
+/* 소개 1장: #hand + #book 올라옴 → #question 튀어나옴 */
+.hero-art[data-src="onboarding--slide-1"] :is(#hand, #book) { animation: hero-rise var(--seed-duration-d6) var(--seed-timing-function-enter) var(--seed-duration-d2) both; }
+.hero-art[data-src="onboarding--slide-1"] #question { animation: hero-pop-up var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) var(--seed-duration-d6) both; }
+
+/* 소개 2장: #frame 모임 → #scanline 한 번 훑음 → #hit 튀어나옴 */
+.hero-art[data-src="onboarding--slide-2"] #frame { animation: hero-gather var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+.hero-art[data-src="onboarding--slide-2"] #scanline { animation: hero-sweep-barcode var(--seed-duration-d6) var(--seed-timing-function-easing) var(--seed-duration-d3) both; }
+.hero-art[data-src="onboarding--slide-2"] #hit { animation: hero-pop-up var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) var(--seed-duration-d6) both; }
+
+/* 소개 3장: 세 무리가 차례로 올라옴 */
+.hero-art[data-src="onboarding--slide-3"] :is(#group-mine, #group-borrowed, #group-wish) { animation: hero-rise-s var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) both; }
+.hero-art[data-src="onboarding--slide-3"] #group-mine { animation-delay: 0s; }
+.hero-art[data-src="onboarding--slide-3"] #group-borrowed { animation-delay: var(--seed-duration-d2); }
+.hero-art[data-src="onboarding--slide-3"] #group-wish { animation-delay: calc(var(--seed-duration-d2) * 2); }
+
+/* 첫 책 스캔: #scan-frame 이 #slot 위에 모임 → #scanline 훑음 → #sparkles */
+.hero-art[data-src="books--first-scan"] { animation-timing-function: var(--seed-timing-function-enter-expressive); }
+.hero-art[data-src="books--first-scan"] #scan-frame { animation: hero-gather var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d3) both; }
+.hero-art[data-src="books--first-scan"] #scanline { animation: hero-sweep-slot var(--seed-duration-d6) var(--seed-timing-function-easing) var(--seed-duration-d5) both; }
+.hero-art[data-src="books--first-scan"] #sparkles { animation: hero-pop-up var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) var(--seed-duration-d6) both; }
+
+@keyframes hero-rise { from { opacity: 0; transform: translateY(var(--seed-dimension-x4)); } to { opacity: 1; transform: none; } }
+@keyframes hero-rise-s { from { opacity: 0; transform: translateY(var(--seed-dimension-x3)); } to { opacity: 1; transform: none; } }
+@keyframes hero-pop-up { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+@keyframes hero-gather { from { opacity: 0; transform: scale(1.08); } to { opacity: 1; transform: none; } }
+@keyframes hero-sweep-barcode { 0% { opacity: 0; transform: none; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateY(var(--seed-dimension-x16)); } }
+@keyframes hero-sweep-slot { 0% { opacity: 0; transform: none; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateY(calc(var(--seed-dimension-x16) - var(--seed-dimension-x2))); } }
+
+/* 완성된 모습(상태 주소 · 움직임 줄이기) — 스캔 라인은 훑고 난 뒤라 보이지 않는다 */
+.hero-art[data-still], .hero-art[data-still] * { animation: none !important; }
+.hero-art[data-still] #scanline { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-art { animation: fade var(--seed-duration-d2) both !important; }
+  .hero-art * { animation: none !important; }
+  .hero-art #scanline { opacity: 0; }
+}
+@media (min-width: 768px) {
+  .hero-visual[data-size="intro"] { width: calc(var(--seed-dimension-x16) * 5 + var(--seed-dimension-x4)); }
+}

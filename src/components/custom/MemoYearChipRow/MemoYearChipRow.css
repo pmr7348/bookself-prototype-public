@@ -1,0 +1,25 @@
+/* 연도 칩 줄 — 시트 제목 아래 · 본문 스크롤 밖 고정 · 높이 48 = 칩 36 + 위아래 x1_5 · 아래 1px (design-rules 0-10m ①) */
+.myc { position: relative; box-sizing: border-box; height: var(--seed-dimension-x12); border-bottom: 1px solid var(--seed-color-stroke-neutral-muted); }
+.myc__row { box-sizing: border-box; display: flex; align-items: center; gap: var(--seed-dimension-x2); height: 100%; padding: 0 var(--seed-dimension-x4); overflow-x: auto; scrollbar-width: none; }
+.myc__row::-webkit-scrollbar { display: none; }
+.myc__chip.seed-action-chip__root, .myc__chip { position: relative; flex: none; min-width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); color: var(--seed-color-fg-neutral); background: transparent; transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.myc__chip::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x0_5) * -2); }
+.myc__chip:active { transform: scale(0.96); background: var(--seed-color-bg-neutral-weak-pressed); transition-duration: var(--seed-duration-d1); }
+.myc__txt { position: relative; font-size: var(--seed-font-size-t4); font-weight: var(--seed-font-weight-medium); font-variant-numeric: tabular-nums; }
+/* 지금 위치 = 옅은 면 + 글자 아래 띠 (체크 · 1px 선 없음) */
+.myc__chip[data-here] { background: var(--seed-color-bg-neutral-weak); }
+.myc__chip[data-here] .myc__txt::after { content: ""; position: absolute; inset-inline: 0; bottom: calc(var(--seed-dimension-x1) * -1); height: var(--seed-dimension-x0_5); background: var(--seed-color-stroke-neutral-contrast); }
+/* 끝이 잘리면 그쪽에 흐림 + 화살표 */
+.myc__arrow { position: absolute; top: 0; bottom: 0; display: grid; place-items: center; width: var(--seed-dimension-x8); margin: 0; padding: 0; border: 0; color: var(--seed-color-fg-neutral-muted); cursor: pointer; }
+.myc__arrow[data-side="left"] { left: 0; background: linear-gradient(to right, var(--seed-color-bg-layer-default), transparent); }
+.myc__arrow[data-side="right"] { right: 0; background: linear-gradient(to left, var(--seed-color-bg-layer-default), transparent); }
+.myc__arrow svg { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+@media (prefers-reduced-motion: reduce) { .myc__chip { transition-duration: var(--seed-duration-d2); } .myc__chip:active { transform: none; } }
+.myc { flex: none; }
+
+/* 화살표는 칩 줄 밖 자리(양쪽 32)를 따로 차지한다 — 칩이 줄 폭을 넘을 때만 · 칩 글자 위에 겹치지 않는다 (rv-228) */
+.myc[data-over] { display: flex; }
+.myc[data-over] .myc__row { flex: 1 1 0; min-width: 0; padding-inline: var(--seed-dimension-x1); }
+.myc[data-over] .myc__arrow { position: static; flex: none; background: none; height: 100%; }
+.myc[data-over] .myc__arrow[data-off] { visibility: hidden; }
+.myc[data-over] .myc__arrow[data-side="left"] { order: -1; }

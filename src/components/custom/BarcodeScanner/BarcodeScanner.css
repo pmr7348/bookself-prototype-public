@@ -1,0 +1,27 @@
+.scanner {
+  position: relative; box-sizing: border-box; width: 100%; aspect-ratio: 1; overflow: hidden;
+  /* 폭은 열 폭 100% 그대로 · 화면이 낮으면 높이만 줄인다 (높이 상한 = 화면 높이 − 내비 − 아래 요소 − x8 · 비율 유지 안 함 · rv-27) */
+  max-height: calc(100dvh - var(--seed-dimension-x16) * 2 - var(--seed-dimension-x12) * 2 - var(--seed-dimension-x8) - var(--seed-safe-area-bottom));
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: var(--seed-dimension-x4);
+  background: var(--seed-color-bg-neutral-inverted); border-radius: var(--seed-radius-r4);
+}
+.scanner__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* srcObject 는 DOM 속성이라 HTML 속성 선택자로 못 잡는다 — 재생이 시작되면 컴포넌트가 data-live 를 붙인다 */
+.scanner__video { opacity: 0; transition: opacity var(--seed-duration-d4) var(--seed-timing-function-enter); }
+.scanner__video[data-live] { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .scanner__video { transition: none; } }
+/* 전면 카메라(웹캠)는 미리보기만 거울처럼 — 인식은 원본 프레임 */
+.scanner__video[data-mirrored] { transform: scaleX(-1); }
+/* 인식 영역 — 책 뒷면 바코드를 맞추는 둥근 사각형 */
+/* 높이 기준(48%) — 넓은 화면에서 미리보기가 가로로 길어져도 프레임이 위 바(y 0~56) 밑으로 내려와 앉는다 (design-rules 0-4d) */
+.scanner__frame { position: absolute; left: 50%; top: 42%; height: 48%; max-width: 72%; aspect-ratio: 3 / 2; transform: translate(-50%, -50%); transition: transform var(--seed-duration-d3) var(--seed-timing-function-enter); }
+.scanner__corner { position: absolute; width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); border: medium solid var(--seed-color-fg-neutral-inverted); border-radius: var(--seed-radius-r3); transition: border-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.scanner__corner--tl { top: 0; left: 0; border-right: 0; border-bottom: 0; }
+.scanner__corner--tr { top: 0; right: 0; border-left: 0; border-bottom: 0; }
+.scanner__corner--bl { bottom: 0; left: 0; border-right: 0; border-top: 0; }
+.scanner__corner--br { bottom: 0; right: 0; border-left: 0; border-top: 0; }
+.scanner[data-detected] .scanner__frame { animation: scan-pulse var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both; }
+.scanner[data-detected] .scanner__corner { border-color: var(--seed-color-stroke-brand-weak); }
+.scanner__hint { position: relative; text-align: center; text-wrap: balance; }
+@keyframes scan-pulse { 0% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.04); } 100% { transform: translate(-50%, -50%) scale(1); } }
+@media (prefers-reduced-motion: reduce) { .scanner[data-detected] .scanner__frame { animation: none; } }

@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-195",
+  "phase": "after",
+  "screen": "books",
+  "state": "filter-record-with-status",
+  "overlay": null,
+  "url": "/books?state=filter-record-with-status",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:eaa6b6f28f7a2120d06e551ef9251f885dfaba02401f839450fe46ec053d5c6b",
+  "measuredAt": "2026-11-27T07:16:44.113Z",
+  "screenshot": "design/04-build/evidence/rv-195--books--filter-record-with-status@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=filter-record-toggle]",
+      "index": 0,
+      "tag": "button.record-toggle",
+      "text": "기록",
+      "disabled": false,
+      "rect": {
+        "x": 239.8,
+        "y": 154,
+        "width": 64.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.record-toggle__label",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 245.8,
+            "y": 172
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 235.8,
+            "y": 172
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": ".view-toggle",
+      "index": 0,
+      "tag": "div.view-toggle",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 320,
+        "y": 154,
+        "width": 80,
+        "height": 36
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.view-toggle",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 326,
+            "y": 172
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 316,
+            "y": 172
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

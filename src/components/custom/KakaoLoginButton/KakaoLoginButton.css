@@ -1,0 +1,14 @@
+.kakao-btn {
+  position: relative; box-sizing: border-box; display: flex; align-items: center; justify-content: center; width: 100%;
+  height: var(--seed-dimension-x12); padding: 0 var(--seed-dimension-x4); border: 0; border-radius: var(--seed-radius-r3);
+  background: var(--op-kakao-container); cursor: pointer; overflow: hidden; -webkit-tap-highlight-color: transparent;
+  transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale);
+}
+.kakao-btn::after { content: ""; position: absolute; inset: 0; background: var(--seed-color-bg-neutral-weak-alpha-pressed); opacity: 0; pointer-events: none; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.kakao-btn:active { transform: scale(0.98); transition-duration: var(--seed-duration-d1); }
+.kakao-btn:active::after { opacity: 1; transition-duration: var(--seed-duration-d1); }
+.kakao-btn:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+.kakao-btn__row { display: inline-flex; align-items: center; gap: var(--seed-dimension-x2); }
+.kakao-btn__symbol { flex: none; width: var(--seed-dimension-x4_5); height: var(--seed-dimension-x4_5); background: var(--op-kakao-symbol); -webkit-mask: url("/assets/2d-claude/icons/kakao-symbol.svg") center / contain no-repeat; mask: url("/assets/2d-claude/icons/kakao-symbol.svg") center / contain no-repeat; }
+.kakao-btn__label { color: var(--op-kakao-label); opacity: 0.85; font-size: var(--seed-font-size-t5); font-weight: var(--seed-font-weight-medium); line-height: var(--seed-line-height-t5); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .kakao-btn:active { transform: none; } }

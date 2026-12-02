@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-78-sidebar",
+  "phase": "before",
+  "screen": "settings",
+  "state": "default",
+  "overlay": "action-error-toast",
+  "url": "/settings?state=default",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:40d6cf0d4318d093717d9cc13129ce963c3b438fa126a027a5fbaa3791a015cf",
+  "measuredAt": "2026-11-12T14:18:28.769Z",
+  "screenshot": "design/04-build/evidence/rv-78-sidebar--settings--default--action-error-toast@tablet-landscape--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"action-error-toast\"]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "처리하지 못했어요 다시 시도",
+      "disabled": false,
+      "rect": {
+        "x": 376,
+        "y": 712,
+        "width": 464,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 382,
+            "y": 736
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 372,
+            "y": 736
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

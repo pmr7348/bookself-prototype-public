@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-203",
+  "phase": "audit",
+  "screen": "register",
+  "state": "loading",
+  "overlay": null,
+  "url": "/register?state=loading",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:9914844e4b4334cc5bfa2710b66074659cdc646114595e77eeef6bb7bd0166b8",
+  "measuredAt": "2026-11-29T03:02:20.842Z",
+  "screenshot": "design/04-build/evidence/rv-203--register--loading@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".reg__camera",
+      "index": 0,
+      "tag": "div.reg__camera",
+      "text": "등록 책 뒷면 바코드를 사각형 안에 맞춰 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 375,
+        "height": 375
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 187.5
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 187.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": ".main-topbar",
+      "index": 0,
+      "tag": "header.main-topbar.main-topbar--camera",
+      "text": "등록",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 375,
+        "height": 56
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0.455)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(139, 139, 139)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 28
+          },
+          "rgb": "rgb(22, 26, 30)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.41,
+        "surfaceOnBackdrop": 3.41,
+        "pixelSurfaceOnBackdrop": 17.49
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-194",
+  "phase": "audit",
+  "screen": "books",
+  "state": "filter-record",
+  "overlay": null,
+  "url": "/books?state=filter-record",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:a37fa4df5d3ed28c3766fac924939a3907f0af818fc5f08f9429105e0c04ba3b",
+  "measuredAt": "2026-11-27T06:47:57.267Z",
+  "screenshot": "design/04-build/evidence/rv-194--books--filter-record@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=filter-record-toggle]",
+      "index": 0,
+      "tag": "button.record-toggle",
+      "text": "기록",
+      "disabled": false,
+      "rect": {
+        "x": 198.8,
+        "y": 154,
+        "width": 64.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.record-toggle__label",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 204.8,
+            "y": 172
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 194.8,
+            "y": 172
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=list-count]",
+      "index": 0,
+      "tag": "h2.seed-text.seed-text--textStyle_t6Bold",
+      "text": "내 책 · 기록 있음 4권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 160,
+        "width": 146.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 172
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 172
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "rt": "my.default",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--my--default@360x800.png",
+  "docOverflow": 0,
+  "over": [
+   {
+    "t": "권",
+    "cls": "seed-text",
+    "r": [
+     355,
+     244,
+     17,
+     28
+    ],
+    "anc": "viewport",
+    "ar": [
+     0,
+     360
+    ]
+   }
+  ],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "books.default",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--books--default@360x800.png",
+  "docOverflow": 0,
+  "over": [
+   {
+    "t": "없지만 읽음",
+    "cls": "seed-chip__label",
+    "r": [
+     352,
+     123,
+     96,
+     24
+    ],
+    "anc": "filter-bar__chips",
+    "ar": [
+     0,
+     360
+    ]
+   }
+  ],
+  "clip": [],
+  "topbarH": 61,
+  "errs": []
+ },
+ {
+  "rt": "history.default",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--history--default@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ }
+]

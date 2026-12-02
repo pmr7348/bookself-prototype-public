@@ -1,0 +1,337 @@
+{
+ "tool": "playwright (prototype-builder · 1단계 수정 · 임시 스크립트는 세션 임시 폴더에만 두고 프로젝트에는 남기지 않음)",
+ "phase": "after",
+ "codeHash": "sha256:770e67027e6df24ba9de76e15fe20231c1bde9c43c7a56e101bdfcaa3722167f",
+ "measuredAt": "2026-11-28T02:48:49.297Z",
+ "server": "http://127.0.0.1:5853",
+ "what": "「메모 쓰기」 저장 직후 토스트 — 책 관리 패널 · 히스토리 패널 안 메모 흐름 · 375 · 600 은 모바일(그대로)",
+ "criteria": "768 이상: 토스트 아랫면 = 아래 고정 영역 윗변 − 8(x2) · 가로 = 패널 안쪽 폭 · 토스트와 「메모 쓰기」 버튼 겹침 0. 모바일은 수정 전과 같다(버튼 위 간격 84)",
+ "before": "md2-06--memo-saved-toast-position--audit.json (820: 145×44 겹침 · 1024~1440: 139×28 겹침)",
+ "rows": [
+  {
+   "w": 375,
+   "h": 812,
+   "host": "books",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 8,
+    "r": 367,
+    "t": 607,
+    "b": 651,
+    "w": 359,
+    "h": 44
+   },
+   "btn": {
+    "l": 16,
+    "r": 359,
+    "t": 748,
+    "b": 800,
+    "w": 343,
+    "h": 52
+   },
+   "barTop": 735,
+   "gapToBarTop": 84,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 600,
+   "h": 900,
+   "host": "books",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 68,
+    "r": 532,
+    "t": 695,
+    "b": 739,
+    "w": 464,
+    "h": 44
+   },
+   "btn": {
+    "l": 76,
+    "r": 524,
+    "t": 836,
+    "b": 888,
+    "w": 448,
+    "h": 52
+   },
+   "barTop": 823,
+   "gapToBarTop": 84,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 768,
+   "h": 1024,
+   "host": "books",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 445,
+    "r": 723,
+    "t": 742,
+    "b": 786,
+    "w": 278,
+    "h": 44
+   },
+   "btn": {
+    "l": 445,
+    "r": 723,
+    "t": 807,
+    "b": 859,
+    "w": 278,
+    "h": 52
+   },
+   "barTop": 794,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 768,
+   "h": 1024,
+   "host": "history",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 445,
+    "r": 723,
+    "t": 726,
+    "b": 770,
+    "w": 278,
+    "h": 44
+   },
+   "btn": {
+    "l": 445,
+    "r": 723,
+    "t": 791,
+    "b": 843,
+    "w": 278,
+    "h": 52
+   },
+   "barTop": 778,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 820,
+   "h": 1180,
+   "host": "books",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 497,
+    "r": 775,
+    "t": 898,
+    "b": 942,
+    "w": 278,
+    "h": 44
+   },
+   "btn": {
+    "l": 497,
+    "r": 775,
+    "t": 963,
+    "b": 1015,
+    "w": 278,
+    "h": 52
+   },
+   "barTop": 950,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 820,
+   "h": 1180,
+   "host": "history",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 497,
+    "r": 775,
+    "t": 882,
+    "b": 926,
+    "w": 278,
+    "h": 44
+   },
+   "btn": {
+    "l": 497,
+    "r": 775,
+    "t": 947,
+    "b": 999,
+    "w": 278,
+    "h": 52
+   },
+   "barTop": 934,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 1024,
+   "h": 768,
+   "host": "books",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 697,
+    "r": 983,
+    "t": 582,
+    "b": 626,
+    "w": 286,
+    "h": 44
+   },
+   "btn": {
+    "l": 697,
+    "r": 983,
+    "t": 647,
+    "b": 699,
+    "w": 286,
+    "h": 52
+   },
+   "barTop": 634,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 1024,
+   "h": 768,
+   "host": "history",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 697,
+    "r": 983,
+    "t": 582,
+    "b": 626,
+    "w": 286,
+    "h": 44
+   },
+   "btn": {
+    "l": 697,
+    "r": 983,
+    "t": 647,
+    "b": 699,
+    "w": 286,
+    "h": 52
+   },
+   "barTop": 634,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 1280,
+   "h": 800,
+   "host": "books",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 825,
+    "r": 1111,
+    "t": 614,
+    "b": 658,
+    "w": 286,
+    "h": 44
+   },
+   "btn": {
+    "l": 825,
+    "r": 1111,
+    "t": 679,
+    "b": 731,
+    "w": 286,
+    "h": 52
+   },
+   "barTop": 666,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 1280,
+   "h": 800,
+   "host": "history",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 825,
+    "r": 1111,
+    "t": 614,
+    "b": 658,
+    "w": 286,
+    "h": 44
+   },
+   "btn": {
+    "l": 825,
+    "r": 1111,
+    "t": 679,
+    "b": 731,
+    "w": 286,
+    "h": 52
+   },
+   "barTop": 666,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 1440,
+   "h": 900,
+   "host": "books",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 909,
+    "r": 1187,
+    "t": 714,
+    "b": 758,
+    "w": 278,
+    "h": 44
+   },
+   "btn": {
+    "l": 909,
+    "r": 1187,
+    "t": 779,
+    "b": 831,
+    "w": 278,
+    "h": 52
+   },
+   "barTop": 766,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  },
+  {
+   "w": 1440,
+   "h": 900,
+   "host": "history",
+   "id": "memo-saved-toast",
+   "toast": {
+    "l": 909,
+    "r": 1187,
+    "t": 714,
+    "b": 758,
+    "w": 278,
+    "h": 44
+   },
+   "btn": {
+    "l": 909,
+    "r": 1187,
+    "t": 779,
+    "b": 831,
+    "w": 278,
+    "h": 52
+   },
+   "barTop": 766,
+   "gapToBarTop": 8,
+   "overlapBtn": "0",
+   "inner": null,
+   "toastInInner": null
+  }
+ ],
+ "revision": "lint-tokens 보정 뒤 다시 잼(--op-container-inset-x · .inset-column 래퍼 구조)"
+}

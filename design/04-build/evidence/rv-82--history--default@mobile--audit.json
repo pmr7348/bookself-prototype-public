@@ -1,0 +1,380 @@
+{
+  "tool": "measure",
+  "tag": "rv-82",
+  "phase": "audit",
+  "screen": "history",
+  "state": "default",
+  "overlay": null,
+  "url": "/history?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:b34dbd5d7edd08036cf73337c5287b6d8306eed77bb16aa6eff72776ac1bc5bd",
+  "measuredAt": "2026-11-15T15:24:55.762Z",
+  "screenshot": "design/04-build/evidence/rv-82--history--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=year-shelf] >> nth=0",
+      "index": 0,
+      "tag": "button.shelf",
+      "text": "2025 9권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 383,
+        "width": 343,
+        "height": 115
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 440.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 440.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=year-shelf] >> nth=2",
+      "index": 0,
+      "tag": "button.shelf",
+      "text": "2023 1권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 613,
+        "width": 343,
+        "height": 115
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 670.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 670.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".shelf__plate >> nth=0",
+      "index": 0,
+      "tag": "i.shelf__plate",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 482,
+        "width": 343,
+        "height": 8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "i.shelf__plate",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 486
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 486
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 2.3,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    },
+    {
+      "selector": ".shelf__plate >> nth=1",
+      "index": 0,
+      "tag": "i.shelf__plate",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 597,
+        "width": 343,
+        "height": 8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "i.shelf__plate",
+      "backgroundColor": "rgb(85, 93, 109)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(85, 93, 109)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 601
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 601
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 2.58,
+        "surfaceOnBackdrop": 6.62,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "[data-testid=year-shelves]",
+      "index": 0,
+      "tag": "div.year-shelves",
+      "text": "2025 9권 2024 3권 2023 1권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 383,
+        "width": 343,
+        "height": 345
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 555.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 555.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".spine[data-light] >> nth=0",
+      "index": 0,
+      "tag": "i.spine",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 58,
+        "y": 418,
+        "width": 16,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(244, 241, 234)",
+      "textFrom": "i.spine",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 62,
+            "y": 450
+          },
+          "rgb": "rgb(244, 241, 234)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 54,
+            "y": 450
+          },
+          "rgb": "rgb(201, 180, 155)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.13,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.78
+      }
+    },
+    {
+      "selector": ".spine >> nth=1",
+      "index": 0,
+      "tag": "i.spine",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 42,
+        "y": 430,
+        "width": 14,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(246, 220, 190)",
+      "textFrom": "i.spine",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 45.5,
+            "y": 456
+          },
+          "rgb": "rgb(246, 220, 190)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 38,
+            "y": 456
+          },
+          "rgb": "rgb(38, 76, 60)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.32,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 7.29
+      }
+    },
+    {
+      "selector": ".spine >> nth=7",
+      "index": 0,
+      "tag": "i.spine",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 142,
+        "y": 430,
+        "width": 16,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 244, 224)",
+      "textFrom": "i.spine",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 146,
+            "y": 456
+          },
+          "rgb": "rgb(255, 244, 224)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 138,
+            "y": 456
+          },
+          "rgb": "rgb(209, 173, 48)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.09,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.98
+      }
+    }
+  ]
+}

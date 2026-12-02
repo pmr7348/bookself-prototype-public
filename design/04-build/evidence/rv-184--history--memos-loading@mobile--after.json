@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-184",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos-loading",
+  "overlay": null,
+  "url": "/history?state=memos-loading",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ad5d6b698274f542c85ec5ee2041090f0e514425687e8764e30beca53a734504",
+  "measuredAt": "2026-11-27T01:54:28.711Z",
+  "screenshot": "design/04-build/evidence/rv-184--history--memos-loading@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".memo-feed-card__sk-body > * >> nth=0",
+      "index": 0,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 85,
+        "y": 166,
+        "width": 257,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 91,
+            "y": 177
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 81,
+            "y": 177
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".memo-feed-card__sk-body > * >> nth=1",
+      "index": 0,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 85,
+        "y": 196,
+        "width": 236.4,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 91,
+            "y": 207
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 81,
+            "y": 207
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".memo-feed-card__sk-body > * >> nth=2",
+      "index": 0,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 85,
+        "y": 226,
+        "width": 154.2,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-feed-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 91,
+            "y": 237
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 81,
+            "y": 237
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+[
+ {
+  "rt": "books.default",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--books--default@360x800.png",
+  "docOverflow": 0,
+  "over": [
+   {
+    "t": "없지만 읽음",
+    "cls": "seed-chip__label",
+    "r": [
+     384,
+     138,
+     112,
+     29
+    ],
+    "anc": "filter-bar__chips",
+    "ar": [
+     0,
+     360
+    ]
+   }
+  ],
+  "clip": [],
+  "topbarH": 74,
+  "errs": []
+ },
+ {
+  "rt": "books.grid",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--books--grid@360x800.png",
+  "docOverflow": 0,
+  "over": [
+   {
+    "t": "없지만 읽음",
+    "cls": "seed-chip__label",
+    "r": [
+     384,
+     138,
+     112,
+     29
+    ],
+    "anc": "filter-bar__chips",
+    "ar": [
+     0,
+     360
+    ]
+   }
+  ],
+  "clip": [],
+  "topbarH": 74,
+  "errs": []
+ },
+ {
+  "rt": "books.wish-tab",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--books--wish-tab@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 74,
+  "errs": []
+ },
+ {
+  "rt": "books.wish-tab-grid",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--books--wish-tab-grid@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 74,
+  "errs": []
+ },
+ {
+  "rt": "books.reading-now",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--books--reading-now@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "search.results",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--search--results@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "search.results-not-owned",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--search--results-not-owned@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "history.default",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--history--default@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 96,
+  "errs": []
+ },
+ {
+  "rt": "history.date-selected",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--history--date-selected@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 96,
+  "errs": []
+ },
+ {
+  "rt": "history.memos",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--history--memos@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 96,
+  "errs": []
+ },
+ {
+  "rt": "register.queue",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--register--queue@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "register.bulk-select",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--register--bulk-select@360x800.png",
+  "docOverflow": 0,
+  "over": [],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "my.default",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--my--default@360x800.png",
+  "docOverflow": 0,
+  "over": [
+   {
+    "t": "1,031",
+    "cls": "shelf-count__now",
+    "r": [
+     249,
+     237,
+     122,
+     57
+    ],
+    "anc": "viewport",
+    "ar": [
+     0,
+     360
+    ]
+   },
+   {
+    "t": "권",
+    "cls": "seed-text",
+    "r": [
+     375,
+     255,
+     21,
+     33
+    ],
+    "anc": "viewport",
+    "ar": [
+     0,
+     360
+    ]
+   }
+  ],
+  "clip": [],
+  "topbarH": 56,
+  "errs": []
+ },
+ {
+  "rt": "books.default.book-card-first",
+  "w": 360,
+  "h": 800,
+  "f": "shots/long-many-z--books--default--book-card-first@360x800.png",
+  "docOverflow": 0,
+  "over": [
+   {
+    "t": "없지만 읽음",
+    "cls": "seed-chip__label",
+    "r": [
+     384,
+     138,
+     112,
+     29
+    ],
+    "anc": "filter-bar__chips",
+    "ar": [
+     0,
+     360
+    ]
+   }
+  ],
+  "clip": [],
+  "topbarH": 74,
+  "errs": []
+ }
+]

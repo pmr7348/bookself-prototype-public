@@ -1,0 +1,997 @@
+{
+ "tool": "mtb-summary(보조 · mtb-probe + measure 증거 JSON 에서 계산 · 손으로 쓰지 않음)",
+ "viewports": {
+  "mobile": {
+   "1_barHeight_after": {
+    "books.default": 56,
+    "books.loading": 56,
+    "search.default": 56,
+    "register.default": 56,
+    "history.default": 56,
+    "my.default": 56,
+    "register.queue": 56,
+    "books.reading-now": 56
+   },
+   "1_barHeight_before": {
+    "books.default(.list-header)": 56,
+    "books.reading-now(.reading-bar)": 56,
+    "register.queue(.reg__head--queue)": 48,
+    "history 제목 줄 상자(바 없음)": 30
+   },
+   "2_baseline_after": {
+    "books.default": 36,
+    "search.default": 36,
+    "register.default": 36,
+    "register.permission-denied": 36,
+    "history.default": 36,
+    "my.default": 36,
+    "books.reading-now": 36,
+    "books.loading(라벨)": 36,
+    "books.error(라벨)": 36
+   },
+   "2_baseline_before": {
+    "books.default": 32.5,
+    "history.default": 39,
+    "my.default": 39,
+    "books.loading(라벨)": 40.5,
+    "books.default(라벨)": 32.5
+   },
+   "3_leftX_after": {
+    "books(표식)": 16,
+    "books.error(표식)": 16,
+    "search": 16,
+    "register.default(카메라)": 16,
+    "register.denied": 16,
+    "history": 16,
+    "my": 16
+   },
+   "3_leftX_before": {
+    "books(표식)": 16,
+    "history": 16,
+    "my": 16
+   },
+   "4_titleStyle_after": {
+    "books.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "search.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "register.default": [
+     "22px",
+     "700",
+     "rgb(255, 255, 255)"
+    ],
+    "register.permission-denied": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "history.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "my.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "books.reading-now": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ]
+   },
+   "4_titleStyle_before": {
+    "books.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "history.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "my.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ]
+   },
+   "5_right_after": {
+    "reading-entry 오른쪽 끝": 359,
+    "reading-entry 높이": 44,
+    "queue 오른쪽 글자 끝": 359.0,
+    "queue-back 눌림": [
+     44,
+     44
+    ],
+    "reading-back 눌림": [
+     44,
+     44
+    ]
+   },
+   "6_noBorderShadow_after": {
+    "books.default": [
+     "0px",
+     "none"
+    ],
+    "search.default": [
+     "0px",
+     "none"
+    ],
+    "history.default": [
+     "0px",
+     "none"
+    ],
+    "my.default": [
+     "0px",
+     "none"
+    ],
+    "register.permission-denied": [
+     "0px",
+     "none"
+    ],
+    "books.reading-now": [
+     "0px",
+     "none"
+    ]
+   },
+   "7_scroll_after": {
+    "books.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": 0,
+     "barStuck": false
+    },
+    "search.results": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": 0,
+     "barStuck": false
+    },
+    "history.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": null,
+     "barStuck": false
+    },
+    "my.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": null,
+     "barStuck": false
+    },
+    "books.reading-now": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    },
+    "register.queue": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    },
+    "register.bulk-select": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    }
+   },
+   "8_gap_after": {
+    "books 탭 막대 윗선": 56,
+    "search 검색창 윗선": 64,
+    "history 첫 면 윗선": 62,
+    "my 첫 면 윗선": 62
+   },
+   "8_gap_before": {
+    "books 탭 막대 윗선": 56,
+    "search 검색창 윗선": 24,
+    "history 첫 면 윗선": 62,
+    "my 첫 면 윗선": 62
+   },
+   "9_camera_after": {
+    "bar y·높이": [
+     0,
+     56
+    ],
+    "면 계산색": "rgba(0, 0, 0, 0.455)",
+    "글자색": "rgb(255, 255, 255)",
+    "최악(흰 바탕) 글자 대비": 3.41,
+    "픽셀 대비(목업 영상 위)": 17.49,
+    "미리보기 y·폭·높이": [
+     0,
+     375,
+     375
+    ]
+   },
+   "9_camera_before": {
+    "미리보기 y·폭·높이": [
+     16,
+     343,
+     343
+    ]
+   },
+   "10_density_after": {
+    "5번째 행 끝": 677.94,
+    "탭바 윗선": 736,
+    "여유(모바일만 의미)": 58.06,
+    "1번째 행 윗선": 192
+   },
+   "10_density_before": {
+    "5번째 행 끝": 677.94,
+    "탭바 윗선": 736,
+    "여유(모바일만 의미)": 58.06,
+    "1번째 행 윗선": 192
+   },
+   "my_overlap_after": {
+    "메뉴 끝": 721,
+    "탭바 윗선": 736
+   },
+   "my_overlap_before": {
+    "메뉴 끝": 721,
+    "탭바 윗선": 736
+   }
+  },
+  "mobile-min": {
+   "1_barHeight_after": {
+    "books.default": 56,
+    "books.loading": 56,
+    "search.default": 56,
+    "register.default": 56,
+    "history.default": 56,
+    "my.default": 56,
+    "register.queue": 56,
+    "books.reading-now": 56
+   },
+   "1_barHeight_before": {
+    "books.default(.list-header)": 56,
+    "books.reading-now(.reading-bar)": 56,
+    "register.queue(.reg__head--queue)": 48,
+    "history 제목 줄 상자(바 없음)": 30
+   },
+   "2_baseline_after": {
+    "books.default": 36,
+    "search.default": 36,
+    "register.default": 36,
+    "register.permission-denied": 36,
+    "history.default": 36,
+    "my.default": 36,
+    "books.reading-now": 36,
+    "books.loading(라벨)": 36,
+    "books.error(라벨)": 36
+   },
+   "2_baseline_before": {
+    "books.default": 32.5,
+    "history.default": 39,
+    "my.default": 39,
+    "books.loading(라벨)": 40.5,
+    "books.default(라벨)": 32.5
+   },
+   "3_leftX_after": {
+    "books(표식)": 16,
+    "books.error(표식)": 16,
+    "search": 16,
+    "register.default(카메라)": 16,
+    "register.denied": 16,
+    "history": 16,
+    "my": 16
+   },
+   "3_leftX_before": {
+    "books(표식)": 16,
+    "history": 16,
+    "my": 16
+   },
+   "4_titleStyle_after": {
+    "books.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "search.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "register.default": [
+     "22px",
+     "700",
+     "rgb(255, 255, 255)"
+    ],
+    "register.permission-denied": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "history.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "my.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "books.reading-now": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ]
+   },
+   "4_titleStyle_before": {
+    "books.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "history.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "my.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ]
+   },
+   "5_right_after": {
+    "reading-entry 오른쪽 끝": 344,
+    "reading-entry 높이": 44,
+    "queue 오른쪽 글자 끝": 344.0,
+    "queue-back 눌림": [
+     44,
+     44
+    ],
+    "reading-back 눌림": [
+     44,
+     44
+    ]
+   },
+   "6_noBorderShadow_after": {
+    "books.default": [
+     "0px",
+     "none"
+    ],
+    "search.default": [
+     "0px",
+     "none"
+    ],
+    "history.default": [
+     "0px",
+     "none"
+    ],
+    "my.default": [
+     "0px",
+     "none"
+    ],
+    "register.permission-denied": [
+     "0px",
+     "none"
+    ],
+    "books.reading-now": [
+     "0px",
+     "none"
+    ]
+   },
+   "7_scroll_after": {
+    "books.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": 0,
+     "barStuck": false
+    },
+    "search.results": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": 0,
+     "barStuck": false
+    },
+    "history.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": null,
+     "barStuck": false
+    },
+    "my.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": null,
+     "barStuck": false
+    },
+    "books.reading-now": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    },
+    "register.queue": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    },
+    "register.bulk-select": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    }
+   },
+   "8_gap_after": {
+    "books 탭 막대 윗선": 56,
+    "search 검색창 윗선": 64,
+    "history 첫 면 윗선": 62,
+    "my 첫 면 윗선": 62
+   },
+   "8_gap_before": {
+    "books 탭 막대 윗선": 56,
+    "search 검색창 윗선": 24,
+    "history 첫 면 윗선": 62,
+    "my 첫 면 윗선": 62
+   },
+   "9_camera_after": {
+    "bar y·높이": [
+     0,
+     56
+    ],
+    "면 계산색": "rgba(0, 0, 0, 0.455)",
+    "글자색": "rgb(255, 255, 255)",
+    "최악(흰 바탕) 글자 대비": 3.41,
+    "픽셀 대비(목업 영상 위)": 17.49,
+    "미리보기 y·폭·높이": [
+     0,
+     360,
+     360
+    ]
+   },
+   "9_camera_before": {
+    "미리보기 y·폭·높이": [
+     16,
+     328,
+     328
+    ]
+   },
+   "10_density_after": {
+    "5번째 행 끝": 677.94,
+    "탭바 윗선": 724,
+    "여유(모바일만 의미)": 46.06,
+    "1번째 행 윗선": 192
+   },
+   "10_density_before": {
+    "5번째 행 끝": 677.94,
+    "탭바 윗선": 724,
+    "여유(모바일만 의미)": 46.06,
+    "1번째 행 윗선": 192
+   },
+   "my_overlap_after": {
+    "메뉴 끝": 721,
+    "탭바 윗선": 724
+   },
+   "my_overlap_before": {
+    "메뉴 끝": 721,
+    "탭바 윗선": 724
+   }
+  },
+  "tablet": {
+   "1_barHeight_after": {
+    "books.default": 56,
+    "books.loading": 56,
+    "search.default": 56,
+    "register.default": 56,
+    "history.default": 56,
+    "my.default": 56,
+    "register.queue": 56,
+    "books.reading-now": 56
+   },
+   "1_barHeight_before": {
+    "books.default(.list-header)": 56,
+    "books.reading-now(.reading-bar)": 56,
+    "register.queue(.reg__head--queue)": 48,
+    "history 제목 줄 상자(바 없음)": 30
+   },
+   "2_baseline_after": {
+    "books.default": 36,
+    "search.default": 36,
+    "register.default": 36,
+    "register.permission-denied": 36,
+    "history.default": 36,
+    "my.default": 36,
+    "books.reading-now": 36,
+    "books.loading(라벨)": 36,
+    "books.error(라벨)": 36
+   },
+   "2_baseline_before": {
+    "books.default": 32.5,
+    "history.default": 39,
+    "my.default": 39,
+    "books.loading(라벨)": 40.5,
+    "books.default(라벨)": 32.5
+   },
+   "3_leftX_after": {
+    "books(표식)": 24,
+    "books.error(표식)": 96,
+    "search": 24,
+    "register.default(카메라)": 24,
+    "register.denied": 24,
+    "history": 24,
+    "my": 96
+   },
+   "3_leftX_before": {
+    "books(표식)": 24,
+    "history": 24,
+    "my": 96
+   },
+   "4_titleStyle_after": {
+    "books.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "search.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "register.default": [
+     "22px",
+     "700",
+     "rgb(255, 255, 255)"
+    ],
+    "register.permission-denied": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "history.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "my.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "books.reading-now": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ]
+   },
+   "4_titleStyle_before": {
+    "books.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "history.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "my.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ]
+   },
+   "5_right_after": {
+    "reading-entry 오른쪽 끝": 400,
+    "reading-entry 높이": 44,
+    "queue 오른쪽 글자 끝": 744.0,
+    "queue-back 눌림": [
+     44,
+     44
+    ],
+    "reading-back 눌림": [
+     44,
+     44
+    ]
+   },
+   "6_noBorderShadow_after": {
+    "books.default": [
+     "0px",
+     "none"
+    ],
+    "search.default": [
+     "0px",
+     "none"
+    ],
+    "history.default": [
+     "0px",
+     "none"
+    ],
+    "my.default": [
+     "0px",
+     "none"
+    ],
+    "register.permission-denied": [
+     "0px",
+     "none"
+    ],
+    "books.reading-now": [
+     "0px",
+     "none"
+    ]
+   },
+   "7_scroll_after": {
+    "books.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": 0,
+     "barStuck": false
+    },
+    "search.results": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": 0,
+     "barStuck": false
+    },
+    "history.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": null,
+     "barStuck": false
+    },
+    "my.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": null,
+     "barStuck": false
+    },
+    "books.reading-now": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    },
+    "register.queue": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    },
+    "register.bulk-select": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    }
+   },
+   "8_gap_after": {
+    "books 탭 막대 윗선": 56,
+    "search 검색창 윗선": 64,
+    "history 첫 면 윗선": 62,
+    "my 첫 면 윗선": 62
+   },
+   "8_gap_before": {
+    "books 탭 막대 윗선": 56,
+    "search 검색창 윗선": 24,
+    "history 첫 면 윗선": 62,
+    "my 첫 면 윗선": 62
+   },
+   "9_camera_after": {
+    "bar y·높이": [
+     0,
+     56
+    ],
+    "면 계산색": "rgba(0, 0, 0, 0.455)",
+    "글자색": "rgb(255, 255, 255)",
+    "최악(흰 바탕) 글자 대비": 3.41,
+    "픽셀 대비(목업 영상 위)": 17.49,
+    "미리보기 y·폭·높이": [
+     0,
+     768,
+     768
+    ]
+   },
+   "9_camera_before": {
+    "미리보기 y·폭·높이": [
+     16,
+     576,
+     576
+    ]
+   },
+   "10_density_after": {
+    "5번째 행 끝": 677.94,
+    "탭바 윗선": 948,
+    "여유(모바일만 의미)": 270.06,
+    "1번째 행 윗선": 192
+   },
+   "10_density_before": {
+    "5번째 행 끝": 677.94,
+    "탭바 윗선": 948,
+    "여유(모바일만 의미)": 270.06,
+    "1번째 행 윗선": 192
+   },
+   "my_overlap_after": {
+    "메뉴 끝": 727,
+    "탭바 윗선": 948
+   },
+   "my_overlap_before": {
+    "메뉴 끝": 727,
+    "탭바 윗선": 948
+   }
+  },
+  "tablet-landscape": {
+   "1_barHeight_after": {
+    "books.default": 56,
+    "books.loading": 56,
+    "search.default": 56,
+    "register.default": 56,
+    "history.default": 56,
+    "my.default": 56,
+    "register.queue": 56,
+    "books.reading-now": 56
+   },
+   "1_barHeight_before": {
+    "books.default(.list-header)": 56,
+    "books.reading-now(.reading-bar)": 56,
+    "register.queue(.reg__head--queue)": 48,
+    "history 제목 줄 상자(바 없음)": 30
+   },
+   "2_baseline_after": {
+    "books.default": 36,
+    "search.default": 36,
+    "register.default": 36,
+    "register.permission-denied": 36,
+    "history.default": 36,
+    "my.default": 36,
+    "books.reading-now": 36,
+    "books.loading(라벨)": 36,
+    "books.error(라벨)": 36
+   },
+   "2_baseline_before": {
+    "books.default": 32.5,
+    "history.default": 39,
+    "my.default": 39,
+    "books.loading(라벨)": 40.5,
+    "books.default(라벨)": 32.5
+   },
+   "3_leftX_after": {
+    "books(표식)": 216,
+    "books.error(표식)": 320,
+    "search": 216,
+    "register.default(카메라)": 216,
+    "register.denied": 216,
+    "history": 216,
+    "my": 216
+   },
+   "3_leftX_before": {
+    "books(표식)": 216,
+    "history": 216,
+    "my": 216
+   },
+   "4_titleStyle_after": {
+    "books.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "search.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "register.default": [
+     "22px",
+     "700",
+     "rgb(255, 255, 255)"
+    ],
+    "register.permission-denied": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "history.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "my.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "books.reading-now": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ]
+   },
+   "4_titleStyle_before": {
+    "books.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "history.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ],
+    "my.default": [
+     "22px",
+     "700",
+     "rgb(26, 28, 32)"
+    ]
+   },
+   "5_right_after": {
+    "reading-entry 오른쪽 끝": 656,
+    "reading-entry 높이": 44,
+    "queue 오른쪽 글자 끝": 1000.0,
+    "queue-back 눌림": [
+     44,
+     44
+    ],
+    "reading-back 눌림": [
+     44,
+     44
+    ]
+   },
+   "6_noBorderShadow_after": {
+    "books.default": [
+     "0px",
+     "none"
+    ],
+    "search.default": [
+     "0px",
+     "none"
+    ],
+    "history.default": [
+     "0px",
+     "none"
+    ],
+    "my.default": [
+     "0px",
+     "none"
+    ],
+    "register.permission-denied": [
+     "0px",
+     "none"
+    ],
+    "books.reading-now": [
+     "0px",
+     "none"
+    ]
+   },
+   "7_scroll_after": {
+    "books.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": 0,
+     "barStuck": false
+    },
+    "search.results": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": 0,
+     "barStuck": false
+    },
+    "history.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": null,
+     "barStuck": false
+    },
+    "my.default": {
+     "scrollTop": 150,
+     "barTop": -150,
+     "barBottom": -94,
+     "stickyTop": null,
+     "barStuck": false
+    },
+    "books.reading-now": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    },
+    "register.queue": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    },
+    "register.bulk-select": {
+     "scrollTop": 150,
+     "barTop": 0,
+     "barBottom": 56,
+     "stickyTop": null,
+     "barStuck": true
+    }
+   },
+   "8_gap_after": {
+    "books 탭 막대 윗선": 56,
+    "search 검색창 윗선": 64,
+    "history 첫 면 윗선": 62,
+    "my 첫 면 윗선": 62
+   },
+   "8_gap_before": {
+    "books 탭 막대 윗선": 56,
+    "search 검색창 윗선": 24,
+    "history 첫 면 윗선": 62,
+    "my 첫 면 윗선": 62
+   },
+   "9_camera_after": {
+    "bar y·높이": [
+     0,
+     56
+    ],
+    "면 계산색": "rgba(0, 0, 0, 0.455)",
+    "글자색": "rgb(255, 255, 255)",
+    "최악(흰 바탕) 글자 대비": 3.41,
+    "픽셀 대비(목업 영상 위)": 17.49,
+    "미리보기 y·폭·높이": [
+     0,
+     832,
+     512
+    ]
+   },
+   "9_camera_before": {
+    "미리보기 y·폭·높이": [
+     16,
+     576,
+     512
+    ]
+   },
+   "10_density_after": {
+    "5번째 행 끝": 677.94,
+    "탭바 윗선": 0,
+    "여유(모바일만 의미)": -677.94,
+    "1번째 행 윗선": 192
+   },
+   "10_density_before": {
+    "5번째 행 끝": 677.94,
+    "탭바 윗선": 0,
+    "여유(모바일만 의미)": -677.94,
+    "1번째 행 윗선": 192
+   },
+   "my_overlap_after": {
+    "메뉴 끝": 425,
+    "탭바 윗선": 0
+   },
+   "my_overlap_before": {
+    "메뉴 끝": 425,
+    "탭바 윗선": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+/* 등록 — 흰 바탕 · 입력 흐름은 가운데 열(최대 폭) · 대기 · 일괄 선택 목록은 박스 없는 행 + 768~ 2열 (rv-10) */
+.reg { display: flex; flex-direction: column; gap: var(--seed-dimension-x5); padding-bottom: var(--seed-dimension-x6); }
+/* 일반 바 → 내용: 한 묶음이라 가깝게(바 아래 x2) — 열 간격 x5 에서 덜어낸다 */
+.reg > .main-topbar, .reg > .reg__camera:not(:has(.scanner)) { margin-bottom: calc(var(--seed-dimension-x2) - var(--seed-dimension-x5)); }
+/* 카메라 변형: 미리보기가 바 뒤 y 0 부터 화면 폭 전체(좌우 여백 · 위 여백 없음) · 바가 위 가장자리에 얹힌다 (design-rules 0-4d) */
+/* 폭 767 이하: 미리보기는 열 안(상자 − x8 = 내용 폭 592) 가운데 · 폭이 모자라면(< 600) 화면 끝까지 (design-rules 0-6d) */
+.reg__camera { position: relative; margin-inline: auto; width: 100%; max-width: calc(var(--op-column-box) - var(--seed-dimension-x8)); }
+/* 600 미만: 내용 폭 가운데로 두면 화면보다 좁아지므로 안 여백만큼 양쪽으로 펴서 화면 전폭 (rv-203 · margin auto 가 넘치는 폭에서 0 으로 풀리지 않게 음수 여백 고정) */
+@media (max-width: 599px) { .reg__camera:has(.scanner) { width: calc(100% + var(--seed-dimension-x8)); max-width: none; margin-inline: calc(var(--seed-dimension-x4) * -1); } }
+/* 768~: 단일 열 = 576 열(.reg__flow 와 같은 폭 · 가운데) — 미리보기 양 끝 = 열 안 버튼 양 끝 · 일반 바 제목 = 열 왼쪽 · 카메라 제목 = 미리보기 왼쪽 + x4 (design-rules 0-4a · 0-4d · rv-149) */
+@media (min-width: 768px) {
+  .reg__camera { margin-inline: auto; width: 100%; max-width: calc(var(--seed-dimension-x16) * 9); }
+  .reg > .main-topbar--default { width: 100%; max-width: calc(var(--seed-dimension-x16) * 9); margin-inline: auto; }
+  .reg__flow { max-width: calc(var(--seed-dimension-x16) * 9); }
+}
+.reg__camera:has(.scanner) { margin-bottom: calc(var(--seed-dimension-x4) - var(--seed-dimension-x5)); }
+.reg__camera:not(:has(.scanner)) { width: 100%; }
+@media (min-width: 768px) { .reg__camera:not(:has(.scanner)) { margin-inline: auto; } }
+.reg__camera .scanner { border-radius: 0 0 var(--seed-radius-r4) var(--seed-radius-r4); }
+.reg__flow { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); width: 100%; margin-inline: auto; animation: fade-up var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.reg__flow > button, .reg__direct { width: 100%; }
+.reg:has(.reg__flow > .empty-state) { flex: 1 0 auto; }
+.reg__flow:has(> .empty-state) { flex: 1 0 auto; justify-content: center; }
+.reg__isbn { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); }
+.reg__isbn > button { width: 100%; }
+.reg__help { align-self: center; }
+.reg__lookup { display: flex; align-items: center; justify-content: center; gap: var(--seed-dimension-x2); padding-block: var(--seed-dimension-x3); }
+.reg__head { margin-top: var(--seed-dimension-x2); }
+.reg__head--row { display: flex; align-items: baseline; justify-content: space-between; gap: var(--seed-dimension-x3); }
+.reg__bulkbar { display: flex; align-items: center; justify-content: space-between; gap: var(--seed-dimension-x3); margin-top: calc(var(--seed-dimension-x2) * -1); }
+.reg__error-actions { display: grid; gap: var(--seed-dimension-x2); width: fit-content; min-width: calc(var(--seed-dimension-x16) * 3); margin-inline: auto; }
+.reg__one { display: flex; flex-direction: column; }
+
+/* 등록 대기 · 일괄 선택 목록 — 박스 없는 행. 제목은 책 목록과 같은 굵은 1줄 말줄임 (rv-06) · 보조 글자는 muted (SEED List 범위에서 값만 덮음 · 카탈로그 밖) */
+.reg__list { --seed-color-fg-neutral-subtle: var(--seed-color-fg-neutral-muted); }
+.reg__list .seed-list-item__root { align-items: center; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x2) 0; background: transparent; animation: fade-up var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.reg__list .seed-list-item__root { min-width: 0; }
+.reg__list .seed-list-item__content { flex: 1; min-width: 0; }
+.reg__list .seed-list-item__title { display: block; flex-shrink: 1; min-width: 0; max-width: 100%; font-weight: var(--seed-font-weight-bold); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; overflow-wrap: anywhere; word-break: keep-all; }
+.reg__list .seed-list-item__detail { display: block; min-width: 0; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; overflow-wrap: anywhere; word-break: keep-all; }
+.reg__cover { flex: none; width: var(--seed-dimension-x12); box-shadow: var(--seed-shadow-s1); border-radius: var(--seed-radius-r1); }
+.reg__nocover { display: block; width: 100%; height: 100%; background: var(--seed-color-bg-neutral-weak); }
+.reg__suffix { display: flex; align-items: center; gap: var(--seed-dimension-x1); }
+.reg__bulk { width: 100%; }
+.reg__check { flex: none; }
+.reg__choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--seed-dimension-x2); padding-bottom: var(--seed-dimension-x4); }
+.reg__choices > button { width: 100%; justify-content: center; white-space: nowrap; }
+
+@media (min-width: 768px) {
+  .reg__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--seed-dimension-x6); }
+}
+@media (prefers-reduced-motion: reduce) { .reg__flow, .reg__list .seed-list-item__root { animation-name: fade; } }
+.reg--grow { flex: 1 0 auto; }
+.reg--grow + .sticky-action { margin-top: auto; }
+/* 상태 일러스트: 열 맨 위 x8 → 그림 → x6 → 배너 (열 간격 x4 + x2) */
+.reg__art { margin-top: var(--seed-dimension-x8); margin-bottom: var(--seed-dimension-x2); }
+.seed-inline-banner__content, .seed-inline-banner__description { text-wrap: pretty; word-break: keep-all; }
+
+/* ── flow test 2026-11-11 ─────────────────────────────────────────────── */
+/* 일괄 선택 머리: 뒤로(눌림 48 · 기준선은 하위 화면 머리와 같다) + 제목 */
+
+/* 「등록 대기 n권」 진입 버튼: 처음 생길 때 제자리 팝(d5 · enter-expressive) */
+.reg__queue-entry { animation: pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) both; }
+/* 대기 항목 오른쪽 열: 세로 양 끝 정렬 — 위 「목록에서 빼기」 / 아래 「상태 고르기」. 두 눌림 영역(48)이 서로 겹치거나 붙지 않는다 (ft-23) */
+.reg__suffix { display: flex; flex-direction: column; align-items: flex-end; justify-content: space-between; align-self: stretch; gap: var(--seed-dimension-x6); }
+.reg__x, .reg__assign { position: relative; }
+.reg__x::after, .reg__assign::after { content: ""; position: absolute; inset: calc(var(--seed-dimension-x1) * -1); }
+.reg__assign { white-space: nowrap; }
+/* 빼는 중: 오른쪽으로 x4 밀리며 투명도로 나간다(d4 exit) */
+.reg__list .seed-list-item__root[data-removing] { pointer-events: none; animation: reg-out var(--seed-duration-d4) var(--seed-timing-function-exit) both; }
+@keyframes reg-out { to { opacity: 0; transform: translateX(var(--seed-dimension-x4)); } }
+@media (prefers-reduced-motion: reduce) {
+  .reg__queue-entry { animation-name: fade; }
+  .reg__list .seed-list-item__root[data-removing] { animation-name: reg-out-fade; }
+  @keyframes reg-out-fade { to { opacity: 0; } }
+}
+
+/* 등록 대기 머리: 뒤로 + 제목 + 오른쪽 끝 남은 권수 (rv-70) */
+
+
+/* 일괄 선택 머리 + 실패 안내(PageBanner) — 함께 고정되어 목록을 스크롤해도 실패 안내가 가려지지 않는다 (1-7c) */
+/* 일괄 선택: 바(뒤로 변형)가 안내를 아래에 함께 붙인다 — 바 ↔ 안내 x2 · 안내 아래 x2 */
+.main-topbar--back > .reg__bulk-notice { padding-bottom: var(--seed-dimension-x2); }
+/* 위에 붙는 바의 감시 막대(StickyHead sentinel)도 열 간격 x5 를 받아 바가 20 내려가던 것을 상쇄 — 바는 y 0 */
+.reg > .sticky-head__sentinel { margin-bottom: calc((var(--seed-dimension-x5) + var(--seed-dimension-x0_5)) * -1); }
+.reg > .main-topbar--back { margin-bottom: calc(var(--seed-dimension-x2) - var(--seed-dimension-x5)); }
+.reg > .main-topbar--back + .reg__bulkbar { margin-top: 0; }
+.reg__bulk-notice { animation: bulk-notice-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+/* 안내 문구가 낱말 가운데서 끊기지 않게 — 어절 단위로 줄바꿈 (rv-118) */
+.reg__bulk-notice, .reg__bulk-notice * { word-break: keep-all; text-wrap: balance; }
+@keyframes bulk-notice-in { from { opacity: 0; transform: translateY(calc(var(--seed-dimension-x1) * -1)); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .reg__bulk-notice { animation-name: fade; animation-duration: var(--seed-duration-d2); } }
+
+/* 일괄 선택 행: SEED List 의 내용 칸 덧칠(::before · ::after, 행 전체 inset 0)이 체크박스를 덮어 눌리지 않았다 — 이 목록의 내용 칸은 누르는 대상이 아니라 덧칠이 클릭을 받지 않게 하고 체크박스는 그 위에 둔다 (Q-07) */
+.reg__list .seed-list-item__content::before, .reg__list .seed-list-item__content::after { pointer-events: none; }
+.reg__check { position: relative; z-index: 1; /* z: part-1 register — design-rules 0-10k */ }
+
+/* 일괄 선택 행 전체가 눌림(체크의 라벨 · design-rules 0-6f vd-03) — 체크 라벨의 ::after 가 행(li) 전체를 덮는다 · 체크 상자는 보이는 표시일 뿐(20 × 20 안 크기 그대로) */
+.reg__list .seed-list-item__root { position: relative; }
+.reg__list .seed-list-item__root::before { content: ""; position: absolute; inset: 0 calc(var(--seed-dimension-x2) * -1); z-index: -1; border-radius: var(--seed-radius-r3); background: transparent; pointer-events: none; transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.reg__list .reg__check { position: static; z-index: auto; }
+.reg__list .reg__check::after { content: ""; position: absolute; inset: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+/* 선택된 행: 옅은 면(기준선 밖으로 x2 번짐) · 눌림은 한 단계 진하게 */
+.reg__list .seed-list-item__root[data-selected]::before { background: var(--seed-color-bg-neutral-weak); }
+.reg__list .seed-list-item__root:has(.reg__check:active)::before { background: var(--seed-color-bg-neutral-weak-pressed); }
+/* 행 면이 있을 때 표지 없는 자리는 같은 면으로 묻히지 않게 — 흰 바탕 + 표지 공통 안쪽 1px 선 (rv-189) */
+.reg__list .seed-list-item__root[data-selected] .reg__nocover { background: var(--seed-color-bg-layer-default); box-shadow: inset 0 0 0 1px var(--seed-color-stroke-neutral-muted); }
+/* 「전체 선택」 줄 눌림 44(보이는 32 + 위아래 x1_5) */
+.reg__bulkbar .reg__check { position: relative; }
+.reg__bulkbar .reg__check::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x1_5) * -1); }
+.reg__bulk { position: relative; z-index: 1; /* z: part-1 register — design-rules 0-10k */ }

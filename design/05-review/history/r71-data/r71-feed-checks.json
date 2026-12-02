@@ -1,0 +1,929 @@
+{
+ "w360": {
+  "navTop": 724,
+  "fullRowsFirstScreen": 4,
+  "groups": [
+   {
+    "h": 390,
+    "head": 82,
+    "rows": 3,
+    "more": false
+   },
+   {
+    "h": 390,
+    "head": 82,
+    "rows": 3,
+    "more": true
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 230,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 226,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 180,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 180,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 180,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   }
+  ],
+  "scrollH": 2848,
+  "rowsTotal": 17,
+  "geo": {
+   "month": {
+    "x": 16,
+    "w": 328,
+    "h": 35,
+    "textX": 16,
+    "weight": "400",
+    "size": "16px",
+    "color": "rgb(26, 28, 32)"
+   },
+   "group": {
+    "x": 16,
+    "w": 328
+   },
+   "overflowX": false
+  }
+ },
+ "w375": {
+  "navTop": 736,
+  "fullRowsFirstScreen": 4,
+  "groups": [
+   {
+    "h": 390,
+    "head": 82,
+    "rows": 3,
+    "more": false
+   },
+   {
+    "h": 390,
+    "head": 82,
+    "rows": 3,
+    "more": true
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 230,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 204,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 180,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 180,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   }
+  ],
+  "scrollH": 2804,
+  "rowsTotal": 17,
+  "geo": {
+   "month": {
+    "x": 16,
+    "w": 343,
+    "h": 35,
+    "textX": 16,
+    "weight": "400",
+    "size": "16px",
+    "color": "rgb(26, 28, 32)"
+   },
+   "group": {
+    "x": 16,
+    "w": 343
+   },
+   "overflowX": false
+  }
+ },
+ "w600": {
+  "navTop": 824,
+  "fullRowsFirstScreen": 6,
+  "groups": [
+   {
+    "h": 346,
+    "head": 82,
+    "rows": 3,
+    "more": false
+   },
+   {
+    "h": 390,
+    "head": 82,
+    "rows": 3,
+    "more": true
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 230,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 204,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   }
+  ],
+  "scrollH": 2716,
+  "rowsTotal": 17,
+  "geo": {
+   "month": {
+    "x": 16,
+    "w": 568,
+    "h": 35,
+    "textX": 16,
+    "weight": "400",
+    "size": "16px",
+    "color": "rgb(26, 28, 32)"
+   },
+   "group": {
+    "x": 16,
+    "w": 568
+   },
+   "overflowX": false
+  }
+ },
+ "w767": {
+  "navTop": 924,
+  "fullRowsFirstScreen": 6,
+  "groups": [
+   {
+    "h": 346,
+    "head": 82,
+    "rows": 3,
+    "more": false
+   },
+   {
+    "h": 390,
+    "head": 82,
+    "rows": 3,
+    "more": true
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 230,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 204,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   }
+  ],
+  "scrollH": 2716,
+  "rowsTotal": 17,
+  "geo": {
+   "month": {
+    "x": 87.5,
+    "w": 592,
+    "h": 35,
+    "textX": 87.5,
+    "weight": "400",
+    "size": "16px",
+    "color": "rgb(26, 28, 32)"
+   },
+   "group": {
+    "x": 87.5,
+    "w": 592
+   },
+   "overflowX": false
+  }
+ },
+ "w768": {
+  "navTop": 948,
+  "fullRowsFirstScreen": 6,
+  "groups": [
+   {
+    "h": 368,
+    "head": 82,
+    "rows": 3,
+    "more": false
+   },
+   {
+    "h": 390,
+    "head": 82,
+    "rows": 3,
+    "more": true
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 230,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 204,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   }
+  ],
+  "scrollH": 2738,
+  "rowsTotal": 17,
+  "geo": {
+   "month": {
+    "x": 24,
+    "w": 376,
+    "h": 35,
+    "textX": 24,
+    "weight": "400",
+    "size": "16px",
+    "color": "rgb(26, 28, 32)"
+   },
+   "group": {
+    "x": 24,
+    "w": 376
+   },
+   "overflowX": false
+  }
+ },
+ "w1024": {
+  "navTop": 768,
+  "fullRowsFirstScreen": 5,
+  "groups": [
+   {
+    "h": 368,
+    "head": 82,
+    "rows": 3,
+    "more": false
+   },
+   {
+    "h": 390,
+    "head": 82,
+    "rows": 3,
+    "more": true
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 230,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 204,
+    "head": 82,
+    "rows": 2,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   },
+   {
+    "h": 158,
+    "head": 82,
+    "rows": 1,
+    "more": false
+   }
+  ],
+  "scrollH": 2738,
+  "rowsTotal": 17,
+  "geo": {
+   "month": {
+    "x": 216,
+    "w": 440,
+    "h": 35,
+    "textX": 216,
+    "weight": "400",
+    "size": "16px",
+    "color": "rgb(26, 28, 32)"
+   },
+   "group": {
+    "x": 216,
+    "w": 440
+   },
+   "overflowX": false
+  }
+ },
+ "f150_360": {
+  "heads": [
+   {
+    "h": 82,
+    "right": 344,
+    "kids": [
+     {
+      "t": "밑줄 긋는 오후",
+      "x": 84,
+      "y": 164,
+      "r": 328,
+      "bt": 192
+     },
+     {
+      "t": "11.29",
+      "x": 275,
+      "y": 192,
+      "r": 328,
+      "bt": 219
+     }
+    ]
+   },
+   {
+    "h": 82,
+    "right": 344,
+    "kids": [
+     {
+      "t": "밑줄 긋는 오후",
+      "x": 84,
+      "y": 703,
+      "r": 328,
+      "bt": 731
+     },
+     {
+      "t": "11.25",
+      "x": 275,
+      "y": 731,
+      "r": 328,
+      "bt": 758
+     }
+    ]
+   },
+   {
+    "h": 82,
+    "right": 344,
+    "kids": [
+     {
+      "t": "읽다가 멈춘 문장들",
+      "x": 84,
+      "y": 1253,
+      "r": 328,
+      "bt": 1281
+     },
+     {
+      "t": "11.21",
+      "x": 275,
+      "y": 1281,
+      "r": 328,
+      "bt": 1308
+     }
+    ]
+   }
+  ],
+  "monthH": 44.5,
+  "scrollPadding": "52.5px",
+  "moreH": 44,
+  "overflowX": false
+ },
+ "f150_375": {
+  "heads": [
+   {
+    "h": 82,
+    "right": 359,
+    "kids": [
+     {
+      "t": "밑줄 긋는 오후",
+      "x": 84,
+      "y": 137,
+      "r": 278,
+      "bt": 166
+     },
+     {
+      "t": "11.29",
+      "x": 290,
+      "y": 138,
+      "r": 343,
+      "bt": 165
+     }
+    ]
+   },
+   {
+    "h": 82,
+    "right": 359,
+    "kids": [
+     {
+      "t": "밑줄 긋는 오후",
+      "x": 84,
+      "y": 676,
+      "r": 278,
+      "bt": 705
+     },
+     {
+      "t": "11.25",
+      "x": 290,
+      "y": 677,
+      "r": 343,
+      "bt": 704
+     }
+    ]
+   },
+   {
+    "h": 82,
+    "right": 359,
+    "kids": [
+     {
+      "t": "읽다가 멈춘 문장들",
+      "x": 84,
+      "y": 1193,
+      "r": 278,
+      "bt": 1222
+     },
+     {
+      "t": "11.21",
+      "x": 290,
+      "y": 1194,
+      "r": 343,
+      "bt": 1221
+     }
+    ]
+   }
+  ],
+  "monthH": 44.5,
+  "scrollPadding": "52.5px",
+  "moreH": 44,
+  "overflowX": false
+ },
+ "f150_768": {
+  "heads": [
+   {
+    "h": 82,
+    "right": 400,
+    "kids": [
+     {
+      "t": "밑줄 긋는 오후",
+      "x": 92,
+      "y": 137,
+      "r": 319,
+      "bt": 166
+     },
+     {
+      "t": "11.29",
+      "x": 331,
+      "y": 138,
+      "r": 384,
+      "bt": 165
+     }
+    ]
+   },
+   {
+    "h": 82,
+    "right": 400,
+    "kids": [
+     {
+      "t": "밑줄 긋는 오후",
+      "x": 92,
+      "y": 676,
+      "r": 319,
+      "bt": 705
+     },
+     {
+      "t": "11.25",
+      "x": 331,
+      "y": 677,
+      "r": 384,
+      "bt": 704
+     }
+    ]
+   },
+   {
+    "h": 82,
+    "right": 400,
+    "kids": [
+     {
+      "t": "읽다가 멈춘 문장들",
+      "x": 92,
+      "y": 1193,
+      "r": 319,
+      "bt": 1222
+     },
+     {
+      "t": "11.21",
+      "x": 331,
+      "y": 1194,
+      "r": 384,
+      "bt": 1221
+     }
+    ]
+   }
+  ],
+  "monthH": 44.5,
+  "scrollPadding": "52.5px",
+  "moreH": 44,
+  "overflowX": false
+ },
+ "scrolled375": {
+  "sp": "43px",
+  "heads": [
+   {
+    "t": "2026년 11월",
+    "y": -513,
+    "stuck": null
+   },
+   {
+    "t": "2026년 10월",
+    "y": 0,
+    "stuck": ""
+   },
+   {
+    "t": "2026년 9월",
+    "y": 295,
+    "stuck": null
+   },
+   {
+    "t": "2025년 12월",
+    "y": 512,
+    "stuck": null
+   }
+  ]
+ },
+ "scrolled600": {
+  "sp": "43px",
+  "heads": [
+   {
+    "t": "2026년 11월",
+    "y": -454,
+    "stuck": null
+   },
+   {
+    "t": "2026년 10월",
+    "y": 0,
+    "stuck": ""
+   },
+   {
+    "t": "2026년 9월",
+    "y": 332,
+    "stuck": null
+   },
+   {
+    "t": "2025년 12월",
+    "y": 549,
+    "stuck": null
+   }
+  ]
+ },
+ "scrolled767": {
+  "sp": "43px",
+  "heads": [
+   {
+    "t": "2026년 11월",
+    "y": -354,
+    "stuck": null
+   },
+   {
+    "t": "2026년 10월",
+    "y": 0,
+    "stuck": ""
+   },
+   {
+    "t": "2026년 9월",
+    "y": 432,
+    "stuck": null
+   },
+   {
+    "t": "2025년 12월",
+    "y": 649,
+    "stuck": null
+   }
+  ]
+ },
+ "scrolled1024": {
+  "sp": "43px",
+  "heads": [
+   {
+    "t": "2026년 11월",
+    "y": -491,
+    "stuck": null
+   },
+   {
+    "t": "2026년 10월",
+    "y": 0,
+    "stuck": ""
+   },
+   {
+    "t": "2026년 9월",
+    "y": 295,
+    "stuck": null
+   },
+   {
+    "t": "2025년 12월",
+    "y": 512,
+    "stuck": null
+   }
+  ]
+ },
+ "tabs": {
+  "책": {
+   "info": {
+    "sh": 1545,
+    "ch": 736
+   },
+   "before": 400,
+   "clicked": true,
+   "after": {
+    "top": 0,
+    "url": "/books"
+   }
+  },
+  "검색": {
+   "info": {
+    "sh": 736,
+    "ch": 736
+   },
+   "before": 0,
+   "clicked": true,
+   "after": {
+    "top": 0,
+    "url": "/search"
+   }
+  },
+  "히스토리": {
+   "info": {
+    "sh": 2804,
+    "ch": 736
+   },
+   "before": 400,
+   "clicked": true,
+   "after": {
+    "top": 0,
+    "url": "/history?state=memos"
+   }
+  },
+  "마이": {
+   "info": {
+    "sh": 745,
+    "ch": 736
+   },
+   "before": 9,
+   "clicked": true,
+   "after": {
+    "top": 0,
+    "url": "/my"
+   }
+  }
+ },
+ "historyBottomToTop": {
+  "st0": 2068,
+  "samples": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "expand": {
+  "t0": "3개 더 보기",
+  "y0": 367,
+  "t1": "접기",
+  "focusAfterExpand": {
+   "cls": "mfg__row",
+   "t": "친구에게 빌려주고 싶은 책.",
+   "y": 367
+  },
+  "y1": 601,
+  "y2": 601,
+  "focusAfterCollapse": "3개 더 보기",
+  "aria": "false"
+ }
+}

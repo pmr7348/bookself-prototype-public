@@ -1,0 +1,141 @@
+{
+  "tool": "measure",
+  "tag": "mtb",
+  "phase": "after",
+  "screen": "books",
+  "state": "loading",
+  "overlay": null,
+  "url": "/books?state=loading",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c39a32728159467aa74a14e180613f7b432e4926dfa89db7ed363b1819b532a3",
+  "measuredAt": "2026-11-23T15:24:41.872Z",
+  "screenshot": "design/04-build/evidence/mtb--books--loading@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=main-topbar]",
+      "index": 0,
+      "tag": "header.main-topbar.main-topbar--default",
+      "text": "내 서재",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 0,
+        "width": 376,
+        "height": 56
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 28
+          },
+          "rgb": "rgb(242, 183, 5)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.82
+      }
+    },
+    {
+      "selector": ".sticky-head:not([data-testid=main-topbar])",
+      "index": 0,
+      "tag": "div.sticky-head.filter-bar__sticky",
+      "text": "내 책 빌린 책 사고 싶은 책",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 56,
+        "width": 392,
+        "height": 96
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button#tabs:own:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 104
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 104
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/mtb--books--loading@tablet--before.json",
+    "beforeCodeHash": "sha256:6393b171dc4dfcff69bc894466c222eda457e34f429b25a255de2e215590b250",
+    "changes": [
+      {
+        "element": "[data-testid=main-topbar][0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": ".sticky-head:not([data-testid=main-topbar])[0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": ".list-header[0]",
+        "field": "(요소)",
+        "before": "있었음",
+        "after": null
+      },
+      {
+        "element": ".sticky-head[0]",
+        "field": "(요소)",
+        "before": "있었음",
+        "after": null
+      }
+    ]
+  }
+}

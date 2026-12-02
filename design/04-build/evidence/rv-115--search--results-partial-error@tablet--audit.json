@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-115",
+  "phase": "audit",
+  "screen": "search",
+  "state": "results-partial-error",
+  "overlay": null,
+  "url": "/search?state=results-partial-error",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:96d2262ad90e1dcadb32f39873245f517d87927e9b7fd6ba5e1212d72a655b9a",
+  "measuredAt": "2026-11-19T14:54:17.985Z",
+  "screenshot": "design/04-build/evidence/rv-115--search--results-partial-error@tablet--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=external-error-notice]",
+      "index": 0,
+      "tag": "div.search__notice",
+      "text": "다른 책 정보를 불러오지 못했어요 다시 시도",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 84,
+        "width": 720,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__title.seed-page-banner__title--tone_warning",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.search__sticky"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 108
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 108
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 10.29,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    }
+  ]
+}

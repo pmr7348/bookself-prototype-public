@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-114",
+  "phase": "audit",
+  "screen": "history",
+  "state": "default",
+  "overlay": null,
+  "url": "/history?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:96d2262ad90e1dcadb32f39873245f517d87927e9b7fd6ba5e1212d72a655b9a",
+  "measuredAt": "2026-11-19T14:53:40.606Z",
+  "screenshot": "design/04-build/evidence/rv-114--history--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=list-source-note]",
+      "index": 0,
+      "tag": "p.list-source-note",
+      "text": "책 정보 제공: 카카오 · 예스24",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 952,
+        "width": 343,
+        "height": 66
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.list-source-note",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 985
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 985
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

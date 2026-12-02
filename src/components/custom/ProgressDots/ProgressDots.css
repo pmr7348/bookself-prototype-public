@@ -1,0 +1,7 @@
+.progress-dots { display: flex; justify-content: center; align-items: center; gap: var(--seed-dimension-x2); pointer-events: none; user-select: none; }
+.progress-dots__dot { width: var(--seed-dimension-x2); height: var(--seed-dimension-x2); border-radius: var(--seed-radius-full); background: var(--seed-color-fg-neutral-subtle); transform: none; transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d5) var(--seed-timing-function-easing); }
+.progress-dots__dot[data-current] { background: var(--seed-color-bg-neutral-inverted); transform: scale(1.25); }
+@media (prefers-reduced-motion: reduce) {
+  .progress-dots__dot { transition: background-color var(--seed-duration-d2) var(--seed-timing-function-easing); }
+  .progress-dots__dot[data-current] { transform: none; }
+}

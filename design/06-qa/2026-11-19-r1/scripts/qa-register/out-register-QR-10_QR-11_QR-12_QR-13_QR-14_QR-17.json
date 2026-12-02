@@ -1,0 +1,356 @@
+{
+ "QR-10": {
+  "scanner": true,
+  "cameraDenied": false,
+  "before": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "queue": [],
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "sheet": "새벽 세 시의 서점 백지우 골목출판 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책",
+  "shotSheet": "evidence/register/QR-10-sheet.png",
+  "toast": "내 책으로 등록했어요 목록에서 보기",
+  "sheetClosed": true,
+  "stayOnRegister": "http://localhost:5182/register?state=default",
+  "after": {
+   "counts": {
+    "own": 9,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 14
+   },
+   "queue": [],
+   "history": {
+    "total": 14,
+    "price": 219700,
+    "years": [
+     "2026:1",
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "shotToast": "evidence/register/QR-10-toast.png",
+  "viewInBooks": {
+   "url": "http://localhost:5182/books",
+   "count": "내 책 9권",
+   "selected": "tab-own",
+   "first": "새벽 세 시의 서점 백지우"
+  },
+  "shotBooks": "evidence/register/QR-10-books.png",
+  "books": {
+   "shelf": "14 권",
+   "reading": "읽는 책 5권",
+   "own": "내 책 9권",
+   "borrowed": "빌린 책 2권",
+   "wish": "살 책 3권"
+  },
+  "my": {
+   "own": "내 책 9권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 2권, 빌린 책 탭으로 이동",
+   "wish": "살 책 3권, 살 책 탭으로 이동",
+   "reading": "읽는 책 5권, 읽는 책 탭으로 이동"
+  },
+  "history": {
+   "summary": "총 등록 2023.05부터 기록 중 14 권 정가 기준 누적 금액 219,700원",
+   "empty": false
+  }
+ },
+ "QR-11": {
+  "toast1": "등록 대기에 담았어요 대기 확인하기",
+  "queueEntry1": "등록 대기 1권",
+  "api1": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "queue": [
+    "9788912345678"
+   ],
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "secondSheetOpens": true,
+  "secondSheet": "새벽 세 시의 서점 백지우 골목출판 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책",
+  "toast2": "등록 대기에 담았어요 대기 확인하기",
+  "queueEntry2": "등록 대기 1권",
+  "api2": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "queue": [
+    "9788912345678"
+   ],
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "shot": "evidence/register/QR-11-dup-isbn.png",
+  "queueList": [
+   "새벽 세 시의 서점 백지우 상태 고르기"
+  ],
+  "queueSheet": "새벽 세 시의 서점 백지우 골목출판 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책",
+  "toast3": "빌린 책으로 등록했어요 목록에서 보기",
+  "afterAssign": {
+   "url": "http://localhost:5182/register?state=default",
+   "queueVisible": false,
+   "scanner": true,
+   "entry": null
+  },
+  "shotAfter": "evidence/register/QR-11-after-assign.png",
+  "api3": {
+   "counts": {
+    "own": 8,
+    "borrowed": 3,
+    "wish": 3,
+    "reading": 6,
+    "total": 14
+   },
+   "queue": [],
+   "history": {
+    "total": 14,
+    "price": 219700,
+    "years": [
+     "2026:1",
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "errors": [
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src"
+  ]
+ },
+ "QR-12": {
+  "banner": "이미 서재에 있는 책이에요책 관리에서 상태를 확인하고 바꿀 수 있어요",
+  "card": "밤의 도서관 서윤하 내 책 읽는 중",
+  "shot": "evidence/register/QR-12-already.png",
+  "sheet": "밤의 도서관 서윤하 달빛문고 소유 상태 내 책 빌린 책 살 책 독서 상태 읽기 전 읽는 중 읽음 없지만 읽음 형식 종이책 eBook 삭제 완료",
+  "afterChangeCard": "밤의 도서관 서윤하 내 책 읽는 중",
+  "afterChangeApi": "97911942100009:own/done",
+  "anyToast": [],
+  "afterDelete": {
+   "banner": true,
+   "card": "밤의 도서관 서윤하 내 책 읽는 중",
+   "scanner": false,
+   "toast": "밤의 도서관 책을 삭제했어요"
+  },
+  "shotDelete": "evidence/register/QR-12-after-delete.png",
+  "apiDelete": {
+   "counts": {
+    "own": 7,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 4,
+    "total": 12
+   },
+   "queue": [],
+   "history": {
+    "total": 12,
+    "price": 187100,
+    "years": [
+     "2025:8",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "reenter": {
+   "already": false,
+   "sheet": "밤의 도서관 서윤하 달빛문고 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책"
+  },
+  "already-rno": "오래된 별의 노래 노유진 내 책 없지만 읽음 좋아요",
+  "shotRno": "evidence/register/QR-12-already-read-not-owned.png",
+  "already-wish": "돈의 흐름을 읽는 법 강태오 18,800원 살 책",
+  "scanNext": {
+   "scanner": true,
+   "entryBtn": false
+  }
+ },
+ "QR-13": {
+  "notFound": "책을 찾을 수 없어요ISBN을 다시 확인하고 직접 입력해 주세요",
+  "shot": "evidence/register/QR-13-not-found.png",
+  "garbage": {
+   "nf": true,
+   "err": false
+  },
+  "hyphen": {
+   "sheet": "새벽 세 시의 서점 백지우 골목출판 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책"
+  },
+  "afterHyphenClose": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "queue": [
+    "9788912345678"
+   ],
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "error": "책 정보를 가져오지 못했어요 잠시 후 다시 시도해 주세요 다시 시도",
+  "shotErr": "evidence/register/QR-13-lookup-error.png",
+  "afterRetry": {
+   "err": true,
+   "sheet": false
+  },
+  "errorExits": [
+   "다시 시도"
+  ],
+  "afterRegisterTab": {
+   "err": false,
+   "scanner": true
+  },
+  "EXCEPTION": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('isbn-entry-button')\u001b[22m\n\u001b[2m    - locator resolved to <button data-testid=\"isbn-entry-button\" class=\"seed-action-button seed-action-button--variant_neutralWeak seed-action-button--size_large seed-action-button--layout_withText seed-action-button--size_large-layout_withText seed-scale-feedback reg__direct\">ISBN 직접 입력</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element "
+ },
+ "QR-14": {
+  "scan-9788912345678": "등록 대기 2권",
+  "scan-97911942117814": "등록 대기 2권",
+  "scan-97911942100009": "already-registered 안내",
+  "scan-97911942119184": "등록 대기 3권",
+  "queue": [
+   "새벽 세 시의 서점 백지우 상태 고르기",
+   "조용한 아침의 식탁 류하은 상태 고르기",
+   "바람이 지나간 자리 송지안 상태 고르기"
+  ],
+  "remaining": "3권 남음",
+  "shotQueue": "evidence/register/QR-14-queue.png",
+  "removeToast": "대기에서 뺐어요 되돌리기",
+  "afterRemove": {
+   "list": [
+    "새벽 세 시의 서점 백지우 상태 고르기",
+    "바람이 지나간 자리 송지안 상태 고르기"
+   ],
+   "api": [
+    "9788912345678",
+    "97911942119184"
+   ]
+  },
+  "afterUndoRemove": {
+   "list": [
+    "새벽 세 시의 서점 백지우 상태 고르기",
+    "조용한 아침의 식탁 류하은 상태 고르기",
+    "바람이 지나간 자리 송지안 상태 고르기"
+   ],
+   "api": [
+    "9788912345678",
+    "97911942119184",
+    "97911942117814"
+   ]
+  },
+  "allRemoved": {
+   "url": "http://localhost:5182/register?state=default",
+   "scanner": true,
+   "entry": false,
+   "api": []
+  },
+  "shotEmpty": "evidence/register/QR-14-all-removed.png",
+  "queueAfterSearchRegister": {
+   "entry": null,
+   "api": []
+  },
+  "errors": [
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src"
+  ]
+ },
+ "QR-17": {
+  "banner": "카메라를 쓸 수 없어요ISBN을 직접 입력해서 등록할 수 있어요",
+  "shot": "evidence/register/QR-17-denied.png",
+  "sheet": true,
+  "toast": "내 책으로 등록했어요 목록에서 보기",
+  "afterRegister": {
+   "banner": true,
+   "inputValue": "9788912345678"
+  },
+  "queueToast": "등록 대기에 담았어요 대기 확인하기",
+  "queueEntry": "등록 대기 1권",
+  "help": "카메라를 다시 쓰려면 주소창 옆 자물쇠 아이콘에서 카메라를 허용으로 바꾼 뒤 새로고침해 주세요",
+  "shotHelp": "evidence/register/QR-17-help.png",
+  "already": true,
+  "afterScanNext": {
+   "denied": true,
+   "scanner": false
+  },
+  "api": {
+   "counts": {
+    "own": 9,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 14
+   },
+   "queue": [
+    "97911942117814"
+   ],
+   "history": {
+    "total": 14,
+    "price": 219700,
+    "years": [
+     "2026:1",
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  }
+ }
+}

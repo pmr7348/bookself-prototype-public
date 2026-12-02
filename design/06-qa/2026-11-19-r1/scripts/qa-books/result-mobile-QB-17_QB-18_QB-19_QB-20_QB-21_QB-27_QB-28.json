@@ -1,0 +1,491 @@
+{
+ "QB-17": [
+  [
+   "rating-dbl-sheet",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-done",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "after-dbl-close",
+   {
+    "sheet": false,
+    "db": {
+     "o": "own",
+     "s": "done",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2024-12-08"
+    },
+    "url": "http://localhost:5181/books?state=default"
+   }
+  ],
+  [
+   "card-dbl",
+   {
+    "sheets": 1,
+    "open": true
+   }
+  ],
+  [
+   "2nd-click",
+   "not clickable"
+  ],
+  [
+   "return-dbl",
+   {
+    "db": {
+     "o": "own",
+     "s": "read_not_owned",
+     "f": "paper",
+     "r": null,
+     "br": true,
+     "at": "2025-10-05"
+    },
+    "toasts": 1,
+    "url": "http://localhost:5181/books?state=default"
+   }
+  ],
+  [
+   "delete-dbl",
+   {
+    "db": null,
+    "toasts": 1,
+    "errors": []
+   }
+  ],
+  [
+   "rapid-tabs",
+   [
+    "빌린 책"
+   ],
+   "빌린 책 1권",
+   [
+    "작은 습관의 과학"
+   ]
+  ],
+  [
+   "saved-view",
+   {
+    "tab": "borrowed",
+    "filter": null,
+    "scrolled": false
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-18": [
+  [
+   "bar",
+   {
+    "before": {
+     "x": 0,
+     "y": 107.1875,
+     "width": 375,
+     "height": 88
+    },
+    "after": {
+     "x": 0,
+     "y": 0,
+     "width": 375,
+     "height": 88
+    },
+    "scrollTop": 500,
+    "header": "offscreen"
+   }
+  ],
+  [
+   "filter-while-scrolled",
+   {
+    "scrollTop": 0,
+    "count": "내 책 2권",
+    "bar": {
+     "x": 0,
+     "y": 107.1875,
+     "width": 375,
+     "height": 88
+    }
+   }
+  ],
+  [
+   "scroll-keep-after-sheet",
+   400,
+   400
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-19": [
+  [
+   "error-state",
+   true
+  ],
+  [
+   "retry-while-failing",
+   true
+  ],
+  [
+   "retry-after-recover",
+   {
+    "error": false,
+    "count": "내 책 8권"
+   }
+  ],
+  [
+   "save-fail",
+   {
+    "db": {
+     "o": "own",
+     "s": "before",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2024-12-22"
+    },
+    "toast": {
+     "id": "action-error-toast",
+     "text": "저장하지 못했어요 다시 시도",
+     "buttons": [
+      "다시 시도"
+     ]
+    },
+    "card": "도시의 새벽 박지훈"
+   }
+  ],
+  [
+   "save-retry",
+   {
+    "db": {
+     "o": "own",
+     "s": "reading",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2024-12-22"
+    },
+    "card": "도시의 새벽 박지훈 읽는 중",
+    "toast": null
+   }
+  ],
+  [
+   "return-fail",
+   {
+    "db": {
+     "o": "borrowed",
+     "s": "renting",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-10-19"
+    },
+    "toast": {
+     "id": "action-error-toast",
+     "text": "저장하지 못했어요 다시 시도",
+     "buttons": [
+      "다시 시도"
+     ]
+    },
+    "list": [
+     "작은 습관의 과학",
+     "여름의 끝에서"
+    ],
+    "sheet": false
+   }
+  ],
+  [
+   "return-retry",
+   {
+    "db": {
+     "o": "own",
+     "s": "read_not_owned",
+     "f": "paper",
+     "r": null,
+     "br": true,
+     "at": "2025-10-19"
+    },
+    "list": [
+     "여름의 끝에서"
+    ],
+    "toast": {
+     "id": "return-toast",
+     "text": "내 책 · 없지만 읽음으로 남았어요 되돌리기 내 책에서 보기",
+     "buttons": [
+      "되돌리기",
+      "내 책에서 보기"
+     ]
+    }
+   }
+  ],
+  [
+   "console-errors",
+   [
+    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+   ]
+  ]
+ ],
+ "QB-20": [
+  [
+   "before",
+   "내 책 3권",
+   [
+    "바다가 보이는 부엌",
+    "밤의 도서관",
+    "느리게 걷는 법"
+   ]
+  ],
+  [
+   "toast",
+   {
+    "id": "moved-out-toast",
+    "text": "읽음으로 바꿨어요 전체에서 보기",
+    "buttons": [
+     "전체에서 보기"
+    ]
+   }
+  ],
+  [
+   "after",
+   "내 책 2권",
+   [
+    "바다가 보이는 부엌",
+    "느리게 걷는 법"
+   ]
+  ],
+  [
+   "after-view",
+   [],
+   "내 책 8권"
+  ],
+  [
+   "reading-before",
+   "읽는 책 4권"
+  ],
+  [
+   "reading-toast",
+   {
+    "id": "moved-out-toast",
+    "text": "읽음으로 바꿨어요 내 책에서 보기",
+    "buttons": [
+     "내 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "reading-after",
+   "읽는 책 3권",
+   [
+    "느리게 걷는 법",
+    "작은 습관의 과학",
+    "여름의 끝에서"
+   ]
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-21": [
+  [
+   "history-before",
+   {
+    "hit": [
+     "도시의 새벽 박지훈 마지막 상태 읽기 전 12,000원"
+    ],
+    "summary": "총 등록 2023.05부터 기록 중 13 권 정가 기준 누적 금액 203,900원"
+   }
+  ],
+  [
+   "sheet",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-before",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "db",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "difficult",
+    "br": false,
+    "at": "2024-12-22"
+   },
+   null
+  ],
+  [
+   "row-after",
+   [
+    "도시의 새벽 박지훈 마지막 상태 읽음 12,000원"
+   ]
+  ],
+  [
+   "wish-from-history",
+   {
+    "o": "wish",
+    "s": null,
+    "f": null,
+    "r": null,
+    "br": false,
+    "at": "2024-12-22"
+   },
+   null,
+   [
+    "도시의 새벽 박지훈 마지막 상태 살 책 12,000원"
+   ]
+  ],
+  [
+   "books-after",
+   "내 책 7권",
+   null
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-27": [
+  [
+   "before",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "good",
+    "br": false,
+    "at": "2024-12-08"
+   }
+  ],
+  [
+   "db",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2024-12-08"
+   },
+   {
+    "id": "moved-out-toast",
+    "text": "빌린 책으로 바꿨어요 빌린 책에서 보기",
+    "buttons": [
+     "빌린 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "after-return",
+   {
+    "o": "own",
+    "s": "read_not_owned",
+    "f": "paper",
+    "r": null,
+    "br": true,
+    "at": "2024-12-08"
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-28": [
+  [
+   "db",
+   {
+    "o": "own",
+    "s": "read_not_owned",
+    "f": "ebook",
+    "r": null,
+    "br": true,
+    "at": "2025-10-19"
+   }
+  ],
+  [
+   "card",
+   "작은 습관의 과학 정민재 없지만 읽음 eBook"
+  ],
+  [
+   "sheet",
+   {
+    "pressed": [
+     "ownership-own",
+     "format-ebook"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "filter-rno",
+   [
+    "오래된 별의 노래",
+    "작은 습관의 과학"
+   ]
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ]
+}

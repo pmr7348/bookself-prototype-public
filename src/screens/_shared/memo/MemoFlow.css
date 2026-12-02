@@ -1,0 +1,236 @@
+/* 메모 화면 틀 — 책 관리 → 메모 목록 → 메모 입력 (design-rules 1-15 B · C · E · G) */
+.memo-flow { position: relative; display: flex; flex-direction: column; box-sizing: border-box; background: var(--seed-color-bg-layer-floating); color: var(--seed-color-fg-neutral); overflow: hidden; }
+.memo-flow[data-variant="screen"] { isolation: isolate; width: 100%; max-width: var(--op-column-box); height: 100dvh; margin-inline: auto; }
+/* 600~767 — 틀은 창 폭 전체(칩 줄 스크롤 영역 = 창 폭 · design-rules 0-7b) · 열 위치는 안쪽 열 · 바 · 아래 고정 영역이 각자 만든다 */
+@media (min-width: 600px) and (max-width: 767px) { .memo-flow[data-variant="screen"] { max-width: none; } }
+@media (min-width: 768px) { .memo-flow[data-variant="screen"] { border-inline: 1px solid var(--seed-color-stroke-neutral-muted); } }
+.memo-flow[data-variant="window"] { position: absolute; inset: 0; z-index: 10; /* z: screen-overlay — design-rules 0-10k */ /* z: screen-overlay — design-rules 0-10k */ padding-bottom: var(--seed-safe-area-bottom); }
+/* 모아 보기에서 들어오는 전체 화면(모바일) — 화면 전체를 덮고 오른쪽에서 들어온다 · 책 관리 창(시트 층 2 · 대화상자 층 4 · 5)보다 아래 (design-rules 1-16 F) */
+.memo-flow[data-variant="feed"] { position: fixed; inset: 0; z-index: 10; /* z: screen-overlay — design-rules 0-10k */ /* z: screen-overlay — design-rules 0-10k */ padding-bottom: var(--seed-safe-area-bottom); }
+.memo-flow[data-variant="feed"][data-enter] { animation: memo-slide-in var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+.memo-flow[data-variant="feed"][data-leaving] { animation: memo-slide-out var(--seed-duration-d5) var(--seed-timing-function-exit) both; pointer-events: none; }
+.memo-flow[data-variant="panel"] { flex: 1 1 auto; height: 100%; min-height: 0; background: var(--seed-color-bg-layer-default); }
+.memo-flow[data-variant="window"][data-enter] { animation: memo-slide-in var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+.memo-flow[data-variant="window"][data-leaving] { animation: memo-slide-out var(--seed-duration-d5) var(--seed-timing-function-exit) both; pointer-events: none; }
+@keyframes memo-slide-in { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes memo-slide-out { from { transform: none; } to { transform: translateX(100%); } }
+
+.memo-flow__stage { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+.memo-flow[data-variant="panel"] .memo-flow__stage[data-fresh] { animation: memo-step var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d3) both; }
+.memo-flow[data-variant="window"] .memo-flow__stage[data-fresh] { animation: memo-step var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+@keyframes memo-step { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+:root[data-instant] .memo-flow, :root[data-instant] .memo-flow__stage { animation: none; }
+
+/* 본문 = 바와 아래 고정 영역 사이 스크롤 영역 */
+.memo-flow__body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable both-edges; box-sizing: border-box; display: flex; flex-direction: column; padding: var(--seed-dimension-x4) 0 var(--seed-dimension-x6); scrollbar-width: none; }
+/* 본문 안 가운데 열 래퍼(.inset-column) — 본문의 세로 flex 흐름을 그대로 이어받는다 */
+.memo-flow__body > .inset-column { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.memo-flow__body > .inset-column.memo-edit__upper { flex: none; }
+.memo-flow__body::-webkit-scrollbar { display: none; }
+/* 아래 고정 영역 — StickyActionBar 를 본문 밖 아래 형제로 (위 선은 목록이 막대 밑으로 이어질 때만) */
+.memo-flow .memo-flow__bar { position: static; flex: none; z-index: 1; /* z: part-1 MemoFlow — design-rules 0-10k */ padding: var(--seed-dimension-x3) var(--op-container-inset-x) calc(var(--seed-dimension-x3) + var(--seed-safe-area-bottom)); border-top-color: transparent; background: var(--seed-color-bg-layer-floating); transition: border-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.memo-flow[data-variant="window"] .memo-flow__bar, .memo-flow[data-kb] .memo-flow__bar { padding-bottom: var(--seed-dimension-x3); }
+.memo-flow[data-variant="panel"] .memo-flow__bar { padding-block: var(--seed-dimension-x3) var(--seed-dimension-x5); background: var(--seed-color-bg-layer-default); }
+.memo-flow[data-overflow] .memo-flow__bar { border-top-color: var(--seed-color-stroke-neutral-muted); }
+.memo-flow .memo-flow__bar > button { height: var(--seed-dimension-x13); }
+/* 막대 안 요소는 가운데 열 안 — 막대(바탕 · 위 선)는 전폭 · 요소 폭은 열 480 − 안 여백 양쪽 */
+.memo-flow .memo-flow__bar > * { box-sizing: border-box; width: 100%; max-width: calc(var(--op-column-box) - var(--op-container-inset-x) * 2); margin-inline: auto; }
+.memo-flow__bar-space { flex: none; height: calc(var(--seed-safe-area-bottom) + var(--seed-dimension-x6)); }
+
+/* ── 목록 ── */
+.memo-list { gap: 0; }
+/* 목록 끝 출처 줄 — 마지막 카드 아래 x8 → 줄 → 아래 x6(본문 아래 안 여백이 맡는다 · 1-7a 의 x4 가 아니다) */
+.memo-flow__body .list-source-note { flex: none; margin-block-start: auto; padding-bottom: 0; }
+.memo-head { flex: none; display: flex; align-items: center; justify-content: space-between; min-height: var(--seed-dimension-x12); margin-bottom: var(--seed-dimension-x2); }
+/* 태블릿 패널 머리 줄 고정 — 높이 48 · 불투명 면 · 붙은 순간에만 아래 1px 선(StickyHead) · 누른 카드는 머리 줄 아래 x4 (design-rules 0-9k) */
+/* 고정 머리 줄이 목록 전체 길이 동안 붙으려면 열 상자가 내용만큼 자라야 한다(줄어들지 않음) */
+.memo-flow__body.memo-list > .inset-column { flex-shrink: 0; }
+.memo-head.memo-head--sticky { top: calc(var(--seed-dimension-x4) * -1); box-sizing: border-box; height: var(--seed-dimension-x12); min-height: 0; padding-bottom: 0; margin-bottom: var(--seed-dimension-x2); background: var(--seed-color-bg-layer-default); }
+.memo-flow[data-variant="panel"] .memo-card { scroll-margin-top: calc(var(--seed-dimension-x12) + var(--seed-dimension-x4)); }
+.memo-head > span { font-variant-numeric: tabular-nums; }
+.memo-sort-btn { position: relative; margin-right: calc(var(--seed-dimension-x2) * -1); color: var(--seed-color-fg-neutral-muted); font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-medium); }
+/* 눌림 영역 48 — 보이는 버튼(36)보다 위아래로 투명하게 넓힌다 (머리 줄 높이와 같다) */
+.memo-sort-btn::after { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
+.memo-sort-btn__txt { color: var(--seed-color-fg-neutral-muted); font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-medium); }
+.memo-sort-btn__chev { display: inline-flex; transition: transform var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.memo-sort-btn__chev .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+/* 열리면 ∨ 가 180° 돌아 ∧ — 글자 · 색은 그대로(정렬은 조용한 설정) */
+.memo-sort-btn[aria-expanded="true"] .memo-sort-btn__chev { transform: rotate(180deg); }
+.memo-cards { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); margin: 0; padding: 0; list-style: none; }
+.memo-past-note { margin: 0 0 var(--seed-dimension-x2); word-break: keep-all; }
+.memo-list[data-past] { padding-bottom: calc(var(--seed-safe-area-bottom) + var(--seed-dimension-x6)); }
+.memo-list[data-past] .memo-cards { }
+
+/* 쓰던 메모 줄 — 새 메모 쓰던 글 · 목록 맨 위 · 옅은 면 */
+.memo-draft-row {
+  flex: none; display: flex; flex-direction: column; gap: var(--seed-dimension-x1); width: 100%; box-sizing: border-box; margin: 0 0 var(--seed-dimension-x4); padding: var(--seed-dimension-x4);
+  border: 0; border-radius: var(--seed-radius-r3); background: var(--seed-color-bg-neutral-weak); color: inherit; text-align: left; cursor: pointer;
+  transition: background var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale);
+}
+.memo-draft-row:active { transform: scale(0.98); background: var(--seed-color-bg-neutral-weak-pressed); transition-duration: var(--seed-duration-d1); }
+.memo-draft-row:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+.memo-draft-row__top { display: flex; align-items: center; gap: var(--seed-dimension-x3); }
+.memo-draft-row__ico { display: inline-flex; flex: none; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); color: var(--seed-color-fg-neutral); }
+.memo-draft-row__ico svg { width: 100%; height: 100%; display: block; }
+.memo-draft-row__label { flex: 1; min-width: 0; }
+.memo-draft-row__chev { display: inline-flex; color: var(--seed-color-fg-neutral-subtle); }
+.memo-draft-row__chev .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+.memo-draft-row__bottom { display: flex; align-items: baseline; gap: var(--seed-dimension-x3); min-width: 0; padding-left: calc(var(--seed-dimension-x5) + var(--seed-dimension-x3)); }
+.memo-draft-row__first { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.memo-draft-row__meta { flex: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* 빈 상태 */
+/* 묶음(그림 + 제목 + 설명)은 본문 영역(바 아래 ~ 아래 고정 영역 위) 안 세로 가운데 · 위 여백 = 아래 여백 · 위는 바에서 x16 아래로만 (md-10) */
+.memo-list[data-state="empty"] { padding-bottom: 0; }
+.memo-list[data-state="empty"]:not(:has(.memo-draft-row)) { padding-top: 0; }
+.memo-empty.empty-state { flex: 1 1 auto; justify-content: center; padding: var(--seed-dimension-x8) var(--seed-dimension-x6); }
+.memo-draft-row + .memo-empty.empty-state { padding-block: var(--seed-dimension-x10); }
+.memo-empty.empty-state p { word-break: keep-all; text-wrap: balance; }
+[data-state="error"] .empty-state { padding-top: var(--seed-dimension-x8); }
+
+/* 로딩 — 실제 배치와 같은 모양 */
+.memo-skeleton { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); }
+.memo-skeleton__head { display: flex; align-items: center; justify-content: space-between; min-height: var(--seed-dimension-x12); margin-bottom: calc(var(--seed-dimension-x1) * -1); }
+.memo-skeleton__card { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x4); border: 0; border-radius: var(--seed-radius-r3); background: var(--seed-color-bg-neutral-weak); }
+
+/* 정렬 메뉴 — SEED Menu · 폭 192 · 모서리 r4 · 항목 48 · 딤 없음 · 글 왼쪽 체크 오른쪽 (design-rules 1-15 D · md-13)
+   메뉴 오른쪽 끝은 머리 줄 기준선에 선다 — 버튼 눌림 영역의 오른쪽 바깥 x2 만큼 안으로 */
+.memo-sort__menu { width: calc(var(--seed-dimension-x16) * 3); border-radius: var(--seed-radius-r4); margin-inline-end: var(--seed-dimension-x2); }
+.memo-sort__area { gap: 0; }
+/* 딤 없는 투명 막 — 메뉴(층 99999)보다 한 층 아래 · 화면 전체 */
+.memo-sort__catcher { position: fixed; inset: 0; z-index: 99998; /* z: menu-catcher — design-rules 0-10k */ /* z: menu-catcher — design-rules 0-10k */ background: transparent; }
+.memo-sort__item { outline: none; box-sizing: border-box; min-height: var(--seed-dimension-x12); }
+.memo-sort__item:focus-visible::after { outline-color: var(--seed-color-stroke-focus-ring); }
+.memo-sort__label { font-weight: var(--seed-font-weight-regular); }
+.memo-sort__label[data-on] { font-weight: var(--seed-font-weight-medium); }
+.memo-sort__check { display: inline-flex; flex: none; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); color: var(--seed-color-fg-neutral); }
+.memo-sort__check .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+@media (prefers-reduced-motion: reduce) {
+  .memo-sort-btn__chev { transition: none; }
+  .memo-sort__menu { --seed-enter-scale: 1; --seed-exit-scale: 1; }
+}
+
+/* ── 입력 ── (design-rules 1-15 E · E2) */
+.memo-edit { gap: 0; padding-bottom: var(--seed-dimension-x1); }
+.memo-edit[data-delete] { padding-bottom: var(--seed-dimension-x2); }
+.memo-edit__banner { flex: none; margin-bottom: var(--seed-dimension-x6); animation: memo-step var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+/* 안내 줄 — 모서리는 화면의 다른 면과 같은 r3 · 글과 「지우기」는 같은 크기 · 세로 가운데 (rv-166) */
+.memo-edit__banner .seed-inline-banner__root, .memo-edit__alert .seed-inline-banner__root { align-items: center; border-radius: var(--seed-radius-r3); }
+/* 저장 실패 · 충돌 안내 — 아래 고정 「저장」 바로 위(간격은 막대의 x2) · 본문 폭 전폭 · 투명도로 나타난다 (md-18) */
+.memo-edit__alert { flex: none; animation: fade var(--seed-duration-d3) var(--seed-timing-function-enter) both; }
+.memo-edit__clear { position: relative; display: inline-flex; align-items: center; padding: 0; margin: 0; border: 0; background: none; font-family: inherit; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-medium); color: inherit; text-decoration: underline; cursor: pointer; }
+/* 눌림 영역 48 — 보이는 글은 그대로 두고 투명한 의사 요소로 넓힌다 */
+.memo-edit__clear::after { content: ""; position: absolute; inset-inline: calc(var(--seed-dimension-x2) * -1); top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
+.memo-edit__clear:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); border-radius: var(--seed-radius-r1); }
+
+/* 글 종류 줄 — 높이 x10 · 왼쪽 「문장」 버튼 · 오른쪽 「메모」 표시 (E2 ⑤) · 키보드 위에서 접히면 사라진다 */
+.memo-edit__kind { flex: none; display: flex; align-items: center; justify-content: flex-start; gap: var(--seed-dimension-x2); height: var(--seed-dimension-x10); margin-bottom: var(--seed-dimension-x6); }
+.memo-edit[data-fold="3"] .memo-edit__kind { display: none; }
+.memo-edit:is([data-fold="2"], [data-fold="3"]) .memo-edit__note-slot { display: none; }
+.memo-edit__quote { position: relative; flex: none; gap: var(--seed-dimension-x1_5); white-space: nowrap; }
+.memo-edit__quote::after { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
+/* 「메모」 표시 — 옅은 면(진한 면 폐기) · 「문장」 버튼과 같은 단: 높이 x10 · 글 t4 bold · 모서리 r2 · 누르는 요소가 아니다 — 화면의 가장 강한 하나는 저장 (E2 ⑤ · law:폰 레스토르프 효과) */
+.memo-edit__memo-mark {
+  flex: none; display: inline-flex; align-items: center; box-sizing: border-box; height: var(--seed-dimension-x10); padding: 0 var(--seed-dimension-x4); border-radius: var(--seed-radius-r2);
+  background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-bold); white-space: nowrap;
+  pointer-events: none; user-select: none;
+}
+
+/* 챕터 · 쪽수 두 칸 모두 입력 글 왼쪽 정렬 (md-17) */
+/* 위치 줄 — 챕터 칸(남는 폭) + 쪽수 칸(104 고정) 한 줄 · 보조 줄 · 칩 줄이 한 묶음 (E2 ② ③ ④) */
+.memo-edit__where { flex: none; display: flex; flex-direction: column; }
+.memo-edit__position { display: grid; grid-template-columns: minmax(0, 1fr) calc(var(--seed-dimension-x16) + var(--seed-dimension-x10)); gap: var(--seed-dimension-x2); align-items: start; }
+.memo-edit__cell { display: flex; flex-direction: column; gap: 0; min-width: 0; }
+.memo-edit__label { display: block; margin-bottom: var(--seed-dimension-x2); height: var(--seed-line-height-t3); white-space: nowrap; }
+.memo-edit__chapter-box, .memo-edit__page-box { height: var(--seed-dimension-x13); }
+/* 챕터 칸 — 칸 안 오른쪽 지우기 단추(눌림 44 × 칸 높이)가 오른쪽 안 여백을 대신한다 · 값이 있을 때만 보인다(자리는 늘 비워 첫 글자에 글이 밀리지 않는다) */
+.memo-edit__chapter-box { gap: 0; }
+.memo-edit__chapter-input { text-overflow: ellipsis; }
+.memo-edit__chapter-clear {
+  flex: none; width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); min-width: 0; height: 100%; padding: 0; border-radius: 0; color: var(--seed-color-fg-neutral-muted);
+  opacity: 0; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing), scale var(--seed-duration-d3) var(--seed-timing-function-pressed-scale);
+}
+.memo-edit__chapter-clear[data-on] { opacity: 1; }
+.memo-edit__chapter-clear:is(:active, [data-active]) { scale: 0.92; transition-duration: var(--seed-duration-d3), var(--seed-duration-d1); }
+.memo-edit__chapter-clear .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+/* 쪽수 칸 — 숫자는 오른쪽 맞춤 · 「쪽」은 숫자 바로 곁(간격 x1) · 빈 칸에서는 「쪽」이 투명(자리 유지) */
+.memo-edit__page-box { gap: 0; }
+.memo-edit__page-input { font-size: var(--seed-font-size-t5); font-variant-numeric: tabular-nums; text-align: left; }
+.memo-edit__page-input::placeholder { text-align: left; }
+/* 「쪽」 = 칸 오른쪽 안에 고정된 단위 — 빈 칸에서도 보인다 (md-17) */
+.memo-edit__page-suffix { color: var(--seed-color-fg-neutral-muted); }
+/* 보조 줄 — 위치 줄 바로 아래 · 칸 왼쪽 선에서 시작 · 한 줄 말줄임 · 면 없음(글자뿐) */
+.memo-edit__note-slot { display: block; }
+.memo-edit__note { margin: var(--seed-dimension-x1_5) 0 0; height: var(--seed-line-height-t3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; animation: memo-note-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit); }
+.memo-edit__note[data-leaving] { opacity: 0; animation: none; }
+@keyframes memo-note-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+.memo-edit[data-fold] .chapter-chips { display: none; }
+
+/* 본문 칸 — 바 · 아래 고정 영역 사이 남는 높이를 끝까지 채운다. 아래 줄(글자 수 · 한도 이유 · 저장 힌트)은 칸 상자 안 아래라 바깥에 빈 띠가 없다 (E2 ⑥) */
+.memo-edit__field { flex: 1 1 auto; display: flex; flex-direction: column; margin-top: var(--seed-dimension-x6); min-height: calc(var(--seed-line-height-t5) * 4 + var(--seed-dimension-x3_5) + var(--seed-dimension-x1) + var(--seed-line-height-t3) + var(--seed-dimension-x3)); }
+.memo-edit[data-chips] .memo-edit__field { margin-top: var(--seed-dimension-x5); }
+/* 키보드가 열려 본문 칸이 4줄(136)에 못 미치는 동안만 묶음 사이 24 → 16 (즉시 · design-rules 1-15 E2 ① 높이 예산) */
+.memo-edit[data-tight] .memo-edit__banner, .memo-edit[data-tight] .memo-edit__kind { margin-bottom: var(--seed-dimension-x4); }
+.memo-edit[data-tight] .memo-edit__field { margin-top: var(--seed-dimension-x4); }
+.memo-flow[data-kb] .memo-edit__field { min-height: calc(var(--seed-line-height-t5) * 3 + var(--seed-dimension-x3_5) + var(--seed-dimension-x1) + var(--seed-line-height-t3) + var(--seed-dimension-x3)); }
+.memo-edit__field .seed-text-input__root { flex: 1; height: auto; min-height: 0; flex-direction: column; align-items: stretch; gap: 0; }
+.memo-edit__input:is(textarea) { flex: 1 1 auto; height: auto; min-height: 0; padding: var(--seed-dimension-x3_5) var(--seed-dimension-x4) var(--seed-dimension-x1); resize: none; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); word-break: keep-all; overflow-wrap: anywhere; }
+.memo-edit__foot { flex: none; display: flex; align-items: center; justify-content: space-between; gap: var(--seed-dimension-x3); height: var(--seed-line-height-t3); margin: var(--seed-dimension-x1) var(--seed-dimension-x4) var(--seed-dimension-x2); }
+.memo-edit__foot-note { min-width: 0; }
+.memo-edit__counter { flex: none; min-width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x4)); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; opacity: 0; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.memo-edit__counter[data-on] { opacity: 1; }
+.memo-edit__counter[data-bump] { animation: memo-count-bump var(--seed-duration-d3) var(--seed-timing-function-enter-expressive); transform-origin: right center; }
+@keyframes memo-count-bump { 0% { transform: scale(1); } 50% { transform: scale(1.12); } 100% { transform: scale(1); } }
+.memo-edit__hint { visibility: hidden; }
+@media (hover: hover) and (pointer: fine) { .memo-edit__hint { visibility: visible; } }
+/* 삭제 — 본문 칸 아래 x2 · 높이 x10(눌림 48) · 글리프 왼쪽 가장자리가 본문 기준선 · 아래 고정 저장과 눌림 영역끼리 x4 떨어진다 (E2 ⑧ · law:피츠의 법칙) */
+.memo-edit__delete { flex: none; align-self: flex-start; position: relative; margin: var(--seed-dimension-x2) 0 0 calc(var(--seed-dimension-x4) * -1); color: var(--seed-color-fg-neutral-muted); }
+.memo-edit__delete::after { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
+.memo-edit__delete .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+.memo-flow__bar > button[data-saving] { pointer-events: none; }
+.memo-flow__bar > button { gap: var(--seed-dimension-x2); }
+
+/* 문장 준비 중 안내 창 */
+.memo-quote { text-align: center; }
+.memo-quote .state-art { margin-bottom: var(--seed-dimension-x4); }
+.memo-quote [class*="content-dialog__description"], .memo-quote p { word-break: keep-all; text-wrap: balance; }
+.memo-quote [class*="content-dialog__footer"] { margin-top: 0; }
+.memo-quote [class*="content-dialog__footer"] > button { width: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .memo-flow[data-variant="window"][data-enter], .memo-flow[data-variant="window"][data-leaving], .memo-flow[data-variant="feed"][data-enter], .memo-flow[data-variant="feed"][data-leaving] { animation: fade var(--seed-duration-d2) both; }
+  .memo-flow__stage[data-fresh] { animation: fade var(--seed-duration-d2) both !important; }
+  .memo-edit__counter[data-bump] { animation: none; }
+  .memo-draft-row:active, .memo-edit__delete:active { transform: none; }
+}
+
+/* 메모 화면을 담은 패널 — 패널 면 · 선 · 모서리는 그대로 두고 안 여백 0(좌우는 원래 0 · 위아래도) · 높이 고정 · 아래 흐림 없음 · 입장 모션 없음.
+   담는 쪽 클래스(books · hist · 어느 탭)가 아니라 담긴 부품으로 하나만 건다 (design-rules 1-1f · md2-01) — 모아 보기 탭은 목록 단계 래퍼 한 겹 안에 있다 */
+@media (min-width: 768px) {
+  aside:has(> .memo-flow[data-variant="panel"], > .hist__panel-list:not([data-away]) > .memo-flow[data-variant="panel"]) {
+    padding: 0; overflow: hidden; mask-image: none; animation: none; height: calc(100dvh - var(--seed-dimension-x4) - var(--seed-dimension-x4) - var(--seed-dimension-x1_5) - var(--seed-dimension-x10) - var(--seed-dimension-x1) - var(--seed-dimension-x0_5) - var(--seed-line-height-t1) - var(--seed-dimension-x2) - 1px - var(--seed-safe-area-bottom));
+  }
+}
+@media (min-width: 1024px) {
+  aside:has(> .memo-flow[data-variant="panel"], > .hist__panel-list:not([data-away]) > .memo-flow[data-variant="panel"]) { height: calc(100dvh - var(--seed-dimension-x16)); }
+}
+
+/* 모아 보기 태블릿 패널 — 메모 목록 ↔ 책 관리 단계 교체 (design-rules 1-16 G · rv-187)
+   책 관리로 가 있는 동안 메모 목록은 같은 크기로 붙잡혀 보이지 않게 남는다(스크롤 · 펼침 · 강조 위치 유지 · 돌아올 때 다시 불러오지 않음) */
+@media (min-width: 768px) {
+  .hist__panel[data-view="manage"] { animation: panel-fade linear both; animation-timeline: scroll(self block); animation-range: calc(100% - var(--seed-dimension-x8)) 100%; }
+  .hist__panel-list { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; transition: opacity var(--seed-duration-d4) var(--seed-timing-function-exit); }
+  .hist__panel-list[data-out] { opacity: 0; pointer-events: none; }
+  .hist__panel-list[data-away] { position: fixed; top: 0; left: 0; visibility: hidden; pointer-events: none; }
+  .hist__panel-manage { display: flex; flex-direction: column; flex: 1 0 auto; transition: opacity var(--seed-duration-d4) var(--seed-timing-function-exit); }
+  .hist__panel-manage[data-out] { opacity: 0; pointer-events: none; }
+  .hist__panel-manage > .manage--panel { animation: fade-up var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+  .hist__panel-list:not([data-away]) > .memo-flow { animation: fade-up var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hist__panel-manage > .manage--panel, .hist__panel-list:not([data-away]) > .memo-flow { animation: fade var(--seed-duration-d2) both; }
+  .hist__panel-list, .hist__panel-manage { transition-duration: var(--seed-duration-d2); }
+}
+
+/* 캡처 전용 키보드 조작 — 투명 · 8×8 · 창 오른쪽 위 구석 맨 위 층(보이는 조작을 가리지 않는다) · 눌림 켜짐 (design-rules 0-7c) */
+.memo-kb-capture-toggle { position: fixed; top: 0; right: 0; z-index: 20; /* z: keyboard-pad — design-rules 0-10k */ /* z: keyboard-pad — design-rules 0-10k */ width: var(--seed-dimension-x2); height: var(--seed-dimension-x2); padding: 0; border: 0; background: transparent; opacity: 0; pointer-events: auto; }

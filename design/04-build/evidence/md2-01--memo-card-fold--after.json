@@ -1,0 +1,32 @@
+{
+ "tool": "playwright (prototype-builder · 1단계 수정 · 임시 스크립트는 세션 임시 폴더에만 두고 프로젝트에는 남기지 않음)",
+ "phase": "after",
+ "codeHash": "sha256:770e67027e6df24ba9de76e15fe20231c1bde9c43c7a56e101bdfcaa3722167f",
+ "measuredAt": "2026-11-28T02:48:49.273Z",
+ "server": "http://127.0.0.1:5853",
+ "what": "책 목록 패널 · 밑줄 긋는 오후(메모 12개) — 패널 안 폭이 넓어졌을 때(높이 ≤ 820 x4) 접힘(더보기) 카드 수 · 본문 폭. 수정 전은 같은 패널에 --container-inset-x 를 x5 로 덮어 흉내 낸 값",
+ "rows": [
+  {
+   "label": "after(x4=16, 높이720)",
+   "h": 720,
+   "cards": 12,
+   "expandable": 1,
+   "bodyW": 254
+  },
+  {
+   "label": "emulated-before(x5=20, 높이720)",
+   "h": 720,
+   "cards": 12,
+   "expandable": 1,
+   "bodyW": 246
+  },
+  {
+   "label": "h900(x5)",
+   "h": 900,
+   "cards": 12,
+   "expandable": 1,
+   "bodyW": 246
+  }
+ ],
+ "revision": "lint-tokens 보정 뒤 다시 잼(--op-container-inset-x · .inset-column 래퍼 구조)"
+}

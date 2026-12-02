@@ -1,0 +1,12 @@
+/* 요약 면 — 화면당 1곳 · 테두리 · 그림자 없음 (vis-10) */
+.stat-summary { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x6) var(--seed-dimension-x6) var(--seed-dimension-x5); background: var(--seed-color-bg-neutral-weak); border-radius: var(--seed-radius-r5); animation: fade-up var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+.stat-summary__txt { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); min-width: 0; }
+.stat-summary__label { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: var(--seed-dimension-x2); margin: 0; }
+.stat-summary__num { display: flex; align-items: baseline; gap: var(--seed-dimension-x1); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.stat-summary__num[data-size="t12"] { font-size: var(--seed-font-size-t12); line-height: var(--seed-line-height-t12); }
+.stat-summary__num[data-size="t13"] { font-size: var(--seed-font-size-t13); line-height: var(--seed-line-height-t13); }
+.stat-summary__second { display: flex; flex-direction: column; gap: var(--seed-dimension-x0_5); margin-top: var(--seed-dimension-x3); }
+.stat-summary__art { flex: none; display: block; width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); height: auto; aspect-ratio: 1; margin: calc(var(--seed-dimension-x3) * -1) calc(var(--seed-dimension-x3) * -1) calc(var(--seed-dimension-x3) * -1) 0; }
+@media (prefers-reduced-motion: reduce) { .stat-summary { animation-name: fade; animation-duration: var(--seed-duration-d2); animation-delay: 0s; } }
+
+.stat-summary__blank { visibility: hidden; }

@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-93r18",
+  "phase": "audit",
+  "screen": "history",
+  "state": "loading",
+  "overlay": null,
+  "url": "/history?state=loading",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:72524807e605eb9d8c98257edbf0f489f93221bebdbe8a9f29a5c9e672043bad",
+  "measuredAt": "2026-11-16T13:49:34.330Z",
+  "screenshot": "design/04-build/evidence/rv-93r18--history--loading@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".hist__sec-row",
+      "index": 0,
+      "tag": "div.hist__sec-row",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 271,
+        "width": 343,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.hist__sec-row",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 283
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 283
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".hist__sk-card",
+      "index": 0,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 311,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 339
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 339
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=year-shelf-accordion-skeleton]",
+      "index": 0,
+      "tag": "div.acc",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 383,
+        "width": 343,
+        "height": 409
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.acc",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 587.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 587.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

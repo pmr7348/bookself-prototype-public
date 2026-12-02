@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "r52-onb3",
+  "phase": "before",
+  "screen": "onboarding",
+  "state": "slide-3",
+  "overlay": null,
+  "url": "/onboarding?state=slide-3",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:88ab17c39e24d11ecc351dc8f44e08941d30e7d8888151b8f349a8b5a4a8c2d0",
+  "measuredAt": "2026-11-24T11:46:27.835Z",
+  "screenshot": "design/04-build/evidence/r52-onb3--onboarding--slide-3@mobile--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=start-onboarding]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "screens.onboarding.slide-3.start-onboard",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 744,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.onb__primary-label",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 770
+          },
+          "rgb": "rgb(167, 187, 180)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 770
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 2.02
+      }
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "tool": "measure",
+  "tag": "r53-search",
+  "phase": "after",
+  "screen": "search",
+  "state": "results-one-liner",
+  "overlay": null,
+  "url": "/search?state=results-one-liner",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f3b77f5bf44be3bc2003e0aa1b2a3d8f697bd38123fe5e7c933cbb1f359533e0",
+  "measuredAt": "2026-11-24T13:44:18.323Z",
+  "screenshot": "design/04-build/evidence/r53-search--search--results-one-liner@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"search-one-liner-line\"]",
+      "index": 0,
+      "tag": "span.book-card__one",
+      "text": "나를 돌아보게 만든 문장이 많았다",
+      "disabled": false,
+      "rect": {
+        "x": 464,
+        "y": 295,
+        "width": 280,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 470,
+            "y": 304.5
+          },
+          "rgb": "rgb(169, 173, 181)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 460,
+            "y": 304.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.25
+      }
+    },
+    {
+      "selector": "[data-testid=\"search-one-liner-line\"]",
+      "index": 1,
+      "tag": "span.book-card__one",
+      "text": "문장이 담백하고 인물이 오래 남는다 다음 권도 꼭 사서 읽고 싶은 책이라",
+      "disabled": false,
+      "rect": {
+        "x": 92,
+        "y": 433,
+        "width": 280,
+        "height": 38
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 98,
+            "y": 452
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 88,
+            "y": 452
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"search-one-liner-line\"] .one-mark",
+      "index": 0,
+      "tag": "span.one-mark",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 464,
+        "y": 295.5,
+        "width": 18,
+        "height": 18
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.one-mark",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 468.5,
+            "y": 304.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 460,
+            "y": 304.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"search-one-liner-line\"] .one-mark",
+      "index": 1,
+      "tag": "span.one-mark",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 92,
+        "y": 433.5,
+        "width": 18,
+        "height": 18
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.one-mark",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 96.5,
+            "y": 442.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 88,
+            "y": 442.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"search-one-liner-line\"] .book-card__one-text",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t4Regular",
+      "text": "나를 돌아보게 만든 문장이 많았다",
+      "disabled": false,
+      "rect": {
+        "x": 486,
+        "y": 295,
+        "width": 258,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 492,
+            "y": 304.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 482,
+            "y": 304.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"search-one-liner-line\"] .book-card__one-text",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t4Regular",
+      "text": "문장이 담백하고 인물이 오래 남는다 다음 권도 꼭 사서 읽고 싶은 책이라",
+      "disabled": false,
+      "rect": {
+        "x": 114,
+        "y": 433,
+        "width": 258,
+        "height": 38
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 120,
+            "y": 452
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 110,
+            "y": 452
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".search__list > li",
+      "index": 0,
+      "tag": "li",
+      "text": "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법 오",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 184,
+        "width": 348,
+        "height": 138
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 253
+          },
+          "rgb": "rgb(239, 231, 218)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 253
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.23
+      }
+    },
+    {
+      "selector": ".search__list > li",
+      "index": 1,
+      "tag": "li",
+      "text": "마음의 지도 최은서 온기 2023.02 내 책 읽음 좋아요 나를 돌아보게",
+      "disabled": false,
+      "rect": {
+        "x": 396,
+        "y": 184,
+        "width": 348,
+        "height": 138
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 402,
+            "y": 253
+          },
+          "rgb": "rgb(214, 69, 69)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 392,
+            "y": 253
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.38
+      }
+    },
+    {
+      "selector": ".search__list > li",
+      "index": 2,
+      "tag": "li",
+      "text": "오래된 별의 노래 노유진 은하시선 2018.09 없지만 읽음 좋아요 문장",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 322,
+        "width": 348,
+        "height": 157
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 400.5
+          },
+          "rgb": "rgb(37, 26, 73)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 400.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 15.88
+      }
+    },
+    {
+      "selector": ".search__list > li",
+      "index": 3,
+      "tag": "li",
+      "text": "밤의 도서관 서윤하 달빛문고 2023.10 내 책 읽는 중",
+      "disabled": false,
+      "rect": {
+        "x": 396,
+        "y": 322,
+        "width": 348,
+        "height": 157
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 402,
+            "y": 400.5
+          },
+          "rgb": "rgb(37, 47, 89)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 392,
+            "y": 400.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 12.89
+      }
+    }
+  ]
+}

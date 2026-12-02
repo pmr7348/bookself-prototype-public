@@ -1,0 +1,6 @@
+init {"rows":[{"year":"2025","open":true,"headY":384,"groups":3,"more":true,"less":false,"moreText":"2025년 책 9권 모두 보기"},{"year":"2024","open":false,"headY":795,"groups":0,"more":false,"less":false},{"year":"2023","open":false,"headY":866,"groups":0,"more":false,"less":false}],"focus":"BODY"}
+after more {"rows":[{"year":"2025","open":true,"headY":334,"groups":6,"more":false,"less":true},{"year":"2024","open":false,"headY":967,"groups":0,"more":false,"less":false},{"year":"2023","open":false,"headY":1038,"groups":0,"more":false,"less":false}],"focus":"09.03수"}
+after less {"rows":[{"year":"2025","open":true,"headY":136,"groups":3,"more":true,"less":false,"moreText":"2025년 책 9권 모두 보기"},{"year":"2024","open":false,"headY":547,"groups":0,"more":false,"less":false},{"year":"2023","open":false,"headY":618,"groups":0,"more":false,"less":false}],"focus":"year-days-more"}
+kbd more "09.03수"
+reopen {"rows":[{"year":"2025","open":true,"headY":384,"groups":3,"more":true,"less":false,"moreText":"2025년 책 9권 모두 보기"},{"year":"2024","open":false,"headY":795,"groups":0,"more":false,"less":false},{"year":"2023","open":false,"headY":866,"groups":0,"more":false,"less":false}],"focus":"year-shelf-toggle"}
+errors []

@@ -1,0 +1,3 @@
+/* 지금 읽는 중 머리 — books 열 안에서는 모바일 좌우 x4 · 768~ 는 선택 행 면(양옆 x2 바깥)까지만 칠한다 (design-rules 0-1e) */
+@media (min-width: 768px) { .sticky-head.main-topbar--back.reading-bar { margin-inline: calc(var(--seed-dimension-x2) * -1); padding-inline: var(--seed-dimension-x2); } }
+.reading-bar .main-topbar__title { font-variant-numeric: tabular-nums; }

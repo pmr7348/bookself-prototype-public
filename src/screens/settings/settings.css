@@ -1,0 +1,20 @@
+/* 설정 — 마이 메뉴 묶음과 같은 형식(묶음 제목 + 행 · 묶음 위아래 전폭 줄 없음 · 묶음 ↔ 묶음 x8 — design-rules 0-2c) */
+.settings { display: flex; flex-direction: column; gap: var(--seed-dimension-x8); padding-top: var(--seed-dimension-x4); padding-bottom: var(--seed-dimension-x6); }
+.settings__group { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.settings__group-title { margin: 0; padding: 0; font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral-muted); }
+.settings__card { background: transparent; --seed-color-fg-neutral-subtle: var(--seed-color-fg-neutral-muted); }
+.settings__row { align-items: center; box-sizing: border-box; min-height: var(--seed-dimension-x14); padding-inline: 0; padding-block: var(--seed-dimension-x2); }
+.settings__account { display: flex; flex-direction: column; align-items: stretch; gap: var(--seed-dimension-x2); }
+.settings__account > button:first-child { width: 100%; }
+.settings__account > button:last-child { align-self: center; }
+
+/* 로그아웃 확인 창 — 탈퇴 확인 창과 같은 틀 · 위 = 취소(neutralWeak large) · 아래 = 채운 빨강 (design-rules 0-6b) */
+.logout-q__note { margin: var(--seed-dimension-x2) 0 0; font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); color: var(--seed-color-fg-neutral-muted); word-break: keep-all; text-wrap: balance; }
+.logout-q .seed-content-dialog__footer { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.logout-q .seed-content-dialog__footer > button { width: 100%; }
+.logout-q .seed-content-dialog__footer > button { min-height: var(--seed-dimension-x13); }
+
+/* 눌림 44 (design-rules 0-6e) — 로그아웃(보이는 40) 위아래 x0_5 · 회원탈퇴(보이는 36 · 보이는 글 폭 유지) 위아래 x1 · 좌우 x1_5 */
+.settings__account > button { position: relative; }
+.settings__account > button:first-child::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x0_5) * -1); }
+.settings__account > button:last-child::after { content: ""; position: absolute; inset-block: calc(var(--seed-dimension-x1) * -1); inset-inline: calc(var(--seed-dimension-x1_5) * -1); }

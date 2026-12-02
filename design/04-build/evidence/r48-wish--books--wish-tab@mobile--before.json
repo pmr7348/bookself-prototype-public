@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "r48-wish",
+  "phase": "before",
+  "screen": "books",
+  "state": "wish-tab",
+  "overlay": null,
+  "url": "/books?state=wish-tab",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:b1379db292c6c08529b2a34da4a98fb5e1eac22e46557f85fe5732005e136afa",
+  "measuredAt": "2026-11-22T15:16:21.388Z",
+  "screenshot": "design/04-build/evidence/r48-wish--books--wish-tab@mobile--before.png",
+  "elements": [
+    {
+      "selector": ".tab-guide",
+      "index": 0,
+      "tag": "p.tab-guide.tab-guide--info",
+      "text": "사고 싶은 책을 모아 두는 곳이에요",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 108,
+        "width": 375,
+        "height": 36
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.tab-guide__text",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.filter-bar__sticky"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 126
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 126
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=wish-summary]",
+      "index": 0,
+      "tag": "section.stat-summary",
+      "text": "정가 합계 55,800 원",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 168,
+        "width": 343,
+        "height": 104
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 220
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 220
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".stat-summary__label",
+      "index": 0,
+      "tag": "p.stat-summary__label",
+      "text": "정가 합계",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 188,
+        "width": 138.4,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.stat-summary"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 197
+          },
+          "rgb": "rgb(241, 242, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 197
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.02
+      }
+    },
+    {
+      "selector": ".stat-summary__num",
+      "index": 0,
+      "tag": "p.stat-summary__num.num",
+      "text": "55,800 원",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 210,
+        "width": 138.4,
+        "height": 42
+      },
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.op-display-number",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.stat-summary"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 231
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 231
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 15.49
+      }
+    },
+    {
+      "selector": "[data-testid=list-count]",
+      "index": 0,
+      "tag": "h2.seed-text.seed-text--textStyle_t6Bold",
+      "text": "사고 싶은 책 3권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 280,
+        "width": 117.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 292
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 292
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    }
+  ]
+}

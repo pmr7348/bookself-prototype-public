@@ -1,0 +1,102 @@
+{
+ "QB-22": [
+  [
+   "toast1",
+   {
+    "id": "moved-out-toast",
+    "text": "살 책으로 바꾸고 독서 상태 · 형식 · 평가를 지웠어요 되돌리기 살 책에서 보기",
+    "buttons": [
+     "되돌리기",
+     "살 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "toast-clickable-over-sheet",
+   "clickable"
+  ],
+  [
+   "after-toast-view",
+   {
+    "sheet": true,
+    "tab": [
+     "살 책"
+    ],
+    "cityDb": {
+     "o": "own",
+     "s": "before",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2024-12-22"
+    }
+   }
+  ],
+  [
+   "after-close",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2024-12-22"
+   }
+  ],
+  [
+   "hist-toast",
+   {
+    "id": "return-toast",
+    "text": "내 책 · 없지만 읽음으로 남았어요 되돌리기 내 책에서 보기",
+    "buttons": [
+     "되돌리기",
+     "내 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "other",
+   "밤의 도서관",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-reading",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "hist-toast-clickable",
+   "clickable",
+   "status-before"
+  ],
+  [
+   "after-hist-toast",
+   {
+    "url": "http://localhost:5181/books",
+    "sheet": false,
+    "otherDb": {
+     "o": "own",
+     "s": "reading"
+    }
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ]
+}

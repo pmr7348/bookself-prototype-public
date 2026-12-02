@@ -1,0 +1,214 @@
+[
+  {
+    "id": "QA-17",
+    "summary": "총 등록 2023.05부터 기록 중 13 권 정가 기준 누적 금액 203,900원",
+    "years": [
+      "2025년 9권 9권 147,400원 11.01 토 돈의 흐름을 읽는 법 18,800원 10.19 일 작은 습관의 과학 외 1권 32,500원 10.05 일 밤의 도서관 외 2권 45,600원 2025년 책 9권 모두 보기",
+      "2024년 3권 3권 46,500원",
+      "2023년 1권 1권 10,000원"
+    ],
+    "expanded": [
+      "true",
+      "false",
+      "false"
+    ],
+    "dateCount": 3,
+    "dateExpanded": "true",
+    "firstDayText": "11.01 토 1권 등록 18,800원 돈의 흐름을 읽는 법 강태오 마지막 상태 살 책 18,800원",
+    "manageOpen": true,
+    "afterBack": {
+      "path": "/history",
+      "dialog": false
+    },
+    "secondYearExpanded": "true"
+  },
+  {
+    "id": "QA-18",
+    "empty": "아직 기록이 없어요 책을 등록하면 연도별 권수와 금액이 쌓여요 책 등록하기",
+    "emptyCta": "/register",
+    "error": "기록을 불러오지 못했어요 잠시 후 다시 시도해 주세요 다시 시도",
+    "retryReq": 1,
+    "loadingBusy": 1,
+    "dateSel": [
+      "10.19 일 2권 등록 32,500원"
+    ]
+  },
+  {
+    "id": "QA-19",
+    "panelIdle": false,
+    "afterCta": {
+      "expandedDate": 1
+    },
+    "panelText": "완료 돈의 흐름을 읽는 법 강태오 숫자와사람 2025.01 알라딘에서 구매 새 탭에서 열려요 소유 상태 내 책 빌린 책 살 책 정가 18,800원 등록일 2025.11.01 삭제"
+  },
+  {
+    "id": "QA-20",
+    "seq": [
+      {
+        "n": 2,
+        "path": "/search",
+        "cur": "검색"
+      },
+      {
+        "n": 4,
+        "path": "/history",
+        "cur": "히스토리"
+      },
+      {
+        "n": 5,
+        "path": "/my",
+        "cur": "마이"
+      },
+      {
+        "n": 3,
+        "path": "/register",
+        "cur": "등록"
+      },
+      {
+        "n": 1,
+        "path": "/books",
+        "cur": "책"
+      }
+    ],
+    "back": [
+      {
+        "path": "/register",
+        "cur": "등록"
+      },
+      {
+        "path": "/my",
+        "cur": "마이"
+      },
+      {
+        "path": "/history",
+        "cur": "히스토리"
+      },
+      {
+        "path": "/search",
+        "cur": "검색"
+      }
+    ],
+    "forward": "/history",
+    "sameTabTwice": {
+      "before": "/history",
+      "p1": "/history",
+      "historyGrew": false
+    },
+    "navBox": {
+      "x": 0,
+      "y": 736,
+      "width": 375,
+      "height": 76
+    }
+  },
+  {
+    "id": "QA-21",
+    "seq": [
+      {
+        "path": "/search",
+        "cur": "검색"
+      },
+      {
+        "path": "/history",
+        "cur": "히스토리"
+      },
+      {
+        "path": "/my",
+        "cur": "마이"
+      },
+      {
+        "path": "/books",
+        "cur": "책"
+      }
+    ],
+    "navBox": {
+      "x": 0,
+      "y": 0,
+      "width": 192,
+      "height": 768
+    },
+    "go-settings": {
+      "path": "/settings",
+      "nav": true,
+      "cur": "마이"
+    },
+    "go-feedback": {
+      "path": "/feedback",
+      "nav": true,
+      "cur": "마이"
+    },
+    "go-about": {
+      "path": "/about",
+      "nav": true,
+      "cur": "마이"
+    },
+    "go-terms": {
+      "path": "/legal?tab=terms",
+      "nav": true,
+      "cur": "마이"
+    },
+    "subToSidebar": "/history",
+    "subToSidebarBack": "/settings"
+  },
+  {
+    "id": "QA-22",
+    "/settings": {
+      "landed": "/settings",
+      "title": "설정",
+      "afterBackIcon": "about:blank"
+    },
+    "/feedback": {
+      "landed": "/feedback",
+      "title": "의견 남기기",
+      "afterBackIcon": "about:blank"
+    },
+    "/about": {
+      "landed": "/about",
+      "title": "서비스 소개",
+      "afterBackIcon": "about:blank"
+    },
+    "/legal?tab=privacy": {
+      "landed": "/legal?tab=privacy",
+      "title": "이용약관 · 개인정보 처리방침",
+      "afterBackIcon": "about:blank"
+    },
+    "/my": {
+      "landed": "/my",
+      "title": "마이"
+    },
+    "/history": {
+      "landed": "/history",
+      "title": "히스토리"
+    },
+    "/books?tab=wish": {
+      "landed": "/books?tab=wish",
+      "title": "책"
+    },
+    "/nope": {
+      "landed": "/login",
+      "title": "책장을 넘어, 나만의 기록"
+    },
+    "/onboarding?replay=1": {
+      "landed": "/onboarding?replay=1",
+      "title": "그 책, 집에 있던가?",
+      "replayClose": "/about",
+      "thenBack": "about:blank"
+    }
+  },
+  {
+    "id": "QA-23",
+    "feedback1024": {
+      "value": "크기 바꿔도 남아야 하는 의견",
+      "nav": true
+    },
+    "feedback375": {
+      "value": "크기 바꿔도 남아야 하는 의견",
+      "nav": false
+    },
+    "dialogAfterResize": true,
+    "tab375": "빌린 책",
+    "tab1024": "빌린 책",
+    "tab768": "빌린 책",
+    "histDateAfterResize": 0
+  }
+]

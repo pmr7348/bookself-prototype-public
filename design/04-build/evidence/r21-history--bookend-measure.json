@@ -1,0 +1,112 @@
+{
+ "mobile": {
+  "geometry": {
+   "rect": {
+    "x": 186,
+    "y": 452,
+    "w": 18,
+    "h": 36
+   },
+   "before": {
+    "w": "6px",
+    "h": "36px",
+    "bg": "linear-gradient(to right, rgb(134, 139, 148) 60%, color(srgb 0.430902 0.44698 0.475922) 60%, color(srgb 0.430902 0.44698 0.475922) 100%)"
+   },
+   "after": {
+    "w": "12px",
+    "h": "6px",
+    "bg": "rgb(134, 139, 148)"
+   },
+   "lastSpineR": 183.8442840576172,
+   "gap": 2.1557159423828125,
+   "plate": {
+    "x": 16,
+    "y": 488,
+    "w": 200,
+    "h": 8,
+    "r": 216
+   },
+   "spinesTallest": 48
+  },
+  "pixels": {
+   "foot": [
+    134,
+    139,
+    148
+   ],
+   "vertLeft60": [
+    110,
+    114,
+    121
+   ],
+   "vertRight40": [
+    110,
+    114,
+    122
+   ],
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "contrastFootOnBg": 3.42,
+   "contrastVertOnBg": 4.83,
+   "contrastDarkOnBg": 4.83
+  }
+ },
+ "tablet-landscape": {
+  "geometry": {
+   "rect": {
+    "x": 386,
+    "y": 452,
+    "w": 18,
+    "h": 36
+   },
+   "before": {
+    "w": "6px",
+    "h": "36px",
+    "bg": "linear-gradient(to right, rgb(134, 139, 148) 60%, color(srgb 0.430902 0.44698 0.475922) 60%, color(srgb 0.430902 0.44698 0.475922) 100%)"
+   },
+   "after": {
+    "w": "12px",
+    "h": "6px",
+    "bg": "rgb(134, 139, 148)"
+   },
+   "lastSpineR": 383.84429931640625,
+   "gap": 2.15570068359375,
+   "plate": {
+    "x": 216,
+    "y": 488,
+    "w": 200,
+    "h": 8,
+    "r": 416
+   },
+   "spinesTallest": 48
+  },
+  "pixels": {
+   "foot": [
+    134,
+    139,
+    148
+   ],
+   "vertLeft60": [
+    110,
+    114,
+    121
+   ],
+   "vertRight40": [
+    110,
+    114,
+    122
+   ],
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "contrastFootOnBg": 3.42,
+   "contrastVertOnBg": 4.83,
+   "contrastDarkOnBg": 4.83
+  }
+ }
+}

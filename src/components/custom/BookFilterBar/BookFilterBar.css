@@ -1,0 +1,63 @@
+/* 탭 + 칩 막대 — 배경 흰색 · 면 그림자 없음 · 탭 바닥선은 SEED Tabs 가 그린다 */
+.filter-bar { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+/* SEED Tabs 비활성 글자가 subtle(3.4:1)이라 이 범위에서만 값을 muted(6.6:1)로 덮는다 (카탈로그 밖 — design-rules 3 · 10절) */
+.filter-bar__tabs { --seed-color-fg-neutral-subtle: var(--seed-color-fg-neutral-muted); }
+.filter-bar__tabs .seed-tabs__list { padding-inline: max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)); }
+/* 탭 글자는 한 줄 고정 · 큰 글씨로 칸을 넘으면 세 탭이 같이 t4 로(SEED size small 과 같은 글자 크기) — 그래도 넘치면 탭 줄이 가로로 스크롤 */
+.filter-bar__tabs .seed-tabs__trigger { white-space: nowrap; }
+.filter-bar__tabs[data-small] .seed-tabs__trigger { font-size: var(--seed-font-size-t4); }
+/* 칩 줄 = 독서 상태 칩 다섯만(design-rules 0-1b · 1-16 I) — 흐림 · 구분선 · 고정 끝 없음. 줄 전체가 가로로 밀리고(막대는 화면 끝까지 · 768~ 는 열 기준선) 넘치면 오른쪽 칩이 가장자리에서 끊겨 「더 있다」가 보인다.
+   스크롤이 멈추면 칩 시작 경계로 맞춘다(scroll-snap x proximity · 칩 조각이 남지 않는다) */
+.filter-bar__chips {
+  position: relative; display: flex; align-items: center; gap: var(--seed-dimension-x2_5); overflow-x: auto; scrollbar-width: none;
+  padding-inline: max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)); scroll-snap-type: x proximity; scroll-padding-inline: max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2));
+  animation: drop-in var(--seed-duration-d4) var(--seed-timing-function-enter) both;
+}
+.filter-bar__chips::-webkit-scrollbar { display: none; }
+/* 「기록 ✕」가 떠 있는 동안만 — 줄 끝 여백 = 16 + 표시 실측 폭 + 8 로(안쪽 여백 · 스크롤 맞춤 여백 같은 값 · 값은 tsx 가 잰 폭으로 인라인) 실제로 늘려 끝까지 밀면 마지막 칩이 표시 앞에 온전히 선다 · 칩 경계에 딱 맞게(mandatory · start end). 사라짐 d3 뒤 여백 16 으로 돌아오고 줄어드는 동안 스크롤이 부드럽게 따라온다 (rv-193) */
+/* 줄 끝 여백(padding-inline-end)은 전환 없이 즉시 바뀐다 — 레이아웃 속성 애니메이션 금지(motion.md 4장 · vd-15). 「기록 ✕」만 투명도 + 가로 x2 이동 */
+.filter-bar__chips[data-off] { scroll-snap-type: x mandatory; transition: none; }
+.filter-bar__chips[data-off] > button { scroll-snap-align: start end; }
+.filter-bar__chips > button { flex: none; scroll-snap-align: start; position: relative; }
+/* 눌림 44 — 보이는 36 은 두고 줄에 위아래 x1 씩 안 여백 · 같은 만큼 바깥 여백을 빼 높이 36 자리는 그대로 (design-rules 0-6e) */
+.filter-bar__chips { padding-block: var(--seed-dimension-x1); margin-block: calc(var(--seed-dimension-x1) * -1); }
+.filter-bar__chips > button::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x1) * -1); }
+/* 모바일(~767) 칩 안 좌우 여백 +2(글자 ↔ 칩 가장자리 14 → 16 · 칩 폭 +4) — 칸 간격 10 과 함께 다섯째 칩 시작을 311.8 에 둔다 (design-rules 0-1b · 메모 다듬기 ①) */
+.filter-bar__chips .seed-chip__label { padding-inline: var(--seed-dimension-x2); }
+.filter-bar__chips--sk { padding-inline: max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)); overflow: hidden; }
+/* 칩 줄 · 안내 줄이 나눠 쓰는 자리 — 높이 x9 로 같다. 탭이 바뀌면 옛 줄이 투명도로 나간다(d3 exit) */
+.filter-bar__slot { position: relative; height: var(--seed-dimension-x9); transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit); }
+.filter-bar__slot[data-leaving] { opacity: 0; }
+@media (min-width: 768px) {
+  .filter-bar__tabs .seed-tabs__list, .filter-bar__chips, .filter-bar__chips--sk { padding-inline: 0; }
+  .filter-bar__chips { scroll-padding-inline-start: 0; gap: var(--seed-dimension-x2); }
+  .filter-bar__chips .seed-chip__label { padding-inline: var(--seed-dimension-x1_5); }
+}
+/* 「기록 ✕」(filter-record-sticky-off) — 칩 줄 위에 겹치는 면(칩 줄을 두 구역으로 가르지 않는다). 뒷면 = 바탕색으로 왼쪽 x2 까지 덮고 상태 칩은 그 밑에서 흐림 없이 끊긴다. 면은 켜진 토글과 같은 진한 중립 */
+.filter-bar__off { position: absolute; inset-block: 0; right: 0; display: flex; align-items: center; padding-inline: var(--seed-dimension-x2) var(--seed-dimension-x4); background: var(--seed-color-bg-layer-default); animation: off-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.filter-bar__off[data-leaving] { opacity: 0; transform: translateX(var(--seed-dimension-x2)); pointer-events: none; animation: none; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit), transform var(--seed-duration-d3) var(--seed-timing-function-exit); }
+.filter-bar__off-chip.seed-action-chip {
+  position: relative; background: var(--seed-color-bg-neutral-inverted); color: var(--seed-color-fg-neutral-inverted); border: 0; padding-block: 0;
+  height: var(--seed-dimension-x8); font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-medium);
+  -webkit-tap-highlight-color: transparent; transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale);
+}
+.filter-bar__off-chip.seed-action-chip:is(:active, [data-active]) { background: var(--seed-color-bg-neutral-inverted-pressed); transform: scale(0.96); transition-duration: var(--seed-duration-d1); }
+/* 눌림 영역 44(보이는 32 + 위아래 x1_5) — 슬롯 안에 머문다 */
+.filter-bar__off-chip::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x1_5) * -1); }
+.filter-bar__off-label { display: block; }
+.filter-bar__off-x { display: inline-flex; flex: none; }
+.filter-bar__off-x .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+/* 포커스 링은 키보드로 옮겼을 때만(0-5a) — SEED ActionChip 은 링이 없어 키보드 때만 더한다 */
+.filter-bar__off-chip.seed-action-chip:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+@keyframes off-in { from { opacity: 0; transform: translateX(var(--seed-dimension-x2)); } to { opacity: 1; transform: none; } }
+@media (min-width: 768px) { .filter-bar__off { padding-inline-end: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .filter-bar__chips { animation-name: fade; transition: none; }
+  .filter-bar__off { animation: fade var(--seed-duration-d2) linear both; }
+  .filter-bar__off[data-leaving] { transition-duration: var(--seed-duration-d2); transform: none; }
+  .filter-bar__off-chip.seed-action-chip:is(:active, [data-active]) { transform: none; }
+}
+/* 모바일은 화면 끝까지(full-bleed) · 768~ 는 목록 열 폭 안 */
+.filter-bar__sticky { margin-inline: calc(50% - 50vw); }
+/* 768~: 막대 배경이 선택 행 면(양옆 x2 바깥)까지 덮는다 — 안쪽 내용은 같은 자리 */
+@media (min-width: 768px) { .filter-bar__sticky { margin-inline: calc(var(--seed-dimension-x2) * -1); padding-inline: var(--seed-dimension-x2); } }

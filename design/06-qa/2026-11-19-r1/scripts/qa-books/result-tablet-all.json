@@ -1,0 +1,464 @@
+{
+ "QB-30": [
+  [
+   "panel-first",
+   "바다가 보이는 부엌"
+  ],
+  [
+   "panel",
+   "도시의 새벽",
+   {
+    "pressed": [
+     "ownership-own",
+     "status-before",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "reading-immediate",
+   {
+    "o": "own",
+    "s": "reading",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2024-12-22"
+   },
+   "도시의 새벽 박지훈 골목출판 2019.03 읽는 중"
+  ],
+  [
+   "done",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2024-12-22"
+   },
+   {
+    "pressed": [
+     "ownership-own",
+     "status-done",
+     "format-paper"
+    ],
+    "options": [
+     "ownership-own",
+     "ownership-borrowed",
+     "ownership-wish",
+     "status-before",
+     "status-reading",
+     "status-done",
+     "status-read-not-owned",
+     "format-paper",
+     "format-ebook",
+     "rating-good",
+     "rating-difficult",
+     "rating-bad"
+    ],
+    "renting": false,
+    "returnBtn": false
+   }
+  ],
+  [
+   "rated",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "good",
+    "br": false,
+    "at": "2024-12-22"
+   }
+  ],
+  [
+   "unrated",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2024-12-22"
+   },
+   "도시의 새벽 박지훈 골목출판 2019.03 읽음"
+  ],
+  [
+   "ebook",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "ebook",
+    "r": null,
+    "br": false,
+    "at": "2024-12-22"
+   },
+   "도시의 새벽 박지훈 골목출판 2019.03 읽음 eBook"
+  ],
+  [
+   "toast",
+   null
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-31": [
+  [
+   "db",
+   {
+    "o": "wish",
+    "s": null,
+    "f": null,
+    "r": null,
+    "br": false,
+    "at": "2024-12-08"
+   }
+  ],
+  [
+   "toast",
+   {
+    "id": "moved-out-toast",
+    "text": "살 책으로 바꾸고 독서 상태 · 형식 · 평가를 지웠어요 되돌리기 살 책에서 보기",
+    "buttons": [
+     "되돌리기",
+     "살 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "panel-now",
+   "밤의 도서관",
+   "내 책 7권"
+  ],
+  [
+   "undo",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "good",
+    "br": false,
+    "at": "2024-12-08"
+   },
+   "내 책 8권",
+   "밤의 도서관"
+  ],
+  [
+   "wish->own",
+   {
+    "o": "own",
+    "s": "before",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2025-11-01"
+   },
+   "우주를 여행하는 아이",
+   {
+    "id": "moved-out-toast",
+    "text": "내 책으로 바꿨어요 내 책에서 보기",
+    "buttons": [
+     "내 책에서 보기"
+    ]
+   }
+  ],
+  [
+   "slow->borrowed",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2025-10-05"
+   },
+   "느리게 걷는 법"
+  ],
+  [
+   "slow->own back",
+   {
+    "o": "own",
+    "s": "reading",
+    "f": "ebook",
+    "r": null,
+    "br": false,
+    "at": "2025-10-05"
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-32": [
+  [
+   "panel",
+   "작은 습관의 과학"
+  ],
+  [
+   "read",
+   {
+    "o": "own",
+    "s": "read_not_owned",
+    "f": "paper",
+    "r": null,
+    "br": true,
+    "at": "2025-10-19"
+   },
+   {
+    "id": "return-toast",
+    "text": "내 책 · 없지만 읽음으로 남았어요 되돌리기 내 책에서 보기",
+    "buttons": [
+     "되돌리기",
+     "내 책에서 보기"
+    ]
+   },
+   [
+    "여름의 끝에서"
+   ],
+   "여름의 끝에서"
+  ],
+  [
+   "read-undo",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2025-10-19"
+   },
+   [
+    "작은 습관의 과학",
+    "여름의 끝에서"
+   ],
+   "여름의 끝에서"
+  ],
+  [
+   "unread",
+   null,
+   {
+    "id": "unread-return-toast",
+    "text": "여름의 끝에서 책을 서재에서 지웠어요 되돌리기",
+    "buttons": [
+     "되돌리기"
+    ]
+   },
+   [
+    "작은 습관의 과학"
+   ],
+   "작은 습관의 과학"
+  ],
+  [
+   "unread-undo",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "paper",
+    "r": null,
+    "br": false,
+    "at": "2025-10-05"
+   },
+   [
+    "여름의 끝에서",
+    "작은 습관의 과학"
+   ],
+   "작은 습관의 과학"
+  ],
+  [
+   "counts",
+   {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13,
+    "wishSum": 55800
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-33": [
+  [
+   "cancel",
+   {
+    "o": "own",
+    "s": "done",
+    "f": "paper",
+    "r": "difficult",
+    "br": false,
+    "at": "2024-03-17"
+   },
+   "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법"
+  ],
+  [
+   "deleted",
+   null,
+   {
+    "id": "delete-done-toast",
+    "text": "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법 책을 삭제했어요",
+    "buttons": []
+   },
+   "내 책 7권",
+   "느리게 걷는 법"
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-34": [
+  [
+   "rapid-status",
+   {
+    "db": {
+     "o": "own",
+     "s": "reading",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-07-30"
+    },
+    "pressed": [
+     "ownership-own",
+     "status-reading",
+     "format-paper"
+    ],
+    "card": "숲의 문장들 김하람 나무와책 2020.05 읽는 중",
+    "panel": "숲의 문장들",
+    "toasts": 0
+   }
+  ],
+  [
+   "rapid-rating(5x)",
+   {
+    "db": {
+     "o": "own",
+     "s": "done",
+     "f": "paper",
+     "r": "difficult",
+     "br": false,
+     "at": "2025-07-30"
+    },
+    "pressed": [
+     "ownership-own",
+     "status-done",
+     "format-paper",
+     "rating-difficult"
+    ],
+    "card": "숲의 문장들 김하람 나무와책 2020.05 읽음 어려워요"
+   }
+  ],
+  [
+   "filter-rapid",
+   {
+    "db": {
+     "o": "own",
+     "s": "done",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-10-05"
+    },
+    "list": [
+     "바다가 보이는 부엌",
+     "느리게 걷는 법"
+    ],
+    "panel": "느리게 걷는 법",
+    "toast": {
+     "id": "moved-out-toast",
+     "text": "읽음으로 바꿨어요 전체에서 보기",
+     "buttons": [
+      "전체에서 보기"
+     ]
+    }
+   }
+  ],
+  [
+   "rapid-tabs",
+   {
+    "tab": [
+     "빌린 책"
+    ],
+    "count": "빌린 책 2권",
+    "list": [
+     "작은 습관의 과학",
+     "여름의 끝에서"
+    ],
+    "panel": "작은 습관의 과학"
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-35": [
+  [
+   "db",
+   {
+    "own": 9,
+    "borrowed": 2,
+    "wish": 2,
+    "reading": 4,
+    "total": 13,
+    "wishSum": 33800
+   },
+   "tabs",
+   {
+    "reading": "읽는 책 4권",
+    "own": "내 책 9권",
+    "borrowed": "빌린 책 2권",
+    "wish": "살 책 2권"
+   },
+   "정가 합계 33,800 원"
+  ],
+  [
+   "my",
+   {
+    "own": "내 책 9 9 권",
+    "borrowed": "빌린 책 2 2 권",
+    "wish": "살 책 2 2 권",
+    "reading": "읽는 책 4 4 권"
+   }
+  ],
+  [
+   "reading-link",
+   "http://localhost:5181/books?tab=reading",
+   "읽는 책 4권",
+   "밤의 도서관"
+  ],
+  [
+   "history",
+   {
+    "hit": [
+     "작은 습관의 과학 정민재 빌린 책 · 읽고 반납 17,500원"
+    ],
+    "summary": "총 등록 2023.05부터 기록 중 13 권 정가 기준 누적 금액 203,900원"
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ]
+}

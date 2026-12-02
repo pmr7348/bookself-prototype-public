@@ -1,0 +1,930 @@
+{
+ "a300-40-3@mobile": {
+  "accL": 16,
+  "accR": 359,
+  "scrollW": 375,
+  "clientW": 375,
+  "scale": "책등 하나 = 약 10권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 30,
+    "plateL": 16,
+    "plateR": 358,
+    "lastR": 326,
+    "bookendR": 346,
+    "bookendL": 328,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 4,
+    "plateL": 16,
+    "plateR": 100,
+    "lastR": 68,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 1,
+    "plateL": 16,
+    "plateR": 68,
+    "lastR": 36,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "a300-40-3@mobile-min": {
+  "accL": 16,
+  "accR": 344,
+  "scrollW": 360,
+  "clientW": 360,
+  "scale": "책등 하나 = 약 20권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 15,
+    "plateL": 16,
+    "plateR": 212,
+    "lastR": 180,
+    "bookendR": 200,
+    "bookendL": 182,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 2,
+    "plateL": 16,
+    "plateR": 78,
+    "lastR": 46,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 1,
+    "plateL": 16,
+    "plateR": 68,
+    "lastR": 36,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "a300-40-3@tablet": {
+  "accL": 24,
+  "accR": 400,
+  "scrollW": 768,
+  "clientW": 768,
+  "scale": "책등 하나 = 약 10권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 30,
+    "plateL": 24,
+    "plateR": 366,
+    "lastR": 334,
+    "bookendR": 354,
+    "bookendL": 336,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 4,
+    "plateL": 24,
+    "plateR": 108,
+    "lastR": 76,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 1,
+    "plateL": 24,
+    "plateR": 76,
+    "lastR": 44,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "a300-40-3@tablet-landscape": {
+  "accL": 216,
+  "accR": 656,
+  "scrollW": 1024,
+  "clientW": 1024,
+  "scale": "책등 하나 = 약 10권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 30,
+    "plateL": 216,
+    "plateR": 558,
+    "lastR": 526,
+    "bookendR": 546,
+    "bookendL": 528,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 4,
+    "plateL": 216,
+    "plateR": 300,
+    "lastR": 268,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 1,
+    "plateL": 216,
+    "plateR": 268,
+    "lastR": 236,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "b120-9@mobile": {
+  "accL": 16,
+  "accR": 359,
+  "scrollW": 375,
+  "clientW": 375,
+  "scale": "책등 하나 = 약 5권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 24,
+    "plateL": 16,
+    "plateR": 300,
+    "lastR": 268,
+    "bookendR": 288,
+    "bookendL": 270,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 2,
+    "plateL": 16,
+    "plateR": 78,
+    "lastR": 46,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "b120-9@mobile-min": {
+  "accL": 16,
+  "accR": 344,
+  "scrollW": 360,
+  "clientW": 360,
+  "scale": "책등 하나 = 약 5권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 24,
+    "plateL": 16,
+    "plateR": 300,
+    "lastR": 268,
+    "bookendR": 288,
+    "bookendL": 270,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 2,
+    "plateL": 16,
+    "plateR": 78,
+    "lastR": 46,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "b120-9@tablet": {
+  "accL": 24,
+  "accR": 400,
+  "scrollW": 768,
+  "clientW": 768,
+  "scale": "책등 하나 = 약 5권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 24,
+    "plateL": 24,
+    "plateR": 308,
+    "lastR": 276,
+    "bookendR": 296,
+    "bookendL": 278,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 2,
+    "plateL": 24,
+    "plateR": 86,
+    "lastR": 54,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "b120-9@tablet-landscape": {
+  "accL": 216,
+  "accR": 656,
+  "scrollW": 1024,
+  "clientW": 1024,
+  "scale": "책등 하나 = 약 5권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 24,
+    "plateL": 216,
+    "plateR": 500,
+    "lastR": 468,
+    "bookendR": 488,
+    "bookendL": 470,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 2,
+    "plateL": 216,
+    "plateR": 278,
+    "lastR": 246,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "c40-9-3@mobile": {
+  "accL": 16,
+  "accR": 359,
+  "scrollW": 375,
+  "clientW": 375,
+  "scale": "책등 하나 = 약 2권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 20,
+    "plateL": 16,
+    "plateR": 260,
+    "lastR": 228,
+    "bookendR": 248,
+    "bookendL": 230,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 5,
+    "plateL": 16,
+    "plateR": 108,
+    "lastR": 76,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 2,
+    "plateL": 16,
+    "plateR": 76,
+    "lastR": 44,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "c40-9-3@mobile-min": {
+  "accL": 16,
+  "accR": 344,
+  "scrollW": 360,
+  "clientW": 360,
+  "scale": "책등 하나 = 약 2권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 20,
+    "plateL": 16,
+    "plateR": 260,
+    "lastR": 228,
+    "bookendR": 248,
+    "bookendL": 230,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 5,
+    "plateL": 16,
+    "plateR": 108,
+    "lastR": 76,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 2,
+    "plateL": 16,
+    "plateR": 76,
+    "lastR": 44,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "c40-9-3@tablet": {
+  "accL": 24,
+  "accR": 400,
+  "scrollW": 768,
+  "clientW": 768,
+  "scale": "책등 하나 = 약 2권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 20,
+    "plateL": 24,
+    "plateR": 268,
+    "lastR": 236,
+    "bookendR": 256,
+    "bookendL": 238,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 5,
+    "plateL": 24,
+    "plateR": 116,
+    "lastR": 84,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 2,
+    "plateL": 24,
+    "plateR": 84,
+    "lastR": 52,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "c40-9-3@tablet-landscape": {
+  "accL": 216,
+  "accR": 656,
+  "scrollW": 1024,
+  "clientW": 1024,
+  "scale": null,
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 40,
+    "plateL": 216,
+    "plateR": 656,
+    "lastR": 624,
+    "bookendR": 644,
+    "bookendL": 626,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 9,
+    "plateL": 216,
+    "plateR": 350,
+    "lastR": 318,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 3,
+    "plateL": 216,
+    "plateR": 286,
+    "lastR": 254,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "d9-3-1@mobile": {
+  "accL": 16,
+  "accR": 359,
+  "scrollW": 375,
+  "clientW": 375,
+  "scale": null,
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 9,
+    "plateL": 16,
+    "plateR": 206,
+    "lastR": 173.9,
+    "bookendR": 194,
+    "bookendL": 176,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 3,
+    "plateL": 16,
+    "plateR": 108,
+    "lastR": 76,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 1,
+    "plateL": 16,
+    "plateR": 72,
+    "lastR": 40,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "d9-3-1@mobile-min": {
+  "accL": 16,
+  "accR": 344,
+  "scrollW": 360,
+  "clientW": 360,
+  "scale": null,
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 9,
+    "plateL": 16,
+    "plateR": 206,
+    "lastR": 173.9,
+    "bookendR": 194,
+    "bookendL": 176,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 3,
+    "plateL": 16,
+    "plateR": 108,
+    "lastR": 76,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 1,
+    "plateL": 16,
+    "plateR": 72,
+    "lastR": 40,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "d9-3-1@tablet": {
+  "accL": 24,
+  "accR": 400,
+  "scrollW": 768,
+  "clientW": 768,
+  "scale": null,
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 9,
+    "plateL": 24,
+    "plateR": 214,
+    "lastR": 181.9,
+    "bookendR": 202,
+    "bookendL": 184,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 3,
+    "plateL": 24,
+    "plateR": 116,
+    "lastR": 84,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 1,
+    "plateL": 24,
+    "plateR": 80,
+    "lastR": 48,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "d9-3-1@tablet-landscape": {
+  "accL": 216,
+  "accR": 656,
+  "scrollW": 1024,
+  "clientW": 1024,
+  "scale": null,
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 9,
+    "plateL": 216,
+    "plateR": 406,
+    "lastR": 373.9,
+    "bookendR": 394,
+    "bookendL": 376,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 3,
+    "plateL": 216,
+    "plateR": 308,
+    "lastR": 276,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 1,
+    "plateL": 216,
+    "plateR": 272,
+    "lastR": 240,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "y15@mobile": {
+  "accL": 16,
+  "accR": 359,
+  "scrollW": 375,
+  "clientW": 375,
+  "scale": "책등 하나 = 약 2권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 2,
+    "plateL": 16,
+    "plateR": 80,
+    "lastR": 48,
+    "bookendR": 68,
+    "bookendL": 50,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 3,
+    "plateL": 16,
+    "plateR": 90,
+    "lastR": 58,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 4,
+    "plateL": 16,
+    "plateR": 98,
+    "lastR": 66,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2022",
+    "open": false,
+    "spines": 5,
+    "plateL": 16,
+    "plateR": 106,
+    "lastR": 74,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2021",
+    "open": false,
+    "spines": 6,
+    "plateL": 16,
+    "plateR": 118,
+    "lastR": 86,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2020",
+    "open": false,
+    "spines": 7,
+    "plateL": 16,
+    "plateR": 128,
+    "lastR": 96,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "y15@mobile-min": {
+  "accL": 16,
+  "accR": 344,
+  "scrollW": 360,
+  "clientW": 360,
+  "scale": "책등 하나 = 약 2권",
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 2,
+    "plateL": 16,
+    "plateR": 80,
+    "lastR": 48,
+    "bookendR": 68,
+    "bookendL": 50,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 3,
+    "plateL": 16,
+    "plateR": 90,
+    "lastR": 58,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 4,
+    "plateL": 16,
+    "plateR": 98,
+    "lastR": 66,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2022",
+    "open": false,
+    "spines": 5,
+    "plateL": 16,
+    "plateR": 106,
+    "lastR": 74,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2021",
+    "open": false,
+    "spines": 6,
+    "plateL": 16,
+    "plateR": 118,
+    "lastR": 86,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2020",
+    "open": false,
+    "spines": 7,
+    "plateL": 16,
+    "plateR": 128,
+    "lastR": 96,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "y15@tablet": {
+  "accL": 24,
+  "accR": 400,
+  "scrollW": 768,
+  "clientW": 768,
+  "scale": null,
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 3,
+    "plateL": 24,
+    "plateR": 96,
+    "lastR": 64,
+    "bookendR": 84,
+    "bookendL": 66,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 5,
+    "plateL": 24,
+    "plateR": 118,
+    "lastR": 86,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 7,
+    "plateL": 24,
+    "plateR": 134,
+    "lastR": 102,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2022",
+    "open": false,
+    "spines": 9,
+    "plateL": 24,
+    "plateR": 154,
+    "lastR": 122,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2021",
+    "open": false,
+    "spines": 11,
+    "plateL": 24,
+    "plateR": 172,
+    "lastR": 140,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2020",
+    "open": false,
+    "spines": 13,
+    "plateL": 24,
+    "plateR": 192,
+    "lastR": 160,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ },
+ "y15@tablet-landscape": {
+  "accL": 216,
+  "accR": 656,
+  "scrollW": 1024,
+  "clientW": 1024,
+  "scale": null,
+  "rows": [
+   {
+    "year": "2025",
+    "open": true,
+    "spines": 3,
+    "plateL": 216,
+    "plateR": 288,
+    "lastR": 256,
+    "bookendR": 276,
+    "bookendL": 258,
+    "bookendH": 36
+   },
+   {
+    "year": "2024",
+    "open": false,
+    "spines": 5,
+    "plateL": 216,
+    "plateR": 310,
+    "lastR": 278,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2023",
+    "open": false,
+    "spines": 7,
+    "plateL": 216,
+    "plateR": 326,
+    "lastR": 294,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2022",
+    "open": false,
+    "spines": 9,
+    "plateL": 216,
+    "plateR": 346,
+    "lastR": 314,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2021",
+    "open": false,
+    "spines": 11,
+    "plateL": 216,
+    "plateR": 364,
+    "lastR": 332,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   },
+   {
+    "year": "2020",
+    "open": false,
+    "spines": 13,
+    "plateL": 216,
+    "plateR": 384,
+    "lastR": 352,
+    "bookendR": null,
+    "bookendL": null,
+    "bookendH": null
+   }
+  ]
+ }
+}

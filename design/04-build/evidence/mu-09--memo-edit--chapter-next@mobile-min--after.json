@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "mu-09",
+  "phase": "after",
+  "screen": "memo-edit",
+  "state": "chapter-next",
+  "overlay": null,
+  "url": "/memo-edit?state=chapter-next",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:74ec1a1cc3bee698e77631634c36807f88dd8ccf2a9096295b985f293c4bbafa",
+  "measuredAt": "2026-11-30T03:31:07.798Z",
+  "screenshot": "design/04-build/evidence/mu-09--memo-edit--chapter-next@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"memo-chapter-chips\"]",
+      "index": 0,
+      "tag": "div.chapter-chips",
+      "text": "다음 4장 3장 2장 1장",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 242,
+        "width": 360,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.chapter-chips__txt",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 264
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 264
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-chapter-chip-next\"]",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "다음 4장",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 246,
+        "width": 96.6,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.chapter-chips__txt",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 264
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 264
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".chapter-chips__divider",
+      "index": 0,
+      "tag": "span.chapter-chips__divider",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 120.6,
+        "y": 254,
+        "width": 1,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.chapter-chips__divider",
+      "backgroundColor": "rgba(0, 0, 0, 0.063)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(239, 239, 239)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 120.9,
+            "y": 264
+          },
+          "rgb": "rgb(239, 239, 239)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 116.6,
+            "y": 264
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-chapter-chip-1\"]",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "3장",
+      "disabled": false,
+      "rect": {
+        "x": 129.6,
+        "y": 246,
+        "width": 68.8,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.chapter-chips__txt",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 135.6,
+            "y": 264
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 125.6,
+            "y": 264
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+settings@360: now ["sticky-head sub-bar",0,360,56] old 0/360 over 0
+settings@600: now ["sticky-head sub-bar",0,600,56] old 0/600 over 0
+settings@640: now ["sticky-head sub-bar",0,640,56] old 0/640 over 0
+settings@767: now ["sticky-head sub-bar",0,767,56] old 0/767 over 0
+settings@768: now ["sticky-head sub-bar",0,768,56] old 0/768 over 0
+settings@1024: now ["sticky-head sub-bar",192,832,56] old 192/832 over 0
+about@360: now ["sticky-head sub-bar",0,360,56] old 0/360 over 0
+about@600: now ["sticky-head sub-bar",0,600,56] old 0/600 over 0
+about@640: now ["sticky-head sub-bar",0,640,56] old 0/640 over 0
+about@767: now ["sticky-head sub-bar",0,767,56] old 0/767 over 0
+about@768: now ["sticky-head sub-bar",0,768,56] old 0/768 over 0
+about@1024: now ["sticky-head sub-bar",192,832,56] old 192/832 over 0
+feedback@360: now ["sticky-head sub-bar",0,360,56] old 0/360 over 0
+feedback@600: now ["sticky-head sub-bar",0,600,56] old 0/600 over 0
+feedback@640: now ["sticky-head sub-bar",0,640,56] old 0/640 over 0
+feedback@767: now ["sticky-head sub-bar",0,767,56] old 0/767 over 0
+feedback@768: now ["sticky-head sub-bar",0,768,56] old 0/768 over 0
+feedback@1024: now ["sticky-head sub-bar",192,832,56] old 192/832 over 0
+legal@360: now ["sticky-head sub-bar",0,360,56] old 0/360 over 0
+legal@600: now ["sticky-head sub-bar",0,600,56] old 0/600 over 0
+legal@640: now ["sticky-head sub-bar",0,640,56] old 0/640 over 0
+legal@767: now ["sticky-head sub-bar",0,767,56] old 0/767 over 0
+legal@768: now ["sticky-head sub-bar",0,768,56] old 0/768 over 0
+legal@1024: now ["sticky-head sub-bar",192,832,56] old 192/832 over 0
+memo-list@360: now ["memo-bar",0,360,56] old 0/360 over 0
+memo-list@600: now ["memo-bar",0,600,56] old 0/600 over 0
+memo-list@640: now ["memo-bar",8,624,56] old 8/624 over 0
+memo-list@767: now ["memo-bar",71.5,624,56] old 71.5/624 over 0
+memo-list@768: now ["memo-bar",73,622,56] old 73/622 over 0
+memo-list@1024: now ["memo-bar",201,622,56] old 201/622 over 0
+memo-edit@360: now ["memo-bar",0,360,56] old 0/360 over 0
+memo-edit@600: now ["memo-bar",0,600,56] old 0/600 over 0
+memo-edit@640: now ["memo-bar",8,624,56] old 8/624 over 0
+memo-edit@767: now ["memo-bar",71.5,624,56] old 71.5/624 over 0
+memo-edit@768: now ["memo-bar",73,622,56] old 73/622 over 0
+memo-edit@1024: now ["memo-bar",201,622,56] old 201/622 over 0

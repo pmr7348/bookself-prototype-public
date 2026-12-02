@@ -1,0 +1,39 @@
+/* 챕터 칩 줄 — 한 줄 · 가로 넘김 · 높이 44(칩 36 + 위아래 눌림 여백 각 x1) · 화면 가장자리까지 번진다 (design-rules 1-15 E2 ④) */
+.chapter-chips {
+  position: relative; display: block; flex: none; box-sizing: border-box; width: 100%;
+  height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); margin-top: var(--seed-dimension-x1);
+  scroll-padding-inline: max(var(--op-container-inset-x), calc((100% - var(--op-column-box)) / 2 + var(--op-container-inset-x)));
+  overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; /* 칩 경계 맞춤은 사람이 줄을 만진 뒤부터(data-snap) — 열릴 때 브라우저가 스스로 줄 끝으로 맞추지 않게 (rv-213) */
+  animation: chapter-chips-in var(--seed-duration-d4) var(--seed-timing-function-enter) both;
+}
+/* 안쪽 줄 — 열 상자 폭 · 가운데 · 안 여백 (첫 칩 = 열 글 시작선) · 창이 열 상자보다 좁으면 왼쪽부터 · 칩이 넘치면 줄이 길어져 스크롤 */
+.chapter-chips__track { display: flex; align-items: center; gap: var(--seed-dimension-x2); box-sizing: border-box; height: 100%; width: max-content; min-width: min(var(--op-column-box), 100%); margin-inline: auto; padding-inline: var(--op-container-inset-x); }
+.chapter-chips__track::after { content: ""; flex: none; width: calc(var(--op-container-inset-x) - var(--seed-dimension-x2)); }
+.chapter-chips::-webkit-scrollbar { display: none; }
+/* 넘치는 쪽 가장자리 x6 폭 흐림 — 오른쪽 · 왼쪽 · 둘 다 세 벌(칩 줄이 넘치지 않으면 없음) */
+.chapter-chips[data-more] { -webkit-mask-image: linear-gradient(to right, var(--seed-color-bg-layer-default) calc(100% - var(--seed-dimension-x6)), transparent); mask-image: linear-gradient(to right, var(--seed-color-bg-layer-default) calc(100% - var(--seed-dimension-x6)), transparent); }
+.chapter-chips[data-less] { -webkit-mask-image: linear-gradient(to left, var(--seed-color-bg-layer-default) calc(100% - var(--seed-dimension-x6)), transparent); mask-image: linear-gradient(to left, var(--seed-color-bg-layer-default) calc(100% - var(--seed-dimension-x6)), transparent); }
+.chapter-chips[data-more][data-less] { -webkit-mask-image: linear-gradient(to right, transparent, var(--seed-color-bg-layer-default) var(--seed-dimension-x6), var(--seed-color-bg-layer-default) calc(100% - var(--seed-dimension-x6)), transparent); mask-image: linear-gradient(to right, transparent, var(--seed-color-bg-layer-default) var(--seed-dimension-x6), var(--seed-color-bg-layer-default) calc(100% - var(--seed-dimension-x6)), transparent); }
+/* 칩 — 최대 폭 192 · 넘치는 글은 말줄임 · 눌림 44(::after 가 칩 둘레 x1 을 넓힌다 · 칩 사이 8 안에서 서로 겹치지 않는다) */
+.chapter-chips .chapter-chips__chip { position: relative; flex: none; max-width: calc(var(--seed-dimension-x16) * 3); scroll-snap-align: start; transition-property: background-color, color, border-color, box-shadow, outline-color, scale; transition-duration: var(--seed-duration-d3); }
+.chapter-chips .chapter-chips__chip::after { content: ""; position: absolute; inset: calc(var(--seed-dimension-x1) * -1); }
+/* 눌림 scale 0.96 — 들어감 d1 · 복귀 d3 */
+.chapter-chips .chapter-chips__chip:not(:disabled):is(:active, [data-active]) { scale: 0.96; transition-duration: var(--seed-duration-d3), var(--seed-duration-d3), var(--seed-duration-d3), var(--seed-duration-d3), var(--seed-duration-d3), var(--seed-duration-d1); }
+.chapter-chips .chapter-chips__label { min-width: 0; gap: var(--seed-dimension-x1); }
+.chapter-chips__txt { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chapter-chips__check { display: inline-flex; flex: none; color: var(--seed-color-fg-neutral); animation: chapter-check-in var(--seed-duration-d3) var(--seed-timing-function-enter) both; }
+/* 「다음 장」 제안 칩 — 앞 더하기 · 선택되면 같은 자리에서 체크 (16 한 칸) · 뒤 구분선 1 × 20 */
+.chapter-chips__lead { display: inline-flex; flex: none; color: var(--seed-color-fg-neutral); }
+.chapter-chips__lead[data-armed] { animation: chapter-check-in var(--seed-duration-d3) var(--seed-timing-function-enter) both; }
+.chapter-chips__lead .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+.chapter-chips__divider { flex: none; width: 1px; height: var(--seed-dimension-x5); background: var(--seed-color-stroke-neutral-muted); }
+.chapter-chips__check .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+@keyframes chapter-chips-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes chapter-check-in { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+:root[data-instant] .chapter-chips, :root[data-instant] .chapter-chips__check, :root[data-instant] .chapter-chips__lead { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .chapter-chips { animation-duration: var(--seed-duration-d2); }
+  .chapter-chips__check, .chapter-chips__lead[data-armed] { animation: fade var(--seed-duration-d2) both; }
+  .chapter-chips .chapter-chips__chip:not(:disabled):is(:active, [data-active]) { scale: 1; }
+}
+.chapter-chips[data-snap] { scroll-snap-type: x proximity; }

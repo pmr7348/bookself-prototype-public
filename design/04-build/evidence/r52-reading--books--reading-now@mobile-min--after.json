@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "r52-reading",
+  "phase": "after",
+  "screen": "books",
+  "state": "reading-now",
+  "overlay": null,
+  "url": "/books?state=reading-now",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:a9b5062932d2ee7bb9ed8a2b003215f1803cce8bd4cfc905a564126bfe7319b3",
+  "measuredAt": "2026-11-24T11:48:00.423Z",
+  "screenshot": "design/04-build/evidence/r52-reading--books--reading-now@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=reading-title]",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "지금 읽는 중 6권",
+      "disabled": false,
+      "rect": {
+        "x": 60,
+        "y": 13,
+        "width": 143.7,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.main-topbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 66,
+            "y": 28
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 56,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=reading-composition] .vswap__cur",
+      "index": 0,
+      "tag": "span.vswap__cur",
+      "text": "내 책 4권 · 빌린 책 2권",
+      "disabled": false,
+      "rect": {
+        "x": 60,
+        "y": 56,
+        "width": 126.5,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.vswap__cur",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 66,
+            "y": 65.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 56,
+            "y": 65.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".books__list > li >> nth=5",
+      "index": 0,
+      "tag": "li",
+      "text": "여름의 끝에서 윤채원 빌린 책",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 572.9,
+        "width": 328,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 621.5
+          },
+          "rgb": "rgb(250, 211, 187)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 621.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.39
+      }
+    }
+  ]
+}

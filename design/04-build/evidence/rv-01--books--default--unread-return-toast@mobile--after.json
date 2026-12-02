@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-01",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "unread-return-toast",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:cc0fed1dee24ebe56269ae69ed92157607f454bf7f2dfe72568a0d0ec4a6472c",
+  "measuredAt": "2026-11-10T13:11:28.683Z",
+  "screenshot": "design/04-build/evidence/rv-01--books--default--unread-return-toast@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".seed-snackbar__actionButton",
+      "index": 0,
+      "tag": "button.seed-snackbar__actionButton.seed-snackbar__actionButton--variant_default",
+      "text": "되돌리기",
+      "disabled": false,
+      "rect": {
+        "x": 292.6,
+        "y": 680,
+        "width": 64.4,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-snackbar__actionButton.seed-snackbar__actionButton--variant_default",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "div.seed-snackbar__root.seed-snackbar__root--variant_default"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 298.6,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 288.6,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-snackbar__root",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "안 읽고 반납해서 기록이 사라져요 되돌리기",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 680,
+        "width": 359,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 704
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 704
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

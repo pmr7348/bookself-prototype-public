@@ -1,0 +1,339 @@
+{
+  "tool": "playwright (ux-auditor 회차 2 · measure 와 같은 수준의 브라우저 측정)",
+  "phase": "audit",
+  "codeHash": "sha256:feecb629ea165d06f4cbbed0ebd4f81a7a2f2ebf5d673c493c1bec6f2124f660",
+  "measuredAt": "2026-11-27T17:25:00.216Z",
+  "what": "390~767 — 책 관리 창 · 창 안 메모 목록(window) · 메모 쓰기 · 히스토리 피드 → 메모(feed) · 주소 메모 목록(screen) · 책 목록의 내용 x 범위",
+  "rows": [
+    {
+      "w": 390,
+      "manageChips": {
+        "x": 16,
+        "right": 374
+      },
+      "manageTitle": {
+        "x": 144.2,
+        "right": 245.8
+      },
+      "manageMemoRow": {
+        "x": 16,
+        "right": 374
+      },
+      "manageTopbarClose": {
+        "x": 346,
+        "right": 374
+      },
+      "memoCards": {
+        "x": 16,
+        "right": 374
+      },
+      "memoBack": {
+        "x": 4,
+        "right": 52
+      },
+      "memoTitle": {
+        "x": 134.2,
+        "right": 255.8
+      },
+      "memoWrite": {
+        "x": 16,
+        "right": 374
+      },
+      "editInput": {
+        "x": 16,
+        "right": 374
+      },
+      "feedCards": {
+        "x": 16,
+        "right": 374
+      },
+      "feedFlowCards": {
+        "x": 16,
+        "right": 374
+      },
+      "screenCards": {
+        "x": 16,
+        "right": 374
+      },
+      "booksList": {
+        "x": 8,
+        "right": 382
+      }
+    },
+    {
+      "w": 414,
+      "manageChips": {
+        "x": 16,
+        "right": 398
+      },
+      "manageTitle": {
+        "x": 156.2,
+        "right": 257.8
+      },
+      "manageMemoRow": {
+        "x": 16,
+        "right": 398
+      },
+      "manageTopbarClose": {
+        "x": 370,
+        "right": 398
+      },
+      "memoCards": {
+        "x": 16,
+        "right": 398
+      },
+      "memoBack": {
+        "x": 4,
+        "right": 52
+      },
+      "memoTitle": {
+        "x": 146.2,
+        "right": 267.8
+      },
+      "memoWrite": {
+        "x": 16,
+        "right": 398
+      },
+      "editInput": {
+        "x": 16,
+        "right": 398
+      },
+      "feedCards": {
+        "x": 16,
+        "right": 398
+      },
+      "feedFlowCards": {
+        "x": 16,
+        "right": 398
+      },
+      "screenCards": {
+        "x": 16,
+        "right": 398
+      },
+      "booksList": {
+        "x": 8,
+        "right": 406
+      }
+    },
+    {
+      "w": 480,
+      "manageChips": {
+        "x": 16,
+        "right": 464
+      },
+      "manageTitle": {
+        "x": 189.2,
+        "right": 290.8
+      },
+      "manageMemoRow": {
+        "x": 16,
+        "right": 464
+      },
+      "manageTopbarClose": {
+        "x": 436,
+        "right": 464
+      },
+      "memoCards": {
+        "x": 16,
+        "right": 464
+      },
+      "memoBack": {
+        "x": 4,
+        "right": 52
+      },
+      "memoTitle": {
+        "x": 179.2,
+        "right": 300.8
+      },
+      "memoWrite": {
+        "x": 16,
+        "right": 464
+      },
+      "editInput": {
+        "x": 16,
+        "right": 464
+      },
+      "feedCards": {
+        "x": 16,
+        "right": 464
+      },
+      "feedFlowCards": {
+        "x": 16,
+        "right": 464
+      },
+      "screenCards": {
+        "x": 16,
+        "right": 464
+      },
+      "booksList": {
+        "x": 8,
+        "right": 472
+      }
+    },
+    {
+      "w": 600,
+      "manageChips": {
+        "x": 76,
+        "right": 524
+      },
+      "manageTitle": {
+        "x": 249.2,
+        "right": 350.8
+      },
+      "manageMemoRow": {
+        "x": 76,
+        "right": 524
+      },
+      "manageTopbarClose": {
+        "x": 496,
+        "right": 524
+      },
+      "memoCards": {
+        "x": 16,
+        "right": 584
+      },
+      "memoBack": {
+        "x": 4,
+        "right": 52
+      },
+      "memoTitle": {
+        "x": 239.2,
+        "right": 360.8
+      },
+      "memoWrite": {
+        "x": 16,
+        "right": 584
+      },
+      "editInput": {
+        "x": 16,
+        "right": 584
+      },
+      "feedCards": {
+        "x": 16,
+        "right": 584
+      },
+      "feedFlowCards": {
+        "x": 16,
+        "right": 584
+      },
+      "screenCards": {
+        "x": 76,
+        "right": 524
+      },
+      "booksList": {
+        "x": 8,
+        "right": 592
+      }
+    },
+    {
+      "w": 700,
+      "manageChips": {
+        "x": 126,
+        "right": 574
+      },
+      "manageTitle": {
+        "x": 299.2,
+        "right": 400.8
+      },
+      "manageMemoRow": {
+        "x": 126,
+        "right": 574
+      },
+      "manageTopbarClose": {
+        "x": 546,
+        "right": 574
+      },
+      "memoCards": {
+        "x": 16,
+        "right": 684
+      },
+      "memoBack": {
+        "x": 4,
+        "right": 52
+      },
+      "memoTitle": {
+        "x": 289.2,
+        "right": 410.8
+      },
+      "memoWrite": {
+        "x": 16,
+        "right": 684
+      },
+      "editInput": {
+        "x": 16,
+        "right": 684
+      },
+      "feedCards": {
+        "x": 54,
+        "right": 646
+      },
+      "feedFlowCards": {
+        "x": 16,
+        "right": 684
+      },
+      "screenCards": {
+        "x": 126,
+        "right": 574
+      },
+      "booksList": {
+        "x": 8,
+        "right": 692
+      }
+    },
+    {
+      "w": 767,
+      "manageChips": {
+        "x": 159.5,
+        "right": 607.5
+      },
+      "manageTitle": {
+        "x": 332.7,
+        "right": 434.3
+      },
+      "manageMemoRow": {
+        "x": 159.5,
+        "right": 607.5
+      },
+      "manageTopbarClose": {
+        "x": 579.5,
+        "right": 607.5
+      },
+      "memoCards": {
+        "x": 16,
+        "right": 751
+      },
+      "memoBack": {
+        "x": 4,
+        "right": 52
+      },
+      "memoTitle": {
+        "x": 322.7,
+        "right": 444.3
+      },
+      "memoWrite": {
+        "x": 16,
+        "right": 751
+      },
+      "editInput": {
+        "x": 16,
+        "right": 751
+      },
+      "feedCards": {
+        "x": 87.5,
+        "right": 679.5
+      },
+      "feedFlowCards": {
+        "x": 16,
+        "right": 751
+      },
+      "screenCards": {
+        "x": 159.5,
+        "right": 607.5
+      },
+      "booksList": {
+        "x": 8,
+        "right": 759
+      }
+    }
+  ]
+}

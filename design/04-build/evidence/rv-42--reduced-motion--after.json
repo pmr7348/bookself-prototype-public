@@ -1,0 +1,192 @@
+{
+ "when": "2026-11-10T21:57:45.363Z",
+ "reducedMotion": "reduce",
+ "routes": [
+  {
+   "route": "login.default",
+   "arts": [
+    {
+     "art": "hero",
+     "root": "fade",
+     "groups": [],
+     "total": 8
+    }
+   ]
+  },
+  {
+   "route": "login.error",
+   "arts": [
+    {
+     "art": "hero",
+     "root": "fade",
+     "groups": [],
+     "total": 8
+    }
+   ]
+  },
+  {
+   "route": "books.error",
+   "arts": [
+    {
+     "art": "state--error",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "search.default",
+   "arts": [
+    {
+     "art": "start",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "search.empty",
+   "arts": [
+    {
+     "art": "search--no-result",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "search.error",
+   "arts": [
+    {
+     "art": "state--error",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "register.permission-denied",
+   "arts": [
+    {
+     "art": "register--camera-denied",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "register.first-success",
+   "arts": [
+    {
+     "art": "success",
+     "root": "fade",
+     "groups": [],
+     "total": 4
+    }
+   ]
+  },
+  {
+   "route": "register.bulk-done",
+   "arts": [
+    {
+     "art": "register--bulk-done",
+     "root": "fade",
+     "groups": [],
+     "total": 5
+    }
+   ]
+  },
+  {
+   "route": "register.not-found",
+   "arts": [
+    {
+     "art": "register--not-found",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "register.error",
+   "arts": [
+    {
+     "art": "state--error",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "history.default",
+   "arts": [
+    {
+     "art": "summary",
+     "root": "fade",
+     "groups": [],
+     "total": 6
+    }
+   ]
+  },
+  {
+   "route": "history.date-selected",
+   "arts": [
+    {
+     "art": "summary",
+     "root": "fade",
+     "groups": [],
+     "total": 6
+    }
+   ]
+  },
+  {
+   "route": "history.error",
+   "arts": [
+    {
+     "art": "state--error",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "my.error",
+   "arts": [
+    {
+     "art": "state--error",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  },
+  {
+   "route": "feedback.sent",
+   "arts": [
+    {
+     "art": "feedback--sent",
+     "root": "fade",
+     "groups": [],
+     "total": 3
+    }
+   ]
+  }
+ ],
+ "banner_not-found": {
+  "cls": "seed-inline-banner__description seed-inline-banner__description--variant_warningWeak",
+  "textWrap": "pretty",
+  "lines": 2
+ },
+ "banner_permission-denied": {
+  "cls": "seed-inline-banner__description seed-inline-banner__description--variant_informativeWeak",
+  "textWrap": "pretty",
+  "lines": 2
+ }
+}

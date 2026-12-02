@@ -1,0 +1,4 @@
+/* 목록 끝 출처 글자 줄 — 가운데 · t3 regular · muted · 링크 모양 없음(밑줄 · 화살표 · 포인터 없음) · 위 x8 · 아래 x4 */
+.list-source-note { grid-column: 1 / -1; margin: 0; padding-top: var(--seed-dimension-x8); padding-bottom: var(--seed-dimension-x4); text-align: center; text-wrap: balance; color: var(--seed-color-fg-neutral-muted); font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-regular); cursor: default; user-select: text; animation: fade var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+/* register 목록의 하단 막대(StickyActionBar)는 흐름 안 sticky 라 이 줄 아래에서 자리를 따로 차지한다 — 가려지지 않는다 */
+@media (prefers-reduced-motion: reduce) { .list-source-note { animation-duration: var(--seed-duration-d2); } }

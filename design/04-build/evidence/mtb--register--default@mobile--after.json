@@ -1,0 +1,204 @@
+{
+  "tool": "measure",
+  "tag": "mtb",
+  "phase": "after",
+  "screen": "register",
+  "state": "default",
+  "overlay": null,
+  "url": "/register?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c39a32728159467aa74a14e180613f7b432e4926dfa89db7ed363b1819b532a3",
+  "measuredAt": "2026-11-23T15:23:41.661Z",
+  "screenshot": "design/04-build/evidence/mtb--register--default@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=main-topbar]",
+      "index": 0,
+      "tag": "header.main-topbar.main-topbar--camera",
+      "text": "등록",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 56
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0.455)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(139, 139, 139)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 28
+          },
+          "rgb": "rgb(22, 26, 30)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 28
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.41,
+        "surfaceOnBackdrop": 3.41,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=main-topbar] h1",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "등록",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 13,
+        "width": 38,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.455)",
+        "from": "header.main-topbar.main-topbar--camera"
+      },
+      "surface": "rgb(139, 139, 139)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 28
+          },
+          "rgb": "rgb(22, 26, 30)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.41,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.49
+      }
+    },
+    {
+      "selector": "[data-testid=barcode-scanner]",
+      "index": 0,
+      "tag": "div.scanner",
+      "text": "책 뒷면 바코드를 사각형 안에 맞춰 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 375
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 187.5
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 187.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/mtb--register--default@mobile--before.json",
+    "beforeCodeHash": "sha256:6393b171dc4dfcff69bc894466c222eda457e34f429b25a255de2e215590b250",
+    "changes": [
+      {
+        "element": "[data-testid=main-topbar][0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": "[data-testid=main-topbar] h1[0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": "[data-testid=barcode-scanner][0]",
+        "field": "rect.width",
+        "before": 343,
+        "after": 375
+      },
+      {
+        "element": "[data-testid=barcode-scanner][0]",
+        "field": "rect.height",
+        "before": 343,
+        "after": 375
+      },
+      {
+        "element": "[data-testid=barcode-scanner][0]",
+        "field": "rect.x",
+        "before": 16,
+        "after": 0
+      },
+      {
+        "element": "[data-testid=barcode-scanner][0]",
+        "field": "rect.y",
+        "before": 16,
+        "after": 0
+      },
+      {
+        "element": "[data-testid=barcode-scanner][0]",
+        "field": "pixel.backdrop",
+        "before": "rgb(255, 255, 255)",
+        "after": null
+      }
+    ]
+  }
+}

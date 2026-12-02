@@ -1,0 +1,12 @@
+{
+  "projectId": "book-9de97c",
+  "devPort": 5853,
+  "viewports": {
+    "mobile": { "width": 375, "height": 812 },
+    "mobile-min": { "width": 360, "height": 800 },
+    "tablet": { "width": 768, "height": 1024 },
+    "tablet-landscape": { "width": 1024, "height": 768 }
+  },
+  "layout": { "contentMaxWidth": 1024 },
+  "referenceSource": ["uibowl", "capture"]
+}

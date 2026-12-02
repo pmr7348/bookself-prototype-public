@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "r48-histload",
+  "phase": "before",
+  "screen": "history",
+  "state": "loading",
+  "overlay": null,
+  "url": "/history?state=loading",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:b1379db292c6c08529b2a34da4a98fb5e1eac22e46557f85fe5732005e136afa",
+  "measuredAt": "2026-11-22T15:15:47.684Z",
+  "screenshot": "design/04-build/evidence/r48-histload--history--loading@tablet--before.png",
+  "elements": [
+    {
+      "selector": ".hist__sk-summary",
+      "index": 0,
+      "tag": "div.hist__sk-summary",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 62,
+        "width": 376,
+        "height": 177
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.hist__sk-summary",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 150.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 150.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

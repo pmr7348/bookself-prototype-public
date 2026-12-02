@@ -1,0 +1,243 @@
+{
+  "tool": "measure",
+  "tag": "mtb",
+  "phase": "after",
+  "screen": "register",
+  "state": "queue",
+  "overlay": null,
+  "url": "/register?state=queue",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c39a32728159467aa74a14e180613f7b432e4926dfa89db7ed363b1819b532a3",
+  "measuredAt": "2026-11-23T15:23:54.637Z",
+  "screenshot": "design/04-build/evidence/mtb--register--queue@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=main-topbar]",
+      "index": 0,
+      "tag": "div.sticky-head.main-topbar",
+      "text": "등록 대기 3권 남음",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 56
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 28
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=main-topbar] h1",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "등록 대기",
+      "disabled": false,
+      "rect": {
+        "x": 60,
+        "y": 13,
+        "width": 81.1,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.main-topbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 66,
+            "y": 28
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 56,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=queue-back]",
+      "index": 0,
+      "tag": "button.main-topbar__back",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 6,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.main-topbar__back",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.main-topbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".main-topbar__right",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t4Medium",
+      "text": "3권 남음",
+      "disabled": false,
+      "rect": {
+        "x": 310.5,
+        "y": 22,
+        "width": 48.5,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.main-topbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 316.5,
+            "y": 31.5
+          },
+          "rgb": "rgb(86, 94, 110)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 306.5,
+            "y": 31.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.52
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/mtb--register--queue@mobile--before.json",
+    "beforeCodeHash": "sha256:6393b171dc4dfcff69bc894466c222eda457e34f429b25a255de2e215590b250",
+    "changes": [
+      {
+        "element": "[data-testid=main-topbar][0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": "[data-testid=main-topbar] h1[0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": "[data-testid=queue-back][0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": ".main-topbar__right[0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": ".reg__head--queue[0]",
+        "field": "(요소)",
+        "before": "있었음",
+        "after": null
+      },
+      {
+        "element": ".reg__head--queue h1[0]",
+        "field": "(요소)",
+        "before": "있었음",
+        "after": null
+      }
+    ]
+  }
+}

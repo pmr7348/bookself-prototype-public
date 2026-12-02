@@ -1,0 +1,8 @@
+/* 해석 한 줄 카드: 면 · 아이콘 원 · 문장. 그림자 · 테두리 없음 */
+.year-insight { display: flex; align-items: center; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x3) var(--seed-dimension-x4); margin-bottom: var(--seed-dimension-x4); background: var(--seed-color-bg-neutral-weak); border-radius: var(--seed-radius-r3); animation: fade-up var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.year-insight[data-variant="up"] { background: var(--seed-color-bg-neutral-weak); }
+.year-insight__icon { display: inline-flex; align-items: center; justify-content: center; flex: none; width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); background: var(--seed-color-bg-layer-default); border-radius: var(--seed-radius-full); color: var(--seed-color-fg-neutral-muted); }
+.year-insight[data-variant="up"] .year-insight__icon { color: var(--seed-color-fg-neutral-muted); }
+.year-insight__icon .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.year-insight__text { margin: 0; min-width: 0; word-break: keep-all; }
+@media (prefers-reduced-motion: reduce) { .year-insight { animation-name: fade; animation-duration: var(--seed-duration-d2); } }

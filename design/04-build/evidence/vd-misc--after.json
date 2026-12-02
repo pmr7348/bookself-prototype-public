@@ -1,0 +1,713 @@
+{
+ "tool": "playwright-script(ev2.cjs · 코드 변경 없음)",
+ "phase": "after",
+ "measuredAt": "2026-11-29T02:37:49.300Z",
+ "vd04_fix": [
+  {
+   "item": "queue bulk-entry(외곽선 medium 40)",
+   "width": 343,
+   "visible": 40,
+   "hitHeight": 44
+  },
+  {
+   "item": "책 관리 창 타일(내 책 탭)",
+   "width": 109,
+   "visible": 40,
+   "hitHeight": 44
+  },
+  {
+   "item": "책 관리 창 출처 링크(내 책 탭)",
+   "width": 115.3,
+   "visible": 18,
+   "hitHeight": 0
+  },
+  {
+   "item": "책 관리 창 타일(사고 싶은 책 탭)",
+   "width": 109,
+   "visible": 40,
+   "hitHeight": 44
+  },
+  {
+   "item": "책 관리 창 출처 링크(사고 싶은 책 탭)",
+   "width": 110.8,
+   "visible": 18,
+   "hitHeight": 46
+  },
+  {
+   "item": "queue bulk-entry(외곽선 medium 40)",
+   "width": 784,
+   "visible": 40,
+   "hitHeight": 44
+  },
+  {
+   "item": "책 관리 창 타일(내 책 탭)",
+   "width": 90,
+   "visible": 40,
+   "hitHeight": 44
+  },
+  {
+   "item": "책 관리 창 출처 링크(내 책 탭)",
+   "width": 115.3,
+   "visible": 18,
+   "hitHeight": 0
+  },
+  {
+   "item": "책 관리 창 타일(사고 싶은 책 탭)",
+   "width": 90,
+   "visible": 40,
+   "hitHeight": 44
+  },
+  {
+   "item": "책 관리 창 출처 링크(사고 싶은 책 탭)",
+   "width": 110.8,
+   "visible": 18,
+   "hitHeight": 46
+  }
+ ],
+ "vd08": [
+  {
+   "width": 1024,
+   "item": {
+    "rect": {
+     "x": 12,
+     "y": 136,
+     "w": 167,
+     "h": 48
+    },
+    "background": "rgba(0, 0, 0, 0)"
+   },
+   "iconCircle": {
+    "rect": {
+     "x": 20,
+     "y": 144,
+     "w": 32,
+     "h": 32
+    },
+    "background": "rgb(46, 94, 78)",
+    "radius": "9999px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "label": {
+    "color": "rgb(85, 93, 109)",
+    "weight": "500"
+   },
+   "otherLabel": {
+    "color": "rgb(85, 93, 109)",
+    "weight": "500"
+   },
+   "currentItem": {
+    "background": "rgb(243, 244, 245)",
+    "labelWeight": "700",
+    "labelColor": "rgb(26, 28, 32)"
+   },
+   "itemHeights": [
+    48,
+    48,
+    48,
+    48,
+    48
+   ]
+  },
+  {
+   "width": 1280,
+   "item": {
+    "rect": {
+     "x": 140,
+     "y": 136,
+     "w": 167,
+     "h": 48
+    },
+    "background": "rgba(0, 0, 0, 0)"
+   },
+   "iconCircle": {
+    "rect": {
+     "x": 148,
+     "y": 144,
+     "w": 32,
+     "h": 32
+    },
+    "background": "rgb(46, 94, 78)",
+    "radius": "9999px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "label": {
+    "color": "rgb(85, 93, 109)",
+    "weight": "500"
+   },
+   "otherLabel": {
+    "color": "rgb(85, 93, 109)",
+    "weight": "500"
+   },
+   "currentItem": {
+    "background": "rgb(243, 244, 245)",
+    "labelWeight": "700",
+    "labelColor": "rgb(26, 28, 32)"
+   },
+   "itemHeights": [
+    48,
+    48,
+    48,
+    48,
+    48
+   ]
+  }
+ ],
+ "vd09": [
+  {
+   "listCount": "내 책 1,234권",
+   "recordHeader": "내 책 · 기록 있음 1,234권",
+   "queueRemaining": "1,234권 남음",
+   "searchTab": "1,234",
+   "formatNumber": "1,234",
+   "small": "내 책 13권"
+  }
+ ],
+ "vd12": [
+  {
+   "width": 375,
+   "toggleVisibility": "visible",
+   "opacity": "1",
+   "dataHidden": false,
+   "gridPressedBefore": "false",
+   "gridPressedAfter": "true",
+   "emptyStateStillShown": true,
+   "recordToggleShown": false
+  },
+  {
+   "width": 1024,
+   "toggleVisibility": "visible",
+   "opacity": "1",
+   "dataHidden": false,
+   "gridPressedBefore": "false",
+   "gridPressedAfter": "true",
+   "emptyStateStillShown": true,
+   "recordToggleShown": false
+  }
+ ],
+ "md2_13": [
+  {
+   "width": 375,
+   "toggle": {
+    "rect": {
+     "w": 72.2,
+     "h": 36
+    },
+    "radius": "9999px",
+    "pressed": "true",
+    "iconOnly": false
+   },
+   "viewButton": {
+    "rect": {
+     "w": 36,
+     "h": 36
+    },
+    "radius": "8px"
+   },
+   "countText": "내 책 · 기록 있음 4권"
+  },
+  {
+   "width": 360,
+   "toggle": {
+    "rect": {
+     "w": 72.2,
+     "h": 36
+    },
+    "radius": "9999px",
+    "pressed": "true",
+    "iconOnly": false
+   },
+   "viewButton": {
+    "rect": {
+     "w": 36,
+     "h": 36
+    },
+    "radius": "8px"
+   },
+   "countText": "내 책 · 기록 있음 4권"
+  }
+ ],
+ "vd14": [
+  {
+   "width": 360,
+   "textZoom": 1,
+   "tiles": [
+    {
+     "step": "2",
+     "fontSize": "22px",
+     "tileRight": 120,
+     "numScrollW": 86,
+     "numClientW": 86,
+     "overflowsTile": false,
+     "kids": [
+      {
+       "right": 26,
+       "top": 219
+      },
+      {
+       "right": 88.8,
+       "top": 219
+      },
+      {
+       "right": 106.7,
+       "top": 226
+      }
+     ]
+    },
+    {
+     "step": "2",
+     "fontSize": "22px",
+     "tileRight": 232,
+     "numScrollW": 86,
+     "numClientW": 86,
+     "overflowsTile": false,
+     "kids": [
+      {
+       "right": 138,
+       "top": 219
+      },
+      {
+       "right": 200.8,
+       "top": 219
+      },
+      {
+       "right": 218.7,
+       "top": 226
+      }
+     ]
+    },
+    {
+     "step": "2",
+     "fontSize": "22px",
+     "tileRight": 344,
+     "numScrollW": 86,
+     "numClientW": 86,
+     "overflowsTile": false,
+     "kids": [
+      {
+       "right": 250,
+       "top": 219
+      },
+      {
+       "right": 312.8,
+       "top": 219
+      },
+      {
+       "right": 330.7,
+       "top": 226
+      }
+     ]
+    }
+   ],
+   "hOverflow": 0
+  },
+  {
+   "width": 360,
+   "textZoom": 1.25,
+   "tiles": [
+    {
+     "step": "3",
+     "fontSize": "27.5px",
+     "tileRight": 120,
+     "numScrollW": 80,
+     "numClientW": 62,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 32.3,
+       "top": 312.9
+      },
+      {
+       "right": 130.7,
+       "top": 312.9
+      },
+      {
+       "right": 52.6,
+       "top": 359.8
+      }
+     ]
+    },
+    {
+     "step": "3",
+     "fontSize": "27.5px",
+     "tileRight": 230,
+     "numScrollW": 80,
+     "numClientW": 62,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 142.3,
+       "top": 312.9
+      },
+      {
+       "right": 240.7,
+       "top": 312.9
+      },
+      {
+       "right": 162.6,
+       "top": 359.8
+      }
+     ]
+    },
+    {
+     "step": "3",
+     "fontSize": "27.5px",
+     "tileRight": 340,
+     "numScrollW": 80,
+     "numClientW": 62,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 252.3,
+       "top": 312.9
+      },
+      {
+       "right": 350.7,
+       "top": 312.9
+      },
+      {
+       "right": 272.6,
+       "top": 359.8
+      }
+     ]
+    }
+   ],
+   "hOverflow": 0
+  },
+  {
+   "width": 360,
+   "textZoom": 1.5,
+   "tiles": [
+    {
+     "step": "3",
+     "fontSize": "33px",
+     "tileRight": 120,
+     "numScrollW": 96,
+     "numClientW": 47,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 38.5,
+       "top": 436
+      },
+      {
+       "right": 180.6,
+       "top": 436
+      },
+      {
+       "right": 68.1,
+       "top": 503.5
+      }
+     ]
+    },
+    {
+     "step": "3",
+     "fontSize": "33px",
+     "tileRight": 228,
+     "numScrollW": 96,
+     "numClientW": 47,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 146.5,
+       "top": 436
+      },
+      {
+       "right": 288.6,
+       "top": 436
+      },
+      {
+       "right": 176.1,
+       "top": 503.5
+      }
+     ]
+    },
+    {
+     "step": "3",
+     "fontSize": "33px",
+     "tileRight": 336,
+     "numScrollW": 96,
+     "numClientW": 47,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 254.5,
+       "top": 436
+      },
+      {
+       "right": 396.6,
+       "top": 436
+      },
+      {
+       "right": 284.1,
+       "top": 503.5
+      }
+     ]
+    }
+   ],
+   "hOverflow": 0
+  },
+  {
+   "width": 375,
+   "textZoom": 1.5,
+   "tiles": [
+    {
+     "step": "3",
+     "fontSize": "33px",
+     "tileRight": 125,
+     "numScrollW": 96,
+     "numClientW": 50,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 38.5,
+       "top": 436
+      },
+      {
+       "right": 180.6,
+       "top": 436
+      },
+      {
+       "right": 68.1,
+       "top": 503.5
+      }
+     ]
+    },
+    {
+     "step": "3",
+     "fontSize": "33px",
+     "tileRight": 238,
+     "numScrollW": 96,
+     "numClientW": 50,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 151.5,
+       "top": 436
+      },
+      {
+       "right": 293.6,
+       "top": 436
+      },
+      {
+       "right": 181.1,
+       "top": 503.5
+      }
+     ]
+    },
+    {
+     "step": "3",
+     "fontSize": "33px",
+     "tileRight": 351,
+     "numScrollW": 96,
+     "numClientW": 50,
+     "overflowsTile": true,
+     "kids": [
+      {
+       "right": 264.5,
+       "top": 436
+      },
+      {
+       "right": 406.6,
+       "top": 436
+      },
+      {
+       "right": 294.1,
+       "top": 503.5
+      }
+     ]
+    }
+   ],
+   "hOverflow": 0
+  }
+ ],
+ "vd10": [
+  {
+   "url": "/books?state=default",
+   "width": 1024,
+   "toast": {
+    "x": 216,
+    "y": 712,
+    "w": 440,
+    "h": 48,
+    "cx": 436
+   },
+   "listCol": {
+    "x": 216,
+    "y": 0,
+    "w": 440,
+    "h": 1424.3,
+    "cx": 436
+   },
+   "listColCenterX": 436,
+   "panel": {
+    "x": 680,
+    "y": 16,
+    "w": 320,
+    "h": 704,
+    "cx": 840
+   },
+   "toastInsideListCol": true,
+   "overlapsPanel": false
+  },
+  {
+   "url": "/books?state=default",
+   "width": 768,
+   "toast": {
+    "x": 24,
+    "y": 892,
+    "w": 376,
+    "h": 48,
+    "cx": 212
+   },
+   "listCol": {
+    "x": 24,
+    "y": 0,
+    "w": 376,
+    "h": 1424.3,
+    "cx": 212
+   },
+   "listColCenterX": 212,
+   "panel": {
+    "x": 424,
+    "y": 16,
+    "w": 320,
+    "h": 827.4,
+    "cx": 584
+   },
+   "toastInsideListCol": true,
+   "overlapsPanel": false
+  },
+  {
+   "url": "/history?state=date-selected",
+   "width": 1024,
+   "toast": {
+    "x": 216,
+    "y": 712,
+    "w": 440,
+    "h": 48,
+    "cx": 436
+   },
+   "listCol": {
+    "x": 216,
+    "y": 0,
+    "w": 440,
+    "h": 1345.4,
+    "cx": 436
+   },
+   "listColCenterX": 436,
+   "panel": {
+    "x": 680,
+    "y": 16,
+    "w": 320,
+    "h": 448.2,
+    "cx": 840
+   },
+   "toastInsideListCol": true,
+   "overlapsPanel": false
+  },
+  {
+   "url": "/books?state=default",
+   "width": 375,
+   "toast": {
+    "x": 8,
+    "y": 680,
+    "w": 359,
+    "h": 48,
+    "cx": 187.5
+   },
+   "listCol": null,
+   "listColCenterX": null,
+   "panel": null,
+   "toastInsideListCol": null,
+   "overlapsPanel": null
+  }
+ ],
+ "vd15": [
+  {
+   "chipsTransition": "none",
+   "offAnimation": "off-in",
+   "offShown": true
+  }
+ ],
+ "md2": {
+  "md2_07": {
+   "scrollbarWidth": "none"
+  },
+  "md2_10": {
+   "count": {
+    "fontSize": "14px",
+    "weight": "500",
+    "color": "rgb(26, 28, 32)",
+    "text": "메모 12개"
+   },
+   "sortButton": {
+    "fontSize": "13px",
+    "weight": "500",
+    "color": "rgb(85, 93, 109)"
+   }
+  },
+  "md2_09": {
+   "maskImage": "linear-gradient(to right, rgb(255, 255, 255) calc(100% - 24px), rgba(0, 0, 0, 0))",
+   "dataMore": true
+  },
+  "md2_08": [
+   {
+    "text": "2장·2026.11.29",
+    "lines": {
+     "238": [
+      "2장·",
+      "2026.11.29"
+     ]
+    },
+    "startsWithDot": false
+   },
+   {
+    "text": "1장·2026.11.28",
+    "lines": {
+     "358": [
+      "1장·",
+      "2026.11.28"
+     ]
+    },
+    "startsWithDot": false
+   },
+   {
+    "text": "10장·2026.11.26",
+    "lines": {
+     "544": [
+      "10장·",
+      "2026.11.26"
+     ]
+    },
+    "startsWithDot": false
+   },
+   {
+    "text": "3장·45쪽·2026.11.23",
+    "lines": {
+     "642": [
+      "3장·",
+      "45쪽·",
+      "2026.11.23"
+     ]
+    },
+    "startsWithDot": false
+   },
+   {
+    "text": "프롤로그·20쪽·2026.11.20",
+    "lines": {
+     "740": [
+      "프롤로그·",
+      "20쪽·",
+      "2026.11.20"
+     ]
+    },
+    "startsWithDot": false
+   },
+   {
+    "text": "2026.11.17",
+    "lines": {},
+    "startsWithDot": false
+   }
+  ]
+ }
+}

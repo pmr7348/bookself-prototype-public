@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-189",
+  "phase": "audit",
+  "screen": "books",
+  "state": "default",
+  "overlay": "book-manage-sheet-memo-row-draft-mark",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:bbff6577bbff35e5618027be31ea48ebb03b6acb444cbb495bb64955d0446250",
+  "measuredAt": "2026-11-29T08:47:41.915Z",
+  "screenshot": "design/04-build/evidence/rv-189--books--default--book-manage-sheet-memo-row-draft-mark@tablet-landscape--audit.png",
+  "elements": [
+    {
+      "selector": ".book-card[data-selected] .cover, [aria-current] .cover, .book-card--selected .cover",
+      "index": 0,
+      "tag": "span.cover.book-card__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 589.3,
+        "width": 56,
+        "height": 81.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.book-card__cover",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "button.book-card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 629.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 629.8
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

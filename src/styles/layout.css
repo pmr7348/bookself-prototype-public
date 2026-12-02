@@ -1,0 +1,4 @@
+/* design/config.json 의 layout 에서 만든 파일 — 손으로 고치지 않는다 (값을 바꾸려면 config 를 고치고 sync-layout) */
+:root {
+  --layout-content-max-width: 1024px;
+}

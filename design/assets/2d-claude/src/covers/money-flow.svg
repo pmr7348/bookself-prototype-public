@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="#0F4C5C"/>
+<g stroke="#FFFFFF" stroke-opacity=".08"><path d="M0 240H400"/><path d="M0 280H400"/><path d="M0 320H400"/><path d="M0 360H400"/><path d="M0 400H400"/><path d="M0 440H400"/><path d="M0 480H400"/><path d="M0 520H400"/></g>
+<path d="M0 520 L60 480 L120 500 L180 420 L240 440 L300 340 L360 300 L400 250 L400 580 L0 580 Z" fill="#7FE0C8" fill-opacity=".18"/>
+<path d="M0 520 L60 480 L120 500 L180 420 L240 440 L300 340 L360 300 L400 250" fill="none" stroke="#7FE0C8" stroke-width="6" stroke-linejoin="round"/>
+<text x="36" y="100" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="42" font-weight="800" fill="#FFFFFF" letter-spacing="-1">돈의 흐름을</text>
+<text x="36" y="152" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="42" font-weight="800" fill="#FFFFFF" letter-spacing="-1">읽는 법</text>
+<text x="38" y="190" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="400" fill="#A9D6CF">강태오 지음</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

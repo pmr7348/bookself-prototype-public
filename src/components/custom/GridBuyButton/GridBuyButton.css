@@ -1,0 +1,12 @@
+/* 살 책 구매 버튼: 보이는 x8 · 눌림 영역 44(사방 x1_5) · 표지 오른쪽 아래 모서리에서 x2 안쪽 — 위치는 카드 폭(cqw)에서 표지 높이를 따라간다 */
+.grid-buy { position: absolute; z-index: 2; /* z: part-2 GridBuyButton — design-rules 0-10k */ right: var(--seed-dimension-x2); top: calc(100cqw * 580 / 400 - var(--seed-dimension-x8) - var(--seed-dimension-x2)); animation: pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) both; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.grid-buy::after { content: ""; position: absolute; inset: calc(var(--seed-dimension-x1_5) * -1); }
+.grid-buy svg { width: var(--seed-dimension-x4_5); height: var(--seed-dimension-x4_5); transition: transform var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.grid-buy:active { transform: scale(0.9); }
+.grid-buy:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+@media (hover: hover) { .grid-buy:hover svg { transform: translateY(calc(var(--seed-dimension-x0_5) * -1)); } }
+@media (prefers-reduced-motion: reduce) {
+  .grid-buy { animation-name: fade; animation-duration: var(--seed-duration-d2); animation-delay: 0s; }
+  .grid-buy:active { transform: none; }
+  .grid-buy:hover svg { transform: none; }
+}

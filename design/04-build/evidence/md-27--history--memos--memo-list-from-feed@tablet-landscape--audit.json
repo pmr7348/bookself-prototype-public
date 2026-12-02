@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "md-27",
+  "phase": "audit",
+  "screen": "history",
+  "state": "memos",
+  "overlay": "memo-list-from-feed",
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f1d269aab7477918b05eed2a9805866eae3eaf476c8917b2e171224ae9196109",
+  "measuredAt": "2026-11-27T14:04:25.965Z",
+  "screenshot": "design/04-build/evidence/md-27--history--memos--memo-list-from-feed@tablet-landscape--audit.png",
+  "elements": [
+    {
+      "selector": ".hist__panel",
+      "index": 0,
+      "tag": "aside.hist__panel",
+      "text": "밑줄 긋는 오후 메모 12개 최근 쓴 순 첫 문장이 오래 남는다. 천천히",
+      "disabled": false,
+      "rect": {
+        "x": 680,
+        "y": 16,
+        "width": 320,
+        "height": 704
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.memo-bar__title-txt",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 686,
+            "y": 368
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 676,
+            "y": 368
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".memo-feed-card >> nth=0",
+      "index": 0,
+      "tag": "li.memo-feed-card",
+      "text": "밑줄 긋는 오후 첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 126,
+        "width": 440,
+        "height": 133
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t4Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 192.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 192.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

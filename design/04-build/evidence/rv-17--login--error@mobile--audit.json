@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-17",
+  "phase": "audit",
+  "screen": "login",
+  "state": "error",
+  "overlay": null,
+  "url": "/login?state=error",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:1772b0e5f75fd14bf7650d21dd725b96d49a53f8620924380fa619a413be0039",
+  "measuredAt": "2026-11-09T13:27:21.404Z",
+  "screenshot": "design/04-build/evidence/rv-17--login--error@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".seed-inline-banner__root",
+      "index": 0,
+      "tag": "div.seed-inline-banner__root.seed-inline-banner__root--variant_criticalWeak",
+      "text": "로그인하지 못했어요연결 상태를 확인하고 다시 시도해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 342,
+        "width": 343,
+        "height": 60
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.seed-inline-banner__title.seed-inline-banner__title--variant_criticalWeak",
+      "backgroundColor": "rgb(253, 240, 240)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 372
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 372
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": "[data-testid=retry-login]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "다시 시도",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 434,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "main.shell__main.login"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 460
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 460
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    }
+  ]
+}

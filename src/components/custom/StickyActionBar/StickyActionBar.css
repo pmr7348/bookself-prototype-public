@@ -1,0 +1,16 @@
+.sticky-action {
+  position: sticky; bottom: 0; z-index: 1; /* z: part-1 StickyActionBar — design-rules 0-10k */ display: flex; flex-direction: column; gap: var(--seed-dimension-x2); box-sizing: border-box;
+  padding: var(--seed-dimension-x3) max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)) calc(var(--seed-dimension-x3) + var(--seed-safe-area-bottom));
+  background: var(--seed-color-bg-layer-default); border-top: 1px solid var(--seed-color-stroke-neutral-muted);
+}
+.sticky-action > button { width: 100%; }
+/* 넓은 화면: 막대 안 버튼이 단일 열 폭을 넘지 않는다 (rv-10) */
+@media (min-width: 768px) { .sticky-action { padding-inline: max(var(--seed-dimension-x6), calc((100% - var(--seed-dimension-x16) * 9) / 2)); } }
+
+/* 보조가 있을 때(flow test 2026-11-11): 가로(일괄 상태 선택 뒤 — 보조 폭 x16 × 2 고정 + 주 남은 폭) · 세로(이미 등록 — 주 위 · 보조 아래). 주 버튼이 더 진하고 더 넓거나 위에 있다 */
+.sticky-action--row { flex-direction: row; align-items: stretch; }
+.sticky-action--row > .sticky-action__aux { flex: none; width: calc(var(--seed-dimension-x16) * 2); white-space: nowrap; }
+.sticky-action--row > .sticky-action__main { flex: 1; min-width: 0; width: auto; }
+.sticky-action--row > button { animation: bar-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+@keyframes bar-in { from { opacity: 0; transform: translateX(calc(var(--seed-dimension-x2) * -1)); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .sticky-action--row > button { animation-name: fade; animation-duration: var(--seed-duration-d2); } }

@@ -1,0 +1,54 @@
+/* 내 서재 요약 — 칸 3 + 읽는 중 한 줄 = 이동 조작(테두리 1px · 눌림) / 프로필 = 정보(채운 면) (design-rules 1-10 · ui-detail:H) */
+.shelf-summary { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.shelf-tiles { container-type: inline-size; container-name: shelf-tiles; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto; column-gap: var(--seed-dimension-x2); row-gap: 0; }
+
+.shelf-tile, .shelf-reading { box-sizing: border-box; background: var(--seed-color-bg-layer-default); border: 1px solid var(--seed-color-stroke-neutral-muted); border-radius: var(--seed-radius-r4); color: var(--seed-color-fg-neutral); text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), background-color var(--seed-duration-d3) var(--seed-timing-function-easing); animation: tile-rise var(--seed-duration-d5) var(--seed-timing-function-enter) backwards; }
+.shelf-tile:active, .shelf-reading:active { transform: scale(0.97); background-color: var(--seed-color-bg-layer-default-pressed); transition-duration: var(--seed-duration-d1), var(--seed-duration-d1); }
+.shelf-tile:focus-visible, .shelf-reading:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+@keyframes tile-rise { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } to { opacity: 1; transform: none; } }
+.shelf-summary[data-still] :is(.shelf-tile, .shelf-reading) { animation: none; }
+
+.shelf-tile { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: var(--seed-dimension-x2); align-content: start; min-width: 0; padding: var(--seed-dimension-x3); }
+.shelf-tile__label { display: flex; align-items: flex-start; gap: var(--seed-dimension-x1_5); min-width: 0; word-break: keep-all; overflow-wrap: anywhere; white-space: normal; }
+.shelf-tile__label > span:last-child { min-width: 0; }
+.shelf-tile__dot { flex: none; width: var(--seed-dimension-x2); height: var(--seed-dimension-x2); margin-top: calc((var(--seed-line-height-t3) - var(--seed-dimension-x2)) / 2); border-radius: var(--seed-radius-full); background: var(--op-spine-5); }
+.shelf-tile[data-group="borrowed"] .shelf-tile__dot { background: var(--op-spine-3-dot); }
+.shelf-tile[data-group="wish"] .shelf-tile__dot { background: var(--op-spine-1); }
+.shelf-tile__num { display: flex; align-self: end; align-items: baseline; gap: var(--seed-dimension-x1); min-width: 0; white-space: nowrap; font-size: var(--seed-font-size-t11); line-height: var(--seed-line-height-t11); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.shelf-tiles[data-step="1"] .shelf-tile__num { font-size: var(--seed-font-size-t9); line-height: var(--seed-line-height-t9); }
+.shelf-tiles[data-step="2"] .shelf-tile__num { font-size: var(--seed-font-size-t8); line-height: var(--seed-line-height-t8); }
+.shelf-tiles[data-step="3"] .shelf-tile__num, .shelf-tiles[data-step="4"] .shelf-tile__num { font-size: var(--seed-font-size-t7); line-height: var(--seed-line-height-t7); }
+.shelf-tiles[data-step="3"] .shelf-tile, .shelf-tiles[data-step="4"] .shelf-tile { padding-inline: var(--seed-dimension-x2); }
+.shelf-tiles[data-step="4"] .shelf-tile__num { flex-wrap: wrap; row-gap: 0; }
+.shelf-count__live { display: inline-grid; justify-items: end; }
+.shelf-count__live > * { grid-area: 1 / 1; }
+.shelf-count__ghost { visibility: hidden; }
+
+.shelf-reading { display: flex; align-items: center; gap: var(--seed-dimension-x2); height: var(--seed-dimension-x12); padding-inline: var(--seed-dimension-x3); }
+.shelf-reading__ico { display: inline-flex; flex: none; color: var(--seed-color-fg-neutral-muted); }
+.shelf-reading__ico svg { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.shelf-reading__label { flex: 1; min-width: 0; white-space: nowrap; }
+.shelf-reading__num { display: flex; align-items: baseline; gap: var(--seed-dimension-x1); }
+.shelf-reading__chev { display: inline-flex; flex: none; color: var(--seed-color-fg-neutral-muted); }
+.shelf-reading__chev svg { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+
+.shelf-empty { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--seed-dimension-x2); }
+.shelf-empty > p { margin: 0; }
+
+/* 영역 오류 — 칸 줄 + 한 줄과 같은 높이의 면 하나 (아래 메뉴가 밀리지 않는다) */
+.shelf-error { box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--seed-dimension-x3); min-height: calc(var(--seed-dimension-x3) * 2 + var(--seed-line-height-t3) + var(--seed-dimension-x2) + var(--seed-line-height-t11) + var(--seed-dimension-x2) + var(--seed-dimension-x12) + var(--seed-dimension-x0_5)); padding: var(--seed-dimension-x4); background: var(--seed-color-bg-layer-default); border: 1px solid var(--seed-color-stroke-neutral-muted); border-radius: var(--seed-radius-r4); text-align: center; animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.shelf-error > p { margin: 0; }
+
+@media (min-width: 768px) {
+  .shelf-tiles:not([data-step]) .shelf-tile__num, .shelf-tiles[data-step="0"] .shelf-tile__num { font-size: var(--seed-font-size-t12); line-height: var(--seed-line-height-t12); }
+  .shelf-error { min-height: calc(var(--seed-dimension-x3) * 2 + var(--seed-line-height-t3) + var(--seed-dimension-x2) + var(--seed-line-height-t12) + var(--seed-dimension-x2) + var(--seed-dimension-x12) + var(--seed-dimension-x0_5)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shelf-tile, .shelf-reading { animation-name: fade; animation-delay: 0s !important; }
+  .shelf-tile:active, .shelf-reading:active { transform: none; }
+}
+
+/* 칸 폭 108 미만(360)이면 칸 안 좌우 여백 x3 → x2 — 「사고 싶은 책」 한 줄 여유 확보 (design-rules 1-10) · 칸 3 × 108 + 사이 x2 × 2 = 340 */
+@container shelf-tiles (max-width: 339px) {
+  .shelf-tile { padding-inline: var(--seed-dimension-x2); }
+}

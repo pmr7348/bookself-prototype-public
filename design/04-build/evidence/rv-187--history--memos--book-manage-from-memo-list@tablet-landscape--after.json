@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-187",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos",
+  "overlay": "book-manage-from-memo-list",
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ad5d6b698274f542c85ec5ee2041090f0e514425687e8764e30beca53a734504",
+  "measuredAt": "2026-11-27T01:54:16.261Z",
+  "screenshot": "design/04-build/evidence/rv-187--history--memos--book-manage-from-memo-list@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=book-manage-back-to-memo-list]",
+      "index": 0,
+      "tag": "button.manage__back",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 685,
+        "y": 33,
+        "width": 48,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.manage__back",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.hist__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 691,
+            "y": 57
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 681,
+            "y": 57
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".hist__panel",
+      "index": 0,
+      "tag": "aside.hist__panel",
+      "text": "완료 밑줄 긋는 오후 정서윤 여백 2024.08 소유 상태 내 책 빌린 ",
+      "disabled": false,
+      "rect": {
+        "x": 680,
+        "y": 16,
+        "width": 320,
+        "height": 704
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.memo-bar__title-txt",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 686,
+            "y": 368
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 676,
+            "y": 368
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".manage__head",
+      "index": 0,
+      "tag": "div.manage__head.manage__head--row",
+      "text": "밑줄 긋는 오후 정서윤 여백 2024.08",
+      "disabled": false,
+      "rect": {
+        "x": 697,
+        "y": 89,
+        "width": 286,
+        "height": 139.2
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.manage__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.hist__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 703,
+            "y": 158.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 693,
+            "y": 158.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv67-vd05",
+  "phase": "audit",
+  "screen": "register",
+  "state": "bulk-select",
+  "overlay": "bulk-status-sheet",
+  "url": "/register?state=bulk-select",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:9914844e4b4334cc5bfa2710b66074659cdc646114595e77eeef6bb7bd0166b8",
+  "measuredAt": "2026-11-29T03:08:08.221Z",
+  "screenshot": "design/04-build/evidence/rv67-vd05--register--bulk-select--bulk-status-sheet@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=bulk-status-sheet] h2",
+      "index": 0,
+      "tag": "h2#_r_4_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "text": "선택한 책의 상태",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 644,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_4_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 672
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 672
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

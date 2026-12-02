@@ -1,0 +1,372 @@
+{
+ "QB-10": [
+  [
+   "db-before",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "ebook",
+    "r": null,
+    "br": false,
+    "at": "2025-10-05"
+   }
+  ],
+  [
+   "db-removed",
+   null
+  ],
+  [
+   "toast",
+   {
+    "id": "unread-return-toast",
+    "text": "여름의 끝에서 책을 서재에서 지웠어요 되돌리기",
+    "buttons": [
+     "되돌리기"
+    ]
+   }
+  ],
+  [
+   "borrowed-list",
+   [
+    "작은 습관의 과학"
+   ],
+   "빌린 책 1권"
+  ],
+  [
+   "db-undo",
+   {
+    "o": "borrowed",
+    "s": "renting",
+    "f": "ebook",
+    "r": null,
+    "br": false,
+    "at": "2025-10-05"
+   }
+  ],
+  [
+   "borrowed-list-undo",
+   [
+    "여름의 끝에서",
+    "작은 습관의 과학"
+   ],
+   "빌린 책 2권",
+   "여름의 끝에서 윤채원 대여중 eBook"
+  ],
+  [
+   "counts",
+   {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13,
+    "wishSum": 55800
+   },
+   {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13,
+    "wishSum": 55800
+   }
+  ],
+  [
+   "history",
+   {
+    "hit": [
+     "여름의 끝에서 윤채원 마지막 상태 대여중 13,800원"
+    ],
+    "summary": "총 등록 2023.05부터 기록 중 13 권 정가 기준 누적 금액 203,900원"
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-11": [
+  [
+   "toast",
+   {
+    "id": "unread-return-toast",
+    "text": "여름의 끝에서 책을 서재에서 지웠어요 되돌리기",
+    "buttons": [
+     "되돌리기"
+    ]
+   }
+  ],
+  [
+   "toast-after-9.5s",
+   null
+  ],
+  [
+   "db",
+   null
+  ],
+  [
+   "history",
+   {
+    "hit": [],
+    "summary": "총 등록 2023.05부터 기록 중 12 권 정가 기준 누적 금액 190,100원"
+   }
+  ],
+  [
+   "my",
+   {
+    "own": "내 책 8 8 권",
+    "borrowed": "빌린 책 1 1 권",
+    "wish": "살 책 3 3 권",
+    "reading": "읽는 책 4 4 권"
+   }
+  ],
+  [
+   "counts",
+   {
+    "own": 8,
+    "borrowed": 1,
+    "wish": 3,
+    "reading": 4,
+    "total": 12,
+    "wishSum": 55800
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-12": [
+  [
+   "after-cancel",
+   {
+    "dialog": false,
+    "sheet": true,
+    "db": {
+     "o": "borrowed",
+     "s": "renting",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-10-19"
+    }
+   }
+  ],
+  [
+   "after-back1",
+   {
+    "dialog": false,
+    "sheet": true,
+    "url": "http://localhost:5181/books?state=default",
+    "db": {
+     "o": "borrowed",
+     "s": "renting",
+     "f": "paper",
+     "r": null,
+     "br": false,
+     "at": "2025-10-19"
+    }
+   }
+  ],
+  [
+   "after-back2",
+   {
+    "dialog": false,
+    "sheet": false,
+    "url": "http://localhost:5181/books?state=default",
+    "db": {
+     "o": "borrowed",
+     "s": "renting",
+     "f": "ebook",
+     "r": null,
+     "br": false,
+     "at": "2025-10-19"
+    }
+   }
+  ],
+  [
+   "after-back3",
+   {
+    "url": "about:blank"
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-13": [
+  [
+   "after-cancel",
+   {
+    "sheet": true,
+    "db": {
+     "o": "own",
+     "s": "done",
+     "f": "paper",
+     "r": "difficult",
+     "br": false,
+     "at": "2024-03-17"
+    }
+   }
+  ],
+  [
+   "after-confirm",
+   {
+    "sheet": false,
+    "db": null,
+    "toast": {
+     "id": "delete-done-toast",
+     "text": "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법 책을 삭제했어요",
+     "buttons": []
+    }
+   }
+  ],
+  [
+   "list",
+   "내 책 7권",
+   false
+  ],
+  [
+   "header-total",
+   "13",
+   "12"
+  ],
+  [
+   "counts",
+   {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13,
+    "wishSum": 55800
+   },
+   {
+    "own": 7,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 12,
+    "wishSum": 55800
+   }
+  ],
+  [
+   "history",
+   {
+    "hit": [],
+    "summary": "총 등록 2023.05부터 기록 중 12 권 정가 기준 누적 금액 185,400원",
+    "note": "date row not found 03.17"
+   }
+  ],
+  [
+   "my",
+   {
+    "own": "내 책 7 7 권",
+    "borrowed": "빌린 책 2 2 권",
+    "wish": "살 책 3 3 권",
+    "reading": "읽는 책 5 5 권"
+   }
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-14": [
+  [
+   "db-counts",
+   {
+    "own": 8,
+    "borrowed": 1,
+    "wish": 4,
+    "reading": 3,
+    "total": 13,
+    "wishSum": 69800
+   }
+  ],
+  [
+   "tab-counts",
+   {
+    "reading": "읽는 책 3권",
+    "own": "내 책 8권",
+    "borrowed": "빌린 책 1권",
+    "wish": "살 책 4권"
+   },
+   "정가 합계 69,800 원"
+  ],
+  [
+   "my",
+   {
+    "own": "내 책 8 8 권",
+    "borrowed": "빌린 책 1 1 권",
+    "wish": "살 책 4 4 권",
+    "reading": "읽는 책 3 3 권"
+   }
+  ],
+  [
+   "link shelf-own",
+   "http://localhost:5181/books?tab=own",
+   "내 책 8권",
+   [
+    "내 책"
+   ]
+  ],
+  [
+   "link shelf-borrowed",
+   "http://localhost:5181/books?tab=borrowed",
+   "빌린 책 1권",
+   [
+    "빌린 책"
+   ]
+  ],
+  [
+   "link shelf-wish",
+   "http://localhost:5181/books?tab=wish",
+   "살 책 4권",
+   [
+    "살 책"
+   ]
+  ],
+  [
+   "link reading-link",
+   "http://localhost:5181/books?tab=reading",
+   "읽는 책 3권",
+   [
+    "읽는 책"
+   ]
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ],
+ "QB-15": [
+  [
+   "guide",
+   "다 읽고 반납하면 내 책에 남아요"
+  ],
+  [
+   "after",
+   [
+    "내 책"
+   ],
+   [
+    "없지만 읽음"
+   ],
+   "내 책 1권",
+   [
+    "오래된 별의 노래"
+   ]
+  ],
+  [
+   "after-back",
+   "about:blank",
+   null
+  ],
+  [
+   "console-errors",
+   []
+  ]
+ ]
+}

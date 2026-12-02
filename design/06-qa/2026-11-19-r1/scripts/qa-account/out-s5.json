@@ -1,0 +1,32 @@
+[
+  {
+    "id": "QA-24",
+    "initial1024": {
+      "expanded": [
+        "11.01 토 1권 등록 18,800원"
+      ],
+      "panelIdle": false,
+      "panel": "완료 돈의 흐름을 읽는 법 강태오 숫자와사람 2025.01 알라딘에서 구매 새 탭에서 열려요 소유 상태 내 책 빌린 책 살 책 정가 18,800"
+    },
+    "mobileAfterResize": [
+      "11.01 토 1권 등록 18,800원"
+    ],
+    "rows": [
+      "504:74",
+      "672:74",
+      "746:74"
+    ],
+    "clickErr": "locator.click: Timeout 4000ms exceeded. | Call log: | \u001b[2m  - waiting for locator('[data-testid=\"date-row\"]').nth(1)\u001b[22m | \u001b[2m    - locator resolved to <button type=\"button\" aria-expanded=\"false\" data-testid=\"date-row\" class=\"day-group__head\">…</button>\u001b[22m | \u001b[2m  - attempting click action\u001b[22m | \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m | \u001b[2m      - element is visible, enabled and stable\u001b[22m | \u001b[2m      - scrolling into view if needed\u001b[22m",
+    "mobileSelected": [
+      "11.01 토 1권 등록 18,800원"
+    ],
+    "to1024": [],
+    "back375": [],
+    "fresh375Selected": [
+      "10.19 일 2권 등록 32,500원"
+    ],
+    "fresh1024": [
+      "10.19 일 2권 등록 32,500원"
+    ]
+  }
+]

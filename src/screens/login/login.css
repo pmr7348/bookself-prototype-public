@@ -1,0 +1,31 @@
+.login { box-sizing: border-box; min-height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: var(--seed-dimension-x12); padding: var(--seed-dimension-x12) max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)) calc(var(--seed-dimension-x6) + var(--seed-safe-area-bottom)); background: var(--seed-color-bg-layer-default); }
+.login--center { justify-content: center; align-items: center; text-align: center; gap: var(--seed-dimension-x4); }
+.login--center .login__full { width: 100%; max-width: calc(var(--seed-dimension-x16) * 6); }
+.login--center .empty-state { padding-block: var(--seed-dimension-x4); }
+.login--terms { padding: 0; justify-content: flex-start; gap: 0; }
+.login__hero { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: var(--seed-dimension-x8); }
+.login__copy { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); text-align: center; text-wrap: balance; }
+.login__actions { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); width: 100%; max-width: calc(var(--seed-dimension-x16) * 6); margin-inline: auto; }
+.login__actions > button { width: 100%; }
+/* 카카오 48 → x3 → 약관 안내 한 줄 → 아래 x6 + 안전 영역 (소개 마지막 장과 같은 값이라 버튼이 같은 y · design-rules 1-12 E) */
+.login__note { text-align: center; text-wrap: balance; }
+
+/* 약관 동의 */
+.login__terms { flex: 1; display: flex; flex-direction: column; gap: var(--seed-dimension-x8); padding: var(--seed-dimension-x12) max(var(--seed-dimension-x4), calc((100% - var(--op-column-box) + var(--seed-dimension-x8)) / 2)) var(--seed-dimension-x8); }
+.login__check--all { padding-block: var(--seed-dimension-x3); border-bottom: 1px solid var(--seed-color-stroke-neutral-muted); }
+.login__items { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); margin-top: calc(var(--seed-dimension-x4) * -1); }
+.login__item { display: flex; align-items: center; justify-content: space-between; gap: var(--seed-dimension-x2); min-height: var(--seed-dimension-x12); }
+/* 약관 동의 행 전체가 눌림(체크 라벨이 「보기」 앞까지 · 행 높이 48 · 0-6e) */
+.login__item > .login__check { flex: 1; min-width: 0; align-self: stretch; align-items: center; }
+.login .seed-checkmark__root svg, .login [class*="seed-checkmark"] svg { width: 100%; height: 100%; }
+.login--terms .sticky-action { margin-top: auto; }
+@media (min-width: 768px) {
+  .login { padding-top: var(--seed-dimension-x16); }
+  .login--terms .login__terms { padding-top: var(--seed-dimension-x16); }
+}
+@media (min-width: 768px) {
+  .login { padding-inline: var(--seed-dimension-x6); }
+  .login--terms { padding-inline: 0; }
+  /* 약관 동의도 단일 열 — 목록 · 「보기」 · 아래 막대가 같은 열 폭에서 왼쪽 · 오른쪽 끝이 한 선 (rv-26) */
+  .login--terms .login__terms { width: 100%; max-width: calc(var(--seed-dimension-x16) * 9); margin-inline: auto; padding-inline: 0; }
+}

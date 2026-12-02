@@ -1,0 +1,375 @@
+{
+  "tool": "measure",
+  "tag": "r44-density",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:87abef5feb4cc9747204021fbb9cbc192efd54b5c9c79e5121b64e2b8dedd372",
+  "measuredAt": "2026-11-22T13:22:18.441Z",
+  "screenshot": "design/04-build/evidence/r44-density--books--default@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=app-nav]",
+      "index": 0,
+      "tag": "nav.app-nav",
+      "text": "책 검색 등록 히스토리 마이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 736,
+        "width": 375,
+        "height": 76
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.app-nav__label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 774
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 774
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".books__list > li:nth-child(5) .book-card",
+      "index": 0,
+      "tag": "button.book-card",
+      "text": "밤의 도서관 서윤하 읽는 중",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 572.8,
+        "width": 359,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 621.3
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 621.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": ".books__list > li:nth-child(6) .book-card",
+      "index": 0,
+      "tag": "button.book-card",
+      "text": "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법 오",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 669.9,
+        "width": 359,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 718.5
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 718.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": ".books__list > li:nth-child(1) .book-card",
+      "index": 0,
+      "tag": "button.book-card",
+      "text": "바다가 보이는 부엌 이수아 읽는 중 지난 평가 좋아요",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 184,
+        "width": 359,
+        "height": 97.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 232.6
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 232.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": "[data-testid=book-filter-bar]",
+      "index": 0,
+      "tag": "div.filter-bar",
+      "text": "내 책 빌린 책 사고 싶은 책 전체 읽기 전 읽는 중 읽음 없지만 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 48,
+        "width": 375,
+        "height": 88
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button#tabs:own:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.filter-bar__sticky"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 92
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 92
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".list-header",
+      "index": 0,
+      "tag": "header.list-header",
+      "text": "내 서재 14 권 지금 읽는 중 6권",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 24
+          },
+          "rgb": "rgb(219, 220, 224)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 24
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.37
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/r44-density--books--default@mobile--before.json",
+    "beforeCodeHash": "sha256:c9a15c00a65cec83813aab3307d0a15514f0f2d3cf8adc24163b32b1747c45b6",
+    "changes": [
+      {
+        "element": ".books__list > li:nth-child(5) .book-card[0]",
+        "field": "rect.height",
+        "before": 120.8,
+        "after": 97.2
+      },
+      {
+        "element": ".books__list > li:nth-child(5) .book-card[0]",
+        "field": "rect.y",
+        "before": 746.4,
+        "after": 572.8
+      },
+      {
+        "element": ".books__list > li:nth-child(5) .book-card[0]",
+        "field": "pixel.surface",
+        "before": "rgb(255, 255, 255)",
+        "after": "rgb(251, 251, 251)"
+      },
+      {
+        "element": ".books__list > li:nth-child(6) .book-card[0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": ".books__list > li:nth-child(1) .book-card[0]",
+        "field": "rect.height",
+        "before": 120.8,
+        "after": 97.2
+      },
+      {
+        "element": ".books__list > li:nth-child(1) .book-card[0]",
+        "field": "rect.y",
+        "before": 263.2,
+        "after": 184
+      },
+      {
+        "element": ".books__list > li:nth-child(1) .book-card[0]",
+        "field": "pixel.surface",
+        "before": "rgb(255, 255, 255)",
+        "after": "rgb(251, 251, 251)"
+      },
+      {
+        "element": "[data-testid=book-filter-bar][0]",
+        "field": "rect.y",
+        "before": 107.2,
+        "after": 48
+      },
+      {
+        "element": "[data-testid=book-filter-bar][0]",
+        "field": "color",
+        "before": "rgb(85, 93, 109)",
+        "after": "rgb(26, 28, 32)"
+      },
+      {
+        "element": ".list-header[0]",
+        "field": "rect.height",
+        "before": 67.2,
+        "after": 48
+      },
+      {
+        "element": ".list-header[0]",
+        "field": "rect.y",
+        "before": 16,
+        "after": 0
+      },
+      {
+        "element": ".list-header[0]",
+        "field": "pixel.surface",
+        "before": "rgb(255, 255, 255)",
+        "after": "rgb(219, 220, 224)"
+      },
+      {
+        "element": ".books__list > li:nth-child(4) .book-card[0]",
+        "field": "(요소)",
+        "before": "있었음",
+        "after": null
+      }
+    ]
+  }
+}

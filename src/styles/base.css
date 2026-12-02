@@ -1,0 +1,169 @@
+/* 앱 공통 바탕 — 값은 SEED 토큰만 */
+html, body { margin: 0; background: var(--seed-color-bg-layer-default); word-break: keep-all; overflow-wrap: break-word; color: var(--seed-color-fg-neutral); font-family: var(--seed-font-family); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+.num { font-variant-numeric: tabular-nums; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* 앱 셸 — 높이 100dvh 고정 · 본문만 내부 스크롤 · 탭바(또는 사이드바)는 본문 옆에 놓인다 (겹치지 않는다) */
+.shell {
+  position: relative; box-sizing: border-box; height: 100dvh; overflow: hidden; display: flex; flex-direction: column;
+  max-width: var(--layout-content-max-width); margin-inline: auto; background: var(--seed-color-bg-layer-default);
+  /* 본문 안 겹침 순서(z-index)는 이 셸 안에서만 — 시트 · 팝업 · 딤이 항상 위에 쌓인다 (rv-02) */
+  isolation: isolate;
+}
+.shell__main { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.shell__main::-webkit-scrollbar { display: none; }
+.shell__main--nav { display: flex; flex-direction: column; box-sizing: border-box; }
+
+/* 화면 좌우 padding 은 최상위 컨테이너에 한 번만 */
+/* 폭 767 이하: 모든 화면이 가운데 한 열(상자 --op-column-box · 안 여백 x4 → 내용 min(592, 폭 − 32)) · 768~ 는 아래 미디어쿼리에서 풀린다 (design-rules 0-6d) */
+.screen { box-sizing: border-box; width: 100%; max-width: var(--op-column-box); margin-inline: auto; padding-inline: var(--seed-dimension-spacing-x-global-gutter); padding-top: var(--seed-dimension-x4); }
+/* 메인 상단 바가 맨 위(y 0)에 서는 화면 — 위 여백은 바가 대신한다 (design-rules 0-4a) */
+.screen.screen--bar { padding-top: 0; }
+.screen--grow { flex: 1 0 auto; display: flex; flex-direction: column; }
+.screen .screen__title { margin-bottom: var(--seed-dimension-x5); }
+
+/* 표지 — 모든 목록에서 같은 비율(400:580) · 같은 모서리 · 안쪽 얇은 테두리 + 바깥 그림자(흰 표지도 바탕과 구분) */
+.cover {
+  position: relative; display: block; flex: none; aspect-ratio: 400 / 580; overflow: hidden;
+  border-radius: var(--seed-radius-r1); background: var(--seed-color-bg-neutral-weak); box-shadow: var(--seed-shadow-s1);
+}
+.cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cover::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--seed-color-stroke-neutral-muted); pointer-events: none; }
+/* 표지 없는 자리: 표지와 같은 크기의 표지 모양 하나 — 면 bg-neutral-weak · 왼쪽 책등 띠 · 가운데 책 윤곽 선 아이콘(x5) · 그림자 없음 (design-rules 0-1d) */
+.cover:has(> .cover__none) { box-shadow: none; }
+.cover__none {
+  display: grid; place-items: center; width: 100%; height: 100%; color: var(--seed-color-fg-neutral-subtle);
+  background: linear-gradient(90deg, var(--seed-color-bg-neutral-weak-pressed) 0 var(--seed-dimension-x1_5), var(--seed-color-bg-neutral-weak) var(--seed-dimension-x1_5) 100%);
+}
+.cover__none svg { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+
+/* 눌림 · 포커스 — 조작 요소 공통 */
+.pressable { cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), background-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.pressable:active { transform: scale(0.98); }
+.pressable:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+/* 포커스 링은 키보드로 옮겼을 때만 — 앱 전체 한 규칙 (design-rules 0-5a). SEED 가 켜는 [data-focus-visible] 가 포인터 누름 뒤 코드의 focus() 호출 등으로 붙어도 :focus-visible 이 아니면 링 색을 지운다 (키보드로 올 때는 :focus-visible 이 맞아 링이 그대로 보인다) */
+:is(.seed-chip__root, .seed-tabs__trigger, .seed-toggle-button, .seed-action-chip, .seed-segmented-control__item, .pressable, button, a)[data-focus-visible]:not(:focus-visible) { outline-color: transparent; }
+:is(.seed-chip__root, .seed-tabs__trigger, .seed-toggle-button, .seed-action-chip, .seed-segmented-control__item) { -webkit-tap-highlight-color: transparent; }
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pop { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+@keyframes col-center { from { opacity: 0; transform: translateX(calc(var(--seed-dimension-x8) * -1)); } to { opacity: 1; transform: none; } }
+@keyframes drop-in { from { opacity: 0; transform: translateY(calc(var(--seed-dimension-x2) * -1)); } to { opacity: 1; transform: none; } }
+
+@media (min-width: 768px) {
+  .screen { max-width: none; margin-inline: 0; padding-inline: var(--seed-dimension-x6); }
+}
+@media (min-width: 1024px) {
+  .shell { flex-direction: row-reverse; }
+}
+
+/* 움직임 줄이기: 이동 · 크기 모션은 끄고 투명도만 짧게 */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: var(--seed-duration-d2) !important; transition-duration: var(--seed-duration-d2) !important; }
+  .pressable:active { transform: none; }
+}
+
+/* 보조 화면(의견 · 소개 · 약관) 위쪽 뒤로 */
+.sub-top { padding: var(--seed-dimension-x2) var(--seed-dimension-x2) 0; }
+
+/* 상태 주소(?state=)로 연 화면 — 들어오기 모션을 건너뛰고 끝난 모습으로 (motion.md 4장) */
+html[data-instant] *, html[data-instant] *::before, html[data-instant] *::after { animation-duration: 0s !important; animation-delay: 0s !important; transition-duration: 0s !important; transition-delay: 0s !important; }
+/* 예외: 스크롤 구동 옅어짐(panel-fade)은 시간 모션이 아니라 스크롤 위치를 따르는 가장자리 표시라 끄지 않는다 — 캡처에서도 「내용이 이어짐」 신호가 남는다 (rv-117) */
+html[data-instant] .seed-bottom-sheet__body:has(> .manage--sheet) { animation-duration: auto !important; animation-delay: 0s !important; }
+html[data-instant] .books__panel, html[data-instant] .hist__panel { animation-duration: 0s, auto !important; animation-delay: 0s !important; }
+
+/* UI 글리프 기본 크기 */
+.glyph { display: block; width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); flex: none; }
+
+/* 시트 · 모달 제목 */
+.sheet-title { margin-bottom: var(--seed-dimension-x4); font-size: var(--seed-font-size-t6); line-height: var(--seed-line-height-t6); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+
+/* ---- SEED 겹침 부품 범위 덮어쓰기 (카탈로그 밖 — design-rules 10절) ---- */
+/* 시트 · 대화상자 · 딤이 본문(탭바 · 고정 막대 · 검색창)을 모두 덮고, 대화상자는 그 아래 시트도 덮는다 (rv-02) */
+:root .seed-content-dialog__backdrop { z-index: 4; /* z: SEED 포털 층 — design-rules 0-10k */ }
+:root .seed-content-dialog__positioner { z-index: 5; /* z: SEED 포털 층 — design-rules 0-10k */ }
+/* SEED 시트 본문이 글자 단위로 줄을 바꿔 한국어 단어가 끊긴다 — 어절 단위로 (rv-05) */
+:root .seed-bottom-sheet__content, :root .seed-content-dialog__content, :root .seed-inline-banner__root, :root .seed-help-bubble__content {  word-break: keep-all; overflow-wrap: break-word; }
+.seed-bottom-sheet__content, .seed-content-dialog__content, .seed-inline-banner__root, .seed-help-bubble__content { word-break: keep-all; overflow-wrap: break-word; }
+/* 취소 · 삭제처럼 되돌릴 수 없는 버튼 사이에 간격 (rv-14) */
+:root .seed-content-dialog__footer { gap: var(--seed-dimension-x2); }
+
+/* 선택 시트 공통 틀(rv-03): 손잡이 · 위 여백 x6 · 제목 ↔ 내용 x4 · 닫기(우상단) — 일괄 상태 · 설정 제공자 선택이 같이 쓴다 */
+.sheet-frame { padding-top: 0; }
+/* modal 머리 B 꼴 (design-rules 0-6a): 높이 56 · 제목 18/700 가운데 · 오른쪽 X(보이는 28 · 눌림 48 · 세로 가운데 28) */
+:root .sheet-frame .sheet-title { display: flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: var(--seed-dimension-x14); margin: 0 0 var(--seed-dimension-x2); padding: 0 var(--seed-dimension-x12); text-align: center; font-size: var(--seed-font-size-t6); line-height: var(--seed-line-height-t6); font-weight: var(--seed-font-weight-bold); }
+:root .seed-bottom-sheet__content:has(.sheet-frame) .seed-bottom-sheet__closeButton { top: calc((var(--seed-dimension-x14) - var(--seed-dimension-x7)) / 2); }
+
+/* 하위 화면 공통 머리: 뒤로 아이콘(눌림 44 이상) + 제목 (rv-09) */
+.sub-bar.sticky-head { padding-bottom: 0; } /* 본문이 바 밑으로 들어갈 때만 아래 1px(StickyHead · 0-6a) */
+/* 머리 안쪽은 단일 열과 같은 열 · 같은 기준선 — 뒤로 아이콘은 열 왼쪽 선에 서고 눌림 영역만 밖으로 번진다 (rv-26 · ui-detail:D) */
+.sub-bar__in { box-sizing: border-box; display: flex; align-items: center; gap: var(--seed-dimension-x1); width: 100%; min-height: var(--seed-dimension-x14); max-width: var(--op-column-box); margin-inline: auto; padding: 0 var(--seed-dimension-spacing-x-global-gutter); }
+.sub-bar__back { margin-left: calc(var(--seed-dimension-x3) * -1); display: inline-grid; place-items: center; flex: none; width: var(--seed-dimension-x12); height: var(--seed-dimension-x12); padding: 0; border: 0; border-radius: var(--seed-radius-r3); background: none; color: var(--seed-color-fg-neutral); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), background-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.sub-bar__back:active { transform: scale(0.94); background: var(--seed-color-bg-layer-default-pressed); }
+.sub-bar__back:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
+@media (prefers-reduced-motion: reduce) { .sub-bar__back:active { transform: none; } }
+
+/* 단일 열 화면(로그인 · 마이 · 설정 · 의견 · 소개 · 약관)의 넓은 화면: 열 최대 폭 · 가운데 정렬 (rv-10) */
+.screen--col { width: 100%; max-width: var(--op-column-box); margin-inline: auto; }
+@media (min-width: 768px) { .sub-bar__in { padding-inline: var(--seed-dimension-x6); } }
+
+/* 넘칠 때만 아래 끝이 옅어지고(스크롤 타임라인) 끝에 닿으면 사라진다 — 넘치지 않으면 타임라인이 꺼져 옅어지지 않는다 */
+@keyframes panel-fade {
+  from { mask-size: 100% calc(100% - var(--seed-dimension-x8)), 100% var(--seed-dimension-x8); }
+  to { mask-size: 100% 100%, 100% 0; }
+}
+
+/* 768~ 패널 자리 — idle 안내(아이콘 원 · 제목 · 설명 · 다음 행동은 있을 때만) · 로딩 자리표시(패널 모양) (design-rules 1-1b · 1-4) */
+/* 컨테이너 안 좌우 내용 여백 — 하나의 불변식 (design-rules 1-1f): 컨테이너(패널 · 창 · 시트)는 좌우 padding 0 · 안 부품만 이 변수 하나를 읽는다. 기본 x4 · 패널 768~ x5 · 패널 높이 ≤ 820 x4 · 창의 가운데 열은 .inset-column 래퍼가 만든다 */
+:root { --op-container-inset-x: var(--seed-dimension-x4); --op-column-box: calc(var(--seed-dimension-x16) + var(--seed-dimension-x16) + var(--seed-dimension-x16) + var(--seed-dimension-x16) + var(--seed-dimension-x16) + var(--seed-dimension-x16) + var(--seed-dimension-x16) + var(--seed-dimension-x16) + var(--seed-dimension-x16) + var(--seed-dimension-x6) + var(--seed-dimension-x6)); }
+/* 히스토리 「메모」 보기 — 붙는 월 머리의 높이(글 한 줄 + 위 x2 + 아래 x2) · 포커스 · 스크롤 복원 · 강조 이동 때 줄이 붙은 머리 밑에 가려지지 않게 위 여유 = 붙은 머리 + x2 (design-rules 0-8a)
+   스크롤하는 곳은 앱 셸 본문(.shell__main) 이라 같은 값을 둘 다에 건다 */
+:root { --op-feed-sticky-h: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); }
+/* 글자 크게(150%)에서는 t4 줄 높이 + x4 가 44 보다 커져 월 머리 상자가 따라 커진다(design-rules 0-10e · max) — 변수 정의는 calc 만 허용이라 max() 는 쓰는 곳에서 한다 */
+:root:has(.memo-feed), .shell__main:has(.memo-feed) { scroll-padding-top: calc(max(var(--op-feed-sticky-h), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))) + var(--seed-dimension-x2)); }
+/* 메모 찾기 — 검색 머리(검색 줄 56 + 「메모 n개」 칸 t3 줄 높이 + x4 = 90)의 높이. 검색 중 월 머리는 이 아래에 붙고 scroll-padding-top 은 그 위에 월 머리 + x2 를 더한다 (design-rules 0-10b · 0-10h) */
+:root { --op-search-head-h: calc(var(--seed-dimension-x14) + var(--seed-line-height-t3) + var(--seed-dimension-x4)); }
+:root:has(.memo-feed--search), .shell__main:has(.memo-feed--search) { scroll-padding-top: calc(var(--op-search-head-h) + max(var(--op-feed-sticky-h), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))) + var(--seed-dimension-x2)); }
+@media (min-width: 768px) { .books__panel, .hist__panel { --op-container-inset-x: var(--seed-dimension-x5); } }
+@media (min-width: 768px) and (max-height: 820px) { .books__panel, .hist__panel { --op-container-inset-x: var(--seed-dimension-x4); } }
+/* 패널 안 push 줄(메모 목록 · 쓰기 · 책 관리 뒤로) — 패널 윗선에서 바로 시작 · 위 안 여백은 이 줄(56)이 대신한다 (design-rules 0-6a) */
+@media (min-width: 768px) { .books__panel:has(.manage__back-row, .memo-flow[data-variant="panel"]), .hist__panel:has(.manage__back-row, .memo-flow[data-variant="panel"]) { padding-top: 0; } }
+aside.panel-idle, .panel-idle-sk, .panel-sk { padding-inline: var(--op-container-inset-x); }
+/* 가운데 열 래퍼 — 바깥(전폭 · 바탕 · 구분선 · padding-inline 0) 안에서 내용을 열 480(안 여백 x4 → 내용 448) 가운데에 세운다. 컨테이너 종류를 가리지 않는다 (design-rules 1-1f) */
+.inset-column { box-sizing: border-box; width: 100%; max-width: var(--op-column-box); margin-inline: auto; padding-inline: var(--op-container-inset-x); }
+.panel-idle { align-items: center; gap: var(--seed-dimension-x3); text-align: center; word-break: keep-all; text-wrap: balance; }
+.panel-idle__ico { display: grid; place-items: center; width: var(--seed-dimension-x16); height: var(--seed-dimension-x16); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); animation: pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both; }
+.panel-idle__ico svg { width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); }
+.panel-idle__desc { margin-bottom: var(--seed-dimension-x1); }
+.panel-idle-sk { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x3); padding-block: var(--seed-dimension-x4); }
+.panel-sk { display: flex; flex-direction: column; gap: var(--seed-dimension-x6); }
+.panel-sk__head { display: flex; gap: var(--seed-dimension-x4); align-items: flex-start; }
+.panel-sk__cover { flex: none; width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x12)); aspect-ratio: 400 / 580; overflow: hidden; border-radius: var(--seed-radius-r1); }
+.panel-sk__meta { flex: 1; display: flex; flex-direction: column; gap: var(--seed-dimension-x2); padding-top: var(--seed-dimension-x1); }
+.panel-sk__block { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+@media (prefers-reduced-motion: reduce) { .panel-idle__ico { animation-name: fade; animation-duration: var(--seed-duration-d2); } }
+
+/* ── 공통 입력 칸 — 포커스 선 (앱 전체 한 값 · design-rules 0-5) ──
+   SEED 기본 포커스 선(2px stroke-neutral-contrast · 굵은 검정으로 읽힘)을 1px stroke-neutral-solid 로 덮는다. 칸마다 따로 덮지 않는다 —
+   메모 3칸 · 한 줄 평 · 검색 · ISBN · 의견 칸과 앞으로 생길 모든 TextField 가 같은 선이다. 기본 선은 SEED 그대로(1px stroke-neutral-weak). 오류(빨강)는 그대로 둔다 */
+.seed-text-input__root.seed-text-input__root--variant_outline::after { transition: border-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.seed-text-input__root.seed-text-input__root--variant_outline:not(:is([data-readonly], [data-invalid], :invalid)):is(:focus, [data-focus])::after { border-width: 1px; border-color: var(--seed-color-stroke-neutral-solid); }
+.sub-bar__in > h1 { flex: 1; min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* 눌림 영역 44 — 보이는 크기(SEED 40 · 32 · 28)는 두고 눌림만 위아래로 넓힌다 (design-rules 0-6e · .pressable 공통 규칙 한 곳). 이웃 눌림과 겹치면 이웃 쪽 규칙이 반으로 나눈다 */
+:is(.seed-action-button--size_medium, .seed-action-button--size_small, .seed-action-button--size_xsmall) { position: relative; }
+.seed-action-button--size_medium::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x0_5) * -1); }
+.seed-action-button--size_small::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x1) * -1); }
+.seed-action-button--size_xsmall::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x1_5) * -1); }
+
+/* 시트 · 가운데 창 · 책 관리 창 본문도 셸 · 패널과 같이 일반 스크롤바를 숨긴다 (design-rules 0-6h md2-07) — 메모 본문의 scrollbar-gutter 는 칸 안 글 정렬용이라 그대로 */
+.seed-bottom-sheet__body, .seed-content-dialog__content, .seed-content-dialog__body { scrollbar-width: none; }
+.seed-bottom-sheet__body::-webkit-scrollbar, .seed-content-dialog__content::-webkit-scrollbar, .seed-content-dialog__body::-webkit-scrollbar { display: none; }
+/* 테두리(1px)가 있는 외곽선 버튼은 눌림 기준 상자가 테두리 안쪽이라 위아래로 1px 더 넓힌다 */
+:is(.seed-action-button--variant_neutralOutline, .seed-action-button--variant_brandOutline).seed-action-button--size_medium::after { inset-block: calc(var(--seed-dimension-x0_5) * -1 - 1px); }
+:is(.seed-action-button--variant_neutralOutline, .seed-action-button--variant_brandOutline).seed-action-button--size_small::after { inset-block: calc(var(--seed-dimension-x1) * -1 - 1px); }
+:is(.seed-action-button--variant_neutralOutline, .seed-action-button--variant_brandOutline).seed-action-button--size_xsmall::after { inset-block: calc(var(--seed-dimension-x1_5) * -1 - 1px); }

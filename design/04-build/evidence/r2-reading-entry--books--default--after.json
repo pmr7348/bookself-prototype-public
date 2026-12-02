@@ -1,0 +1,39 @@
+{
+ "tool": "playwright-adhoc",
+ "route": "books.default?variant=reading-*",
+ "results": [
+  {
+   "w": 360,
+   "v": "reading-1234",
+   "text": "지금 읽는 중 1,234권",
+   "n": "1,234",
+   "h": 44,
+   "labelH": 19,
+   "r": 344,
+   "inner": 360,
+   "lines": 1
+  },
+  {
+   "w": 360,
+   "v": "reading-12345",
+   "text": "지금 읽는 중 12,345권",
+   "n": "12,345",
+   "h": 44,
+   "labelH": 19,
+   "r": 168.671875,
+   "inner": 360,
+   "lines": 1
+  },
+  {
+   "w": 375,
+   "v": "reading-1234",
+   "text": "지금 읽는 중 1,234권",
+   "n": "1,234",
+   "h": 44,
+   "labelH": 19,
+   "r": 359,
+   "inner": 375,
+   "lines": 1
+  }
+ ]
+}

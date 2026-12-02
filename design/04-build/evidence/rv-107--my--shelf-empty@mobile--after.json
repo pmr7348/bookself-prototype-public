@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-107",
+  "phase": "after",
+  "screen": "my",
+  "state": "shelf-empty",
+  "overlay": null,
+  "url": "/my?state=shelf-empty",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:1815912fab16bbec35d8642e2cf5055f681cf8cb9875622183e5379a2ff18ff1",
+  "measuredAt": "2026-11-18T14:18:37.795Z",
+  "screenshot": "design/04-build/evidence/rv-107--my--shelf-empty@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".profile-card__art",
+      "index": 0,
+      "tag": "span.profile-card__art",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 259,
+        "y": 154,
+        "width": 88,
+        "height": 62.8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.profile-card__art",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.profile-card__face"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 265,
+            "y": 185.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 255,
+            "y": 185.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

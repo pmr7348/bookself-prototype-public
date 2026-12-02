@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-09",
+  "phase": "audit",
+  "screen": "feedback",
+  "state": "default",
+  "overlay": null,
+  "url": "/feedback?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:1772b0e5f75fd14bf7650d21dd725b96d49a53f8620924380fa619a413be0039",
+  "measuredAt": "2026-11-09T13:27:24.530Z",
+  "screenshot": "design/04-build/evidence/rv-09--feedback--default@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".sub-top button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "뒤로",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "width": 52.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(247, 248, 249)",
+        "from": "div.shell.shell--bare"
+      },
+      "surface": "rgb(247, 248, 249)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 26
+          },
+          "rgb": "rgb(247, 248, 249)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 26
+          },
+          "rgb": "rgb(247, 248, 249)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 16.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

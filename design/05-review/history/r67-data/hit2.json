@@ -1,0 +1,62 @@
+[
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "닫기 X",
+  "i": 0,
+  "vis": [
+   28,
+   28
+  ],
+  "hitH": 44.5,
+  "hitW": 44.5,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": "bulk-status-sheet",
+  "name": "시트 닫기 X",
+  "i": 0,
+  "vis": [
+   28,
+   28
+  ],
+  "hitH": 44.5,
+  "hitW": 44.5,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "memo-list",
+  "st": "default",
+  "ov": null,
+  "name": "뒤로",
+  "i": 0,
+  "vis": [
+   48,
+   48
+  ],
+  "hitH": 48.5,
+  "hitW": 48.5,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "settings",
+  "st": "default",
+  "ov": null,
+  "name": "뒤로",
+  "i": 0,
+  "vis": [
+   48,
+   48
+  ],
+  "hitH": 48.5,
+  "hitW": 48.5,
+  "text": ""
+ }
+]

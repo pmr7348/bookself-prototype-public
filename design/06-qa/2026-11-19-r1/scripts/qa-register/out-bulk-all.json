@@ -1,0 +1,472 @@
+{
+ "QR-15": {
+  "before": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 10
+   },
+   "queue": [
+    "97911942113702",
+    "97911942115074",
+    "97911942116444"
+   ],
+   "history": {
+    "total": 10,
+    "price": 148100,
+    "years": [
+     "2025:6",
+     "2024:3",
+     "2023:1"
+    ]
+   }
+  },
+  "none": {
+   "applyDisabled": true,
+   "bar": "전체 선택 0권 선택"
+  },
+  "partial": "전체 선택 2권 선택",
+  "choices": [
+   "내 책 · 읽음",
+   "내 책 · 읽기 전",
+   "빌린 책 · 대여중",
+   "살 책"
+  ],
+  "shotChoices": "evidence/register/QR-15-choices.png",
+  "rows": [
+   "돈의 흐름을 읽는 법 내 책 · 읽음",
+   "우주를 여행하는 아이 문소희",
+   "생각의 정원 내 책 · 읽음"
+  ],
+  "btn": "2권 등록",
+  "afterUnpick": {
+   "rows": [
+    "돈의 흐름을 읽는 법 내 책 · 읽음",
+    "우주를 여행하는 아이 문소희",
+    "생각의 정원 배준서"
+   ],
+   "btn": "1권 등록"
+  },
+  "done": "2권을 등록했어요! 서재에 모두 담았어요 목록에서 보기 되돌리기",
+  "after": {
+   "counts": {
+    "own": 10,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 12
+   },
+   "queue": [
+    "97911942115074"
+   ],
+   "history": {
+    "total": 12,
+    "price": 188900,
+    "years": [
+     "2026:2",
+     "2025:6",
+     "2024:3",
+     "2023:1"
+    ]
+   }
+  },
+  "lib": [
+   "97911942116444:own/done",
+   "97911942113702:own/done",
+   "97911942102742:own/reading"
+  ],
+  "view": {
+   "url": "http://localhost:5182/books",
+   "count": "내 책 10권",
+   "tab": "tab-own"
+  },
+  "books": {
+   "shelf": "12 권",
+   "reading": "읽는 책 5권",
+   "own": "내 책 10권",
+   "borrowed": "빌린 책 2권",
+   "wish": "살 책 0권"
+  },
+  "my": {
+   "own": "내 책 10권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 2권, 빌린 책 탭으로 이동",
+   "wish": "살 책 0권, 살 책 탭으로 이동",
+   "reading": "읽는 책 5권, 읽는 책 탭으로 이동"
+  },
+  "history": {
+   "summary": "총 등록 2023.05부터 기록 중 12 권 정가 기준 누적 금액 188,900원",
+   "empty": false
+  },
+  "registerAfter": null
+ },
+ "QR-16": {
+  "before": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 10
+   },
+   "queue": [
+    "97911942113702",
+    "97911942115074",
+    "97911942116444"
+   ],
+   "history": {
+    "total": 10,
+    "price": 148100,
+    "years": [
+     "2025:6",
+     "2024:3",
+     "2023:1"
+    ]
+   }
+  },
+  "readyRows": [
+   "돈의 흐름을 읽는 법 빌린 책 · 대여중",
+   "우주를 여행하는 아이 빌린 책 · 대여중",
+   "생각의 정원 빌린 책 · 대여중"
+  ],
+  "done": "3권을 등록했어요! 서재에 모두 담았어요 목록에서 보기 되돌리기",
+  "navOnDone": false,
+  "shotDone": "evidence/register/QR-16-done.png",
+  "mid": {
+   "counts": {
+    "own": 8,
+    "borrowed": 5,
+    "wish": 0,
+    "reading": 8,
+    "total": 13
+   },
+   "queue": [],
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2026:3",
+     "2025:6",
+     "2024:3",
+     "2023:1"
+    ]
+   }
+  },
+  "undoToast": "등록을 취소했어요",
+  "afterUndo": {
+   "rows": [
+    "돈의 흐름을 읽는 법 빌린 책 · 대여중",
+    "우주를 여행하는 아이 빌린 책 · 대여중",
+    "생각의 정원 빌린 책 · 대여중"
+   ],
+   "bar": "전체 선택 3권 선택",
+   "btn": "3권 등록"
+  },
+  "shotUndo": "evidence/register/QR-16-after-undo.png",
+  "afterApi": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 10
+   },
+   "queue": [
+    "97911942113702",
+    "97911942115074",
+    "97911942116444"
+   ],
+   "history": {
+    "total": 10,
+    "price": 148100,
+    "years": [
+     "2025:6",
+     "2024:3",
+     "2023:1"
+    ]
+   }
+  },
+  "restored": true,
+  "queueAfterUndo": [
+   "돈의 흐름을 읽는 법 강태오 상태 고르기",
+   "우주를 여행하는 아이 문소희 상태 고르기",
+   "생각의 정원 배준서 상태 고르기"
+  ],
+  "books": {
+   "shelf": "10 권",
+   "reading": "읽는 책 5권",
+   "own": "내 책 8권",
+   "borrowed": "빌린 책 2권",
+   "wish": "살 책 0권"
+  },
+  "my": {
+   "own": "내 책 8권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 2권, 빌린 책 탭으로 이동",
+   "wish": "살 책 0권, 살 책 탭으로 이동",
+   "reading": "읽는 책 5권, 읽는 책 탭으로 이동"
+  },
+  "history": {
+   "summary": "총 등록 2023.05부터 기록 중 10 권 정가 기준 누적 금액 148,100원",
+   "empty": false
+  }
+ },
+ "QR-23": {
+  "back": {
+   "stage": false,
+   "undo": false,
+   "scanner": true
+  },
+  "browserBack": {
+   "url": "http://localhost:5182/books",
+   "stage": false
+  }
+ },
+ "QR-24": {
+  "doubleUndo": {
+   "before": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 10
+   },
+   "after": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 10
+   },
+   "queue": [
+    "97911942113702",
+    "97911942115074",
+    "97911942116444"
+   ],
+   "rows": [
+    "돈의 흐름을 읽는 법 내 책 · 읽음",
+    "우주를 여행하는 아이 내 책 · 읽음",
+    "생각의 정원 내 책 · 읽음"
+   ],
+   "toasts": [
+    "등록을 취소했어요"
+   ]
+  },
+  "EXCEPTION": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('queue-entry')\u001b[22m\n"
+ },
+ "QR-25": {
+  "doubleClick": {
+   "bulkPosts": 2,
+   "done": "3권을 등록했어요! 서재에 모두 담았어요 목록에서 보기 되돌리기",
+   "counts": {
+    "own": 11,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 13
+   },
+   "history": 13,
+   "lib": 13
+  },
+  "failure": {
+   "toasts": [],
+   "done": false,
+   "stillSelect": true,
+   "btnDisabled": false,
+   "api": {
+    "counts": {
+     "own": 8,
+     "borrowed": 2,
+     "wish": 0,
+     "reading": 5,
+     "total": 10
+    },
+    "queue": [
+     "97911942113702",
+     "97911942115074",
+     "97911942116444"
+    ],
+    "history": {
+     "total": 10,
+     "price": 148100,
+     "years": [
+      "2025:6",
+      "2024:3",
+      "2023:1"
+     ]
+    }
+   }
+  },
+  "shotFail": "evidence/register/QR-25-bulk-fail.png",
+  "errors": [
+   "ApiError: HTTP 500"
+  ]
+ },
+ "QR-26": {
+  "EXCEPTION": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('queue-entry')\u001b[22m\n"
+ },
+ "QR-27": {
+  "failure": {
+   "toasts": [
+    "저장하지 못했어요\n다시 시도"
+   ],
+   "sheet": false,
+   "entry": null,
+   "api": {
+    "counts": {
+     "own": 8,
+     "borrowed": 2,
+     "wish": 3,
+     "reading": 5,
+     "total": 13
+    },
+    "queue": [],
+    "history": {
+     "total": 13,
+     "price": 203900,
+     "years": [
+      "2025:9",
+      "2024:3",
+      "2023:1"
+     ]
+    }
+   }
+  },
+  "shot": "evidence/register/QR-27-register-fail.png",
+  "retry": {
+   "toasts": [
+    "내 책으로 등록했어요\n목록에서 보기"
+   ],
+   "api": {
+    "counts": {
+     "own": 9,
+     "borrowed": 2,
+     "wish": 3,
+     "reading": 5,
+     "total": 14
+    },
+    "queue": [],
+    "history": {
+     "total": 14,
+     "price": 219700,
+     "years": [
+      "2026:1",
+      "2025:9",
+      "2024:3",
+      "2023:1"
+     ]
+    }
+   }
+  }
+ },
+ "QR-22": {
+  "before": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 10
+   },
+   "queue": [
+    "97911942113702",
+    "97911942115074",
+    "97911942116444"
+   ],
+   "history": {
+    "total": 10,
+    "price": 148100,
+    "years": [
+     "2025:6",
+     "2024:3",
+     "2023:1"
+    ]
+   }
+  },
+  "readyRows": [
+   "돈의 흐름을 읽는 법 내 책 · 읽음",
+   "우주를 여행하는 아이 내 책 · 읽음",
+   "생각의 정원 내 책 · 읽음"
+  ],
+  "done": "3권을 등록했어요! 서재에 모두 담았어요 목록에서 보기 되돌리기",
+  "navOnDone": false,
+  "shotDone": "evidence/register/QR-22-done.png",
+  "mid": {
+   "counts": {
+    "own": 11,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 13
+   },
+   "queue": [],
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2026:3",
+     "2025:6",
+     "2024:3",
+     "2023:1"
+    ]
+   }
+  },
+  "undoToast": "등록을 취소했어요",
+  "afterUndo": {
+   "rows": [
+    "돈의 흐름을 읽는 법 내 책 · 읽음",
+    "우주를 여행하는 아이 내 책 · 읽음",
+    "생각의 정원 내 책 · 읽음"
+   ],
+   "bar": "전체 선택 3권 선택",
+   "btn": "3권 등록"
+  },
+  "shotUndo": "evidence/register/QR-22-after-undo.png",
+  "afterApi": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 0,
+    "reading": 5,
+    "total": 10
+   },
+   "queue": [
+    "97911942113702",
+    "97911942115074",
+    "97911942116444"
+   ],
+   "history": {
+    "total": 10,
+    "price": 148100,
+    "years": [
+     "2025:6",
+     "2024:3",
+     "2023:1"
+    ]
+   }
+  },
+  "restored": true,
+  "queueAfterUndo": [
+   "돈의 흐름을 읽는 법 강태오 상태 고르기",
+   "우주를 여행하는 아이 문소희 상태 고르기",
+   "생각의 정원 배준서 상태 고르기"
+  ],
+  "books": {
+   "shelf": "10 권",
+   "reading": "읽는 책 5권",
+   "own": "내 책 8권",
+   "borrowed": "빌린 책 2권",
+   "wish": "살 책 0권"
+  },
+  "my": {
+   "own": "내 책 8권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 2권, 빌린 책 탭으로 이동",
+   "wish": "살 책 0권, 살 책 탭으로 이동",
+   "reading": "읽는 책 5권, 읽는 책 탭으로 이동"
+  },
+  "history": {
+   "summary": "총 등록 2023.05부터 기록 중 10 권 정가 기준 누적 금액 148,100원",
+   "empty": false
+  }
+ }
+}

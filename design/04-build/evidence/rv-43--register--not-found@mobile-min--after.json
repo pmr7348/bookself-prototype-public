@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-43",
+  "phase": "after",
+  "screen": "register",
+  "state": "not-found",
+  "overlay": null,
+  "url": "/register?state=not-found",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:634a536ca17bfc2623828289c56a871675f063f434f80a5dc7e4dba73d4dba41",
+  "measuredAt": "2026-11-11T11:51:45.308Z",
+  "screenshot": "design/04-build/evidence/rv-43--register--not-found@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": ".seed-inline-banner__description",
+      "index": 0,
+      "tag": "span.seed-inline-banner__description.seed-inline-banner__description--variant_warningWeak",
+      "text": "ISBN을 다시 확인하고 직접 입력해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 204,
+        "width": 263,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-inline-banner__description.seed-inline-banner__description--variant_warningWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-inline-banner__root.seed-inline-banner__root--variant_warningWeak"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 222
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 222
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-inline-banner__content",
+      "index": 0,
+      "tag": "div.seed-inline-banner__content.seed-inline-banner__content--variant_warningWeak",
+      "text": "책을 찾을 수 없어요ISBN을 다시 확인하고 직접 입력해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 202,
+        "width": 296,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-inline-banner__title.seed-inline-banner__title--variant_warningWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-inline-banner__root.seed-inline-banner__root--variant_warningWeak"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 222
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 222
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-70",
+  "phase": "after",
+  "screen": "register",
+  "state": "queue",
+  "overlay": null,
+  "url": "/register?state=queue",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:dffcb0ecf6ab4bede6d0a1dac50ee1426b266e2fc4caa1e5d5b15b23dfa018d7",
+  "measuredAt": "2026-11-12T13:05:02.882Z",
+  "screenshot": "design/04-build/evidence/rv-70--register--queue@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"queue-back\"]",
+      "index": 0,
+      "tag": "button.sub-bar__back",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 4,
+        "y": 24,
+        "width": 48,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.sub-bar__back",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 10,
+            "y": 48
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 56,
+            "y": 48
+          },
+          "rgb": "rgb(232, 232, 233)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.22
+      }
+    }
+  ]
+}

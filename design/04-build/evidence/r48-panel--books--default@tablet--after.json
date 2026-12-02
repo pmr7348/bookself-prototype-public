@@ -1,0 +1,161 @@
+{
+  "tool": "measure",
+  "tag": "r48-panel",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": null,
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:29b7a527595d2972b57773fecc8763f1f338aea517e015d9c5a943a1c686375c",
+  "measuredAt": "2026-11-22T15:20:20.203Z",
+  "screenshot": "design/04-build/evidence/r48-panel--books--default@tablet--after.png",
+  "elements": [
+    {
+      "selector": ".manage__cover",
+      "index": 0,
+      "tag": "span.cover.manage__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 37,
+        "width": 112,
+        "height": 162.4
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.manage__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 118.2
+          },
+          "rgb": "rgb(246, 220, 190)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 118.2
+          },
+          "rgb": "rgb(250, 250, 250)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.27
+      }
+    },
+    {
+      "selector": ".manage__info",
+      "index": 0,
+      "tag": "dl.manage__info.num",
+      "text": "정가 14,500원 등록일 2025.08.14",
+      "disabled": false,
+      "rect": {
+        "x": 445,
+        "y": 567.4,
+        "width": 278,
+        "height": 69
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "dt",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 451,
+            "y": 601.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 441,
+            "y": 601.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".manage__title",
+      "index": 0,
+      "tag": "h2.manage__title",
+      "text": "바다가 보이는 부엌",
+      "disabled": false,
+      "rect": {
+        "x": 573,
+        "y": 37,
+        "width": 132.8,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.manage__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "aside.books__panel"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 579,
+            "y": 49
+          },
+          "rgb": "rgb(244, 244, 244)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 569,
+            "y": 49
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/r48-panel--books--default@tablet--before.json",
+    "beforeCodeHash": "sha256:b1379db292c6c08529b2a34da4a98fb5e1eac22e46557f85fe5732005e136afa",
+    "changes": []
+  }
+}

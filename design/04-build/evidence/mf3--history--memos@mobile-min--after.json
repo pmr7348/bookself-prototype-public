@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "mf3",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos",
+  "overlay": null,
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:bb4b0d7ce2daeb099ce9f93c63c31b20b5b5c174ee94b72a74a907b3ee12c23a",
+  "measuredAt": "2026-11-30T10:29:31.586Z",
+  "screenshot": "design/04-build/evidence/mf3--history--memos@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": ".hist__toggle",
+      "index": 0,
+      "tag": "div.seed-segmented-control__root.hist__toggle",
+      "text": "등록 기록 메모",
+      "disabled": false,
+      "rect": {
+        "x": 136.7,
+        "y": 8,
+        "width": 207.3,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.hist__toggle-lbl",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.main-topbar.hist__head"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 142.7,
+            "y": 28
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 132.7,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.97,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": ".hist__toggle-ico",
+      "index": 0,
+      "tag": "span.hist__toggle-ico",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 152.7,
+        "y": 18,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.hist__toggle-ico",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "from": "div.seed-segmented-control__root.hist__toggle"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 157.7,
+            "y": 28
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 148.7,
+            "y": 28
+          },
+          "rgb": "rgb(243, 243, 243)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.97,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".hist__toggle-ico",
+      "index": 1,
+      "tag": "span.hist__toggle-ico",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 266.1,
+        "y": 18,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.hist__toggle-ico",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "from": "div.seed-segmented-control__root.hist__toggle"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 271.1,
+            "y": 28
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 262.1,
+            "y": 28
+          },
+          "rgb": "rgb(42, 48, 56)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.11,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=memo-find-field]",
+      "index": 0,
+      "tag": "button.memo-find__btn",
+      "text": "메모 찾기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 62,
+        "width": 328,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 84
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 84
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

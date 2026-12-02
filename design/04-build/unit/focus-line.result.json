@@ -1,0 +1,138 @@
+{
+  "verdict": "PASS",
+  "ranAt": "2026-11-27T05:01:24.139Z",
+  "rows": [
+    {
+      "field": "메모 본문 칸",
+      "url": "/memo-edit?state=default",
+      "idle": {
+        "focus": false,
+        "afterWidth": "2px",
+        "afterColor": "rgba(0, 0, 0, 0)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "rule": "기본 1px = stroke-neutral-weak"
+      },
+      "focused": {
+        "focus": true,
+        "afterWidth": "1px",
+        "afterColor": "rgb(85, 93, 109)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "ok": true
+      }
+    },
+    {
+      "field": "메모 챕터 칸",
+      "url": "/memo-edit?state=default",
+      "idle": {
+        "focus": false,
+        "afterWidth": "2px",
+        "afterColor": "rgba(0, 0, 0, 0)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "rule": "기본 1px = stroke-neutral-weak"
+      },
+      "focused": {
+        "focus": true,
+        "afterWidth": "1px",
+        "afterColor": "rgb(85, 93, 109)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "ok": true
+      }
+    },
+    {
+      "field": "메모 쪽수 칸",
+      "url": "/memo-edit?state=default",
+      "idle": {
+        "focus": false,
+        "afterWidth": "2px",
+        "afterColor": "rgba(0, 0, 0, 0)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "rule": "기본 1px = stroke-neutral-weak"
+      },
+      "focused": {
+        "focus": true,
+        "afterWidth": "1px",
+        "afterColor": "rgb(85, 93, 109)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "ok": true
+      }
+    },
+    {
+      "field": "검색 칸",
+      "url": "/search?state=default",
+      "idle": {
+        "focus": false,
+        "afterWidth": "2px",
+        "afterColor": "rgba(0, 0, 0, 0)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "rule": "기본 1px = stroke-neutral-weak"
+      },
+      "focused": {
+        "focus": true,
+        "afterWidth": "1px",
+        "afterColor": "rgb(85, 93, 109)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "ok": true
+      }
+    },
+    {
+      "field": "의견 남기기 칸",
+      "url": "/feedback?state=default",
+      "idle": {
+        "focus": false,
+        "afterWidth": "2px",
+        "afterColor": "rgba(0, 0, 0, 0)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "rule": "기본 1px = stroke-neutral-weak"
+      },
+      "focused": {
+        "focus": true,
+        "afterWidth": "1px",
+        "afterColor": "rgb(85, 93, 109)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "ok": true
+      }
+    },
+    {
+      "field": "등록 ISBN 직접 입력 칸",
+      "url": "/register?state=not-found",
+      "idle": {
+        "focus": false,
+        "afterWidth": "2px",
+        "afterColor": "rgba(0, 0, 0, 0)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "rule": "기본 1px = stroke-neutral-weak"
+      },
+      "focused": {
+        "focus": true,
+        "afterWidth": "1px",
+        "afterColor": "rgb(85, 93, 109)",
+        "insetShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+        "tokenSolid": "rgb(85, 93, 109)",
+        "tokenWeak": "rgb(220, 222, 227)",
+        "ok": true
+      }
+    }
+  ]
+}

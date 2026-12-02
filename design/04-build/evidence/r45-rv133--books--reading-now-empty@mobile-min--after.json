@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "r45-rv133",
+  "phase": "after",
+  "screen": "books",
+  "state": "reading-now-empty",
+  "overlay": null,
+  "url": "/books?state=reading-now-empty",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:674a0ee5fb3b19b78527725712ce21355b1ea45b109e89ee8cdf8a1bbe21c5d8",
+  "measuredAt": "2026-11-22T14:19:55.589Z",
+  "screenshot": "design/04-build/evidence/r45-rv133--books--reading-now-empty@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": ".empty-state__reason",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t4Regular",
+      "text": "읽는 중인 내 책도 대여중인 빌린 책도 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 58.8,
+        "y": 304,
+        "width": 242.4,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 64.8,
+            "y": 313.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 54.8,
+            "y": 313.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".empty-state__reason + p",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t4Regular",
+      "text": "내 책에서 읽을 책을 읽는 중으로 바꾸면 여기에 모여요",
+      "disabled": false,
+      "rect": {
+        "x": 40,
+        "y": 327,
+        "width": 280,
+        "height": 38
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t4Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 46,
+            "y": 346
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 36,
+            "y": 346
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=reading-now-empty-cta]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "내 책 보기",
+      "disabled": false,
+      "rect": {
+        "x": 124.7,
+        "y": 389,
+        "width": 110.5,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 130.7,
+            "y": 415
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 120.7,
+            "y": 415
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    }
+  ]
+}

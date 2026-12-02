@@ -1,0 +1,14 @@
+.feedback__page { display: flex; flex-direction: column; min-height: calc(100% - var(--seed-dimension-x12)); }
+.feedback { flex: 1; display: flex; flex-direction: column; gap: var(--seed-dimension-x3); padding-top: var(--seed-dimension-x4); padding-bottom: var(--seed-dimension-x6); }
+.feedback--sent { gap: 0; }
+.feedback textarea { min-height: calc(var(--seed-dimension-x16) * 3); }
+/* 의견 보낸 화면: 두 버튼 사이 간격 x2 (rv-72 · 규칙 간격) */
+.feedback--sent .empty-state__action { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+/* 이벤트 안내 ↔ 입력칸 한 묶음 — 안 간격 x2 (design-rules 1-14 A). 안내가 없으면(종료 · sent) 입력칸 하나 */
+.feedback__group { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.feedback__notice { text-wrap: pretty; }
+.feedback__notice-tag { margin-inline-end: var(--seed-dimension-x1); }
+/* 키보드 위 보이는 높이가 368 미만일 때(가로로 눕힌 태블릿)만 칸을 낮춘다 (1-14 A-3 ⑤) */
+.feedback[data-kb-short] textarea { min-height: calc(var(--seed-dimension-x16) * 2); max-height: calc(var(--seed-dimension-x16) * 2); }
+/* 포커스 때 scrollIntoView(nearest) 가 칸 블록 전체를 하단 고정 막대(.sticky-action · 스크롤 영역 안 sticky) 위로 올린다 — 막대 높이(77 = 윗선 1 + 안 위아래 x3 · x3 + 버튼 x13) + 아래 안전 영역 + x4 (1-14 A-3 ③) */
+.feedback__field { scroll-margin-bottom: calc(1px + var(--seed-dimension-x3) * 2 + var(--seed-dimension-x13) + var(--seed-safe-area-bottom) + var(--seed-dimension-x4)); }

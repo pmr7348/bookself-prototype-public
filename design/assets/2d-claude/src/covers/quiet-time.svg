@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="#EFE7DA"/>
+<rect x="26" y="26" width="348" height="528" fill="none" stroke="#8C7A62" stroke-width="1"/>
+<rect x="32" y="32" width="336" height="516" fill="none" stroke="#8C7A62" stroke-width=".5"/>
+<text x="200" y="200" font-family="'Noto Serif KR','Nanum Myeongjo','Batang','AppleMyungjo',serif" font-size="34" font-weight="700" fill="#3B3226" text-anchor="middle">고요한 시간에</text>
+<text x="200" y="248" font-family="'Noto Serif KR','Nanum Myeongjo','Batang','AppleMyungjo',serif" font-size="34" font-weight="700" fill="#3B3226" text-anchor="middle">대하여</text>
+<path d="M170 282h60" stroke="#8C7A62"/><circle cx="200" cy="282" r="3" fill="#8C7A62"/>
+<text x="200" y="318" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="400" fill="#6E604C" text-anchor="middle">바쁜 하루 속에서 나를 지키는 마흔 가지 방법</text>
+<text x="200" y="500" font-family="'Noto Serif KR','Nanum Myeongjo','Batang','AppleMyungjo',serif" font-size="15" font-weight="400" fill="#3B3226" text-anchor="middle" letter-spacing="4">오세린</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

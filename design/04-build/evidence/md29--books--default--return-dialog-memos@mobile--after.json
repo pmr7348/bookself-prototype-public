@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "md29",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "return-dialog-memos",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:14c7bfa944c0c65d369b4bdab17c2db3d650b25b113d659b3147d7fa22c8adf0",
+  "measuredAt": "2026-11-27T16:08:59.230Z",
+  "screenshot": "design/04-build/evidence/md29--books--default--return-dialog-memos@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=return-memo-note]",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t3Medium",
+      "text": "남긴 메모 2개도 지워져요",
+      "disabled": false,
+      "rect": {
+        "x": 42.8,
+        "y": 515,
+        "width": 289.5,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 48.8,
+            "y": 524
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 38.8,
+            "y": 524
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

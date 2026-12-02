@@ -1,0 +1,2682 @@
+{
+ "tool": "playwright (audit browser reproduction · ux-auditor)",
+ "tag": "r65-switch",
+ "phase": "audit",
+ "measuredAt": "2026-11-28T16:32:58.464Z",
+ "url": "http://localhost:5853/history?state=default (data-instant 제거 뒤 · 실사용 모션)",
+ "results": {
+  "360-no-preference": {
+   "tabToSwitch": {
+    "t": 1019,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-records",
+     "inToggle": true,
+     "focusVisible": true
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgb(94, 152, 254)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 140.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "tabCount": 1,
+   "arrowRight": {
+    "t0": 1026,
+    "samples": [
+     {
+      "t": 1054,
+      "indX": 140.7,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1074,
+      "indX": 142.8,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1107,
+      "indX": 162.7,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1139,
+      "indX": 196.2,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1169,
+      "indX": 210.3,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1201,
+      "indX": 229,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1232,
+      "indX": 237.9,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1273,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1309,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1330,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1357,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1389,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1421,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1452,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1483,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1514,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1546,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1577,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1608,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1640,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1671,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1703,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1734,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     }
+    ],
+    "final": {
+     "t": 1734,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-memos",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       false,
+       true
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 240.4,
+     "branch": "memos",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "arrowLeft": {
+    "samples": [
+     {
+      "t": 1786,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1813,
+      "indX": 231.1,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1845,
+      "indX": 201.6,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1876,
+      "indX": 170.8,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1906,
+      "indX": 152.1,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1938,
+      "indX": 143.2,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1970,
+      "indX": 141.3,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2021,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2049,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2079,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2111,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2142,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2175,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2203,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2234,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2265,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2297,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2328,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2359,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2391,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2421,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2452,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2483,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     }
+    ],
+    "final": {
+     "t": 2483,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-records",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       true,
+       false
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 140.7,
+     "branch": "records",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "nextTab": {
+    "t": 2519,
+    "active": {
+     "tag": "BUTTON",
+     "type": "button",
+     "testid": "year-shelf-toggle",
+     "inToggle": false,
+     "focusVisible": true
+    },
+    "ring": null,
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 140.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "shiftTabBack": {
+    "t": 2529,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-records",
+     "inToggle": true,
+     "focusVisible": true
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgb(94, 152, 254)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 140.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "rapidRightLeft": {
+    "samples": [
+     {
+      "t": 2656,
+      "indX": 192.1,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2686,
+      "indX": 178.5,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2718,
+      "indX": 150.5,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2749,
+      "indX": 141.2,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2772,
+      "indX": 140.7,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2795,
+      "indX": 140.7,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2826,
+      "indX": 140.7,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2857,
+      "indX": 140.7,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2900,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 2920,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 2950,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 2982,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3012,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3045,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3077,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3110,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3141,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3173,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3205,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3234,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3265,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3296,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3327,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3358,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3391,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3420,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3450,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     }
+    ],
+    "final": {
+     "t": 3450,
+     "active": {
+      "tag": "BODY",
+      "type": null,
+      "testid": null,
+      "inToggle": false,
+      "focusVisible": false
+     },
+     "ring": null,
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       true,
+       false
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 140.7,
+     "branch": "records",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "tabDuringSwap": {
+    "samples": [
+     {
+      "t": 3595,
+      "indX": 196.1,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3624,
+      "indX": 221.1,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3656,
+      "indX": 234.4,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3686,
+      "indX": 237.9,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3721,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3749,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3781,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3812,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3844,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3874,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3906,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3938,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3968,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3999,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 4032,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 4062,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 4092,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     }
+    ],
+    "final": {
+     "t": 4092,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-memos",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       false,
+       true
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 240.4,
+     "branch": "memos",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "mouseClickMemos": {
+    "t": 6111,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-memos",
+     "inToggle": true,
+     "focusVisible": false
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgba(0, 0, 0, 0)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      false,
+      true
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 240.4,
+    "branch": "memos",
+    "contentOut": false,
+    "headH": 56
+   }
+  },
+  "1024-no-preference": {
+   "tabToSwitch": {
+    "t": 1050,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-records",
+     "inToggle": true,
+     "focusVisible": true
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgb(94, 152, 254)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 452.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "tabCount": 1,
+   "arrowRight": {
+    "t0": 1052,
+    "samples": [
+     {
+      "t": 1084,
+      "indX": 452.7,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1106,
+      "indX": 454.8,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1136,
+      "indX": 474.7,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1167,
+      "indX": 508.2,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1198,
+      "indX": 533.1,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1228,
+      "indX": 546.4,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1260,
+      "indX": 549.9,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1295,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1333,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1357,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1387,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1418,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1449,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1481,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1511,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1544,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1576,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1606,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1637,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1668,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1700,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1731,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1762,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     }
+    ],
+    "final": {
+     "t": 1762,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-memos",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       false,
+       true
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 552.4,
+     "branch": "memos",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "arrowLeft": {
+    "samples": [
+     {
+      "t": 1814,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1841,
+      "indX": 550.3,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1872,
+      "indX": 530.4,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1902,
+      "indX": 496.9,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1933,
+      "indX": 472,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1964,
+      "indX": 458.7,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1995,
+      "indX": 453.3,
+      "branch": "memos",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2062,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2088,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2119,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2150,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2182,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2215,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2246,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2277,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2308,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2340,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2371,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2402,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2433,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2465,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2495,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     }
+    ],
+    "final": {
+     "t": 2495,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-records",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       true,
+       false
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 452.7,
+     "branch": "records",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "nextTab": {
+    "t": 2532,
+    "active": {
+     "tag": "BUTTON",
+     "type": "button",
+     "testid": "year-shelf-toggle",
+     "inToggle": false,
+     "focusVisible": true
+    },
+    "ring": null,
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 452.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "shiftTabBack": {
+    "t": 2538,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-records",
+     "inToggle": true,
+     "focusVisible": true
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgb(94, 152, 254)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 452.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "rapidRightLeft": {
+    "samples": [
+     {
+      "t": 2673,
+      "indX": 504.2,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2698,
+      "indX": 474.2,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2731,
+      "indX": 456.1,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2760,
+      "indX": 453.2,
+      "branch": "records",
+      "out": true,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2793,
+      "indX": 452.7,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2823,
+      "indX": 452.7,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2854,
+      "indX": 452.7,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2911,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 2934,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 2966,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 2999,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3027,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3057,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3089,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3121,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3153,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3184,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3216,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3249,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3278,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3310,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3341,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3372,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3402,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3434,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     },
+     {
+      "t": 3465,
+      "indX": 452.7,
+      "branch": "records",
+      "out": false,
+      "focus": "BODY"
+     }
+    ],
+    "final": {
+     "t": 3465,
+     "active": {
+      "tag": "BODY",
+      "type": null,
+      "testid": null,
+      "inToggle": false,
+      "focusVisible": false
+     },
+     "ring": null,
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       true,
+       false
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 452.7,
+     "branch": "records",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "tabDuringSwap": {
+    "samples": [
+     {
+      "t": 3599,
+      "indX": 491.4,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3624,
+      "indX": 508.2,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3656,
+      "indX": 533.1,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3687,
+      "indX": 546.4,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3718,
+      "indX": 551.8,
+      "branch": "records",
+      "out": true,
+      "focus": "year-shelf-toggle"
+     },
+     {
+      "t": 3744,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3766,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3796,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3827,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3859,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3890,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3922,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3952,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 3984,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 4015,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 4047,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 4078,
+      "indX": 552.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     }
+    ],
+    "final": {
+     "t": 4078,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-memos",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       false,
+       true
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 552.4,
+     "branch": "memos",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "mouseClickMemos": {
+    "t": 6126,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-memos",
+     "inToggle": true,
+     "focusVisible": false
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgba(0, 0, 0, 0)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      false,
+      true
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 552.4,
+    "branch": "memos",
+    "contentOut": false,
+    "headH": 56
+   }
+  },
+  "360-reduce": {
+   "tabToSwitch": {
+    "t": 1028,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-records",
+     "inToggle": true,
+     "focusVisible": true
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgb(94, 152, 254)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 140.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "tabCount": 1,
+   "arrowRight": {
+    "t0": 1029,
+    "samples": [
+     {
+      "t": 1062,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1097,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1119,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1147,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1178,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1209,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1240,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1271,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1301,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1332,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1364,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1394,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1425,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1457,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1487,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1519,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1551,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1582,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1613,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1645,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1677,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1707,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     },
+     {
+      "t": 1739,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "history-view-memos"
+     }
+    ],
+    "final": {
+     "t": 1739,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-memos",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       false,
+       true
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 240.4,
+     "branch": "memos",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "arrowLeft": {
+    "samples": [
+     {
+      "t": 1813,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1847,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1878,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1909,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1940,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 1972,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2003,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2033,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2065,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2095,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2127,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2158,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2189,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2221,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2253,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2284,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2314,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2345,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2377,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2408,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2439,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2469,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2499,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     }
+    ],
+    "final": {
+     "t": 2499,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-records",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       true,
+       false
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 140.7,
+     "branch": "records",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "nextTab": {
+    "t": 2536,
+    "active": {
+     "tag": "BUTTON",
+     "type": "button",
+     "testid": "year-shelf-toggle",
+     "inToggle": false,
+     "focusVisible": true
+    },
+    "ring": null,
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 140.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "shiftTabBack": {
+    "t": 2541,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-records",
+     "inToggle": true,
+     "focusVisible": true
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgb(94, 152, 254)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      true,
+      false
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 140.7,
+    "branch": "records",
+    "contentOut": false,
+    "headH": 56
+   },
+   "rapidRightLeft": {
+    "samples": [
+     {
+      "t": 2694,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2718,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2750,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2780,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2812,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2843,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2876,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2906,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2938,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 2971,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3001,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3033,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3063,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3095,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3127,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3159,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3190,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3221,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3253,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3284,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3316,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3347,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3378,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3410,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3441,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     },
+     {
+      "t": 3473,
+      "indX": 140.7,
+      "branch": "records",
+      "out": false,
+      "focus": "history-view-records"
+     }
+    ],
+    "final": {
+     "t": 3473,
+     "active": {
+      "tag": "INPUT",
+      "type": "radio",
+      "testid": "history-view-records",
+      "inToggle": true,
+      "focusVisible": true
+     },
+     "ring": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       true,
+       false
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 140.7,
+     "branch": "records",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "tabDuringSwap": {
+    "samples": [
+     {
+      "t": 3616,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3643,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3673,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3704,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3735,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3767,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3799,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3830,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3861,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3892,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3925,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3957,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 3987,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 4019,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 4050,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 4081,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     },
+     {
+      "t": 4113,
+      "indX": 240.4,
+      "branch": "memos",
+      "out": false,
+      "focus": "memo-feed-card-first"
+     }
+    ],
+    "final": {
+     "t": 4113,
+     "active": {
+      "tag": "BUTTON",
+      "type": "button",
+      "testid": "memo-feed-card-first",
+      "inToggle": false,
+      "focusVisible": true
+     },
+     "ring": null,
+     "group": {
+      "role": "radiogroup",
+      "ariaLabel": "히스토리 보기 전환",
+      "checked": [
+       false,
+       true
+      ],
+      "itemsAriaChecked": [],
+      "inputTypes": [
+       "radio",
+       "radio"
+      ]
+     },
+     "indX": 240.4,
+     "branch": "memos",
+     "contentOut": false,
+     "headH": 56
+    }
+   },
+   "mouseClickMemos": {
+    "t": 6141,
+    "active": {
+     "tag": "INPUT",
+     "type": "radio",
+     "testid": "history-view-memos",
+     "inToggle": true,
+     "focusVisible": false
+    },
+    "ring": [
+     "solid",
+     "2px",
+     "rgba(0, 0, 0, 0)"
+    ],
+    "group": {
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "checked": [
+      false,
+      true
+     ],
+     "itemsAriaChecked": [],
+     "inputTypes": [
+      "radio",
+      "radio"
+     ]
+    },
+    "indX": 240.4,
+    "branch": "memos",
+    "contentOut": false,
+    "headH": 56
+   }
+  }
+ }
+}

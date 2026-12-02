@@ -1,0 +1,29 @@
+{
+ "note": "Playwright 직접 · 지난 메모 묶음 머리(도시의 새벽) · 제목 글자 오른쪽 끝 vs Badge vs 날짜 · 2026-11-30 00시 이후 측정이라 오늘 묶음이 11.30 / 11.29 로 나뉜 상태(모의 데이터 ago_min 2~4분이 자정을 넘김) — 지난 메모 묶음 값에는 영향 없음",
+ "result": {
+  "360@1.5": {
+   "headH": 68,
+   "titleTextRight": 168,
+   "badgeX": 255,
+   "dateX": 271,
+   "gapTitleBadge": 87
+  },
+  "375@1.5": {
+   "headH": 68,
+   "titleTextRight": 168,
+   "badgeX": 270,
+   "dateX": 286,
+   "gapTitleBadge": 102
+  },
+  "360@1": {
+   "headH": 52,
+   "titleTextRight": 136,
+   "titleBoxRight": 220,
+   "badgeX": 228,
+   "badgeRight": 281,
+   "dateX": 289,
+   "gapTitleBadge": 92,
+   "gapBadgeDate": 8
+  }
+ }
+}

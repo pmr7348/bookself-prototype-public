@@ -1,0 +1,67 @@
+{
+  "phase": "before",
+  "at": "2026-11-25T13:48:37.730Z",
+  "cr02": {
+    "errorToastVisible": 0,
+    "returnToastVisible": 1,
+    "afterRetryReturnToast": 1,
+    "log": [
+      {
+        "m": "PUT",
+        "url": "/api/books/view",
+        "body": "{\"tab\":\"borrowed\",\"filter\":null}",
+        "t": 659
+      },
+      {
+        "m": "POST",
+        "url": "/api/books/97911942104111/return",
+        "body": "{\"read\":true,\"format\":\"paper\"}",
+        "t": 872
+      },
+      {
+        "m": "PATCH",
+        "url": "/api/books/97911942104111",
+        "body": "{\"rating\":null,\"oneLiner\":\"새로 남긴 한 줄 평\"}",
+        "t": 1009
+      },
+      {
+        "note": "PATCH 실패 주입"
+      },
+      {
+        "m": "POST",
+        "url": "/api/books/restore",
+        "body": "{\"id\":\"97911942104111\",\"title\":\"작은 습관의 과학\",\"author\":\"정민재\",\"publisher\":\"매일북스\",\"pubDate\":\"2021.11\",\"price\":17500,\"coverUrl\":\"/mock/covers/tiny-habits.png\",\"link\":\"https://search.daum.net/search?w=bookpage&q=97911942104111\",\"source\":\"yes24\",\"yes24Link\":\"https://www.yes24.com/Product/Goods/136550083\",\"ownership\":\"borrowed\",\"status\":\"renting\",\"format\":\"paper\",\"rating\":null,\"registeredAt\":\"2025-10-19\",\"coverColor\":\"#FFD43B\",\"oneLiner\":null,\"oneLinerUpdatedAt\":null}",
+        "t": 2289
+      }
+    ],
+    "lastWriteBody": "{\"id\":\"97911942104111\",\"title\":\"작은 습관의 과학\",\"author\":\"정민재\",\"publisher\":\"매일북스\",\"pubDate\":\"2021.11\",\"price\":17500,\"coverUrl\":\"/mock/covers/tiny-habits.png\",\"link\":\"https://search.daum.net/search?w=bookpage&q=97911942104111\",\"source\":\"yes24\",\"yes24Link\":\"https://www.yes24.com/Product/Goods/136550083\",\"ownership\":\"borrowed\",\"status\":\"renting\",\"format\":\"paper\",\"rating\":null,\"registeredAt\":\"2025-10-19\",\"coverColor\":\"#FFD43B\",\"oneLiner\":null,\"oneLinerUpdatedAt\":null}",
+    "lastWriteHasNewText": false
+  },
+  "cr01": {
+    "sheetOpen": 1,
+    "recordStep": 1,
+    "returnToast": 0,
+    "log": [
+      {
+        "m": "PUT",
+        "url": "/api/books/view",
+        "body": "{\"tab\":\"borrowed\",\"filter\":null}",
+        "t": 676
+      },
+      {
+        "m": "POST",
+        "url": "/api/books/97911942104111/return",
+        "body": "{\"read\":true,\"format\":\"paper\"}",
+        "t": 891
+      }
+    ]
+  },
+  "cr06": {
+    "original": "가갇갎강개갣갪갱갸갿걆걍걔걛걢걩거걷걾겅게겓겚겡겨겯겶경계곋곒곙고곧곮공과괃괊광괘괟괦괭괴괻굂굉교굗",
+    "value": "가갇갎강개갣갪갱갸갿하걆걍걔걛걢걩거걷걾겅게겓겚겡겨겯겶경계곋곒곙고곧곮공과괃괊광괘괟괦괭괴괻굂굉교",
+    "unchanged": false,
+    "lastCharKept": false,
+    "length": 50,
+    "caret": 50
+  }
+}

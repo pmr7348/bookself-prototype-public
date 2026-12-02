@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-23",
+  "phase": "after",
+  "screen": "books",
+  "state": "loading",
+  "overlay": null,
+  "url": "/books?state=loading",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7b7cb251ee1c464e1ce312cedc981b48036caafe608dd203586c17f8b78f1f68",
+  "measuredAt": "2026-11-10T14:04:11.470Z",
+  "screenshot": "design/04-build/evidence/rv-23--books--loading@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": ".books__panel",
+      "index": 0,
+      "tag": "aside.books__panel",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 680,
+        "y": 16,
+        "width": 320,
+        "height": 490.4
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "aside.books__panel",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 686,
+            "y": 261.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 676,
+            "y": 261.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

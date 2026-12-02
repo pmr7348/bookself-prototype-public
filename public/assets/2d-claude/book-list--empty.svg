@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none">
+  <!-- book-list empty · 2D 스타일 샘플 · 평면 2톤 · 외곽선 없음 -->
+  <!-- 바닥 그림자 -->
+  <ellipse cx="80" cy="136" rx="56" ry="5" fill="#1F2A26" fill-opacity=".07"/>
+
+  <!-- 책장 틀 -->
+  <rect x="22" y="30" width="116" height="102" rx="12" fill="#D9B892"/>
+  <rect x="22" y="122" width="116" height="10" rx="5" fill="#C9A27A"/>
+  <rect x="30" y="38" width="100" height="84" rx="6" fill="#F6F1E6"/>
+  <rect x="30" y="38" width="100" height="7" rx="3" fill="#EAE1D2"/>
+
+  <!-- 빈 자리: 여기에 등록 -->
+  <rect x="39" y="66" width="26" height="54" rx="4" stroke="#2E5E4E" stroke-opacity=".45" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="52" cy="93" r="9" fill="#2E5E4E"/>
+  <path d="M52 89v8M48 93h8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- 기대어 선 책 (주황) -->
+  <g transform="rotate(12 86 120)">
+    <rect x="74" y="72" width="12" height="48" rx="2" fill="#F28C38"/>
+    <rect x="82" y="72" width="4" height="48" rx="1.5" fill="#DE7424"/>
+    <rect x="74" y="80" width="12" height="3" fill="#FFF4E8" fill-opacity=".85"/>
+  </g>
+
+  <!-- 서 있는 책 (빨강) -->
+  <rect x="96" y="62" width="12" height="58" rx="2" fill="#E5484D"/>
+  <rect x="104" y="62" width="4" height="58" rx="1.5" fill="#C9363B"/>
+  <rect x="96" y="70" width="12" height="3" fill="#FFF1F1" fill-opacity=".85"/>
+  <rect x="96" y="110" width="12" height="3" fill="#FFF1F1" fill-opacity=".85"/>
+
+  <!-- 서 있는 책 (검정 + 노랑 띠) -->
+  <rect x="109" y="52" width="13" height="68" rx="2" fill="#2F3438"/>
+  <rect x="118" y="52" width="4" height="68" rx="1.5" fill="#1E2225"/>
+  <rect x="109" y="104" width="13" height="5" fill="#F5B83D"/>
+  <rect x="118" y="104" width="4" height="5" fill="#E0A229"/>
+
+  <!-- 반짝임 -->
+  <path d="M20 14c.6 3.4 2.6 5.4 6 6-3.4.6-5.4 2.6-6 6-.6-3.4-2.6-5.4-6-6 3.4-.6 5.4-2.6 6-6Z" fill="#F5B83D"/>
+  <circle cx="142" cy="22" r="2.5" fill="#F5B83D" fill-opacity=".6"/>
+</svg>

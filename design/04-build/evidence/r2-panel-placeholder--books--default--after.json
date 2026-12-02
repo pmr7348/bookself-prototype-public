@@ -1,0 +1,31 @@
+{
+ "tool": "playwright-adhoc",
+ "results": [
+  {
+   "w": 768,
+   "placeholder": "예: 3장",
+   "textW": 45.6,
+   "inputW": 122,
+   "pad": 16,
+   "visibleW": 90,
+   "scrollW": 106,
+   "clientW": 106,
+   "posRowW": 278,
+   "clearOpacity": "0",
+   "clearInert": true
+  },
+  {
+   "w": 1024,
+   "placeholder": "예: 3장",
+   "textW": 45.6,
+   "inputW": 130,
+   "pad": 16,
+   "visibleW": 98,
+   "scrollW": 114,
+   "clientW": 114,
+   "posRowW": 286,
+   "clearOpacity": "0",
+   "clearInert": true
+  }
+ ]
+}

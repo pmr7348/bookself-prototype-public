@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none">
+  <!-- 가입 직후 빈 서재 · 첫 책 스캔 안내 · 빈 선반 + 첫 책이 꽂힐 점선 자리 + 스캔 틀 · 로그인 히어로와 같은 hero 크기 · 글자 없음 -->
+  <!-- 모션용 그룹: #shelf · #slot (정지) · #scan-frame (모임) · #scanline (훑음) · #sparkles (튀어나옴) -->
+
+  <g id="shelf">
+    <ellipse cx="100" cy="124" rx="76" ry="4" fill="#1F2A26" fill-opacity=".07"/>
+    <rect x="28" y="20" width="144" height="88" rx="10" fill="#F6F1E6"/>
+    <rect x="20" y="106" width="160" height="10" rx="5" fill="#D9B892"/>
+    <rect x="20" y="111" width="160" height="5" rx="2.5" fill="#C9A27A"/>
+    <rect x="28" y="108" width="40" height="2" rx="1" fill="#FFFFFF" fill-opacity=".4"/>
+  </g>
+
+  <g id="slot">
+    <rect x="88" y="44" width="26" height="62" rx="4" stroke="#C9C1B3" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+
+  <g id="scan-frame">
+    <g stroke="#2E5E4E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M78 46v-8a4 4 0 0 1 4-4h8"/>
+      <path d="M112 34h8a4 4 0 0 1 4 4v8"/>
+      <path d="M78 88v8a4 4 0 0 0 4 4h8"/>
+      <path d="M112 100h8a4 4 0 0 0 4-4v-8"/>
+    </g>
+    <g fill="#2E5E4E">
+      <rect x="93" y="62" width="2" height="18"/><rect x="97" y="62" width="3" height="18"/>
+      <rect x="102" y="62" width="2" height="18"/><rect x="106" y="62" width="2" height="18"/>
+      <rect x="110" y="62" width="1" height="18"/>
+    </g>
+  </g>
+
+  <g id="scanline">
+    <rect x="82" y="52" width="38" height="8" rx="4" fill="#2E5E4E" fill-opacity=".16"/>
+    <rect x="82" y="55" width="38" height="2" rx="1" fill="#2E5E4E"/>
+  </g>
+
+  <g id="sparkles">
+    <path d="M140 30c.7 4 3 6.3 7 7-4 .7-6.3 3-7 7-.7-4-3-6.3-7-7 4-.7 6.3-3 7-7Z" fill="#F5B83D"/>
+    <path d="M156 50c.5 2.8 2.2 4.5 5 5-2.8.5-4.5 2.2-5 5-.5-2.8-2.2-4.5-5-5 2.8-.5 4.5-2.2 5-5Z" fill="#F5B83D" fill-opacity=".8"/>
+    <circle cx="62" cy="40" r="2.5" fill="#F5B83D" fill-opacity=".55"/>
+  </g>
+</svg>

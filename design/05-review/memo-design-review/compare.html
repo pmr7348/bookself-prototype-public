@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>메모 흐름 이전 · 이후</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f5f2;--panel:#fff;--ink:#1d1f23;--muted:#6a6f78;--line:#e3e1dc;--accent:#2e5e4e;--accent-weak:#e6efe9;--chip:#eeece7;--chg:#c2571a;--shadow:0 1px 2px rgba(0,0,0,.05),0 6px 24px rgba(0,0,0,.06);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16171a;--panel:#1f2125;--ink:#ececec;--muted:#9a9ea6;--line:#2e3036;--accent:#7fc3a6;--accent-weak:#23352d;--chip:#2a2c31;--chg:#f0a060;--shadow:none}}
+:root[data-theme="dark"]{--bg:#16171a;--panel:#1f2125;--ink:#ececec;--muted:#9a9ea6;--line:#2e3036;--accent:#7fc3a6;--accent-weak:#23352d;--chip:#2a2c31;--chg:#f0a060;--shadow:none}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "IBM Plex Sans KR",system-ui,sans-serif}
+header{padding:20px 24px 12px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:20px;font-weight:600;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:13px;margin-top:2px}
+.ctrls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;background:var(--chip);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;color:var(--muted);font:inherit;font-size:13px;padding:6px 12px;border-radius:8px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--panel);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}
+label.tg{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center;cursor:pointer}
+.wrap{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 90px)}
+nav{border-right:1px solid var(--line);overflow:auto;max-height:calc(100vh - 90px);position:sticky;top:0;padding:8px 0 24px}
+nav h2{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:16px 20px 6px}
+nav button{display:flex;width:100%;text-align:left;border:0;background:none;color:var(--ink);font:inherit;font-size:13px;padding:6px 20px;cursor:pointer;gap:8px;align-items:baseline}
+nav button:hover{background:var(--chip)}
+nav button[aria-current="true"]{background:var(--accent-weak);color:var(--accent);font-weight:600}
+nav .dot{width:6px;height:6px;border-radius:50%;flex:none;background:var(--line);transform:translateY(-1px)}
+nav .dot.c{background:var(--chg)}
+main{padding:20px 24px 48px;min-width:0}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:18px;box-shadow:var(--shadow)}
+.note .k{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--muted)}
+.note ul{margin:6px 0 0;padding-left:18px}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;margin-left:8px;vertical-align:2px}
+.badge.c{background:color-mix(in srgb,var(--chg) 16%,transparent);color:var(--chg)}
+.badge.s{background:var(--chip);color:var(--muted)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+figure{margin:0}
+figcaption{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px;letter-spacing:.04em}
+.shot{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.shot img{display:block;width:100%;height:auto}
+.slider{position:relative;max-width:900px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);user-select:none;touch-action:none}
+.slider img{display:block;width:100%;height:auto}
+.slider .top{position:absolute;inset:0;overflow:hidden}
+.slider .bar{position:absolute;top:0;bottom:0;width:2px;background:var(--chg);cursor:ew-resize}
+.slider .bar::after{content:"◀ ▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--chg);color:#fff;font-size:10px;padding:5px 7px;border-radius:99px;white-space:nowrap}
+.slider .tag{position:absolute;top:8px;font-size:11px;font-weight:600;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:6px}
+.hint{font-size:12px;color:var(--muted);margin-top:14px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;max-height:240px;border-right:0;border-bottom:1px solid var(--line)}.pair{grid-template-columns:1fr}header,main{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>메모 흐름 · 이전 → 이후</h1>
+    <div class="sub">이전: main 1682536 · 이후: 메모 다듬기 라운드 구현(sha256:770e6702…) · 같은 화면 · 같은 상태 · 같은 크기</div>
+  </div>
+  <div class="ctrls">
+    <div class="seg" id="sizes" role="group" aria-label="화면 크기"></div>
+    <div class="seg" id="modes" role="group" aria-label="보기">
+      <button data-m="pair" aria-pressed="true">나란히</button><button data-m="slide" aria-pressed="false">슬라이더</button>
+    </div>
+    <label class="tg"><input type="checkbox" id="onlyChg" checked> 바뀐 화면만</label>
+  </div>
+</header>
+<div class="wrap">
+  <nav id="nav" aria-label="화면 목록"></nav>
+  <main id="main"></main>
+</div>
+<script>
+const SIZES=[["mobile","모바일 375"],["mobile-min","모바일 360"],["tablet","태블릿 768"],["tablet-landscape","태블릿 1024"]];
+const KEYS=`books--default books--default--book-manage-sheet-memo-row books--default--book-manage-sheet-memo-row-draft books--default--book-manage-sheet-memo-row-draft-mark books--default--book-manage-sheet-memo-row-empty books--default--book-manage-sheet-past-memos books--default--delete-confirm-memos books--default--return-dialog-memos books--default--wish-undo-toast-memos books--default--wish-undo-toast-memos-draft books--filter-record books--filter-record--book-manage-sheet books--filter-record-empty books--filter-record-scrolled books--filter-record-with-status books--filter-record-with-status--book-manage-sheet memo-list--default memo-list--default--memo-sort-sheet memo-list--draft-line memo-list--empty memo-list--empty-draft memo-list--error memo-list--loading memo-list--long-memo memo-list--one memo-list--past-memos memo-list--sort-position memo-edit--default memo-edit--typing memo-edit--near-limit memo-edit--editing memo-edit--draft-loaded memo-edit--draft-conflict memo-edit--save-error memo-edit--chapter-prefilled memo-edit--chapter-chips memo-edit--chapter-chips-match memo-edit--chapter-limit memo-edit--keyboard-open memo-edit--default--memo-quote-coming-dialog memo-edit--draft-loaded--memo-draft-clear-toast memo-edit--editing--memo-delete-undo-toast memo-edit--typing--memo-draft-kept-toast memo-edit--typing--memo-saved-toast history--memos history--memos-one history--memos-long history--memos-empty history--memos-error history--memos-loading history--memos-loading-more history--memos-more-error history--memos--memo-list-from-feed history--memos--memo-list-from-feed-deep history--memos--memo-list-past-from-feed history--memos--book-manage-from-memo-list history--memos-long--memo-list-from-feed history--memos-long--memo-list-from-feed-deep history--memos-long--book-manage-from-memo-list history--memos-loading-more--memo-list-from-feed history--memos-more-error--memo-list-from-feed history--memos-one--memo-list-from-feed`.split(" ");
+const GROUPS=[["책 목록 · 책 관리 창","books--"],["메모 목록","memo-list--"],["메모 쓰기","memo-edit--"],["모아 보기 (히스토리)","history--"]];
+const CHANGED=new Set(["books--default--book-manage-sheet-memo-row-draft-mark@mobile-min", "books--default--book-manage-sheet-memo-row-draft-mark@mobile", "books--default--book-manage-sheet-memo-row-draft-mark@tablet-landscape", "books--default--book-manage-sheet-memo-row-draft-mark@tablet", "books--default--book-manage-sheet-past-memos@mobile", "books--default--return-dialog-memos@mobile-min", "books--default--return-dialog-memos@mobile", "books--default--return-dialog-memos@tablet-landscape", "books--default--return-dialog-memos@tablet", "books--default--wish-undo-toast-memos-draft@mobile-min", "books--default--wish-undo-toast-memos-draft@mobile", "books--default--wish-undo-toast-memos@mobile-min", "books--default--wish-undo-toast-memos@mobile", "books--default@mobile-min", "books--default@mobile", "books--filter-record--book-manage-sheet@mobile", "books--filter-record--book-manage-sheet@tablet-landscape", "books--filter-record--book-manage-sheet@tablet", "books--filter-record-empty@mobile-min", "books--filter-record-empty@mobile", "books--filter-record-empty@tablet-landscape", "books--filter-record-empty@tablet", "books--filter-record-scrolled@mobile-min", "books--filter-record-scrolled@mobile", "books--filter-record-with-status@mobile-min", "books--filter-record-with-status@mobile", "books--filter-record@mobile-min", "books--filter-record@mobile", "books--filter-record@tablet-landscape", "books--filter-record@tablet", "history--memos--book-manage-from-memo-list@tablet-landscape", "history--memos--book-manage-from-memo-list@tablet", "history--memos--memo-list-from-feed-deep@mobile-min", "history--memos--memo-list-from-feed-deep@mobile", "history--memos--memo-list-from-feed-deep@tablet-landscape", "history--memos--memo-list-from-feed-deep@tablet", "history--memos--memo-list-from-feed@mobile-min", "history--memos--memo-list-from-feed@mobile", "history--memos--memo-list-from-feed@tablet-landscape", "history--memos--memo-list-from-feed@tablet", "history--memos--memo-list-past-from-feed@mobile-min", "history--memos--memo-list-past-from-feed@mobile", "history--memos--memo-list-past-from-feed@tablet-landscape", "history--memos--memo-list-past-from-feed@tablet", "history--memos-loading-more--memo-list-from-feed@mobile-min", "history--memos-loading-more--memo-list-from-feed@mobile", "history--memos-loading-more--memo-list-from-feed@tablet-landscape", "history--memos-loading-more--memo-list-from-feed@tablet", "history--memos-loading-more@mobile-min", "history--memos-loading-more@mobile", "history--memos-loading-more@tablet-landscape", "history--memos-loading-more@tablet", "history--memos-loading@mobile-min", "history--memos-loading@mobile", "history--memos-loading@tablet-landscape", "history--memos-loading@tablet", "history--memos-long--book-manage-from-memo-list@tablet-landscape", "history--memos-long--book-manage-from-memo-list@tablet", "history--memos-long--memo-list-from-feed-deep@mobile-min", "history--memos-long--memo-list-from-feed-deep@mobile", "history--memos-long--memo-list-from-feed-deep@tablet-landscape", "history--memos-long--memo-list-from-feed-deep@tablet", "history--memos-long--memo-list-from-feed@mobile-min", "history--memos-long--memo-list-from-feed@mobile", "history--memos-long--memo-list-from-feed@tablet-landscape", "history--memos-long--memo-list-from-feed@tablet", "history--memos-long@mobile-min", "history--memos-long@mobile", "history--memos-long@tablet-landscape", "history--memos-long@tablet", "history--memos-more-error--memo-list-from-feed@mobile-min", "history--memos-more-error--memo-list-from-feed@mobile", "history--memos-more-error--memo-list-from-feed@tablet-landscape", "history--memos-more-error--memo-list-from-feed@tablet", "history--memos-more-error@mobile-min", "history--memos-more-error@mobile", "history--memos-more-error@tablet-landscape", "history--memos-more-error@tablet", "history--memos-one--memo-list-from-feed@mobile-min", "history--memos-one--memo-list-from-feed@mobile", "history--memos-one--memo-list-from-feed@tablet-landscape", "history--memos-one--memo-list-from-feed@tablet", "history--memos-one@mobile-min", "history--memos-one@mobile", "history--memos-one@tablet-landscape", "history--memos-one@tablet", "history--memos@mobile-min", "history--memos@mobile", "history--memos@tablet-landscape", "history--memos@tablet", "memo-edit--chapter-chips-match@mobile-min", "memo-edit--chapter-chips-match@mobile", "memo-edit--chapter-chips-match@tablet-landscape", "memo-edit--chapter-chips-match@tablet", "memo-edit--chapter-chips@mobile-min", "memo-edit--chapter-chips@mobile", "memo-edit--chapter-chips@tablet-landscape", "memo-edit--chapter-chips@tablet", "memo-edit--chapter-limit@mobile-min", "memo-edit--chapter-limit@mobile", "memo-edit--chapter-limit@tablet-landscape", "memo-edit--chapter-limit@tablet", "memo-edit--chapter-prefilled@mobile-min", "memo-edit--chapter-prefilled@mobile", "memo-edit--chapter-prefilled@tablet-landscape", "memo-edit--chapter-prefilled@tablet", "memo-edit--default--memo-quote-coming-dialog@mobile-min", "memo-edit--default--memo-quote-coming-dialog@mobile", "memo-edit--default--memo-quote-coming-dialog@tablet-landscape", "memo-edit--default--memo-quote-coming-dialog@tablet", "memo-edit--default@mobile-min", "memo-edit--default@mobile", "memo-edit--default@tablet-landscape", "memo-edit--default@tablet", "memo-edit--draft-conflict@mobile-min", "memo-edit--draft-conflict@mobile", "memo-edit--draft-conflict@tablet-landscape", "memo-edit--draft-conflict@tablet", "memo-edit--draft-loaded--memo-draft-clear-toast@mobile-min", "memo-edit--draft-loaded--memo-draft-clear-toast@mobile", "memo-edit--draft-loaded--memo-draft-clear-toast@tablet-landscape", "memo-edit--draft-loaded--memo-draft-clear-toast@tablet", "memo-edit--draft-loaded@mobile-min", "memo-edit--draft-loaded@mobile", "memo-edit--draft-loaded@tablet-landscape", "memo-edit--draft-loaded@tablet", "memo-edit--editing--memo-delete-undo-toast@mobile-min", "memo-edit--editing--memo-delete-undo-toast@mobile", "memo-edit--editing--memo-delete-undo-toast@tablet-landscape", "memo-edit--editing--memo-delete-undo-toast@tablet", "memo-edit--editing@mobile-min", "memo-edit--editing@mobile", "memo-edit--editing@tablet-landscape", "memo-edit--editing@tablet", "memo-edit--keyboard-open@mobile-min", "memo-edit--keyboard-open@mobile", "memo-edit--keyboard-open@tablet-landscape", "memo-edit--keyboard-open@tablet", "memo-edit--near-limit@mobile-min", "memo-edit--near-limit@mobile", "memo-edit--near-limit@tablet-landscape", "memo-edit--near-limit@tablet", "memo-edit--save-error@mobile-min", "memo-edit--save-error@mobile", "memo-edit--save-error@tablet-landscape", "memo-edit--save-error@tablet", "memo-edit--typing--memo-draft-kept-toast@mobile-min", "memo-edit--typing--memo-draft-kept-toast@mobile", "memo-edit--typing--memo-draft-kept-toast@tablet-landscape", "memo-edit--typing--memo-draft-kept-toast@tablet", "memo-edit--typing--memo-saved-toast@mobile-min", "memo-edit--typing--memo-saved-toast@mobile", "memo-edit--typing--memo-saved-toast@tablet-landscape", "memo-edit--typing--memo-saved-toast@tablet", "memo-edit--typing@mobile-min", "memo-edit--typing@mobile", "memo-edit--typing@tablet-landscape", "memo-edit--typing@tablet", "memo-list--default--memo-sort-sheet@mobile-min", "memo-list--default--memo-sort-sheet@mobile", "memo-list--default--memo-sort-sheet@tablet-landscape", "memo-list--default--memo-sort-sheet@tablet", "memo-list--default@mobile-min", "memo-list--default@mobile", "memo-list--default@tablet-landscape", "memo-list--default@tablet", "memo-list--draft-line@mobile-min", "memo-list--draft-line@mobile", "memo-list--draft-line@tablet-landscape", "memo-list--draft-line@tablet", "memo-list--empty-draft@mobile-min", "memo-list--empty-draft@mobile", "memo-list--empty-draft@tablet-landscape", "memo-list--empty-draft@tablet", "memo-list--empty@mobile-min", "memo-list--empty@mobile", "memo-list--empty@tablet-landscape", "memo-list--empty@tablet", "memo-list--loading@mobile-min", "memo-list--loading@mobile", "memo-list--loading@tablet-landscape", "memo-list--loading@tablet", "memo-list--long-memo@mobile-min", "memo-list--long-memo@mobile", "memo-list--long-memo@tablet-landscape", "memo-list--long-memo@tablet", "memo-list--one@mobile-min", "memo-list--one@mobile", "memo-list--one@tablet-landscape", "memo-list--one@tablet", "memo-list--past-memos@mobile-min", "memo-list--past-memos@mobile", "memo-list--past-memos@tablet-landscape", "memo-list--past-memos@tablet", "memo-list--sort-position@mobile-min", "memo-list--sort-position@mobile", "memo-list--sort-position@tablet-landscape", "memo-list--sort-position@tablet"]);
+function notes(k){
+  const n=[];
+  if(k.startsWith("books--")){
+    n.push("모바일 상태 칩 줄: 칩 사이 14 → 10 · 칩 라벨 안 좌우 6 → 8 (칩 폭 +4 · 태블릿 그대로)");
+    if(k.includes("book-manage")||k.includes("memo-row")||k.includes("past-memos")) n.push("책 관리 창: 한 줄 평 한도 안내가 칸 폭을 다 쓰고 고르게 줄바꿈 · 끝 흐림은 끝 32 구간만");
+    if(k.includes("memo-row-draft")) n.push("「쓰던 글」 표시를 숫자 앞 → 「메모」 글자 바로 오른쪽으로 (md-28)");
+    if(k.includes("return-dialog")) n.push("반납 창 「남긴 메모도 지워져요」 줄: 연한 회색 → 기본 글자색 · 중간 굵기 (md-29 · 빨강 안 씀)");
+  }
+  if(k.startsWith("memo-list--")||k.includes("memo-list-from-feed")||k.includes("memo-list-past")){
+    n.push("메모 카드: 흰 면 + 연한 선(대비 1.15:1) → 선 없는 옅은 회색 면 (md-01 · md-36)");
+    n.push("정렬 버튼 「최근 쓴 순 ∨」: 14 · 굵게 · 검정 → 13 · 중간 · 회색 (md-02)");
+    n.push("「더보기 · 접기」: 날짜 줄 오른쪽 끝 → 본문 바로 아래 따로 (md-11) · 태블릿 패널 메타는 「…」 대신 두 줄까지 (md-27)");
+    n.push("출처 줄 「책 정보 제공…」: 카드 바로 아래 → 목록 맨 끝 · 32 이상 떼어 둠 (md-07)");
+    if(k.includes("sort-sheet")) n.push("정렬: 화면 아래 시트 · 가운데 창 → 버튼 아래 드롭다운(SEED Menu · 폭 192 · 딤 없음 · 바깥 누름은 닫기만) (md-13)");
+    if(k.includes("past")) n.push("지난 메모 카드: 흐림 → 흐림 없이 같은 면 · 글자만 회색 (md-09)");
+    if(k.includes("empty")) n.push("빈 화면 안내: 위쪽 고정 → 세로 가운데 · 「메모 쓰기」와 가깝게 (md-10)");
+  }
+  if(k.startsWith("memo-edit--")){
+    n.push("간격: 라벨 ↔ 칸 6 → 8 · 묶음 사이 16 → 24 · 태블릿 패널 안 좌우 20 같게(스크롤 막대 자리 양쪽 고정) (md-35)");
+    n.push("「Ctrl + Enter로 저장」: 마우스 환경에서만 보임 · 휴대폰 · 터치에서 숨김 (md-16)");
+    n.push("챕터 · 쪽수 칸: 둘 다 왼쪽 정렬 · 「챕터 · 선택」 「예: 3장」 「예: 45」 · 「쪽」은 칸 오른쪽 끝 (md-17)");
+    if(k.includes("save-error")||k.includes("conflict")) n.push("저장 실패 · 충돌 안내: 위쪽 바 아래 → 「저장」 버튼 바로 위 (md-18)");
+    if(k.includes("keyboard")) n.push("360 키보드 열림에서 본문 칸이 136 미만이면 묶음 사이를 16으로 줄임");
+  }
+  if(k.startsWith("history--")&&!k.includes("memo-list")){
+    n.push("모아 보기 카드: 선 → 옅은 면 · 선택된 카드(태블릿)는 회색 면 → 진한 중립 2px 테두리 (md-25)");
+    if(k.includes("book-manage")) n.push("책 관리 패널: 한 줄 평 한도 안내 줄바꿈 · 끝 흐림");
+  }
+  // 1단계 (2026-11-28 · review-2.md md2-01~06)
+  if(k.includes("book-manage")||k.startsWith("memo-")||k.includes("memo-list")) n.push("[1단계] 여백 규칙 하나로: 메모 화면 좌우 여백 = 같은 칸의 책 관리 여백(패널 21 · 높이 820 이하 17) · 600~767 폭은 책 관리 · 메모 모두 가운데 448 열 (md2-01 · 02 · 05)");
+  if(k.includes("book-manage")) n.push("[1단계] 띄어쓰기 없는 긴 제목(일본어 · 영어 · 한국어)이 칸을 넘지 않게 줄바꿈 (md2-03)");
+  if(k.includes("filter-record-empty")) n.push("[1단계] 빈 화면에서도 목록 · 격자 전환 버튼이 보여 「기록」 버튼이 줄 끝 자리 그대로 (md2-04)");
+  if(k.includes("saved-toast")) n.push("[1단계] 태블릿 · 데스크톱에서 저장 알림이 「메모 쓰기」 버튼 위 8에 뜸 · 겹침 0 (md2-06)");
+  return n;
+}
+let size="mobile",mode="pair",cur=null;
+const $=s=>document.querySelector(s);
+function store(k,v){try{localStorage.setItem("mdr-"+k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem("mdr-"+k)}catch(e){return null}}
+size=load("size")||size;mode=load("mode")||mode;
+const ch=k=>CHANGED.has(k+"@"+size);
+function renderSizes(){$("#sizes").innerHTML=SIZES.map(([v,l])=>`<button data-s="${v}" aria-pressed="${v===size}">${l}</button>`).join("");}
+function visible(){const only=$("#onlyChg").checked;return KEYS.filter(k=>!only||ch(k));}
+function renderNav(){
+  const vis=visible();if(!vis.includes(cur))cur=vis[0]||null;
+  $("#nav").innerHTML=GROUPS.map(([t,p])=>{const ks=vis.filter(k=>k.startsWith(p));if(!ks.length)return"";return`<h2>${t}</h2>`+ks.map(k=>`<button data-k="${k}" aria-current="${k===cur}"><span class="dot ${ch(k)?"c":""}"></span>${k.slice(p.length).replace(/--/g," · ")}</button>`).join("")}).join("")||`<p style="padding:20px;color:var(--muted)">이 크기에서 바뀐 화면이 없어요</p>`;
+}
+function renderMain(){
+  if(!cur){$("#main").innerHTML="";return}
+  const f=`${cur}@${size}.png`,b=`before/${f}`,a=`after/${f}`,c=ch(cur);
+  const nn=notes(cur);
+  let h=`<div class="note"><div class="k">${f}<span class="badge ${c?"c":"s"}">${c?"바뀜":"같음"}</span></div>${nn.length?`<ul>${nn.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}</div>`;
+  if(mode==="pair") h+=`<div class="pair"><figure><figcaption>이전</figcaption><div class="shot"><img src="${b}" alt="이전 ${f}"></div></figure><figure><figcaption>이후</figcaption><div class="shot"><img src="${a}" alt="이후 ${f}"></div></figure></div>`;
+  else h+=`<div class="slider" id="sl"><img src="${a}" alt="이후 ${f}"><div class="top" id="top"><img src="${b}" alt="이전 ${f}"></div><span class="tag" style="left:8px">이전</span><span class="tag" style="right:8px">이후</span><div class="bar" id="bar"></div></div>`;
+  h+=`<p class="hint">← → 이전 · 다음 화면 · 1~4 크기 · S 보기 전환</p>`;
+  $("#main").innerHTML=h;
+  if(mode==="slide")initSlider();
+}
+function initSlider(){
+  const sl=$("#sl"),top=$("#top"),bar=$("#bar");
+  const set=p=>{p=Math.max(0,Math.min(1,p));top.style.clipPath=`inset(0 ${100-p*100}% 0 0)`;bar.style.left=`calc(${p*100}% - 1px)`};
+  set(.5);let drag=false;
+  const mv=e=>{const r=sl.getBoundingClientRect();set((e.clientX-r.left)/r.width)};
+  sl.addEventListener("pointerdown",e=>{drag=true;sl.setPointerCapture(e.pointerId);mv(e)});
+  sl.addEventListener("pointermove",e=>{if(drag)mv(e)});
+  sl.addEventListener("pointerup",()=>drag=false);
+}
+function all(){renderSizes();renderNav();renderMain();document.querySelectorAll("#modes button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.m===mode))}
+$("#sizes").addEventListener("click",e=>{const s=e.target.closest("button")?.dataset.s;if(s){size=s;store("size",s);all()}});
+$("#modes").addEventListener("click",e=>{const m=e.target.closest("button")?.dataset.m;if(m){mode=m;store("mode",m);all()}});
+$("#nav").addEventListener("click",e=>{const k=e.target.closest("button")?.dataset.k;if(k){cur=k;renderNav();renderMain();window.scrollTo({top:0})}});
+$("#onlyChg").addEventListener("change",all);
+document.addEventListener("keydown",e=>{
+  const vis=visible(),i=vis.indexOf(cur);
+  if(e.key==="ArrowRight"||e.key==="ArrowDown"){if(i<vis.length-1){cur=vis[i+1];renderNav();renderMain()}e.preventDefault()}
+  else if(e.key==="ArrowLeft"||e.key==="ArrowUp"){if(i>0){cur=vis[i-1];renderNav();renderMain()}e.preventDefault()}
+  else if("1234".includes(e.key)&&e.key.length===1){size=SIZES[+e.key-1][0];store("size",size);all()}
+  else if(e.key==="s"||e.key==="S"){mode=mode==="pair"?"slide":"pair";store("mode",mode);all()}
+});
+all();
+</script>
+</body>
+</html>

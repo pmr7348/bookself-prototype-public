@@ -1,0 +1,44 @@
+/* 붙는 막대(sticky-head)는 같은 쌓임 안의 relative + z-index 1 형제(목록 제목 줄 · 체크 등)보다 늘 위 — z 를 같은 값으로 두면 DOM 뒤 형제가 위에 칠해진다 */
+/* 위에 붙는(sticky) 막대 — 늘 붙고, 붙은 순간에만 아래 1px 선이 d3 로 켜진다 */
+.sticky-head__sentinel { flex: none; height: var(--seed-dimension-x0_5); margin-bottom: calc(var(--seed-dimension-x0_5) * -1); pointer-events: none; visibility: hidden; }
+.sticky-head { position: sticky; top: 0; z-index: 4; /* z: sticky — design-rules 0-10k */ /* z: sticky — design-rules 0-10k */ padding-bottom: var(--seed-dimension-x2); background: var(--seed-color-bg-layer-default); }
+.sticky-head::after {
+  content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 1px; background: var(--seed-color-stroke-neutral-muted);
+  opacity: 0; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing); pointer-events: none;
+}
+.sticky-head[data-stuck]::after { opacity: 1; }
+
+/* 히스토리 「메모」 월 머리 — 누를 수 있는 모양 (design-rules 0-10e) · 높이 44(--op-feed-sticky-h) · 누를 수 없는 머리도 같은 높이 · 글은 상자 안 세로 가운데 */
+.memo-feed__month-head.sticky-head { box-sizing: border-box; display: flex; align-items: center; height: max(var(--op-feed-sticky-h), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))); padding-top: 0; padding-bottom: 0; }
+.mk-month { display: inline-flex; align-items: center; height: 100%; margin-inline: calc(var(--seed-dimension-x2) * -1); border-radius: var(--seed-radius-r2); }
+.mk-month__btn {
+  box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); height: 100%; margin: 0; padding: 0 var(--seed-dimension-x2); border: 0; border-radius: var(--seed-radius-r2);
+  background: transparent; font: inherit; color: inherit; white-space: nowrap; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing);
+}
+.mk-month__btn:active { background: var(--seed-color-bg-layer-default-pressed); transition-duration: var(--seed-duration-d1); }
+.mk-month__btn:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: 0; }
+.mk-month__chev { flex: none; display: inline-grid; place-items: center; width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); color: var(--seed-color-fg-neutral-muted); transition: transform var(--seed-duration-d4) var(--seed-timing-function-easing); }
+.mk-month__chev svg { width: 100%; height: 100%; display: block; }
+.mk-month__chev[data-open] { transform: rotate(180deg); }
+/* 도착 표시 — 도착한 머리 버튼 상자에 옅은 면이 한 번 들어왔다 나간다(1-15 K · memo-card-highlight 와 같은 값). data-landed 는 표시가 끝난 뒤에도 남는다 */
+.mk-month[data-landed] { animation: mk-landed calc(var(--seed-duration-d4) + var(--seed-duration-d6) * 4) var(--seed-timing-function-easing) var(--seed-duration-d2) both; }
+@keyframes mk-landed { 0% { background: transparent; } 14% { background: var(--seed-color-bg-neutral-weak-pressed); } 80% { background: var(--seed-color-bg-neutral-weak-pressed); } 100% { background: transparent; } }
+:root[data-instant] .mk-month[data-landed] { animation: none; background: var(--seed-color-bg-neutral-weak-pressed); }
+@media (prefers-reduced-motion: reduce) {
+  .mk-month__chev { transition: none; }
+  .mk-month[data-landed] { animation: mk-landed-fade var(--seed-duration-d2) both; background: var(--seed-color-bg-neutral-weak-pressed); }
+}
+@keyframes mk-landed-fade { from { opacity: 0.6; } to { opacity: 1; } }
+
+/* 붙은 월 머리의 단추는 scroll-padding 구역(붙은 머리 + x2) 안에 있다 — 포커스 · 눌림 · 읽는 도구가 「가려졌다」고 보고 화면을 가운데로 끌어 올리지 않게 같은 크기만큼 안쪽으로 뺀다(붙은 머리에 가려지지 않게 하는 scroll-padding 과 짝 · design-rules 0-10h) */
+.mk-month__btn, .hist__search-btn.mk-month__search { scroll-margin-top: calc((max(var(--op-feed-sticky-h), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))) + var(--seed-dimension-x2)) * -1); }
+.shell__main:has(.memo-feed--search) .mk-month__btn { scroll-margin-top: calc((var(--op-search-head-h) + max(var(--op-feed-sticky-h), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))) + var(--seed-dimension-x2)) * -1); }
+/* 월 머리 제목 상자가 머리 높이(44)를 다 채워야 안 단추의 눌림이 44 가 된다 (height 100% 가 자동 높이로 풀리지 않게) */
+.memo-feed__month-head .memo-feed__month-title { align-self: stretch; display: flex; align-items: center; }
+
+/* 피드 월 머리 — 「메모 찾기」 붙은 단추가 나타나도 월 이름의 자리 · 말줄임 지점이 움직이지 않게 이름 단추 최대 폭을 늘 (상자 폭 − 단추 눌림 48 − x2)로 둔다 · 두 눌림 사이 8 이상 (design-rules 0-10l ③) */
+.memo-feed:not(.memo-feed--search) .mk-month { max-width: calc(100% - var(--seed-dimension-x12) - var(--seed-dimension-x2)); }
+.memo-feed:not(.memo-feed--search) .mk-month__btn { max-width: 100%; }
+.memo-feed:not(.memo-feed--search) .mk-month__btn > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.memo-feed:not(.memo-feed--search) .memo-feed__month-head .memo-feed__month-title { flex: 1 1 0; min-width: 0; }

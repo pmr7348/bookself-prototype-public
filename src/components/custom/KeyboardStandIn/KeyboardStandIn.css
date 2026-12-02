@@ -1,0 +1,10 @@
+/* 캡처 전용 키보드 대역 — 화면 맨 아래 고정 · 눌리지 않는다 (design-rules 1-15 E2 ⑨) */
+.kb-stand-in {
+  position: fixed; inset-inline: 0; bottom: 0; z-index: 20; /* z: keyboard-pad — design-rules 0-10k */ /* z: keyboard-pad — design-rules 0-10k */ box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: var(--seed-dimension-x2);
+  padding: var(--seed-dimension-x2) var(--seed-dimension-x1_5); pointer-events: none; user-select: none;
+  background: var(--seed-color-bg-neutral-weak-pressed); border-top: 1px solid var(--seed-color-stroke-neutral-muted);
+}
+.kb-stand-in__row { flex: 1 1 0; min-height: 0; max-height: var(--seed-dimension-x12); display: flex; justify-content: center; gap: var(--seed-dimension-x1_5); padding-inline: var(--seed-dimension-x1_5); }
+.kb-stand-in__key { flex: 1 1 0; min-width: 0; border-radius: var(--seed-radius-r2); background: var(--seed-color-bg-layer-default); }
+.kb-stand-in__key--wide { flex: 1.5 1 0; }
+.kb-stand-in__key--space { flex: 5 1 0; }

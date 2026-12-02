@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-156",
+  "phase": "audit",
+  "screen": "register",
+  "state": "already-registered",
+  "overlay": "book-manage-sheet-one-liner",
+  "url": "/register?state=already-registered",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f3b77f5bf44be3bc2003e0aa1b2a3d8f697bd38123fe5e7c933cbb1f359533e0",
+  "measuredAt": "2026-11-24T13:51:36.667Z",
+  "screenshot": "design/04-build/evidence/rv-156--register--already-registered--book-manage-sheet-one-liner@tablet-landscape--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=one-liner-field]",
+      "index": 0,
+      "tag": "section.manage__group.manage__one",
+      "text": "한 줄 평 검색에서 한눈에 보이게 50자까지 쓸 수 있어요 32자 남음",
+      "disabled": false,
+      "rect": {
+        "x": 296,
+        "y": 776.8,
+        "width": 432,
+        "height": 124
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "h3.seed-text.seed-text--textStyle_t3Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 302,
+            "y": 838.8
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 292,
+            "y": 838.8
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=sheet-close]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "완료",
+      "disabled": false,
+      "rect": {
+        "x": 296,
+        "y": 615.2,
+        "width": 432,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 302,
+            "y": 641.2
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 292,
+            "y": 641.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 7.43,
+        "pixelSurfaceOnBackdrop": 7.43
+      }
+    }
+  ]
+}

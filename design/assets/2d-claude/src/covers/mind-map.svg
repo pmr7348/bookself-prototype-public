@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="#D64545"/>
+<g fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"><path d="M 200 210 C 200 132, 254 119, 260 200 S 222 284, 200 210 Z"/><path d="M 174 210 C 174 116.4, 274.8 100.80000000000001, 286 200 S 232.4 304.8, 174 210 Z"/><path d="M 148 210 C 148 100.80000000000001, 295.6 82.6, 312 200 S 242.8 325.6, 148 210 Z"/><path d="M 122 210 C 122 85.2, 316.4 64.4, 338 200 S 253.2 346.4, 122 210 Z"/><path d="M 96 210 C 96 69.60000000000001, 337.2 46.2, 364 200 S 263.6 367.2, 96 210 Z"/><path d="M 70 210 C 70 54, 358 28, 390 200 S 274 388, 70 210 Z"/><path d="M 44 210 C 44 38.400000000000006, 378.8 9.800000000000011, 416 200 S 284.4 408.8, 44 210 Z"/></g>
+<circle cx="234" cy="196" r="6" fill="#fff"/>
+<text x="36" y="470" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="46" font-weight="800" fill="#FFFFFF" letter-spacing="-1">마음의 지도</text>
+<text x="38" y="506" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="400" fill="#FFE3E3">최은서 지음</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

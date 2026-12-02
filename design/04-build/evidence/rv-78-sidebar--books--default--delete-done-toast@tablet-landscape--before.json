@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-78-sidebar",
+  "phase": "before",
+  "screen": "books",
+  "state": "default",
+  "overlay": "delete-done-toast",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:40d6cf0d4318d093717d9cc13129ce963c3b438fa126a027a5fbaa3791a015cf",
+  "measuredAt": "2026-11-12T14:18:31.669Z",
+  "screenshot": "design/04-build/evidence/rv-78-sidebar--books--default--delete-done-toast@tablet-landscape--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"delete-done-toast\"]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "바다가 보이는 부엌 책을 삭제했어요",
+      "disabled": false,
+      "rect": {
+        "x": 376,
+        "y": 716,
+        "width": 464,
+        "height": 44
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 382,
+            "y": 738
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 372,
+            "y": 738
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "tool": "measure",
+  "tag": "r48-nocover",
+  "phase": "after",
+  "screen": "register",
+  "state": "default",
+  "overlay": "book-manage-sheet",
+  "url": "/register?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:e72a2a9eef73e1226690f281dc74c905076e414992b659ed321da050317c4e3b",
+  "measuredAt": "2026-11-22T15:26:11.280Z",
+  "screenshot": "design/04-build/evidence/r48-nocover--register--default--book-manage-sheet@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": ".manage__cover",
+      "index": 0,
+      "tag": "span.cover.manage__cover",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 120,
+        "y": 72,
+        "width": 120,
+        "height": 174
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cover.manage__cover",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 126,
+            "y": 159
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 116,
+            "y": 159
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    },
+    {
+      "selector": ".manage__cover .cover__none svg",
+      "index": 0,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 160,
+        "y": 139,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "span.cover.manage__cover"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 166,
+            "y": 159
+          },
+          "rgb": "rgb(134, 139, 148)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 156,
+            "y": 159
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.11,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.11
+      }
+    },
+    {
+      "selector": ".manage__title",
+      "index": 0,
+      "tag": "h2.manage__title",
+      "text": "새벽 세 시의 서점",
+      "disabled": false,
+      "rect": {
+        "x": 119.3,
+        "y": 262,
+        "width": 121.4,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.manage__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 125.3,
+            "y": 274
+          },
+          "rgb": "rgb(27, 29, 33)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 115.3,
+            "y": 274
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 16.88
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/r48-nocover--register--default--book-manage-sheet@mobile-min--before.json",
+    "beforeCodeHash": "sha256:b1379db292c6c08529b2a34da4a98fb5e1eac22e46557f85fe5732005e136afa",
+    "changes": [
+      {
+        "element": ".manage__cover[0]",
+        "field": "rect.width",
+        "before": 144,
+        "after": 120
+      },
+      {
+        "element": ".manage__cover[0]",
+        "field": "rect.height",
+        "before": 208.8,
+        "after": 174
+      },
+      {
+        "element": ".manage__cover[0]",
+        "field": "rect.x",
+        "before": 108,
+        "after": 120
+      },
+      {
+        "element": ".manage__cover[0]",
+        "field": "pixel.surface",
+        "before": "rgb(243, 244, 245)",
+        "after": "rgb(238, 239, 241)"
+      },
+      {
+        "element": ".manage__cover .cover__none svg[0]",
+        "field": "rect.width",
+        "before": 20,
+        "after": 40
+      },
+      {
+        "element": ".manage__cover .cover__none svg[0]",
+        "field": "rect.height",
+        "before": 20,
+        "after": 40
+      },
+      {
+        "element": ".manage__cover .cover__none svg[0]",
+        "field": "rect.x",
+        "before": 170,
+        "after": 160
+      },
+      {
+        "element": ".manage__cover .cover__none svg[0]",
+        "field": "rect.y",
+        "before": 166.4,
+        "after": 139
+      },
+      {
+        "element": ".manage__cover .cover__none svg[0]",
+        "field": "pixel.surface",
+        "before": "rgb(243, 244, 245)",
+        "after": "rgb(134, 139, 148)"
+      },
+      {
+        "element": ".manage__title[0]",
+        "field": "rect.y",
+        "before": 296.8,
+        "after": 262
+      }
+    ]
+  }
+}

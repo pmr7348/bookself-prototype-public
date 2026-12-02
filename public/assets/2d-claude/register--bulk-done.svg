@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- register bulk done · 2D 피크 일러스트 · 나란히 선 책 세 권 + 리본 · TDS 이모지형 평면 2~3톤 -->
+  <!-- 상태 체크 배지는 그림에 넣지 않는다 — 코드에서 2D 배지로 겹친다 (asset-pipeline · motion.md 연출) -->
+  <!-- 모션용 그룹: #book-1 ~ #book-3(차례로 일어섬) · #ribbon · #sparkles -->
+  <ellipse cx="60" cy="106" rx="40" ry="4" fill="#1F2A26" fill-opacity=".08"/>
+
+  <g id="book-1" transform="rotate(-10 34 102)">
+    <rect x="20" y="42" width="28" height="60" rx="5" fill="#E5484D"/>
+    <rect x="40" y="42" width="8" height="60" rx="3" fill="#C9363B"/>
+    <rect x="25" y="52" width="12" height="3" rx="1.5" fill="#FFF1F1" fill-opacity=".85"/>
+  </g>
+
+  <g id="book-3" transform="rotate(10 86 102)">
+    <rect x="72" y="44" width="28" height="58" rx="5" fill="#F5B83D"/>
+    <rect x="92" y="44" width="8" height="58" rx="3" fill="#E0A229"/>
+    <rect x="77" y="54" width="12" height="3" rx="1.5" fill="#FFF8E6" fill-opacity=".9"/>
+  </g>
+
+  <g id="book-2">
+    <rect x="44" y="28" width="32" height="74" rx="5" fill="#2E5E4E"/>
+    <rect x="44" y="28" width="32" height="8" rx="4" fill="#3C7563"/>
+    <rect x="68" y="28" width="8" height="74" rx="3" fill="#1F4236"/>
+    <rect x="50" y="46" width="14" height="4" rx="2" fill="#F6F1E6" fill-opacity=".9"/>
+    <rect x="52" y="54" width="10" height="3" rx="1.5" fill="#F6F1E6" fill-opacity=".55"/>
+  </g>
+
+  <g id="ribbon">
+    <path d="M56 20h8v20l-4-3.5-4 3.5V20Z" fill="#F5B83D"/>
+    <path d="M60 20h4v20l-4-3.5V20Z" fill="#E0A229"/>
+  </g>
+
+  <g id="sparkles">
+    <path d="M18 18c.6 3.4 2.6 5.4 6 6-3.4.6-5.4 2.6-6 6-.6-3.4-2.6-5.4-6-6 3.4-.6 5.4-2.6 6-6Z" fill="#F5B83D"/>
+    <path d="M100 18c.5 2.8 2.2 4.5 5 5-2.8.5-4.5 2.2-5 5-.5-2.8-2.2-4.5-5-5 2.8-.5 4.5-2.2 5-5Z" fill="#F5B83D" fill-opacity=".8"/>
+    <circle cx="88" cy="12" r="2" fill="#F5B83D" fill-opacity=".55"/>
+  </g>
+</svg>

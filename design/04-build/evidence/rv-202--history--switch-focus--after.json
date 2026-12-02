@@ -1,0 +1,415 @@
+{
+ "tool": "playwright (browser measure)",
+ "tag": "rv-202",
+ "phase": "after",
+ "measuredAt": "2026-11-28T16:17:25.453Z",
+ "results": {
+  "360-no-preference": [
+   [
+    "tab-to-switch",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-records",
+     "checked": [
+      true,
+      false
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "등록 기록",
+     "indX": 140.7,
+     "headH": 56
+    }
+   ],
+   [
+    "after-ArrowRight(memos)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-memos",
+     "checked": [
+      false,
+      true
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "메모",
+     "indX": 240.4,
+     "headH": 56
+    },
+    {
+     "indicatorXSamples": [
+      141,
+      150,
+      179,
+      210,
+      229,
+      234,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240
+     ],
+     "memosShown": true
+    }
+   ],
+   [
+    "after-ArrowLeft(records)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-records",
+     "checked": [
+      true,
+      false
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "등록 기록",
+     "indX": 140.7,
+     "headH": 56
+    },
+    {
+     "memosShown": false
+    }
+   ],
+   [
+    "next-Tab",
+    {
+     "tag": "BUTTON",
+     "inToggle": false,
+     "text": "2025년\n14권\n8권\n136,400원",
+     "testid": "year-shelf-toggle"
+    }
+   ],
+   [
+    "after-mouse-click(memos)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-memos",
+     "checked": [
+      false,
+      true
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": false,
+     "outline": [
+      "solid",
+      "2px",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "name": "메모",
+     "indX": 240.4,
+     "headH": 56
+    }
+   ]
+  ],
+  "1024-no-preference": [
+   [
+    "tab-to-switch",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-records",
+     "checked": [
+      true,
+      false
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "등록 기록",
+     "indX": 452.7,
+     "headH": 56
+    }
+   ],
+   [
+    "after-ArrowRight(memos)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-memos",
+     "checked": [
+      false,
+      true
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "메모",
+     "indX": 552.4,
+     "headH": 56
+    },
+    {
+     "indicatorXSamples": [
+      453,
+      462,
+      491,
+      522,
+      541,
+      550,
+      552,
+      552,
+      552,
+      552,
+      552,
+      552,
+      552,
+      552
+     ],
+     "memosShown": true
+    }
+   ],
+   [
+    "after-ArrowLeft(records)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-records",
+     "checked": [
+      true,
+      false
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "등록 기록",
+     "indX": 452.7,
+     "headH": 56
+    },
+    {
+     "memosShown": false
+    }
+   ],
+   [
+    "next-Tab",
+    {
+     "tag": "BUTTON",
+     "inToggle": false,
+     "text": "2025년\n14권\n6권\n136,400원",
+     "testid": "year-shelf-toggle"
+    }
+   ],
+   [
+    "after-mouse-click(memos)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-memos",
+     "checked": [
+      false,
+      true
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": false,
+     "outline": [
+      "solid",
+      "2px",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "name": "메모",
+     "indX": 552.4,
+     "headH": 56
+    }
+   ]
+  ],
+  "360-reduce": [
+   [
+    "tab-to-switch",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-records",
+     "checked": [
+      true,
+      false
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "등록 기록",
+     "indX": 140.7,
+     "headH": 56
+    }
+   ],
+   [
+    "after-ArrowRight(memos)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-memos",
+     "checked": [
+      false,
+      true
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "메모",
+     "indX": 240.4,
+     "headH": 56
+    },
+    {
+     "indicatorXSamples": [
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240
+     ],
+     "memosShown": true
+    }
+   ],
+   [
+    "after-ArrowLeft(records)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-records",
+     "checked": [
+      true,
+      false
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": true,
+     "outline": [
+      "solid",
+      "2px",
+      "rgb(94, 152, 254)"
+     ],
+     "name": "등록 기록",
+     "indX": 140.7,
+     "headH": 56
+    },
+    {
+     "memosShown": false
+    }
+   ],
+   [
+    "next-Tab",
+    {
+     "tag": "BUTTON",
+     "inToggle": false,
+     "text": "2025년\n14권\n14권\n136,400원",
+     "testid": "year-shelf-toggle"
+    }
+   ],
+   [
+    "after-mouse-click(memos)",
+    {
+     "tag": "INPUT",
+     "type": "radio",
+     "inToggle": true,
+     "testid": "history-view-memos",
+     "checked": [
+      false,
+      true
+     ],
+     "role": "radiogroup",
+     "ariaLabel": "히스토리 보기 전환",
+     "inputRole": null,
+     "focusVisible": false,
+     "outline": [
+      "solid",
+      "2px",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "name": "메모",
+     "indX": 240.4,
+     "headH": 56
+    }
+   ]
+  ],
+  "state-loading": {
+   "headH": 56,
+   "toggle": false
+  },
+  "state-empty": {
+   "headH": 56,
+   "toggle": false
+  }
+ }
+}

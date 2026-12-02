@@ -1,0 +1,174 @@
+{
+ "QR-18": {
+  "denied": false,
+  "scanner": true,
+  "shot": "evidence/register/QR-18-browser-denied.png"
+ },
+ "QR-19": {
+  "firstScan": "첫 책을 스캔해 볼까요 책 뒷면의 바코드를 카메라에 비추면 등록이 끝나요 첫 책 스캔하기",
+  "onRegister": {
+   "url": "http://localhost:5182/register",
+   "scanner": true
+  },
+  "stage": "서재의 첫 책이 생겼어요! 이어서 다음 책도 스캔해 보세요 계속 등록 목록에서 보기",
+  "toastToo": false,
+  "shot": "evidence/register/QR-19-first-success.png",
+  "afterContinue": {
+   "scanner": true
+  },
+  "secondToast": "살 책으로 등록했어요 목록에서 보기",
+  "secondStage": false,
+  "books": {
+   "shelf": "2 권",
+   "reading": "읽는 책 0권",
+   "own": "내 책 1권",
+   "borrowed": "빌린 책 0권",
+   "wish": "살 책 1권"
+  },
+  "shotBooks": "evidence/register/QR-19-books-after.png",
+  "my": {
+   "own": "내 책 1권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 0권, 빌린 책 탭으로 이동",
+   "wish": "살 책 1권, 살 책 탭으로 이동",
+   "reading": "읽는 책 0권, 읽는 책 탭으로 이동"
+  },
+  "history": {
+   "summary": "총 등록 2026.11부터 기록 중 2 권 정가 기준 누적 금액 31,300원",
+   "empty": false
+  }
+ },
+ "QR-20": {
+  "done": "2권을 등록했어요! 서재에 모두 담았어요 목록에서 보기 되돌리기",
+  "firstStageToo": false,
+  "mid": {
+   "counts": {
+    "own": 2,
+    "borrowed": 0,
+    "wish": 0,
+    "reading": 0,
+    "total": 2
+   },
+   "queue": [],
+   "history": {
+    "total": 2,
+    "price": 31300,
+    "years": [
+     "2026:2"
+    ]
+   },
+   "hadHistory": true
+  },
+  "afterUndo": {
+   "counts": {
+    "own": 0,
+    "borrowed": 0,
+    "wish": 0,
+    "reading": 0,
+    "total": 0
+   },
+   "queue": [
+    "9788912345678",
+    "97911942117814"
+   ],
+   "history": {
+    "total": 0,
+    "price": 0,
+    "years": []
+   },
+   "hadHistory": true
+  },
+  "books": {
+   "empty": "서재가 비어 있어요 책장 앞에서 바코드를 스캔해 다시 채워 보세요 책 등록하기",
+   "shelf": null,
+   "reading": null,
+   "own": null,
+   "borrowed": null,
+   "wish": null
+  },
+  "booksEmptyText": "서재가 비어 있어요 책장 앞에서 바코드를 스캔해 다시 채워 보세요 책 등록하기",
+  "shot": "evidence/register/QR-20-books-after-undo.png",
+  "errors": [
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src",
+   "console: An empty string (\"\") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src"
+  ]
+ },
+ "QR-21": {
+  "scanner": true,
+  "cameraDenied": false,
+  "before": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "queue": [],
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "sheet": "새벽 세 시의 서점 백지우 골목출판 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책",
+  "shotSheet": "evidence/register/QR-21-sheet.png",
+  "toast": "빌린 책으로 등록했어요 목록에서 보기",
+  "sheetClosed": true,
+  "stayOnRegister": "http://localhost:5182/register?state=default",
+  "after": {
+   "counts": {
+    "own": 8,
+    "borrowed": 3,
+    "wish": 3,
+    "reading": 6,
+    "total": 14
+   },
+   "queue": [],
+   "history": {
+    "total": 14,
+    "price": 219700,
+    "years": [
+     "2026:1",
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "hadHistory": true
+  },
+  "shotToast": "evidence/register/QR-21-toast.png",
+  "viewInBooks": {
+   "url": "http://localhost:5182/books",
+   "count": "빌린 책 3권",
+   "selected": "tab-borrowed",
+   "first": "새벽 세 시의 서점 백지우 골목출판 2025.05 대여중"
+  },
+  "shotBooks": "evidence/register/QR-21-books.png",
+  "books": {
+   "shelf": "14 권",
+   "reading": "읽는 책 6권",
+   "own": "내 책 8권",
+   "borrowed": "빌린 책 3권",
+   "wish": "살 책 3권"
+  },
+  "my": {
+   "own": "내 책 8권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 3권, 빌린 책 탭으로 이동",
+   "wish": "살 책 3권, 살 책 탭으로 이동",
+   "reading": "읽는 책 6권, 읽는 책 탭으로 이동"
+  },
+  "history": {
+   "summary": "총 등록 2023.05부터 기록 중 14 권 정가 기준 누적 금액 219,700원",
+   "empty": false
+  }
+ }
+}

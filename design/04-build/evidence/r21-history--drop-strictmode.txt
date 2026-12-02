@@ -1,0 +1,17 @@
+date-selected 2025:open=true g=3 more=true less=false sel=10.19일 | 2024:open=false g=0 more=false less=false sel= | 2023:open=false g=0 more=false less=false sel=
+before wait
+drop:0권:3:spine-drop
+drop:0권:3:spine-drop
+drop:0권:3:spine-drop
+drop:2권:3:spine-drop
+drop:3권:3:spine-drop
+drop:3권:3:spine-drop
+drop:3권:3:spine-drop
+drop:3권:3:spine-drop
+drop:3권:3:spine-drop
+drop:3권:3:spine-drop
+drop:3권:3:spine-drop
+drop:3권:3:spine-drop
+2024 2025:open=true g=3 more=true less=false sel= | 2024:open=true g=3 more=false less=false sel= | 2023:open=false g=0 more=false less=false sel=
+no more in 2024
+independent 2025:open=true g=3 more=true less=false sel= | 2024:open=true g=3 more=false less=false sel= | 2023:open=false g=0 more=false less=false sel=

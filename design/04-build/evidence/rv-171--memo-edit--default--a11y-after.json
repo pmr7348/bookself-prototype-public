@@ -1,0 +1,49 @@
+{
+  "snapshot": "- group \"글 종류\":\n  - button \"문장, 준비 중\": 문장 준비 중\n  - text: 메모",
+  "quote": {
+    "tag": "BUTTON",
+    "role": null,
+    "implicit": "button",
+    "haspopup": "dialog",
+    "label": "문장, 준비 중",
+    "checked": null,
+    "box": {
+      "x": 16,
+      "y": 68,
+      "width": 107.421875,
+      "height": 40,
+      "top": 68,
+      "right": 123.421875,
+      "bottom": 108,
+      "left": 16
+    },
+    "hit": {
+      "h": "48px",
+      "content": "\"\""
+    }
+  },
+  "memo": {
+    "tag": "SPAN",
+    "role": null,
+    "tabindex": null,
+    "text": "메모",
+    "bg": "rgb(85, 93, 109)",
+    "box": {
+      "x": 131.421875,
+      "y": 76,
+      "width": 36.75,
+      "height": 24,
+      "top": 76,
+      "right": 168.171875,
+      "bottom": 100,
+      "left": 131.421875
+    }
+  },
+  "focusables": [
+    "BUTTON:문장, 준비 중"
+  ],
+  "afterClick": {
+    "dialog": true,
+    "memoStillNotInteractive": null
+  }
+}

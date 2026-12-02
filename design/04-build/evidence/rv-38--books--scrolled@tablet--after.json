@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-38",
+  "phase": "after",
+  "screen": "books",
+  "state": "scrolled",
+  "overlay": null,
+  "url": "/books?state=scrolled",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:5f04b4088b5d1d762ac2592a23836f68a679dcdd376627bb11b263242cb5a127",
+  "measuredAt": "2026-11-10T15:40:13.739Z",
+  "screenshot": "design/04-build/evidence/rv-38--books--scrolled@tablet--after.png",
+  "elements": [
+    {
+      "selector": ".filter-bar__sticky",
+      "index": 0,
+      "tag": "div.sticky-head.filter-bar__sticky",
+      "text": "읽는 책 내 책 빌린 책 살 책 전체 읽기 전 읽는 중 읽음 없지만 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 392,
+        "height": 96
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button#tabs:reading:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 48
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 48
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".book-card[data-selected]",
+      "index": 0,
+      "tag": "button.book-card",
+      "text": "바다가 보이는 부엌 이수아 파도출판 2022.07 읽는 중 좋아요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": -42.8,
+        "width": 392,
+        "height": 120.8
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 17.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 17.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

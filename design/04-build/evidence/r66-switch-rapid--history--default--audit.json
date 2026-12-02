@@ -1,0 +1,891 @@
+{
+ "tool": "playwright (audit browser reproduction · ux-auditor)",
+ "tag": "r66-switch-rapid",
+ "phase": "audit",
+ "round": 66,
+ "measuredAt": "2026-11-28T16:52:00.499Z",
+ "url": "http://localhost:5853/history?state=default (data-instant 제거 뒤 · 실사용 모션)",
+ "method": "rAF 매 프레임 표본 — checked(스위치 선택) · branch(그려진 보기 .hist[data-view]) · out(내용 사라지는 중) · focus(activeElement) · fv(:focus-visible) · indX(지시자 x). swapsToNonSelected = 내용이 바뀐 프레임에 그 내용이 선택 칸과 다른 횟수(깜빡임)",
+ "allOk": true,
+ "results": {
+  "360x800-no-preference": {
+   "A-right-then-left-80ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 7,
+    "longestMismatchMs": 84,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 196.2,
+     "maxSingleFrameStep": 16.9,
+     "range": 55.5,
+     "samples": "140.7,140.7,150,179.3,192.1,162,144.1,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 64,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "B-right-left-x3-within-220ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 17,
+    "longestMismatchMs": 72,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 179.4,
+     "maxSingleFrameStep": 16.7,
+     "range": 38.7,
+     "samples": "140.7,142.8,162.8,173.2,145.9,140.7,140.7,142.8,162.7,173.3,145.9,140.7,140.7,149.9,179.4,157,141.4,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 89,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "C-hold-arrow-6x40ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 12,
+    "longestMismatchMs": 43,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 162.7,
+     "maxSingleFrameStep": 12.7,
+     "range": 22,
+     "samples": "140.7,142.8,162.6,141.9,140.7,142.8,162.7,142,140.7,140.7,149.9,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 77,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "C2-hold-arrow-7x40ms(odd)": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 1,
+    "swapSequence": "records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 27,
+    "longestMismatchMs": 195,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 16.8,
+     "range": 99.7,
+     "samples": "140.7,140.7,149.9,152.1,140.7,140.7,150,140.7,140.7,140.7,142.8,140.8,140.7,140.7,149.9,179.4,210.3,229,237.9,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4"
+    },
+    "frames": 79,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "D-mouse-two-clicks-100ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 11,
+    "longestMismatchMs": 150,
+    "focusBodyFrames": 3,
+    "indicator": {
+     "min": 140.7,
+     "max": 234.4,
+     "maxSingleFrameStep": 17,
+     "range": 93.7,
+     "samples": "140.7,140.7,140.7,149.9,179.4,210.3,229,232.2,211,177.8,155.3,144.2,140.8,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 70,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "E-mouse-spam-5x-50ms": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 1,
+    "swapSequence": "records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 29,
+    "longestMismatchMs": 210,
+    "focusBodyFrames": 3,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 17.1,
+     "range": 99.7,
+     "samples": "140.7,140.7,140.7,150,179.4,210.3,196.3,164.2,146.2,140.8,150,179.5,210.4,218.5,193.9,163.1,146.8,156.7,187.3,216.4,232.6,239.3,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4"
+    },
+    "frames": 92,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "F-mouse-spam-6x-50ms(ends records)": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 21,
+    "longestMismatchMs": 94,
+    "focusBodyFrames": 4,
+    "indicator": {
+     "min": 140.7,
+     "max": 196.2,
+     "maxSingleFrameStep": 16.8,
+     "range": 55.5,
+     "samples": "140.7,140.7,140.7,142.8,162.7,196.2,178.7,150.6,141.2,140.7,140.7,149.9,179.4,192.2,162.1,144.1,140.7,140.7,142.8,162.7,196.2,178.7,150.5,141.2,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 100,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "G-single-right(regression)": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 1,
+    "swapSequence": "records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 14,
+    "longestMismatchMs": 201,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 16.8,
+     "range": 99.7,
+     "samples": "140.7,140.7,149.9,179.4,210.3,229,237.9,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4"
+    },
+    "frames": 55,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "H-leave-during-pending": {
+    "url": "http://localhost:5853/books",
+    "backUrl": "http://localhost:5853/history?state=default",
+    "consoleErrors": [],
+    "state": {
+     "hasToggle": true,
+     "checked": "records",
+     "branch": "records"
+    },
+    "ok": true
+   }
+  },
+  "1024x768-no-preference": {
+   "A-right-then-left-80ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 7,
+    "longestMismatchMs": 81,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 452.7,
+     "max": 508.2,
+     "maxSingleFrameStep": 16.8,
+     "range": 55.5,
+     "samples": "452.7,452.7,461.9,491.4,504.1,473.9,456,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7"
+    },
+    "frames": 64,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "B-right-left-x3-within-220ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 20,
+    "longestMismatchMs": 73,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 452.7,
+     "max": 539,
+     "maxSingleFrameStep": 17.2,
+     "range": 86.3,
+     "samples": "452.7,452.7,461.9,491.3,504.1,474,456,465.6,495.7,525.7,512.6,480.1,460.2,470.3,501.2,529.7,536.5,513.4,481.2,462.1,454.1,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7"
+    },
+    "frames": 92,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "C-hold-arrow-6x40ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 12,
+    "longestMismatchMs": 45,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 452.7,
+     "max": 474.7,
+     "maxSingleFrameStep": 12.8,
+     "range": 22,
+     "samples": "452.7,452.7,461.9,452.7,452.7,452.7,461.9,464.1,452.7,452.7,452.7,461.9,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7"
+    },
+    "frames": 79,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "C2-hold-arrow-7x40ms(odd)": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 1,
+    "swapSequence": "records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 27,
+    "longestMismatchMs": 190,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 452.7,
+     "max": 552.4,
+     "maxSingleFrameStep": 16.8,
+     "range": 99.7,
+     "samples": "452.7,452.7,461.9,464.2,452.7,452.7,462,452.7,452.7,452.7,461.9,452.7,452.7,452.7,461.9,491.4,522.3,540.9,549.9,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4"
+    },
+    "frames": 81,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "D-mouse-two-clicks-100ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 10,
+    "longestMismatchMs": 127,
+    "focusBodyFrames": 3,
+    "indicator": {
+     "min": 452.7,
+     "max": 541,
+     "maxSingleFrameStep": 17.2,
+     "range": 88.3,
+     "samples": "452.7,452.7,452.7,461.9,491.4,522.3,541,530.4,498.8,471.7,457.9,453,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7"
+    },
+    "frames": 69,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "E-mouse-spam-5x-50ms": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 1,
+    "swapSequence": "records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 28,
+    "longestMismatchMs": 206,
+    "focusBodyFrames": 3,
+    "indicator": {
+     "min": 452.7,
+     "max": 552.4,
+     "maxSingleFrameStep": 16.9,
+     "range": 99.7,
+     "samples": "452.7,452.7,452.7,461.9,491.5,504.1,474,456.1,452.7,452.7,462,491.4,504.1,473.9,456.1,452.7,452.7,461.9,491.4,522.3,541,549.9,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4"
+    },
+    "frames": 89,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "F-mouse-spam-6x-50ms(ends records)": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 0,
+    "swapSequence": "records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 22,
+    "longestMismatchMs": 101,
+    "focusBodyFrames": 3,
+    "indicator": {
+     "min": 452.7,
+     "max": 535.3,
+     "maxSingleFrameStep": 17.1,
+     "range": 82.6,
+     "samples": "452.7,452.7,452.7,461.9,491.3,522.3,508.4,476.2,458.2,456.6,476.8,510.3,534.6,523.1,490.9,466.4,455.4,464.9,494.9,525.1,532.7,508.7,477.3,460,453.4,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7,452.7"
+    },
+    "frames": 99,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "G-single-right(regression)": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 1,
+    "swapSequence": "records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 14,
+    "longestMismatchMs": 201,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 452.7,
+     "max": 552.4,
+     "maxSingleFrameStep": 16.8,
+     "range": 99.7,
+     "samples": "452.7,452.7,461.9,491.5,522.3,541,549.9,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4,552.4"
+    },
+    "frames": 56,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "H-leave-during-pending": {
+    "url": "http://localhost:5853/books",
+    "backUrl": "http://localhost:5853/history?state=default",
+    "consoleErrors": [],
+    "state": {
+     "hasToggle": true,
+     "checked": "records",
+     "branch": "records"
+    },
+    "ok": true
+   }
+  },
+  "360x800-reduce": {
+   "A-right-then-left-80ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 2,
+    "swapSequence": "records>memos>records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 0,
+    "longestMismatchMs": 0,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 99.7,
+     "range": 99.7,
+     "samples": "140.7,240.4,240.4,240.4,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 65,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "B-right-left-x3-within-220ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 6,
+    "swapSequence": "records>memos>records>memos>records>memos>records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 0,
+    "longestMismatchMs": 0,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 99.7,
+     "range": 99.7,
+     "samples": "140.7,240.4,240.4,140.7,140.7,140.7,240.4,240.4,240.4,140.7,140.7,140.7,240.4,240.4,240.4,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 91,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "C-hold-arrow-6x40ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 6,
+    "swapSequence": "records>memos>records>memos>records>memos>records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 0,
+    "longestMismatchMs": 0,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 99.7,
+     "range": 99.7,
+     "samples": "140.7,240.4,140.7,140.7,240.4,240.4,140.7,140.7,240.4,240.4,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 75,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "C2-hold-arrow-7x40ms(odd)": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 7,
+    "swapSequence": "records>memos>records>memos>records>memos>records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 0,
+    "longestMismatchMs": 0,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 99.7,
+     "range": 99.7,
+     "samples": "140.7,240.4,140.7,140.7,240.4,240.4,140.7,140.7,240.4,240.4,240.4,140.7,140.7,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4"
+    },
+    "frames": 81,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "D-mouse-two-clicks-100ms": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 2,
+    "swapSequence": "records>memos>records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 0,
+    "longestMismatchMs": 0,
+    "focusBodyFrames": 3,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 99.7,
+     "range": 99.7,
+     "samples": "140.7,140.7,240.4,240.4,240.4,240.4,240.4,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 70,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "E-mouse-spam-5x-50ms": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 5,
+    "swapSequence": "records>memos>records>memos>records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 0,
+    "longestMismatchMs": 0,
+    "focusBodyFrames": 4,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 99.7,
+     "range": 99.7,
+     "samples": "140.7,140.7,240.4,240.4,240.4,240.4,240.4,140.7,140.7,140.7,140.7,240.4,240.4,240.4,140.7,140.7,140.7,140.7,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4"
+    },
+    "frames": 95,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "F-mouse-spam-6x-50ms(ends records)": {
+    "final": {
+     "checked": "records",
+     "shown": "records",
+     "focus": "history-view-records",
+     "activeIsChecked": true,
+     "focusVisible": false,
+     "out": false
+    },
+    "contentSwaps": 6,
+    "swapSequence": "records>memos>records>memos>records>memos>records",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 0,
+    "longestMismatchMs": 0,
+    "focusBodyFrames": 4,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 99.7,
+     "range": 99.7,
+     "samples": "140.7,140.7,240.4,240.4,240.4,240.4,140.7,140.7,140.7,140.7,140.7,240.4,240.4,240.4,240.4,140.7,140.7,140.7,140.7,240.4,240.4,240.4,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7,140.7"
+    },
+    "frames": 105,
+    "tabsToSwitch": null,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "G-single-right(regression)": {
+    "final": {
+     "checked": "memos",
+     "shown": "memos",
+     "focus": "history-view-memos",
+     "activeIsChecked": true,
+     "focusVisible": true,
+     "out": false
+    },
+    "contentSwaps": 1,
+    "swapSequence": "records>memos",
+    "swapsToNonSelected": 0,
+    "mismatchFrames": 0,
+    "longestMismatchMs": 0,
+    "focusBodyFrames": 0,
+    "indicator": {
+     "min": 140.7,
+     "max": 240.4,
+     "maxSingleFrameStep": 99.7,
+     "range": 99.7,
+     "samples": "140.7,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4,240.4"
+    },
+    "frames": 56,
+    "tabsToSwitch": 1,
+    "consoleErrors": [],
+    "checks": {
+     "finalMatch": true,
+     "noFlicker": true,
+     "focusOnChecked": true,
+     "mouseNoRing": true,
+     "noConsoleError": true,
+     "notOut": true
+    },
+    "ok": true
+   },
+   "H-leave-during-pending": {
+    "url": "http://localhost:5853/books",
+    "backUrl": "http://localhost:5853/history?state=default",
+    "consoleErrors": [],
+    "state": {
+     "hasToggle": true,
+     "checked": "records",
+     "branch": "records"
+    },
+    "ok": true
+   }
+  }
+ }
+}

@@ -1,0 +1,3551 @@
+{
+  "baseUrl": "http://localhost:5853",
+  "routes": [
+    {
+      "screen": "onboarding",
+      "state": "default",
+      "url": "/onboarding?state=default",
+      "scenario": "onboarding.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "onboarding",
+      "state": "slide-2",
+      "url": "/onboarding?state=slide-2",
+      "scenario": "onboarding.slide-2",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "onboarding",
+      "state": "slide-3",
+      "url": "/onboarding?state=slide-3",
+      "scenario": "onboarding.slide-3",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "onboarding",
+      "state": "replay-slide-3",
+      "url": "/onboarding?state=replay-slide-3",
+      "scenario": "onboarding.replay-slide-3",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "login",
+      "state": "default",
+      "url": "/login?state=default",
+      "scenario": "login.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "login",
+      "state": "terms",
+      "url": "/login?state=terms",
+      "scenario": "login.terms",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "login",
+      "state": "loading",
+      "url": "/login?state=loading",
+      "scenario": "login.loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "login",
+      "state": "error",
+      "url": "/login?state=error",
+      "scenario": "login.error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "default",
+      "url": "/books?state=default",
+      "scenario": "books.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "delete-confirm",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "delete-button"
+              }
+            ],
+            "waitFor": "delete-dialog"
+          }
+        },
+        {
+          "id": "return-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "return-button"
+              }
+            ],
+            "waitFor": "return-dialog"
+          }
+        },
+        {
+          "id": "return-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "return-button"
+              },
+              {
+                "click": "return-read-button"
+              },
+              {
+                "click": "return-record-skip"
+              }
+            ],
+            "waitFor": "return-toast"
+          }
+        },
+        {
+          "id": "return-toast-view",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "return-button"
+              },
+              {
+                "click": "return-read-button"
+              },
+              {
+                "click": "return-record-skip"
+              },
+              {
+                "click": "toast-view-button"
+              }
+            ],
+            "waitFor": "book-card-highlight"
+          }
+        },
+        {
+          "id": "unread-return-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "return-button"
+              },
+              {
+                "click": "return-unread-button"
+              }
+            ],
+            "waitFor": "unread-return-toast"
+          }
+        },
+        {
+          "id": "moved-out-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "filter-reading"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "status-done"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "moved-out-toast"
+          }
+        },
+        {
+          "id": "delete-done-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "delete-button"
+              },
+              {
+                "click": "delete-confirm"
+              }
+            ],
+            "waitFor": "delete-done-toast"
+          }
+        },
+        {
+          "id": "wish-undo-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "status-wish"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "wish-undo-toast"
+          }
+        },
+        {
+          "id": "book-manage-sheet-ebook-locked",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "filter-read-not-owned"
+              },
+              {
+                "click": "book-card-first"
+              }
+            ],
+            "waitFor": "format-ebook-hint"
+          }
+        },
+        {
+          "id": "book-manage-sheet-status-locked",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-ebook"
+              }
+            ],
+            "waitFor": "status-read-not-owned-hint"
+          }
+        },
+        {
+          "id": "book-manage-sheet-past-rating",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-past-rating"
+              }
+            ],
+            "waitFor": "past-rating-line"
+          }
+        },
+        {
+          "id": "book-manage-sheet-one-liner",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-one-liner"
+              }
+            ],
+            "waitFor": "one-liner-field"
+          }
+        },
+        {
+          "id": "book-manage-sheet-one-liner-empty",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-read-no-one-liner"
+              }
+            ],
+            "waitFor": "one-liner-input"
+          }
+        },
+        {
+          "id": "book-manage-sheet-one-liner-typing",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-read-no-one-liner"
+              },
+              {
+                "fill": "one-liner-input",
+                "value": "표지부터 마음에 들었다"
+              }
+            ],
+            "waitFor": "one-liner-counter"
+          }
+        },
+        {
+          "id": "book-manage-sheet-one-liner-full",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-read-no-one-liner"
+              },
+              {
+                "fill": "one-liner-input",
+                "value": "문장이 담백하고 인물이 오래 남는다 다음 권도 꼭 사서 읽고 싶은 책이라 두고두고 보고 싶"
+              }
+            ],
+            "waitFor": "one-liner-limit-note"
+          }
+        },
+        {
+          "id": "book-manage-sheet-past-one-liner",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-past-one-liner"
+              }
+            ],
+            "waitFor": "past-one-liner-line"
+          }
+        },
+        {
+          "id": "return-record-step",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "return-button"
+              },
+              {
+                "click": "return-read-button"
+              }
+            ],
+            "waitFor": "return-record-step"
+          }
+        },
+        {
+          "id": "return-record-step-filled",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "return-button"
+              },
+              {
+                "click": "return-read-button"
+              },
+              {
+                "click": "rating-good"
+              },
+              {
+                "fill": "one-liner-input",
+                "value": "다음 권도 사서 읽고 싶다"
+              }
+            ],
+            "waitFor": "return-record-submit"
+          }
+        },
+        {
+          "id": "return-toast-after-record",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "return-button"
+              },
+              {
+                "click": "return-read-button"
+              },
+              {
+                "click": "rating-good"
+              },
+              {
+                "fill": "one-liner-input",
+                "value": "다음 권도 사서 읽고 싶다"
+              },
+              {
+                "click": "return-record-submit"
+              }
+            ],
+            "waitFor": "return-toast"
+          }
+        },
+        {
+          "id": "return-toast-by-close",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "return-button"
+              },
+              {
+                "click": "return-read-button"
+              },
+              {
+                "click": "rating-good"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "return-toast"
+          }
+        },
+        {
+          "id": "book-manage-sheet-memo-row",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              }
+            ],
+            "waitFor": "memo-row"
+          }
+        },
+        {
+          "id": "book-manage-sheet-memo-row-empty",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-reading-no-memo"
+              }
+            ],
+            "waitFor": "memo-row-empty"
+          }
+        },
+        {
+          "id": "book-manage-sheet-memo-row-draft",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-reading-draft-only"
+              }
+            ],
+            "waitFor": "memo-row-draft"
+          }
+        },
+        {
+          "id": "book-manage-sheet-memo-row-draft-mark",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos-draft"
+              }
+            ],
+            "waitFor": "memo-row-draft-mark"
+          }
+        },
+        {
+          "id": "book-manage-sheet-past-memos",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-past-memos"
+              }
+            ],
+            "waitFor": "past-memo-row"
+          }
+        },
+        {
+          "id": "return-dialog-memos",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-borrowed"
+              },
+              {
+                "click": "book-card-borrowed-memos"
+              },
+              {
+                "click": "return-button"
+              }
+            ],
+            "waitFor": "return-memo-note"
+          }
+        },
+        {
+          "id": "delete-confirm-memos",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              },
+              {
+                "click": "delete-button"
+              }
+            ],
+            "waitFor": "delete-memo-note"
+          }
+        },
+        {
+          "id": "wish-undo-toast-memos",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              },
+              {
+                "click": "status-wish"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "wish-memo-keep-note"
+          }
+        },
+        {
+          "id": "wish-undo-toast-draft",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-reading-draft-only"
+              },
+              {
+                "click": "status-wish"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "wish-draft-keep-note"
+          }
+        },
+        {
+          "id": "wish-undo-toast-memos-draft",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos-draft"
+              },
+              {
+                "click": "status-wish"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "wish-memo-draft-keep-note"
+          }
+        },
+        {
+          "id": "panel-memo-edit",
+          "kind": "sheet",
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              },
+              {
+                "click": "memo-row"
+              },
+              {
+                "click": "memo-write-button"
+              }
+            ],
+            "waitFor": "memo-position-row"
+          }
+        },
+        {
+          "id": "panel-memo-edit-keyboard",
+          "kind": "sheet",
+          "viewport": [
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              },
+              {
+                "click": "memo-row"
+              },
+              {
+                "click": "memo-write-button"
+              },
+              {
+                "click": "memo-keyboard-capture-toggle"
+              }
+            ],
+            "waitFor": "memo-keyboard-standin"
+          }
+        },
+        {
+          "id": "panel-memo-edit-empty-chapter",
+          "kind": "sheet",
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              },
+              {
+                "click": "memo-row"
+              },
+              {
+                "click": "memo-write-button"
+              },
+              {
+                "fill": "memo-chapter-input",
+                "value": ""
+              }
+            ],
+            "waitFor": "memo-position-row"
+          }
+        },
+        {
+          "id": "panel-memo-saved-toast",
+          "kind": "toast",
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              },
+              {
+                "click": "memo-row"
+              },
+              {
+                "click": "memo-write-button"
+              },
+              {
+                "fill": "memo-input",
+                "value": "패널에서 쓴 짧은 메모"
+              },
+              {
+                "click": "memo-save"
+              }
+            ],
+            "waitFor": "memo-saved-toast"
+          }
+        },
+        {
+          "id": "memo-first-saved-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-reading-no-memo"
+              },
+              {
+                "click": "memo-row-empty"
+              },
+              {
+                "fill": "memo-input",
+                "value": "첫 장부터 표지가 마음에 든다"
+              },
+              {
+                "click": "memo-save"
+              }
+            ],
+            "waitFor": "memo-saved-view"
+          }
+        },
+        {
+          "id": "memo-first-saved-view",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-reading-no-memo"
+              },
+              {
+                "click": "memo-row-empty"
+              },
+              {
+                "fill": "memo-input",
+                "value": "첫 장부터 표지가 마음에 든다"
+              },
+              {
+                "click": "memo-save"
+              },
+              {
+                "click": "memo-saved-view"
+              }
+            ],
+            "waitFor": "memo-card-highlight"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "loading",
+      "url": "/books?state=loading",
+      "scenario": "books.loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "first-scan",
+      "url": "/books?state=first-scan",
+      "scenario": "books.first-scan",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "empty",
+      "url": "/books?state=empty",
+      "scenario": "books.empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "error",
+      "url": "/books?state=error",
+      "scenario": "books.error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "tab-empty",
+      "url": "/books?state=tab-empty",
+      "scenario": "books.tab-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "filter-empty",
+      "url": "/books?state=filter-empty",
+      "scenario": "books.filter-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "scrolled",
+      "url": "/books?state=scrolled",
+      "scenario": "books.scrolled",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "reading-now",
+      "url": "/books?state=reading-now",
+      "scenario": "books.reading-now",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "moved-out-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              },
+              {
+                "click": "status-done"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "moved-out-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "reading-now-empty",
+      "url": "/books?state=reading-now-empty",
+      "scenario": "books.reading-now-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "wish-tab",
+      "url": "/books?state=wish-tab",
+      "scenario": "books.wish-tab",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "grid",
+      "url": "/books?state=grid",
+      "scenario": "books.grid",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "wish-tab-grid",
+      "url": "/books?state=wish-tab-grid",
+      "scenario": "books.wish-tab-grid",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "filter-record",
+      "url": "/books?state=filter-record",
+      "scenario": "books.filter-record",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "filter-record-with-status",
+      "url": "/books?state=filter-record-with-status",
+      "scenario": "books.filter-record-with-status",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "book-card-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "filter-record-scrolled",
+      "url": "/books?state=filter-record-scrolled",
+      "scenario": "books.filter-record-scrolled",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "filter-record-empty",
+      "url": "/books?state=filter-record-empty",
+      "scenario": "books.filter-record-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "default",
+      "url": "/memo-list?state=default",
+      "scenario": "memo-list.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-sort-sheet",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-sort-button"
+              }
+            ],
+            "waitFor": "memo-sort-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "loading",
+      "url": "/memo-list?state=loading",
+      "scenario": "memo-list.loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "empty",
+      "url": "/memo-list?state=empty",
+      "scenario": "memo-list.empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "empty-draft",
+      "url": "/memo-list?state=empty-draft",
+      "scenario": "memo-list.empty-draft",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "error",
+      "url": "/memo-list?state=error",
+      "scenario": "memo-list.error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "one",
+      "url": "/memo-list?state=one",
+      "scenario": "memo-list.one",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "sort-position",
+      "url": "/memo-list?state=sort-position",
+      "scenario": "memo-list.sort-position",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "long-memo",
+      "url": "/memo-list?state=long-memo",
+      "scenario": "memo-list.long-memo",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "past-memos",
+      "url": "/memo-list?state=past-memos",
+      "scenario": "memo-list.past-memos",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "draft-line",
+      "url": "/memo-list?state=draft-line",
+      "scenario": "memo-list.draft-line",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "default",
+      "url": "/memo-edit?state=default",
+      "scenario": "memo-edit.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-quote-coming-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-kind-quote"
+              }
+            ],
+            "waitFor": "memo-quote-coming-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "typing",
+      "url": "/memo-edit?state=typing",
+      "scenario": "memo-edit.typing",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-saved-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "fill": "memo-input",
+                "value": "표지가 마음에 들어서 샀는데 첫 장부터 좋다"
+              },
+              {
+                "click": "memo-save"
+              }
+            ],
+            "waitFor": "memo-saved-toast"
+          }
+        },
+        {
+          "id": "memo-draft-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "fill": "memo-input",
+                "value": "표지가 마음에 들어서 샀는데 첫 장부터 좋다"
+              },
+              {
+                "click": "memo-back-button"
+              }
+            ],
+            "waitFor": "memo-draft-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "chapter-prefilled",
+      "url": "/memo-edit?state=chapter-prefilled",
+      "scenario": "memo-edit.chapter-prefilled",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "chapter-chips",
+      "url": "/memo-edit?state=chapter-chips",
+      "scenario": "memo-edit.chapter-chips",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "chapter-chips-match",
+      "url": "/memo-edit?state=chapter-chips-match",
+      "scenario": "memo-edit.chapter-chips-match",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "chapter-next",
+      "url": "/memo-edit?state=chapter-next",
+      "scenario": "memo-edit.chapter-next",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "chapter-next-part",
+      "url": "/memo-edit?state=chapter-next-part",
+      "scenario": "memo-edit.chapter-next-part",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "chapter-next-exists",
+      "url": "/memo-edit?state=chapter-next-exists",
+      "scenario": "memo-edit.chapter-next-exists",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "chapter-limit",
+      "url": "/memo-edit?state=chapter-limit",
+      "scenario": "memo-edit.chapter-limit",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "keyboard-open",
+      "url": "/memo-edit?state=keyboard-open",
+      "scenario": "memo-edit.keyboard-open",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "near-limit",
+      "url": "/memo-edit?state=near-limit",
+      "scenario": "memo-edit.near-limit",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "editing",
+      "url": "/memo-edit?state=editing",
+      "scenario": "memo-edit.editing",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-delete-undo-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-delete-button"
+              }
+            ],
+            "waitFor": "memo-delete-undo-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "draft-loaded",
+      "url": "/memo-edit?state=draft-loaded",
+      "scenario": "memo-edit.draft-loaded",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-draft-clear-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-draft-clear"
+              }
+            ],
+            "waitFor": "memo-draft-clear-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "draft-conflict",
+      "url": "/memo-edit?state=draft-conflict",
+      "scenario": "memo-edit.draft-conflict",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "save-error",
+      "url": "/memo-edit?state=save-error",
+      "scenario": "memo-edit.save-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "default",
+      "url": "/search?state=default",
+      "scenario": "search.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "loading",
+      "url": "/search?state=loading",
+      "scenario": "search.loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "results",
+      "url": "/search?state=results",
+      "scenario": "search.results",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "fill": "search-input",
+                "value": "고전"
+              },
+              {
+                "click": "owned-book-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "book-manage-sheet-source",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "fill": "search-input",
+                "value": "카카오서재"
+              },
+              {
+                "click": "owned-book-first"
+              },
+              {
+                "click": "manage-scroll-end"
+              }
+            ],
+            "waitFor": "book-source-kakao"
+          }
+        },
+        {
+          "id": "wish-undo-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "fill": "search-input",
+                "value": "고전"
+              },
+              {
+                "click": "owned-book-first"
+              },
+              {
+                "click": "status-wish"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "wish-undo-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "results-one-liner",
+      "url": "/search?state=results-one-liner",
+      "scenario": "search.results-one-liner",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet-one-liner",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "fill": "search-input",
+                "value": "한줄평"
+              },
+              {
+                "click": "owned-book-one-liner"
+              }
+            ],
+            "waitFor": "one-liner-field"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "results-not-owned",
+      "url": "/search?state=results-not-owned",
+      "scenario": "search.results-not-owned",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "fill": "search-input",
+                "value": "고전"
+              },
+              {
+                "click": "search-tab-not-owned"
+              },
+              {
+                "click": "missing-book-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "register-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "fill": "search-input",
+                "value": "고전"
+              },
+              {
+                "click": "search-tab-not-owned"
+              },
+              {
+                "click": "missing-book-first"
+              },
+              {
+                "click": "status-wish"
+              }
+            ],
+            "waitFor": "register-toast"
+          }
+        },
+        {
+          "id": "book-manage-sheet-kakao",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "fill": "search-input",
+                "value": "카카오만"
+              },
+              {
+                "click": "search-tab-not-owned"
+              },
+              {
+                "click": "missing-book-first"
+              },
+              {
+                "click": "manage-scroll-end"
+              }
+            ],
+            "waitFor": "book-source-kakao"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "results-first-register",
+      "url": "/search?state=results-first-register",
+      "scenario": "search.results-first-register",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "first-success-stage",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "fill": "search-input",
+                "value": "첫등록"
+              },
+              {
+                "click": "missing-book-first"
+              },
+              {
+                "click": "status-wish"
+              }
+            ],
+            "waitFor": "first-success-stage"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "empty",
+      "url": "/search?state=empty",
+      "scenario": "search.empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "results-partial-error",
+      "url": "/search?state=results-partial-error",
+      "scenario": "search.results-partial-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "search",
+      "state": "error",
+      "url": "/search?state=error",
+      "scenario": "search.error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "default",
+      "url": "/register?state=default",
+      "scenario": "register.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "isbn-entry-button"
+              },
+              {
+                "fill": "isbn-input",
+                "value": "9788912345678"
+              },
+              {
+                "click": "isbn-submit"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "register-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "isbn-entry-button"
+              },
+              {
+                "fill": "isbn-input",
+                "value": "9788912345678"
+              },
+              {
+                "click": "isbn-submit"
+              },
+              {
+                "click": "status-own"
+              }
+            ],
+            "waitFor": "register-toast"
+          }
+        },
+        {
+          "id": "queue-added-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "isbn-entry-button"
+              },
+              {
+                "fill": "isbn-input",
+                "value": "9788912345678"
+              },
+              {
+                "click": "isbn-submit"
+              },
+              {
+                "click": "sheet-x"
+              }
+            ],
+            "waitFor": "queue-added-toast"
+          }
+        },
+        {
+          "id": "book-manage-sheet-kakao",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "isbn-entry-button"
+              },
+              {
+                "fill": "isbn-input",
+                "value": "9788901000001"
+              },
+              {
+                "click": "isbn-submit"
+              },
+              {
+                "click": "manage-scroll-end"
+              }
+            ],
+            "waitFor": "book-source-kakao"
+          }
+        },
+        {
+          "id": "book-manage-sheet-yes24",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "isbn-entry-button"
+              },
+              {
+                "fill": "isbn-input",
+                "value": "9788901000002"
+              },
+              {
+                "click": "isbn-submit"
+              },
+              {
+                "click": "manage-scroll-end"
+              }
+            ],
+            "waitFor": "book-source-yes24"
+          }
+        },
+        {
+          "id": "book-manage-sheet-plain",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "isbn-entry-button"
+              },
+              {
+                "fill": "isbn-input",
+                "value": "9788901000003"
+              },
+              {
+                "click": "isbn-submit"
+              },
+              {
+                "click": "manage-scroll-end"
+              }
+            ],
+            "waitFor": "book-source-plain"
+          }
+        },
+        {
+          "id": "already-in-queue-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "isbn-entry-button"
+              },
+              {
+                "fill": "isbn-input",
+                "value": "9788912345678"
+              },
+              {
+                "click": "isbn-submit"
+              },
+              {
+                "click": "sheet-x"
+              },
+              {
+                "click": "isbn-entry-button"
+              },
+              {
+                "fill": "isbn-input",
+                "value": "9788912345678"
+              },
+              {
+                "click": "isbn-submit"
+              }
+            ],
+            "waitFor": "already-in-queue-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "permission-denied",
+      "url": "/register?state=permission-denied",
+      "scenario": "register.permission-denied",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "fill": "isbn-input",
+                "value": "9788912345678"
+              },
+              {
+                "click": "isbn-submit"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "register-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "fill": "isbn-input",
+                "value": "9788912345678"
+              },
+              {
+                "click": "isbn-submit"
+              },
+              {
+                "click": "status-own"
+              }
+            ],
+            "waitFor": "register-toast"
+          }
+        },
+        {
+          "id": "camera-help-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "camera-help-button"
+              }
+            ],
+            "waitFor": "camera-help-popover"
+          }
+        },
+        {
+          "id": "queue-added-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "fill": "isbn-input",
+                "value": "9788912345678"
+              },
+              {
+                "click": "isbn-submit"
+              },
+              {
+                "click": "sheet-x"
+              }
+            ],
+            "waitFor": "queue-added-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "loading",
+      "url": "/register?state=loading",
+      "scenario": "register.loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "queue",
+      "url": "/register?state=queue",
+      "scenario": "register.queue",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "queue-item-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "register-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "queue-item-first"
+              },
+              {
+                "click": "status-own"
+              }
+            ],
+            "waitFor": "register-toast"
+          }
+        },
+        {
+          "id": "queue-removed-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "queue-remove-first"
+              }
+            ],
+            "waitFor": "queue-removed-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "first-success",
+      "url": "/register?state=first-success",
+      "scenario": "register.first-success",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "bulk-select",
+      "url": "/register?state=bulk-select",
+      "scenario": "register.bulk-select",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "bulk-status-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "select-all"
+              },
+              {
+                "click": "bulk-apply-button"
+              }
+            ],
+            "waitFor": "bulk-status-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "bulk-done",
+      "url": "/register?state=bulk-done",
+      "scenario": "register.bulk-done",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "bulk-undone-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "undo-toast"
+              }
+            ],
+            "waitFor": "bulk-undone-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "bulk-done-partial",
+      "url": "/register?state=bulk-done-partial",
+      "scenario": "register.bulk-done-partial",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "bulk-undone-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "undo-toast"
+              }
+            ],
+            "waitFor": "bulk-undone-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "bulk-error",
+      "url": "/register?state=bulk-error",
+      "scenario": "register.bulk-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "not-found",
+      "url": "/register?state=not-found",
+      "scenario": "register.not-found",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "already-registered",
+      "url": "/register?state=already-registered",
+      "scenario": "register.already-registered",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "open-book-manage"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "wish-undo-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "open-book-manage"
+              },
+              {
+                "click": "status-wish"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "wish-undo-toast"
+          }
+        },
+        {
+          "id": "book-manage-sheet-one-liner",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "open-book-manage"
+              }
+            ],
+            "waitFor": "one-liner-field"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "register",
+      "state": "error",
+      "url": "/register?state=error",
+      "scenario": "register.error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "default",
+      "url": "/history?state=default",
+      "scenario": "history.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "date-selected",
+      "url": "/history?state=date-selected",
+      "scenario": "history.date-selected",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "book-manage-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "history-book-first"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "wish-undo-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "history-book-first"
+              },
+              {
+                "click": "status-wish"
+              },
+              {
+                "click": "sheet-close"
+              }
+            ],
+            "waitFor": "wish-undo-toast"
+          }
+        },
+        {
+          "id": "book-manage-sheet-one-liner",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "history-book-one-liner"
+              }
+            ],
+            "waitFor": "one-liner-field"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "loading",
+      "url": "/history?state=loading",
+      "scenario": "history.loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "empty",
+      "url": "/history?state=empty",
+      "scenario": "history.empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "error",
+      "url": "/history?state=error",
+      "scenario": "history.error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos",
+      "url": "/history?state=memos",
+      "scenario": "history.memos",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-feed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        },
+        {
+          "id": "memo-list-past-from-feed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-past"
+              }
+            ],
+            "waitFor": "memo-past-note"
+          }
+        },
+        {
+          "id": "memo-list-from-feed-deep",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-deep"
+              }
+            ],
+            "waitFor": "memo-card-highlight"
+          }
+        },
+        {
+          "id": "book-manage-from-memo-list",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              },
+              {
+                "click": "memo-list-title-row"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        },
+        {
+          "id": "memo-list-from-feed-head",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-group-head"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        },
+        {
+          "id": "memo-list-from-feed-head-deep",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-group-head-deep"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        },
+        {
+          "id": "memo-panel-position-order",
+          "kind": "sheet",
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              }
+            ],
+            "waitFor": "memo-sort-current"
+          }
+        },
+        {
+          "id": "month-sheet-from-feed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              }
+            ],
+            "waitFor": "memo-month-sheet"
+          }
+        },
+        {
+          "id": "month-jump-near",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              },
+              {
+                "click": "memo-month-row-near"
+              }
+            ],
+            "waitFor": "memo-month-landed"
+          }
+        },
+        {
+          "id": "month-jump-far",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              },
+              {
+                "click": "memo-month-row-far"
+              }
+            ],
+            "waitFor": "memo-month-landed"
+          }
+        },
+        {
+          "id": "search-close-field",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-find-field"
+              },
+              {
+                "click": "memo-search-close"
+              }
+            ],
+            "waitFor": "memo-find-field"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-one",
+      "url": "/history?state=memos-one",
+      "scenario": "history.memos-one",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-feed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-long",
+      "url": "/history?state=memos-long",
+      "scenario": "history.memos-long",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-feed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        },
+        {
+          "id": "memo-list-from-feed-deep",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-deep"
+              }
+            ],
+            "waitFor": "memo-card-highlight"
+          }
+        },
+        {
+          "id": "book-manage-from-memo-list",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              },
+              {
+                "click": "memo-list-title-row"
+              }
+            ],
+            "waitFor": "book-manage-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-scrolled",
+      "url": "/history?state=memos-scrolled",
+      "scenario": "history.memos-scrolled",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-feed-scrolled",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-month2"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        },
+        {
+          "id": "memo-feed-back-scrolled",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-month2"
+              },
+              {
+                "click": "memo-list-back"
+              }
+            ],
+            "waitFor": "memo-feed-month-head"
+          },
+          "viewport": [
+            "mobile",
+            "mobile-min"
+          ]
+        },
+        {
+          "id": "month-sheet-from-stuck",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open-stuck"
+              }
+            ],
+            "waitFor": "memo-month-sheet"
+          }
+        },
+        {
+          "id": "search-close-restore",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-find-sticky"
+              },
+              {
+                "click": "memo-search-close"
+              }
+            ],
+            "waitFor": "memo-month-open-stuck"
+          }
+        },
+        {
+          "id": "search-close-panel-kept",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-month2"
+              },
+              {
+                "click": "memo-find-sticky"
+              },
+              {
+                "click": "memo-search-close"
+              }
+            ],
+            "waitFor": "memo-sort-current"
+          },
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ]
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-group-expanded",
+      "url": "/history?state=memos-group-expanded",
+      "scenario": "history.memos-group-expanded",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-feed-revealed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-revealed"
+              }
+            ],
+            "waitFor": "memo-card-highlight"
+          }
+        },
+        {
+          "id": "memo-feed-back-revealed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-revealed"
+              },
+              {
+                "click": "memo-list-back"
+              }
+            ],
+            "waitFor": "memo-feed-group-more"
+          },
+          "viewport": [
+            "mobile",
+            "mobile-min"
+          ]
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-empty",
+      "url": "/history?state=memos-empty",
+      "scenario": "history.memos-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-loading",
+      "url": "/history?state=memos-loading",
+      "scenario": "history.memos-loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-error",
+      "url": "/history?state=memos-error",
+      "scenario": "history.memos-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-loading-more",
+      "url": "/history?state=memos-loading-more",
+      "scenario": "history.memos-loading-more",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-feed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-more-error",
+      "url": "/history?state=memos-more-error",
+      "scenario": "history.memos-more-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-feed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-month-jumped",
+      "url": "/history?state=memos-month-jumped",
+      "scenario": "history.memos-month-jumped",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-landed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-landed"
+              }
+            ],
+            "waitFor": "memo-card-highlight"
+          }
+        },
+        {
+          "id": "memo-back-to-landed",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-landed"
+              },
+              {
+                "click": "memo-list-back"
+              }
+            ],
+            "waitFor": "memo-month-landed"
+          },
+          "viewport": [
+            "mobile",
+            "mobile-min"
+          ]
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-month-loading",
+      "url": "/history?state=memos-month-loading",
+      "scenario": "history.memos-month-loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "month-sheet-loading",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              }
+            ],
+            "waitFor": "memo-month-sheet-loading"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-month-error",
+      "url": "/history?state=memos-month-error",
+      "scenario": "history.memos-month-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "month-sheet-error",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              }
+            ],
+            "waitFor": "memo-month-sheet-error"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-month-jump-loading",
+      "url": "/history?state=memos-month-jump-loading",
+      "scenario": "history.memos-month-jump-loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "month-jump-loading",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              },
+              {
+                "click": "memo-month-row-far"
+              }
+            ],
+            "waitFor": "memo-month-row-loading"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-month-jump-error",
+      "url": "/history?state=memos-month-jump-error",
+      "scenario": "history.memos-month-jump-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "month-jump-error",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              },
+              {
+                "click": "memo-month-row-far"
+              }
+            ],
+            "waitFor": "memo-month-jump-error"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-recent",
+      "url": "/history?state=memo-search-recent",
+      "scenario": "history.memo-search-recent",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-recent-none",
+      "url": "/history?state=memo-search-recent-none",
+      "scenario": "history.memo-search-recent-none",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-loading",
+      "url": "/history?state=memo-search-loading",
+      "scenario": "history.memo-search-loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-typing",
+      "url": "/history?state=memo-search-typing",
+      "scenario": "history.memo-search-typing",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-results",
+      "url": "/history?state=memo-search-results",
+      "scenario": "history.memo-search-results",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-search",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-search-card-first"
+              }
+            ],
+            "waitFor": "memo-card-highlight"
+          }
+        },
+        {
+          "id": "memo-search-back-results",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-search-card-first"
+              },
+              {
+                "click": "memo-list-back"
+              }
+            ],
+            "waitFor": "memo-search-count"
+          },
+          "viewport": [
+            "mobile",
+            "mobile-min"
+          ]
+        },
+        {
+          "id": "memo-panel-from-search",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-search-card-first"
+              }
+            ],
+            "waitFor": "memo-sort-current"
+          },
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ]
+        },
+        {
+          "id": "month-sheet-in-search",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              }
+            ],
+            "waitFor": "memo-month-sheet"
+          }
+        },
+        {
+          "id": "month-jump-in-search",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              },
+              {
+                "click": "memo-month-row-near"
+              }
+            ],
+            "waitFor": "memo-month-landed"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-results-long",
+      "url": "/history?state=memo-search-results-long",
+      "scenario": "history.memo-search-results-long",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-search-long",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-search-card-long"
+              }
+            ],
+            "waitFor": "memo-card-highlight"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-results-past",
+      "url": "/history?state=memo-search-results-past",
+      "scenario": "history.memo-search-results-past",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-past-from-search",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-search-card-past"
+              }
+            ],
+            "waitFor": "memo-past-note"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-empty",
+      "url": "/history?state=memo-search-empty",
+      "scenario": "history.memo-search-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memo-search-error",
+      "url": "/history?state=memo-search-error",
+      "scenario": "history.memo-search-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-many-years",
+      "url": "/history?state=memos-many-years",
+      "scenario": "history.memos-many-years",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "month-sheet-years",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              }
+            ],
+            "waitFor": "memo-month-year-chips"
+          }
+        },
+        {
+          "id": "month-sheet-year-chip-tap",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              },
+              {
+                "click": "memo-month-year-chip-oldest"
+              }
+            ],
+            "waitFor": "memo-month-year-head-landed"
+          }
+        },
+        {
+          "id": "month-jump-old-year",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-month-open"
+              },
+              {
+                "click": "memo-month-year-chip-oldest"
+              },
+              {
+                "click": "memo-month-row-old"
+              }
+            ],
+            "waitFor": "memo-month-landed"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "my",
+      "state": "default",
+      "url": "/my?state=default",
+      "scenario": "my.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "my",
+      "state": "shelf-empty",
+      "url": "/my?state=shelf-empty",
+      "scenario": "my.shelf-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "my",
+      "state": "summary-error",
+      "url": "/my?state=summary-error",
+      "scenario": "my.summary-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "my",
+      "state": "loading",
+      "url": "/my?state=loading",
+      "scenario": "my.loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "my",
+      "state": "error",
+      "url": "/my?state=error",
+      "scenario": "my.error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "settings",
+      "state": "default",
+      "url": "/settings?state=default",
+      "scenario": "settings.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "withdraw-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "withdraw-button"
+              }
+            ],
+            "waitFor": "withdraw-dialog"
+          }
+        },
+        {
+          "id": "withdrawn-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "withdraw-button"
+              },
+              {
+                "click": "withdraw-confirm"
+              }
+            ],
+            "waitFor": "withdrawn-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "settings",
+      "state": "memo-drafts",
+      "url": "/settings?state=memo-drafts",
+      "scenario": "settings.memo-drafts",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "logout-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "logout-button"
+              }
+            ],
+            "waitFor": "logout-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "feedback",
+      "state": "default",
+      "url": "/feedback?state=default",
+      "scenario": "feedback.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "confirmUrls": [
+        {
+          "id": "event-ended",
+          "url": "/feedback?state=default&variant=event-ended",
+          "note": "종료 뒤 모양 확인 주소(msw 모드만 · 필수 상태 아님 · 캡처 목록 아님)"
+        }
+      ]
+    },
+    {
+      "screen": "feedback",
+      "state": "filled",
+      "url": "/feedback?state=filled",
+      "scenario": "feedback.filled",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "feedback",
+      "state": "sent",
+      "url": "/feedback?state=sent",
+      "scenario": "feedback.sent",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "about",
+      "state": "default",
+      "url": "/about?state=default",
+      "scenario": "about.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "legal",
+      "state": "default",
+      "url": "/legal?state=default",
+      "scenario": "legal.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "privacy-tab",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "legal-tab-privacy"
+              },
+              {
+                "click": "privacy-event-clause"
+              }
+            ],
+            "waitFor": "privacy-event-clause"
+          }
+        },
+        {
+          "id": "privacy-tab-addendum",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "legal-tab-privacy"
+              },
+              {
+                "click": "privacy-addendum"
+              }
+            ],
+            "waitFor": "privacy-addendum"
+          }
+        }
+      ]
+    }
+  ]
+}

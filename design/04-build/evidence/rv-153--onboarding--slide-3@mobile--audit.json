@@ -1,0 +1,381 @@
+{
+  "tool": "measure",
+  "tag": "rv-153",
+  "phase": "audit",
+  "screen": "onboarding",
+  "state": "slide-3",
+  "overlay": null,
+  "url": "/onboarding?state=slide-3",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:5c1c03a18580c9a0d48b2d1faaa1eb22808a6bedabd5df1cb1a3fb24e90d057f",
+  "measuredAt": "2026-11-24T15:02:39.439Z",
+  "screenshot": "design/04-build/evidence/rv-153--onboarding--slide-3@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".onb__foot",
+      "index": 0,
+      "tag": "div.onb__foot",
+      "text": "다음 카카오로 계속하기 가입하려면 다음 단계에서 필수 약관에 동의해야 합",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 680,
+        "width": 343,
+        "height": 132
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.onb__primary-label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 746
+          },
+          "rgb": "rgb(254, 229, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 746
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.28
+      }
+    },
+    {
+      "selector": ".onb__foot .kakao-btn",
+      "index": 0,
+      "tag": "button.kakao-btn",
+      "text": "카카오로 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 710,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "span.kakao-btn__label",
+      "backgroundColor": "rgb(254, 229, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(254, 229, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 734
+          },
+          "rgb": "rgb(254, 229, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 734
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 16.42,
+        "surfaceOnBackdrop": 1.28,
+        "pixelSurfaceOnBackdrop": 1.28
+      }
+    },
+    {
+      "selector": ".onb__note",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t3Regular",
+      "text": "가입하려면 다음 단계에서 필수 약관에 동의해야 합니다",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 770,
+        "width": 343,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 779
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 779
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".progress-dots",
+      "index": 0,
+      "tag": "div.progress-dots",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 680,
+        "width": 343,
+        "height": 8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.progress-dots",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 684
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 684
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=onboarding-pager] .onb__head",
+      "index": 0,
+      "tag": "div.onb__head",
+      "text": "건너뛰기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".onb__title",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "그 책, 집에 있던가?",
+      "disabled": false,
+      "rect": {
+        "x": -648,
+        "y": 463,
+        "width": 299,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.onb__item",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": -642,
+            "y": 478
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": -345,
+            "y": 478
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".onb__title",
+      "index": 1,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "스캔 한 번으로 등록",
+      "disabled": false,
+      "rect": {
+        "x": -305.8,
+        "y": 463,
+        "width": 300.7,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.onb__item",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": -299.8,
+            "y": 478
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": -1.2,
+            "y": 478
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".onb__title",
+      "index": 2,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "내 책 · 빌린 책 · 사고 싶은 책",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 463,
+        "width": 343,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.onb__item",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 478
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 478
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "r33-summary",
+  "phase": "after",
+  "screen": "my",
+  "state": "shelf-empty",
+  "overlay": null,
+  "url": "/my?state=shelf-empty",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:f2331097e8e7bd342467c70916eda73a8ce0c4a0848a11ab298df5f25f916a0a",
+  "measuredAt": "2026-11-18T13:39:44.794Z",
+  "screenshot": "design/04-build/evidence/r33-summary--my--shelf-empty@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=go-register]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "책 등록하기",
+      "disabled": false,
+      "rect": {
+        "x": 179.9,
+        "y": 336,
+        "width": 91.7,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 185.9,
+            "y": 354
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 175.9,
+            "y": 354
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".shelf-tile__num",
+      "index": 0,
+      "tag": "span.shelf-tile__num.num",
+      "text": "0 0 권",
+      "disabled": false,
+      "rect": {
+        "x": 29,
+        "y": 221,
+        "width": 83,
+        "height": 38
+      },
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.sr-only",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "a.shelf-tile"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 35,
+            "y": 240
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 25,
+            "y": 240
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".shelf-tile__num",
+      "index": 1,
+      "tag": "span.shelf-tile__num.num",
+      "text": "0 0 권",
+      "disabled": false,
+      "rect": {
+        "x": 146,
+        "y": 221,
+        "width": 83,
+        "height": 38
+      },
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.sr-only",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "a.shelf-tile"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 152,
+            "y": 240
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 142,
+            "y": 240
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".shelf-tile__num",
+      "index": 2,
+      "tag": "span.shelf-tile__num.num",
+      "text": "0 0 권",
+      "disabled": false,
+      "rect": {
+        "x": 263,
+        "y": 221,
+        "width": 83,
+        "height": 38
+      },
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.sr-only",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "a.shelf-tile"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 269,
+            "y": 240
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 259,
+            "y": 240
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

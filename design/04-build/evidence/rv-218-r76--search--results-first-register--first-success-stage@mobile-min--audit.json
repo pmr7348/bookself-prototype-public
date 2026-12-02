@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-218-r76",
+  "phase": "audit",
+  "screen": "search",
+  "state": "results-first-register",
+  "overlay": "first-success-stage",
+  "url": "/search?state=results-first-register",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:07b41a1dc770f59292174d7f7e9666cc91716f1c5864084f7a3fd10910deea08",
+  "measuredAt": "2026-11-30T08:01:31.785Z",
+  "screenshot": "design/04-build/evidence/rv-218-r76--search--results-first-register--first-success-stage@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": ".sticky-head",
+      "index": 0,
+      "tag": "div.sticky-head.search__sticky",
+      "text": "서재에 있는 책 1 서재에 없는 책 11",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 56,
+        "width": 360,
+        "height": 112
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.search-tab__name",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 112
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 112
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=first-success-stage]",
+      "index": 0,
+      "tag": "div.success-stage",
+      "text": "서재의 첫 책이 생겼어요! 이제 검색하면서 바로 등록할 수 있어요 계속 ",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 800
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#success-stage-title.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 400
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 400
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+ "QR-01": {
+  "tabs": [
+   "서재에 있는 책 13",
+   "서재에 없는 책 2"
+  ],
+  "selectedTab": "search-tab-owned",
+  "ownedCards": [
+   "바다가 보이는 부엌 이수아 내 책 읽는 중 좋아요",
+   "도시의 새벽 박지훈 내 책",
+   "마음의 지도 최은서 내 책 읽음 좋아요",
+   "밤의 도서관 서윤하 내 책 읽는 중",
+   "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법 오세린 내 책 읽음 어려워요",
+   "느리게 걷는 법 한도윤 내 책 읽는 중 eBook",
+   "오래된 별의 노래 노유진 없지만 읽음 없지만 읽음 좋아요",
+   "숲의 문장들 김하람 내 책",
+   "작은 습관의 과학 정민재 빌린 책 대여중",
+   "여름의 끝에서 윤채원 빌린 책 대여중",
+   "돈의 흐름을 읽는 법 강태오 18,800원 살 책",
+   "우주를 여행하는 아이 문소희 15,000원 살 책",
+   "생각의 정원 배준서 22,000원 살 책"
+  ],
+  "shot1": "evidence/register/QR-01-owned-tab.png",
+  "notOwnedCards": [
+   "조용한 아침의 식탁 류하은 눌러서 등록",
+   "바람이 지나간 자리 송지안 눌러서 등록"
+  ],
+  "titleQuery": {
+   "tabs": [
+    "서재에 있는 책 1",
+    "서재에 없는 책 0"
+   ],
+   "cards": [
+    "오래된 별의 노래 노유진 없지만 읽음 없지만 읽음 좋아요"
+   ]
+  },
+  "shot2": "evidence/register/QR-01-read-not-owned-badge.png"
+ },
+ "QR-02": {
+  "before": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "library": [
+    "97911942102742:own/reading",
+    "97911942108223:own/before",
+    "97911942109596:own/done",
+    "97911942100009:own/reading",
+    "97911942110963:own/done",
+    "97911942101372:own/reading",
+    "97911942112332:own/read_not_owned",
+    "97911942106854:own/before",
+    "97911942104111:borrowed/renting",
+    "97911942105484:borrowed/renting",
+    "97911942113702:wish/null",
+    "97911942115074:wish/null",
+    "97911942116444:wish/null"
+   ],
+   "hadHistory": true,
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "queue": []
+  },
+  "picked": "조용한 아침의 식탁",
+  "sheetShot": "evidence/register/QR-02-sheet.png",
+  "sheetText": "조용한 아침의 식탁 류하은 아침상 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책",
+  "toast": "살 책으로 등록했어요 목록에서 보기",
+  "sheetClosed": true,
+  "tabsAfter": [
+   "서재에 있는 책 14",
+   "서재에 없는 책 1"
+  ],
+  "selectedTabAfter": "search-tab-not-owned",
+  "notOwnedAfter": [
+   "바람이 지나간 자리 송지안 눌러서 등록"
+  ],
+  "ownedFirst": "조용한 아침의 식탁 류하은 15,500원 살 책",
+  "shotOwned": "evidence/register/QR-02-moved-to-owned.png",
+  "after": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 4,
+    "reading": 5,
+    "total": 14
+   },
+   "library": [
+    "97911942117814:wish/null",
+    "97911942102742:own/reading",
+    "97911942108223:own/before",
+    "97911942109596:own/done",
+    "97911942100009:own/reading",
+    "97911942110963:own/done",
+    "97911942101372:own/reading",
+    "97911942112332:own/read_not_owned",
+    "97911942106854:own/before",
+    "97911942104111:borrowed/renting",
+    "97911942105484:borrowed/renting",
+    "97911942113702:wish/null",
+    "97911942115074:wish/null",
+    "97911942116444:wish/null"
+   ],
+   "hadHistory": true,
+   "history": {
+    "total": 14,
+    "price": 219400,
+    "years": [
+     "2026:1",
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "queue": []
+  },
+  "booksUI": {
+   "shelf": "14 권",
+   "reading": "읽는 책 5권",
+   "own": "내 책 8권",
+   "borrowed": "빌린 책 2권",
+   "wish": "살 책 4권"
+  },
+  "myUI": {
+   "own": "내 책 8권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 2권, 빌린 책 탭으로 이동",
+   "wish": "살 책 4권, 살 책 탭으로 이동",
+   "reading": "읽는 책 5권, 읽는 책 탭으로 이동"
+  },
+  "historyUI": {
+   "summary": "총 등록 2023.05부터 기록 중 14 권 정가 기준 누적 금액 219,400원",
+   "empty": false
+  },
+  "memory": {
+   "query": "979119421",
+   "tabs": [
+    "서재에 있는 책 14",
+    "서재에 없는 책 1"
+   ],
+   "selected": "search-tab-owned"
+  }
+ },
+ "QR-03": {
+  "xVisible": true,
+  "anyToast": [],
+  "tabs": [
+   "서재에 있는 책 13",
+   "서재에 없는 책 2"
+  ],
+  "api": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "library": [
+    "97911942102742:own/reading",
+    "97911942108223:own/before",
+    "97911942109596:own/done",
+    "97911942100009:own/reading",
+    "97911942110963:own/done",
+    "97911942101372:own/reading",
+    "97911942112332:own/read_not_owned",
+    "97911942106854:own/before",
+    "97911942104111:borrowed/renting",
+    "97911942105484:borrowed/renting",
+    "97911942113702:wish/null",
+    "97911942115074:wish/null",
+    "97911942116444:wish/null"
+   ],
+   "hadHistory": true,
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "queue": []
+  },
+  "afterBack": {
+   "url": "http://localhost:5182/search?state=default",
+   "sheet": false,
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "queue": []
+  },
+  "shot": "evidence/register/QR-03-closed-no-register.png"
+ },
+ "QR-04": {
+  "empty": "검색 결과가 없어요 ISBN으로 직접 찾아 등록할 수 있어요 ISBN으로 등록",
+  "shotEmpty": "evidence/register/QR-04-empty.png",
+  "emptyCtaUrl": "http://localhost:5182/register",
+  "error": "검색하지 못했어요 연결 상태를 확인하고 다시 시도해 주세요 다시 시도",
+  "errorQuery": "고전",
+  "shotError": "evidence/register/QR-04-error.png",
+  "afterRetry": {
+   "error": true,
+   "tabs": null
+  },
+  "returnAfterError": {
+   "query": "",
+   "error": false,
+   "idle": true
+  },
+  "recover": {
+   "error": false,
+   "empty": true,
+   "tabs": null
+  },
+  "errors": [
+   "console: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+   "console: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+   "console: Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+  ]
+ },
+ "QR-05": {
+  "sheetOfNew": "조용한 아침의 식탁 류하은 아침상 소유 상태 내 책 빌린 책 살 책 독서 상태 읽기 전 읽는 중 읽음 없지만 읽음 형식 종이책 eBook 삭제 완료",
+  "dialog": "이 책을 삭제할까요? 목록과 히스토리에서 모두 사라지고 되돌릴 수 없어요 취소 삭제",
+  "toast": "조용한 아침의 식탁 책을 삭제했어요",
+  "tabs": [
+   "서재에 있는 책 13",
+   "서재에 없는 책 2"
+  ],
+  "shot": "evidence/register/QR-05-after-delete.png",
+  "api": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "library": [
+    "97911942102742:own/reading",
+    "97911942108223:own/before",
+    "97911942109596:own/done",
+    "97911942100009:own/reading",
+    "97911942110963:own/done",
+    "97911942101372:own/reading",
+    "97911942112332:own/read_not_owned",
+    "97911942106854:own/before",
+    "97911942104111:borrowed/renting",
+    "97911942105484:borrowed/renting",
+    "97911942113702:wish/null",
+    "97911942115074:wish/null",
+    "97911942116444:wish/null"
+   ],
+   "hadHistory": true,
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "queue": []
+  }
+ },
+ "QR-06": {
+  "firstScan": true,
+  "tabs": [
+   "서재에 있는 책 0",
+   "서재에 없는 책 15"
+  ],
+  "selected": "search-tab-not-owned",
+  "stage": "서재의 첫 책이 생겼어요! 이제 검색하면서 바로 등록할 수 있어요 계속 등록 목록에서 보기",
+  "toastToo": false,
+  "shot": "evidence/register/QR-06-first-stage.png",
+  "afterContinue": {
+   "tabs": [
+    "서재에 있는 책 1",
+    "서재에 없는 책 14"
+   ],
+   "selected": "search-tab-not-owned",
+   "cards": [
+    "느리게 걷는 법 한도윤 눌러서 등록",
+    "바다가 보이는 부엌 이수아 눌러서 등록",
+    "작은 습관의 과학 정민재 눌러서 등록",
+    "여름의 끝에서 윤채원 눌러서 등록",
+    "숲의 문장들 김하람 눌러서 등록",
+    "도시의 새벽 박지훈 눌러서 등록",
+    "마음의 지도 최은서 눌러서 등록",
+    "고요한 시간에 대하여: 바쁜 하루 속에서 나를 지키는 마흔 가지 방법 오세린 눌러서 등록",
+    "오래된 별의 노래 노유진 눌러서 등록",
+    "돈의 흐름을 읽는 법 강태오 눌러서 등록",
+    "우주를 여행하는 아이 문소희 눌러서 등록",
+    "생각의 정원 배준서 눌러서 등록",
+    "조용한 아침의 식탁 류하은 눌러서 등록",
+    "바람이 지나간 자리 송지안 눌러서 등록"
+   ]
+  },
+  "secondToast": "내 책으로 등록했어요 목록에서 보기",
+  "secondStage": false,
+  "books": {
+   "shelf": "2 권",
+   "reading": "읽는 책 0권",
+   "own": "내 책 1권",
+   "borrowed": "빌린 책 0권",
+   "wish": "살 책 1권"
+  },
+  "my": {
+   "own": "내 책 1권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 0권, 빌린 책 탭으로 이동",
+   "wish": "살 책 1권, 살 책 탭으로 이동",
+   "reading": "읽는 책 0권, 읽는 책 탭으로 이동"
+  }
+ },
+ "QR-07": {
+  "before": {
+   "counts": {
+    "own": 8,
+    "borrowed": 2,
+    "wish": 3,
+    "reading": 5,
+    "total": 13
+   },
+   "library": [
+    "97911942102742:own/reading",
+    "97911942108223:own/before",
+    "97911942109596:own/done",
+    "97911942100009:own/reading",
+    "97911942110963:own/done",
+    "97911942101372:own/reading",
+    "97911942112332:own/read_not_owned",
+    "97911942106854:own/before",
+    "97911942104111:borrowed/renting",
+    "97911942105484:borrowed/renting",
+    "97911942113702:wish/null",
+    "97911942115074:wish/null",
+    "97911942116444:wish/null"
+   ],
+   "hadHistory": true,
+   "history": {
+    "total": 13,
+    "price": 203900,
+    "years": [
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "queue": []
+  },
+  "picked": "조용한 아침의 식탁",
+  "sheetShot": "evidence/register/QR-07-sheet.png",
+  "sheetText": "조용한 아침의 식탁 류하은 아침상 소유 상태를 고르면 바로 서재에 등록돼요 내 책 빌린 책 살 책",
+  "toast": "빌린 책으로 등록했어요 목록에서 보기",
+  "sheetClosed": true,
+  "tabsAfter": [
+   "서재에 있는 책 14",
+   "서재에 없는 책 1"
+  ],
+  "selectedTabAfter": "search-tab-not-owned",
+  "notOwnedAfter": [
+   "바람이 지나간 자리 송지안 들꽃 2023.06 눌러서 등록"
+  ],
+  "ownedFirst": "조용한 아침의 식탁 류하은 아침상 2024.01 빌린 책 대여중",
+  "shotOwned": "evidence/register/QR-07-moved-to-owned.png",
+  "after": {
+   "counts": {
+    "own": 8,
+    "borrowed": 3,
+    "wish": 3,
+    "reading": 6,
+    "total": 14
+   },
+   "library": [
+    "97911942117814:borrowed/renting",
+    "97911942102742:own/reading",
+    "97911942108223:own/before",
+    "97911942109596:own/done",
+    "97911942100009:own/reading",
+    "97911942110963:own/done",
+    "97911942101372:own/reading",
+    "97911942112332:own/read_not_owned",
+    "97911942106854:own/before",
+    "97911942104111:borrowed/renting",
+    "97911942105484:borrowed/renting",
+    "97911942113702:wish/null",
+    "97911942115074:wish/null",
+    "97911942116444:wish/null"
+   ],
+   "hadHistory": true,
+   "history": {
+    "total": 14,
+    "price": 219400,
+    "years": [
+     "2026:1",
+     "2025:9",
+     "2024:3",
+     "2023:1"
+    ]
+   },
+   "queue": []
+  },
+  "booksUI": {
+   "shelf": "14 권",
+   "reading": "읽는 책 6권",
+   "own": "내 책 8권",
+   "borrowed": "빌린 책 3권",
+   "wish": "살 책 3권"
+  },
+  "myUI": {
+   "own": "내 책 8권, 내 책 탭으로 이동",
+   "borrowed": "빌린 책 3권, 빌린 책 탭으로 이동",
+   "wish": "살 책 3권, 살 책 탭으로 이동",
+   "reading": "읽는 책 6권, 읽는 책 탭으로 이동"
+  },
+  "historyUI": {
+   "summary": "총 등록 2023.05부터 기록 중 14 권 정가 기준 누적 금액 219,400원",
+   "empty": false
+  },
+  "memory": {
+   "query": "979119421",
+   "tabs": [
+    "서재에 있는 책 14",
+    "서재에 없는 책 1"
+   ],
+   "selected": "search-tab-owned"
+  }
+ }
+}

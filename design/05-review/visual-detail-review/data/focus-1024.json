@@ -1,0 +1,1652 @@
+[
+ {
+  "key": "books.default",
+  "w": 1024,
+  "items": [
+   {
+    "el": "a.reading-entry",
+    "tid": "reading-entry",
+    "text": "지금 읽는 중 10권",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 10
+   },
+   {
+    "el": "button[button].seed-tabs__trigger",
+    "tid": "tab-own",
+    "text": "내 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 56
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-bar-scroll",
+    "text": "전체",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-before",
+    "text": "읽기 전",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-reading",
+    "text": "읽는 중",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-done",
+    "text": "읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-read-not-owned",
+    "text": "없지만 읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[button].record-toggle",
+    "tid": "filter-record-toggle",
+    "text": "기록",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 154
+   },
+   {
+    "el": "button[button].view-toggle__btn",
+    "tid": "view-toggle-list",
+    "text": "목록으로 보기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 154
+   },
+   {
+    "el": "button[button].view-toggle__btn",
+    "tid": "view-toggle-grid",
+    "text": "격자로 보기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 154
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-first",
+    "text": "바다가 보이는 부엌 이수아",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 192
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-past-memos",
+    "text": "도시의 새벽 박지훈 골목출",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 289
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-one-liner",
+    "text": "마음의 지도 최은서 온기 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 386
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-past-rating",
+    "text": "접어 둔 페이지의 지도 한",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 484
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-past-one-liner",
+    "text": "밤의 도서관 서윤하 달빛문",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 581
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-read-no-one-liner",
+    "text": "고요한 시간에 대하여: 바",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 671
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-ebook",
+    "text": "느리게 걷는 법 한도윤 초",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 335
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "",
+    "text": "오래된 별의 노래 노유진 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 432
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "",
+    "text": "숲의 문장들 김하람 나무와",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 530
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-memos",
+    "text": "밑줄 긋는 오후 정서윤 여",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 627
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-reading-no-memo",
+    "text": "아직 펼치지 않은 계절 고",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 671
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-reading-draft-only",
+    "text": "책갈피가 끼워진 자리 윤세",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 484
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-memos-draft",
+    "text": "읽다가 멈춘 문장들 임도윤",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 581
+   },
+   {
+    "el": "button[button].manage__done",
+    "tid": "sheet-close",
+    "text": "완료",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "1px",
+     "c": "rgb(16, 16, 16)"
+    },
+    "y": 33
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-own",
+    "text": "내 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 214
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-borrowed",
+    "text": "빌린 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 214
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-wish",
+    "text": "사고 싶은 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 214
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-before",
+    "text": "읽기 전",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 296
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-reading",
+    "text": "읽는 중",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 296
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-done",
+    "text": "읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 344
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-read-not-owned",
+    "text": "없지만 읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 344
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "format-paper",
+    "text": "종이책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 460
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "format-ebook",
+    "text": "eBook",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 460
+   },
+   {
+    "el": "button[button].manage__memo",
+    "tid": "memo-row-empty",
+    "text": "메모 쓰기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 516
+   },
+   {
+    "el": "button[button].manage__delete",
+    "tid": "delete-button",
+    "text": "삭제",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 665
+   },
+   {
+    "el": "a.source-line__link",
+    "tid": "book-source-yes24",
+    "text": "이 책 정보 · 예스24",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 670
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 24
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "검색",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 76
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "등록",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 136
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "히스토리",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 188
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "마이",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 240
+   }
+  ]
+ },
+ {
+  "key": "history.memos",
+  "w": 1024,
+  "items": [
+   {
+    "el": "input[radio].",
+    "tid": "history-view-memos",
+    "text": "메모",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "1px",
+     "c": "rgb(16, 16, 16)"
+    },
+    "y": 28
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-card-first",
+    "text": "밑줄 긋는 오후 첫 문장이",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 62
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 표지가 마",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 205
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "읽다가 멈춘 문장들 바다 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 326
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 3부에서 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 447
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "오래된 별의 노래 읽고 나",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 612
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "여름의 끝에서 빌린 책이라",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 659
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "읽다가 멈춘 문장들 결말을",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 329
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 걷는 속도",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 450
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "여름의 끝에서 반납 전에 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 571
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 작가의 말",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 659
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 친구에게 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 318
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-card-deep",
+    "text": "밑줄 긋는 오후 2부 도입",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 461
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-card-past",
+    "text": "도시의 새벽 읽기 전에 서",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 626
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 책날개의 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 659
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 같은 장 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 329
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 여기서부터",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 450
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 앞 장의 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 571
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "밑줄 긋는 오후 쪽수만 적",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 659
+   },
+   {
+    "el": "button[button].memo-feed-card__face",
+    "tid": "memo-feed-list",
+    "text": "도시의 새벽 추천받은 이유",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 577
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 24
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "검색",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 76
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "등록",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 136
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "히스토리",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 188
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "마이",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 240
+   }
+  ]
+ },
+ {
+  "key": "my.default",
+  "w": 1024,
+  "items": [
+   {
+    "el": "a.shelf-tile",
+    "tid": "shelf-own",
+    "text": "내 책 13 13 권",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 180
+   },
+   {
+    "el": "a.shelf-tile",
+    "tid": "shelf-borrowed",
+    "text": "빌린 책 2 2 권",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 180
+   },
+   {
+    "el": "a.shelf-tile",
+    "tid": "shelf-wish",
+    "text": "사고 싶은 책 3 3 권",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 180
+   },
+   {
+    "el": "a.shelf-reading",
+    "tid": "reading-link",
+    "text": "지금 읽는 중 10 10 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 282
+   },
+   {
+    "el": "button[button].my__row",
+    "tid": "go-settings",
+    "text": "설정",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 89
+   },
+   {
+    "el": "button[button].my__row",
+    "tid": "go-about",
+    "text": "서비스 소개",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 197
+   },
+   {
+    "el": "button[button].my__row",
+    "tid": "go-feedback",
+    "text": "의견 남기기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 254
+   },
+   {
+    "el": "button[button].my__row",
+    "tid": "go-terms",
+    "text": "이용약관",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 311
+   },
+   {
+    "el": "button[button].my__row",
+    "tid": "go-privacy",
+    "text": "개인정보 처리방침",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 368
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 24
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "검색",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 76
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "등록",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 136
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "히스토리",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 188
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "마이",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 240
+   }
+  ]
+ },
+ {
+  "key": "books.default.book-manage-sheet",
+  "w": 1024,
+  "items": [
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-one-liner",
+    "text": "마음의 지도 최은서 온기 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 386
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-past-rating",
+    "text": "접어 둔 페이지의 지도 한",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 484
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-past-one-liner",
+    "text": "밤의 도서관 서윤하 달빛문",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 581
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-read-no-one-liner",
+    "text": "고요한 시간에 대하여: 바",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 671
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-ebook",
+    "text": "느리게 걷는 법 한도윤 초",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 335
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "",
+    "text": "오래된 별의 노래 노유진 ",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 432
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "",
+    "text": "숲의 문장들 김하람 나무와",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 530
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-memos",
+    "text": "밑줄 긋는 오후 정서윤 여",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 627
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-reading-no-memo",
+    "text": "아직 펼치지 않은 계절 고",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 671
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-reading-draft-only",
+    "text": "책갈피가 끼워진 자리 윤세",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 484
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-memos-draft",
+    "text": "읽다가 멈춘 문장들 임도윤",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 581
+   },
+   {
+    "el": "button[button].manage__done",
+    "tid": "sheet-close",
+    "text": "완료",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "1px",
+     "c": "rgb(16, 16, 16)"
+    },
+    "y": 33
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-own",
+    "text": "내 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 214
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-borrowed",
+    "text": "빌린 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 214
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-wish",
+    "text": "사고 싶은 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 214
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-before",
+    "text": "읽기 전",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 296
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-reading",
+    "text": "읽는 중",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 296
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-done",
+    "text": "읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 344
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-read-not-owned",
+    "text": "없지만 읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 344
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "format-paper",
+    "text": "종이책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 460
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "format-ebook",
+    "text": "eBook",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 460
+   },
+   {
+    "el": "button[button].manage__memo",
+    "tid": "memo-row-empty",
+    "text": "메모 쓰기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 516
+   },
+   {
+    "el": "button[button].manage__delete",
+    "tid": "delete-button",
+    "text": "삭제",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 665
+   },
+   {
+    "el": "a.source-line__link",
+    "tid": "book-source-yes24",
+    "text": "이 책 정보 · 예스24",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 670
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 24
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "검색",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 76
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "등록",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 136
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "히스토리",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 188
+   },
+   {
+    "el": "button[button].app-nav__item",
+    "tid": "app-nav",
+    "text": "마이",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 240
+   },
+   {
+    "el": "a.reading-entry",
+    "tid": "reading-entry",
+    "text": "지금 읽는 중 10권",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 10
+   },
+   {
+    "el": "button[button].seed-tabs__trigger",
+    "tid": "tab-own",
+    "text": "내 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 56
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-bar-scroll",
+    "text": "전체",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-before",
+    "text": "읽기 전",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-reading",
+    "text": "읽는 중",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-done",
+    "text": "읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "filter-read-not-owned",
+    "text": "없지만 읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 108
+   },
+   {
+    "el": "button[button].record-toggle",
+    "tid": "filter-record-toggle",
+    "text": "기록",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 154
+   },
+   {
+    "el": "button[button].view-toggle__btn",
+    "tid": "view-toggle-list",
+    "text": "목록으로 보기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 154
+   },
+   {
+    "el": "button[button].view-toggle__btn",
+    "tid": "view-toggle-grid",
+    "text": "격자로 보기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 154
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-first",
+    "text": "바다가 보이는 부엌 이수아",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 192
+   },
+   {
+    "el": "button[button].book-card",
+    "tid": "book-card-past-memos",
+    "text": "도시의 새벽 박지훈 골목출",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 289
+   }
+  ]
+ },
+ {
+  "key": "search.results.book-manage-sheet",
+  "w": 1024,
+  "items": [
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-own",
+    "text": "내 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 395
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-borrowed",
+    "text": "빌린 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 395
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-wish",
+    "text": "사고 싶은 책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 395
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-before",
+    "text": "읽기 전",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 485
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-reading",
+    "text": "읽는 중",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 485
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-done",
+    "text": "읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 533
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "status-read-not-owned",
+    "text": "없지만 읽음",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 533
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "format-paper",
+    "text": "종이책",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 318
+   },
+   {
+    "el": "button[submit].seed-chip__root",
+    "tid": "format-ebook",
+    "text": "eBook",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 318
+   },
+   {
+    "el": "button[button].manage__memo",
+    "tid": "memo-row-empty",
+    "text": "메모 쓰기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 382
+   },
+   {
+    "el": "button[button].manage__delete",
+    "tid": "delete-button",
+    "text": "삭제",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 458
+   },
+   {
+    "el": "a.source-line__link",
+    "tid": "book-source-yes24",
+    "text": "이 책 정보 · 예스24",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 529
+   },
+   {
+    "el": "button[submit].seed-action-button",
+    "tid": "sheet-close",
+    "text": "완료",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 615
+   },
+   {
+    "el": "button[submit].seed-content-dialog__closeButton",
+    "tid": "sheet-x",
+    "text": "닫기",
+    "fv": true,
+    "ring": {
+     "on": "self",
+     "w": "2px",
+     "c": "rgb(94, 152, 254)"
+    },
+    "y": 90
+   }
+  ]
+ }
+]

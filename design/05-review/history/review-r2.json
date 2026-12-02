@@ -1,0 +1,800 @@
+{
+  "round": 2,
+  "reviewedAt": "2026-11-10",
+  "captureHash": "sha256:d48e9088b80fd2b395fb82d5a518e60e76e50ab4de1c24c8e5b44ce3e9118999",
+  "currentHash": "sha256:d48e9088b80fd2b395fb82d5a518e60e76e50ab4de1c24c8e5b44ce3e9118999",
+  "viewports": {
+    "mobile": {
+      "width": 375,
+      "height": 812
+    },
+    "mobile-min": {
+      "width": 360,
+      "height": 800
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024
+    },
+    "tablet-landscape": {
+      "width": 1024,
+      "height": 768
+    }
+  },
+  "reviewed": [
+    "login.default",
+    "login.terms",
+    "login.loading",
+    "login.error",
+    "books.default",
+    "books.default.book-manage-sheet",
+    "books.default.delete-confirm",
+    "books.default.return-toast",
+    "books.default.unread-return-toast",
+    "books.loading",
+    "books.empty",
+    "books.error",
+    "books.tab-empty",
+    "books.filter-empty",
+    "books.scrolled",
+    "books.wish-tab",
+    "books.wish-tab.book-manage-sheet",
+    "books.grid",
+    "books.grid.book-manage-sheet",
+    "books.wish-tab-grid",
+    "books.wish-tab-grid.book-manage-sheet",
+    "search.default",
+    "search.loading",
+    "search.results",
+    "search.results.book-manage-sheet",
+    "search.results.register-toast",
+    "search.results-first-register",
+    "search.results-first-register.first-success-stage",
+    "search.empty",
+    "search.error",
+    "register.default",
+    "register.default.book-manage-sheet",
+    "register.default.register-toast",
+    "register.permission-denied",
+    "register.permission-denied.book-manage-sheet",
+    "register.permission-denied.register-toast",
+    "register.permission-denied.camera-help-popover",
+    "register.loading",
+    "register.queue",
+    "register.queue.book-manage-sheet",
+    "register.queue.register-toast",
+    "register.first-success",
+    "register.bulk-select",
+    "register.bulk-select.bulk-status-sheet",
+    "register.bulk-select.undo-toast",
+    "register.bulk-done",
+    "register.not-found",
+    "register.already-registered",
+    "register.error",
+    "history.default",
+    "history.date-selected",
+    "history.date-selected.book-manage-sheet",
+    "history.loading",
+    "history.empty",
+    "history.error",
+    "my.default",
+    "my.loading",
+    "my.error",
+    "settings.default",
+    "settings.default.provider-sheet",
+    "settings.default.withdraw-dialog",
+    "settings.default.action-error-toast",
+    "feedback.default",
+    "feedback.filled",
+    "feedback.sent",
+    "about.default",
+    "legal.default"
+  ],
+  "scores": {
+    "hierarchy": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "history.default",
+          "where": "첫 화면 (mobile 375×812)",
+          "observation": "제목 → 요약 면(13권 큰 숫자 · 203,900원 · 2D 연도 요약 그림) → 연도 비교 막대 → 연도 행 → 날짜 줄 순서로 요약 숫자가 위계 1위이고, 날짜 줄은 날짜(작게) · 표지 겹침 · 굵은 첫 책 제목 · 「외 n권 | 금액」으로 한 행 안 1순위가 하나다"
+        },
+        {
+          "at": "books.default.delete-confirm",
+          "where": "삭제 팝업 (4개 크기)",
+          "observation": "딤이 시트 · 탭바까지 덮어 되돌릴 수 없는 팝업이 먼저 보인다 (rv-02 해결)"
+        },
+        {
+          "at": "settings.default",
+          "where": "위쪽 뒤로 머리 (tablet)",
+          "observation": "rv-27 — 머리와 본문 열 기준선이 둘 (Minor)"
+        }
+      ]
+    },
+    "readability": {
+      "score": 5,
+      "evidence": [
+        {
+          "at": "books.default.unread-return-toast",
+          "where": "스낵바 「되돌리기」 (mobile)",
+          "observation": "글자 rgb(255, 255, 255) · 바탕 rgb(42, 48, 56) · 대비 13.31:1 · 버튼 높이 48 — 측정: design/04-build/evidence/rv-01--books--default--unread-return-toast@mobile--audit.json"
+        },
+        {
+          "at": "login.default",
+          "where": "부제 (mobile-min)",
+          "observation": "「스캔 한 번으로 등록하고 / 소유와 독서를 따로 기록해요」 어절 단위 줄바꿈. 팝업 · 배너 · 팝오버 본문도 같음 (rv-05 해결)"
+        },
+        {
+          "at": "history.default",
+          "where": "연도 머리 (4개 크기)",
+          "observation": "글자 없는 화살표 하나 · 펼침 = 위쪽 (rv-04 해결)"
+        }
+      ]
+    },
+    "density": {
+      "score": 3,
+      "evidence": [
+        {
+          "at": "books.empty",
+          "where": "오른쪽 패널 자리 (tablet)",
+          "observation": "rv-23 — 목록 열 폭 376 뒤 화면 오른쪽 절반이 빈다 (Major) — 측정: design/04-build/evidence/rv-23--books--empty@tablet--audit.json"
+        },
+        {
+          "at": "history.loading",
+          "where": "요약 면 자리표시 (tablet)",
+          "observation": "rv-24 — 자리표시 폭 720 → 내용 376 + 패널 320 (Minor)"
+        },
+        {
+          "at": "search.results",
+          "where": "결과 2열 (tablet-landscape)",
+          "observation": "검색 결과가 2열 격자로 채워져 행이 화면 끝까지 늘어나지 않는다 (rv-10 해결)"
+        }
+      ]
+    },
+    "consistency": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "feedback.default",
+          "where": "탭바 · 사이드바 (4개 크기)",
+          "observation": "rv-28 — 하위 화면마다 내비 유무가 다르다 (Minor)"
+        },
+        {
+          "at": "books.default.book-manage-sheet",
+          "where": "소유 상태 칩 (mobile vs tablet 패널)",
+          "observation": "시트 · 패널 · 히스토리 모두 같은 칩(선택 = 진한 채움)으로 통일 (rv-13 해결)"
+        },
+        {
+          "at": "search.results",
+          "where": "소유 배지 (mobile)",
+          "observation": "책 목록과 같은 테두리 없는 연회색 배지 (rv-12 해결)"
+        }
+      ]
+    },
+    "usability": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "books.default.return-toast",
+          "where": "빌린 책 탭 목록 · 머리 권수 (mobile)",
+          "observation": "반납 뒤 목록 · 권수 · 토스트가 서로 맞는다 (rv-08 해결)"
+        },
+        {
+          "at": "search.results.book-manage-sheet",
+          "where": "소유 칩 + 「완료」 (mobile)",
+          "observation": "rv-31 — 소유를 고르지 않아도 완료가 활성 (Minor)"
+        },
+        {
+          "at": "register.first-success",
+          "where": "성공 그림 (4개 크기)",
+          "observation": "피크 순간에 전용 2D 성공 그림 + 진한 체크 배지 (rv-07 해결)"
+        }
+      ]
+    },
+    "writing": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "history.default",
+          "where": "요약 숫자 · 연도 행 (mobile)",
+          "observation": "rv-32 — summary-total · year-stat 키 대신 공용 키 (Minor)"
+        },
+        {
+          "at": "register.not-found",
+          "where": "주 행동 (mobile)",
+          "observation": "「책 찾기」로 권한 없음 화면과 같은 이름 (rv-16 해결)"
+        },
+        {
+          "at": "feedback.sent",
+          "where": "완료 문구 (mobile)",
+          "observation": "「의견을 보냈어요 / 보내 주셔서 고마워요」 한 번만 말한다 (rv-15 해결)"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "rv-01",
+      "at": "books.default.unread-return-toast",
+      "where": "하단 탭바 바로 위 스낵바 오른쪽 「되돌리기」 (mobile · 같은 모양: register.bulk-select.undo-toast · search.results.register-toast 「목록에서 보기」 · settings.default.action-error-toast 「다시 시도」 · 4개 크기 모두)",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "usability:오류회복성",
+        "ui-detail:L",
+        "prd"
+      ],
+      "observation": "어두운 스낵바 위 초록 글자 버튼이 바탕에 묻혀 거의 읽히지 않는다. 글자색 rgb(46, 94, 78) · 바탕 rgb(42, 48, 56) · 글자↔면 대비 1.79:1 (quality-bar 본문 4.5:1 미달) · 버튼 높이 21 (터치 영역 44 미달). 되돌리기는 안 읽고 반납 · 일괄 등록의 유일한 회복 수단이다 — 측정: design/04-build/evidence/rv-01--books--default--unread-return-toast@mobile--audit.json / 라운드 2 해결 — 스낵바 「되돌리기」 글자 rgb(255, 255, 255) · 바탕 rgb(42, 48, 56) · 대비 13.31:1 · 버튼 높이 48 (4곳 같은 모양 캡처 확인) — 측정: design/04-build/evidence/rv-01--books--default--unread-return-toast@mobile--audit.json",
+      "suggestion": "스낵바 행동 글자에 어두운 면 위에서 읽히는 토큰을 매핑한다 (예: fg-neutral-inverted 또는 밝은 브랜드 계열 · 4.5:1 이상). design-rules 4절 브랜드 덮어쓰기가 Snackbar 행동색에 미치는 영향을 정리하고, 행동 버튼 터치 영역을 44 이상으로",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-02",
+      "at": "books.default.delete-confirm",
+      "where": "책 관리 시트 위 삭제 확인 팝업 (mobile · mobile-min)",
+      "dimension": "hierarchy",
+      "severity": "Major",
+      "tags": [
+        "usability:오류회복성",
+        "law:공통 영역의 법칙",
+        "ui-detail:H"
+      ],
+      "observation": "되돌릴 수 없는 삭제 팝업이 뒤의 시트를 어둡게 덮지 않는다. 시트 표지 · 휴지통 버튼이 팝업 위쪽에 그대로 밝게 보이고, 팝업 좌우 가장자리로 시트의 독서 상태 칩이 비쳐 팝업 경계가 흐리다. 같은 겹침 순서 오류: search.results.book-manage-sheet 는 4개 크기 모두 위쪽 검색창이 딤 위에 밝게 남고, register.bulk-select.bulk-status-sheet 는 tablet · tablet-landscape 에서 하단 「상태 적용」 막대가 딤 위에 남는다 / 라운드 2 해결 — 삭제 팝업 · 검색 결과 시트 · 일괄 상태 시트(태블릿)에서 딤이 시트 · 검색창 · 「상태 적용」 막대까지 덮는다 (4개 크기 캡처)",
+      "suggestion": "팝업 · 시트가 열릴 때 딤 레이어가 아래 모든 층(시트 · 고정 검색창 · 하단 고정 막대)을 덮도록 쌓임 순서를 정리한다 (SEED ResponsiveDialog 겹침 시 상위 딤 사용)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-03",
+      "at": "register.bulk-select.bulk-status-sheet",
+      "where": "하단 선택 시트 머리 (mobile · 같은 모양: settings.default.provider-sheet 4개 크기)",
+      "dimension": "density",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:C",
+        "ui-detail:D",
+        "law:심미적 사용성 효과",
+        "usability:사용자 주도권"
+      ],
+      "observation": "선택 시트가 임시 상태처럼 보인다. 시트 위 가장자리에 손잡이 · 위 여백 없이 제목이 붙고, 제목 아래 끝과 첫 칩 위가 맞닿는다 (제목 y 678 · 높이 30 → 첫 칩 y 708 · 간격 0). 제목 글자가 칩 글자보다 안쪽에서 시작해 왼쪽 기준선이 둘이고, 모바일에서는 시트 뒤 「상태 적용」 초록 막대 윗부분이 시트 머리에 비친다. 닫기 · 취소 수단이 보이지 않는다 — 측정: design/04-build/evidence/rv-03--register--bulk-select--bulk-status-sheet@mobile--audit.json / 라운드 2 해결 — 일괄 상태 · 연동 계정 선택 시트에 손잡이 · 닫기 · 제목 ↔ 칩 간격이 생기고 제목 · 칩 왼쪽 기준선이 하나다 (캡처)",
+      "suggestion": "책 관리 시트와 같은 시트 틀(위 여백 · 손잡이 · 제목 ↔ 내용 간격 x3 · 하단 닫기)로 맞추고 제목 · 칩 왼쪽 기준선을 하나로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-04",
+      "at": "history.default",
+      "where": "2025년 연도 머리 오른쪽 접기 표시 (4개 크기 모두)",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "usability:이해가능성",
+        "usability:예측가능성",
+        "law:심미적 사용성 효과"
+      ],
+      "observation": "펼친 연도의 「접기」 글자가 위아래로 뒤집혀 보이고(화살표 회전이 글자까지 적용된 모양), 화살표가 글자 앞에 와서 아래 연도의 「펼치기 ∨」와 순서가 다르다. 펼친 상태인데 화살표도 아래를 가리킨다 / 라운드 2 해결 — 연도 머리에 글자 없이 화살표 하나 · 펼친 연도는 위쪽 화살표 (4개 크기 캡처)",
+      "suggestion": "회전은 화살표 아이콘에만 적용하고 글자 · 화살표 순서를 펼치기와 같게 둔다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-05",
+      "at": "login.default",
+      "where": "부제 · 안내 배너 · 팝업 본문 줄바꿈 (mobile-min · mobile)",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙10"
+      ],
+      "observation": "한국어 단어가 중간에서 끊겨 다음 줄로 넘어간다: login.default@mobile-min 부제 「소 / 유와」 · login.error@mobile-min 「다시 시도 / 해 주세요」 · search.error@mobile 「주 / 세요」 · register.error@mobile-min 「주 / 세요」 · register.not-found@mobile-min 「입력 / 해 주세요」 · register.already-registered@mobile-min 「확인하 / 고」 · settings.default.withdraw-dialog@mobile 「없 / 어요」 / 라운드 2 해결 — 360 · 375 캡처의 부제 · 배너 · 팝업 · 팝오버 줄바꿈이 모두 어절 단위",
+      "suggestion": "본문 · 배너 · 팝업 글에 어절 단위 줄바꿈(word-break: keep-all · overflow-wrap) 을 공통으로 적용하고 360 폭에서 다시 확인",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-06",
+      "at": "register.queue",
+      "where": "등록 대기 카드 제목 (mobile · mobile-min)",
+      "dimension": "density",
+      "severity": "Major",
+      "tags": [
+        "prd",
+        "ui-detail:G",
+        "ui-detail:A"
+      ],
+      "observation": "등록 대기 카드의 책 제목이 두 줄로 넘어간다 (mobile 「돈의 흐름을 읽는 / 법」 · mobile-min 「돈의 흐름을 읽 / 는 법」 「우주를 여행하 / 는 아이」). PRD 8장 제목 1줄 말줄임과 다르고, 제목이 보통 굵기라 책 목록 · 검색 카드의 굵은 제목과 위계가 다르다. register.bulk-select 목록 제목도 보통 굵기 / 라운드 2 해결 — 등록 대기 · 일괄 선택 제목이 굵은 1줄 (mobile-min 「우주를 여행하는 아이」도 1줄)",
+      "suggestion": "등록 대기 · 일괄 선택 카드 제목을 1줄 말줄임 + 카드 제목 스타일(t5Bold 계열)로 통일",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-07",
+      "at": "register.first-success",
+      "where": "가운데 성공 그림 (4개 크기 · 같은 그림: register.bulk-done · register.bulk-select.undo-toast · search.results-first-register.first-success-stage · login.default 히어로)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "law:피크엔드 법칙",
+        "prd",
+        "ui-detail:M"
+      ],
+      "observation": "피크 순간(첫 등록 성공 · 일괄 등록 완료)에 3D 책 대신 빈 상태용 2D 그림(빈 서재 + 점선 자리 · book-list--empty.svg)이 대체로 나온다 — 「서재가 비어 있어요」와 같은 그림이라 성공 의미가 약하다. 로그인 히어로도 책 목록 머리의 2D 선반 그림을 그대로 쓴다. asset-registry 의 register--success-book 은 draft · output 없음, 로그인 히어로 3D 소스는 등록돼 있지 않다 / 라운드 2 해결 — 첫 등록 성공 · 일괄 등록 완료 · 첫 등록 연출이 2D 성공 일러스트(초록 책 + 리본 + 진한 체크 배지)로 바뀜 · 로그인 히어로도 전용 2D 선반 그림",
+      "suggestion": "코디네이터가 register--success-book · 로그인 히어로 3D 소스를 만들어 ready 로 올린 뒤 prototype-builder 가 연결한다. 그 전까지 성공 연출에 빈 상태 그림을 쓰지 않는다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-08",
+      "at": "books.default.return-toast",
+      "where": "빌린 책 탭 목록과 상단 권수 (4개 크기 · 같은 모순: books.default.unread-return-toast)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:I",
+        "usability:정확성",
+        "usability:변화제시성",
+        "prd"
+      ],
+      "observation": "읽고 반납 토스트가 「내 책 · 없지만 읽음으로 바뀌었어요」라고 하는데 빌린 책 탭에 같은 책이 「대여중」 배지로 그대로 남아 있다. 안 읽고 반납 뒤에는 머리 권수가 12권으로 줄었는데 목록 제목은 「빌린 책 1권」이고 그 책이 그대로 보인다. PRD 4장 (읽고 반납 → 내 책 · 없지만 읽음 / 안 읽고 반납 → 등록 삭제)과 화면이 서로 맞지 않는다 / 라운드 2 해결 — 읽고 반납 뒤 빌린 책 탭에서 그 책이 빠지고 머리 13권 · 목록 1권 · 토스트가 서로 맞음, 안 읽고 반납 뒤 머리 12권",
+      "suggestion": "반납 처리 직후 카드가 빌린 책 탭에서 빠지는 자리 이동(FLIP)과 목록 제목 권수 갱신을 함께 하고, 되돌리기를 누르면 되살린다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-09",
+      "at": "settings.default",
+      "where": "화면 위쪽 머리 (4개 크기 · 비교: feedback.default · about.default · legal.default 의 「뒤로」)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:예측가능성",
+        "pyramid-3",
+        "prd"
+      ],
+      "observation": "설정은 마이의 하위 화면인데 위쪽에 뒤로 가기가 없다 (flows.md 4 「설정을 마치고 마이로 돌아간다」). 의견 · 소개 · 약관의 뒤로는 화살표 없는 글자 버튼이고 높이 36 · 폭 52.2 로 터치 영역 44 미달이다 — 측정: design/04-build/evidence/rv-09--feedback--default@mobile--audit.json / 라운드 2 해결 — 설정 · 의견 · 소개 · 약관에 공통 뒤로 아이콘 머리 · 터치 영역 폭 48 · 높이 48 — 측정: design/04-build/evidence/rv-09--settings--default@mobile--audit.json",
+      "suggestion": "하위 화면 공통 머리(뒤로 아이콘 + 제목 · 44 이상 터치 영역)를 만들어 설정 · 의견 · 소개 · 약관에 같이 쓴다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-10",
+      "at": "search.results",
+      "where": "검색 결과 카드 (tablet · tablet-landscape · 같은 모양: search.results-first-register · register.queue · register.bulk-select · history.default · my.default · settings.default · feedback.default)",
+      "dimension": "density",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:M",
+        "prd"
+      ],
+      "observation": "넓은 화면에서 카드 한 줄이 화면 폭 끝까지 늘어나 제목 · 저자가 왼쪽 끝에, 버튼 · 숫자가 오른쪽 끝에 멀리 떨어지고 카드 안 대부분이 빈다. quality-bar 3장 「태블릿에서 빈 공간이 늘어나 보이지 않는다 (열 수 · 패널 배치로 채운다)」와 다르다. design-rules 1-1 은 책 목록만 768 이상 배치를 정해 두었다 / 라운드 2 해결 — 검색 결과 · 등록 대기 · 일괄 선택은 768 이상 2열, 단일 열 화면은 가운데 열 최대 폭",
+      "suggestion": "책 목록 외 화면의 768 · 1024 배치 규칙(최대 폭 · 2열 · 오른쪽 패널 중 하나)을 design-rules 에 정하고 prototype-builder 가 적용",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-11",
+      "at": "books.default.return-toast",
+      "where": "하단 떠 있는 패널 위 스낵바 (4개 크기 · 같은 모양: books.default.unread-return-toast)",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "law:심미적 사용성 효과"
+      ],
+      "observation": "스낵바가 떠 있는 패널(소유 탭)과 겹친다. 모바일에서는 패널 윗부분과 선택 탭의 초록 끝이 스낵바 위로 반쯤 비쳐 잘린 것처럼 보이고, tablet · tablet-landscape 에서는 선택 탭 「빌린 책」 글자를 가린다 / 라운드 2 해결 — 하단 떠 있는 패널이 없어져 스낵바가 겹치지 않음",
+      "suggestion": "스낵바가 뜰 때 패널 위로 올리거나 패널을 잠시 숨겨 겹치지 않게",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-12",
+      "at": "search.results",
+      "where": "「서재에 있는 책」 카드 소유 배지 (4개 크기 · 같은 모양: register.already-registered)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H",
+        "usability:일반화 가능성"
+      ],
+      "observation": "소유 배지(내 책 · 빌린 책 · 살 책)에 테두리가 있어 작은 버튼처럼 보인다. 책 목록 카드의 상태 배지는 테두리 없는 연회색 면이라 같은 종류의 정보가 화면마다 다른 모양이다 (design-rules 7절 Badge weak · 테두리 없음) / 라운드 2 해결 — 검색 · 등록 카드 배지가 테두리 없는 연회색 면",
+      "suggestion": "검색 · 등록 카드 배지도 Badge weak neutral 로 통일",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-13",
+      "at": "books.default.book-manage-sheet",
+      "where": "책 관리 창 소유 상태 줄 (mobile · mobile-min 시트 vs tablet · tablet-landscape 패널 · 같은 모양: history.date-selected.book-manage-sheet)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성",
+        "ui-detail:L"
+      ],
+      "observation": "같은 소유 상태 선택이 모바일 시트와 히스토리 모달에서는 분할 탭(흰 선택 면), 태블릿 패널에서는 칩(진한 채움)으로 보인다. 분할 탭의 흰 선택 면은 연회색 트랙과 대비가 약해 비선택처럼 보이고, 등록 · 검색에서 여는 시트는 처음에 아무것도 선택되지 않은 칩으로 나온다 / 라운드 2 해결 — 소유 상태 선택이 모든 크기 · 화면에서 같은 칩(선택 = 진한 채움). 남은 「처음 아무것도 선택 안 됨」은 rv-31 로 따로 올림",
+      "suggestion": "소유 상태 선택 표현을 한 가지로 맞추고(design-rules 4절 선택 = 진한 채움), 크기마다 같은 부품을 쓴다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-14",
+      "at": "books.default.delete-confirm",
+      "where": "삭제 확인 팝업 두 버튼 (mobile · 같은 모양: settings.default.withdraw-dialog)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "law:피츠의 법칙",
+        "ui-detail:B"
+      ],
+      "observation": "「취소」와 되돌릴 수 없는 「삭제」 버튼이 간격 없이 붙어 있다 (취소 y 410 · 높이 52 → 삭제 y 462 · 간격 0). 회원탈퇴 팝업도 같은 배치 — 측정: design/04-build/evidence/rv-14--books--default--delete-confirm@mobile--audit.json / 라운드 2 해결 — 「취소」 y 406 · 높이 52 → 「삭제」 y 466 · 간격 8 — 측정: design/04-build/evidence/rv-14--books--default--delete-confirm@mobile--audit.json",
+      "suggestion": "두 버튼 사이에 SEED 간격 토큰(x2 이상)을 두거나 가로 배치로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-15",
+      "at": "feedback.sent",
+      "where": "가운데 완료 문구와 하단 스낵바 (4개 크기 · 같은 모양: register.bulk-done 「3권을 등록했어요!」 + 스낵바 「3권을 등록했어요」)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H",
+        "writing:원칙5"
+      ],
+      "observation": "화면 가운데 「의견을 보냈어요」와 하단 스낵바 「의견을 보냈어요」가 같은 말을 동시에 두 번 보여 준다. 일괄 등록 완료도 제목과 스낵바가 같은 말이다 / 라운드 2 해결 — 의견 보냄 · 일괄 등록 완료에서 같은 말 스낵바가 빠짐",
+      "suggestion": "완료 화면이 있는 곳은 스낵바를 빼거나(의견) 스낵바에는 되돌리기만 남기는 등 한 곳에서만 말한다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-16",
+      "at": "register.not-found",
+      "where": "ISBN 입력칸 아래 주 행동 버튼 (4개 크기 · 비교: register.permission-denied 「책 찾기」)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "usability:예측가능성"
+      ],
+      "observation": "같은 「ISBN 입력칸 + 조회 버튼」인데 카메라 권한 없음에서는 「책 찾기」, 책을 찾지 못함에서는 「ISBN 입력하기」로 이름이 다르다. 입력칸이 이미 보이는데 버튼이 「입력하기」라 누르면 무엇이 되는지 헷갈린다 / 라운드 2 해결 — 책을 찾지 못함 · 카메라 권한 없음 버튼이 모두 「책 찾기」",
+      "suggestion": "두 자리의 버튼 이름을 조회 행동 한 가지로 맞춘다 (content.json screens.register.not-found.enter-isbn)",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-17",
+      "at": "login.error",
+      "where": "오류 화면 구성 (4개 크기 · 비교: search.error · register.error 배너형 vs books.error · history.error · my.error 가운데 제목형)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성",
+        "ui-detail:M"
+      ],
+      "observation": "오류 화면이 두 가지 모양이다. 로그인 · 검색 · 등록 오류는 빈 바탕에 연분홍 배너 한 줄 + 버튼만 남아 화면 맥락(로그인 히어로 · 검색어 · 스캔 영역)이 사라지고, 책 · 히스토리 · 마이 오류는 가운데 제목 + 설명 + 버튼이다. 로그인 오류 배너 글자 rgb(146, 23, 8) · 면 rgb(253, 240, 240) — 측정: design/04-build/evidence/rv-17--login--error@mobile--audit.json / 라운드 2 해결 — 오류 화면이 모두 가운데 제목 + 원인 + 「다시 시도」 틀이고 로그인 · 검색 · 등록은 화면 맥락(히어로 · 검색어 · 스캔 영역)을 유지",
+      "suggestion": "오류 상태 틀을 하나로 정하고(가운데 제목 + 원인 + 다시 시도), 로그인 · 검색은 원래 화면 맥락을 유지한 채 오류를 보인다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-18",
+      "at": "login.loading",
+      "where": "가운데 진행 원 (4개 크기 · 같은 모양: register.loading · 성공 연출 체크 배지 register.first-success)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "ui-detail:F"
+      ],
+      "observation": "로딩 진행 원과 성공 체크 배지가 브랜드 초록이다. 프로젝트 규칙은 초록을 선택 · 주 행동에만 쓰도록 해 초록 = 누를 것이라는 신호가 흐려진다 / 라운드 2 해결 — 로딩 진행 원은 회색, 성공 체크 배지는 진한 중립색",
+      "suggestion": "진행 원은 중립 진한 색, 성공 배지는 규칙에 예외로 둘지 rules-builder 와 정한다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-19",
+      "at": "register.permission-denied.camera-help-popover",
+      "where": "「카메라 다시 쓰기」 위 도움말 팝오버 (4개 크기)",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:F"
+      ],
+      "observation": "도움말 팝오버가 바로 위 주 행동 「책 찾기」 버튼을 거의 다 가린다 / 라운드 2 해결 — 도움말 팝오버가 「카메라 다시 쓰기」 아래로 열려 주 행동 「책 찾기」를 가리지 않음",
+      "suggestion": "팝오버를 아래쪽으로 열거나 주 행동과 겹치지 않는 자리로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-20",
+      "at": "legal.default",
+      "where": "상단 탭 밑줄 (4개 크기 · 비교: books.tab-empty 일러스트)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D"
+      ],
+      "observation": "약관 탭의 선택 밑줄이 탭 칸 폭과 맞지 않아 왼쪽으로 치우친다. 탭별 빈 화면(books.tab-empty)의 그림은 다른 빈 화면 그림보다 눈에 띄게 작다 / 라운드 2 해결 — 약관 탭 밑줄이 탭 칸 가운데 · 탭별 빈 화면 그림이 다른 빈 화면과 같은 크기",
+      "suggestion": "밑줄을 탭 칸 폭에 맞추고, 빈 화면 그림 크기를 하나로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-21",
+      "at": "register.bulk-select.undo-toast",
+      "where": "하단 스낵바와 「목록에서 보기」 버튼 (4개 크기 · 같은 모양: register.bulk-done)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:C"
+      ],
+      "observation": "스낵바가 주 행동 버튼 바로 위에 거의 맞닿아 두 요소가 한 덩어리처럼 보인다 / 라운드 2 해결 — 일괄 등록 완료에 스낵바가 없고 「되돌리기」는 주 행동 아래 글자 버튼",
+      "suggestion": "스낵바를 버튼 위로 충분히 띄우거나 완료 화면에서는 버튼 영역 위에 고정 간격을 둔다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-22",
+      "at": "books.default.book-manage-sheet",
+      "where": "하단 시트 위 가장자리 (mobile · mobile-min · 같은 모양: books.wish-tab.book-manage-sheet · search.results.book-manage-sheet · register.default.book-manage-sheet)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:행동유도성",
+        "prd"
+      ],
+      "observation": "책 관리 시트에 끌어 닫기 손잡이가 보이지 않는다. motion.md 3장은 시트 「끌어서 닫기」를 필수 모션으로 정했다 / 라운드 2 해결 — 모바일 책 관리 시트에 손잡이가 보이고 BookManagePanel 에 ResponsiveDialog.Handle 이 있음",
+      "suggestion": "SEED 시트 손잡이를 켜고 끌어 닫기를 연결",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-23",
+      "at": "books.empty",
+      "where": "목록 열 오른쪽 절반 (tablet · tablet-landscape · 같은 모양: books.loading · books.error · books.tab-empty · books.filter-empty)",
+      "dimension": "density",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:M",
+        "ui-detail:E",
+        "law:심미적 사용성 효과"
+      ],
+      "observation": "768 이상에서 책 목록의 빈 · 오류 · 탭 빈 · 필터 빈 · 로딩 상태는 오른쪽 관리 패널 자리가 통째로 비어 있다. 목록 열은 폭 376 · x 24 에서 끝나고 화면 폭 768 중 나머지 오른쪽 절반이 흰 바탕만 남아, 안내 · 「첫 책 등록하기」가 화면 왼쪽 1/3 지점에 치우쳐 보인다. 1024 에서도 사이드바 오른쪽 목록 열만 쓰고 패널 열이 빈다. quality-bar 3장 「태블릿에서 빈 공간이 늘어나 보이지 않는다」와 다르고, 같은 상태의 히스토리 빈 화면은 가로 전체를 쓴다 — 측정: design/04-build/evidence/rv-23--books--empty@tablet--audit.json",
+      "suggestion": "design-rules 1-1 · 1-5 에 책 목록 768 이상의 빈 · 오류 · 로딩 상태 배치를 정한다 — (가) 패널 열을 빼고 안내를 화면 가운데로, 또는 (나) 패널 자리에 히스토리처럼 idle 안내/패널 모양 자리표시. rules-builder 가 정하고 prototype-builder 가 적용",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-24",
+      "at": "history.loading",
+      "where": "요약 면 · 연도 행 자리표시 (tablet · tablet-landscape)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:E"
+      ],
+      "observation": "히스토리 태블릿 로딩 자리표시는 요약 면이 폭 720(가로 전체)인데, 불러온 뒤에는 요약 면 폭 376 + 오른쪽 패널 폭 320(x 424)으로 바뀐다. 로딩 → 내용 때 요약 면이 절반 폭으로 줄고 패널이 새로 나타나 배치가 흔들린다 (quality-bar 「스켈레톤 — 실제 배치와 같은 모양」) — 측정: design/04-build/evidence/rv-24--history--loading@tablet--audit.json · design/04-build/evidence/rv-24--history--default@tablet--audit.json",
+      "suggestion": "768 이상 로딩도 목록 열 + 패널 모양 자리표시(패널 = 표지 + 칩 줄 Skeleton)로",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-25",
+      "at": "search.loading",
+      "where": "결과 자리표시 2열 격자 (tablet · tablet-landscape)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:E",
+        "ui-detail:D"
+      ],
+      "observation": "검색 로딩 자리표시에서 섹션 제목 자리가 격자 왼쪽 칸 하나를 차지해, 첫 카드 자리가 오른쪽 칸(x 396 · y 100)에서 시작하고 왼쪽 칸 카드는 한 줄 아래(x 24 · y 224.8)부터 놓인다. 실제 결과는 섹션 제목이 가로 전체 · 그 아래 2열이라 모양이 다르다 — 측정: design/04-build/evidence/rv-25--search--loading@tablet--audit.json",
+      "suggestion": "자리표시 섹션 제목을 격자 밖(가로 전체)으로 빼고 카드 자리를 2열로",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-26",
+      "at": "register.default",
+      "where": "스캔 영역과 「ISBN 직접 입력」 버튼 (tablet · tablet-landscape · 같은 모양: register.loading · register.error · register.default.register-toast)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D"
+      ],
+      "observation": "스캔 영역은 폭 512 · x 128, 바로 아래 「ISBN 직접 입력」은 폭 576 · x 96 이라 위아래 두 요소의 왼쪽 · 오른쪽 끝이 32씩 어긋난다 (같은 열인데 기준선이 둘) — 측정: design/04-build/evidence/rv-26--register--default@tablet--audit.json",
+      "suggestion": "스캔 영역과 버튼을 같은 열 폭으로 맞춘다 (스캔 영역 최대 크기를 열 폭에 맞추거나 버튼을 스캔 영역 폭으로)",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-27",
+      "at": "settings.default",
+      "where": "위쪽 뒤로 머리와 본문 열 (tablet · tablet-landscape · 같은 모양: feedback.default · about.default · legal.default · login.terms)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "ui-detail:K"
+      ],
+      "observation": "768 이상 하위 화면에서 뒤로 아이콘 · 제목은 화면 왼쪽 끝(뒤로 버튼 x 4)에 붙고 본문은 가운데 열(x 96 · 폭 576)에서 시작해 왼쪽 기준선이 둘이다. 약관 동의(login.terms)는 반대로 목록이 화면 폭 전체로 늘어나 「보기」가 오른쪽 끝에 멀리 떨어지고 아래 「동의하고 가입하기」만 가운데 열 폭이다 — 측정: design/04-build/evidence/rv-27--settings--default@tablet--audit.json",
+      "suggestion": "하위 화면 머리(SubBar)를 본문 열과 같은 최대 폭 · 가운데 정렬로 두고, login.terms 목록도 design-rules 1-1a 단일 열 최대 폭을 따른다",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-28",
+      "at": "feedback.default",
+      "where": "하단 탭바 · 왼쪽 사이드바 유무 (4개 크기 · 비교: settings.default 는 탭바 · 사이드바 있음)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성",
+        "usability:예측가능성"
+      ],
+      "observation": "같은 마이 하위 화면인데 설정은 하단 탭바(1024 는 사이드바)가 남고, 의견 남기기 · 서비스 소개 · 약관은 탭바 · 사이드바가 사라진다. 1024 에서 의견 · 소개 · 약관만 사이드바 없이 화면 전체를 써서 앞 화면과 뼈대가 달라진다",
+      "suggestion": "하위 화면의 내비 표시 규칙을 하나로 정한다 (모두 유지 또는 입력 화면만 숨김) — design-rules 6절에 적고 적용",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-29",
+      "at": "history.empty",
+      "where": "요약 면 오른쪽 그림 + 아래 빈 화면 그림 (4개 크기)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:M",
+        "ui-detail:H",
+        "law:폰 레스토르프 효과"
+      ],
+      "observation": "0권 · 0원 요약 면 오른쪽에 책 4권이 쌓인 연도 요약 그림이 그대로 있고, 바로 아래 빈 서재 그림이 또 있어 한 화면에 그림이 둘이다. 「0권」 옆의 쌓인 책 그림은 내용과 맞지 않는다. asset-pipeline 1-1 「피크 일러스트는 한 화면에 하나」와 design-rules 1-4 「빈 상태에서도 2D 그림은 면에 그대로」가 서로 다르다",
+      "suggestion": "빈 상태에서는 요약 면 그림을 빼거나 흐리게(뼈대는 유지) — rules-builder 가 두 규칙을 하나로 정리",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-30",
+      "at": "search.default",
+      "where": "검색창 아래 본문 전체 (4개 크기)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:M",
+        "usability:학습성"
+      ],
+      "observation": "검색 시작 화면은 검색창 아래 회색 안내 한 줄(「서점에서 이미 가진 책인지 바로 확인해 보세요」)만 있고 그 아래 화면 대부분이 비어 있다. 다른 빈 화면은 그림 + 안내 + 다음 행동인데 이 화면만 글 한 줄이라 완성도가 다르게 보인다",
+      "suggestion": "빈 화면 틀(2D 그림 + 안내)이나 최근 검색어 · 서재 바로가기 같은 과업 관련 요소를 둔다 — rules-builder 가 정하고 적용",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-31",
+      "at": "search.results.book-manage-sheet",
+      "where": "책 관리 시트 소유 상태 칩과 「완료」 (4개 크기 · 같은 모양: register.default.book-manage-sheet · register.permission-denied.book-manage-sheet · register.queue.book-manage-sheet)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:사전방지성",
+        "ui-detail:L"
+      ],
+      "observation": "서재에 없는 책 · 등록 대기에서 여는 시트는 소유 상태 칩 「내 책 · 빌린 책 · 살 책」이 모두 선택 안 됨인데 아래 「완료」는 초록 활성이다. 무엇으로 등록되는지 보이지 않은 채 완료를 누를 수 있다",
+      "suggestion": "소유를 고르기 전에는 「완료」를 비활성으로 두거나, 기본값(내 책)을 선택된 채 연다",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-32",
+      "at": "history.default",
+      "where": "요약 면 숫자 · 연도 행 오른쪽 (4개 크기)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "writing:원칙10"
+      ],
+      "observation": "content.json 과 화면 글자가 다르다. 요약 숫자는 `summary-total` 「총 {count}권」 대신 「13 권」(common.format.count)으로, 연도 행은 `year-stat` 「{count}권 · {price}원」 대신 「9권 147,400원」(가운데 점 없음)으로 그려진다. 히스토리 키 두 개가 화면에서 쓰이지 않는다",
+      "suggestion": "화면이 쓰는 키를 히스토리 키로 바꾸거나(numberAround 로 숫자만 크게), 디자인대로 content.json 키 값을 맞춘다 — 문구 변경이면 ux-writer",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-33",
+      "at": "register.bulk-select",
+      "where": "목록 위 「전체 선택 / 선택 해제」 (4개 크기)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:행동유도성",
+        "ui-detail:D"
+      ],
+      "observation": "「전체 선택」이 체크박스 없는 글자 버튼이라 목록 행의 체크박스와 같은 조작으로 보이지 않고, 글자가 아래 체크박스 열 · 화면 제목보다 안쪽에서 시작해 왼쪽 기준선이 하나 더 생긴다",
+      "suggestion": "행 체크박스와 같은 열에 전체 선택 체크박스(일부 선택 표시 포함)를 두고 글자를 같은 기준선에",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-34",
+      "at": "register.bulk-select.undo-toast",
+      "where": "겹침 화면 계약 (4개 크기)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "screens.json 은 undo-toast 를 toast 겹침 화면으로 정했지만 캡처는 스낵바 없이 register.bulk-done 과 같은 완료 화면(아래 「되돌리기」 글자 버튼)이다. 계약과 화면이 달라 검수 칸이 같은 그림을 두 번 본다",
+      "suggestion": "structure-builder 가 계약을 실제 동작(완료 화면 안 되돌리기)에 맞춰 고친다",
+      "owner": "structure-builder",
+      "status": "open"
+    }
+  ],
+  "fixedChecks": [
+    {
+      "id": "qb-01",
+      "at": "books.empty",
+      "result": "일부",
+      "observation": "268장을 화면×상태마다 4개 크기 묶음으로 모두 열어 봄. 모바일 2종은 같은 완성도(히스토리 요약 면 · 날짜 줄 · 표지 겹침 · 시트 손잡이 · 2D 그림). 태블릿에서 임시처럼 보이는 곳이 남음: 책 목록 빈 · 오류 · 로딩 상태 오른쪽 절반 빈 자리(rv-23) · 검색 로딩 격자 어긋남(rv-25) · 스캔 영역 ↔ 버튼 폭 어긋남(rv-26) · 하위 화면 머리 기준선(rv-27)",
+      "finding": "rv-23"
+    },
+    {
+      "id": "qb-02",
+      "at": "register.bulk-select.bulk-status-sheet",
+      "result": "보임",
+      "observation": "초록: 등록 원 · 사이드바 등록 · 단일 주 행동 버튼(다시 시도 · 책 찾기 · 계속 등록 · 목록에서 보기 · 완료 · 작성 완료 · 상태 적용) · 선택된 체크박스 — 모두 선택/주 행동. 로딩 진행 원은 회색, 성공 체크 배지는 진한 중립(rv-18 해결). 빨강: 삭제 글자 버튼 · 「삭제」 · 「회원탈퇴」 버튼만(「삭제」 면 rgb(235, 0, 59) — 측정: design/04-build/evidence/rv-14--books--default--delete-confirm@mobile--audit.json). 오류 화면에 빨강 배너 없음",
+      "finding": null
+    },
+    {
+      "id": "qb-03",
+      "at": "books.grid",
+      "result": "보임",
+      "observation": "책 목록(표지 판) · 격자 · 살 책 격자 · 검색 · 등록 대기 · 일괄 선택 · 히스토리 표지 겹침 · 책 관리 시트/패널 모두 같은 세로 비율 · 작은 모서리. 흰 표지(느리게 걷는 법 · 고요한 시간에 대하여 · 생각의 정원)는 얇은 테두리로 바탕과 구분, 표지 없음(도시의 새벽 · 새벽 세 시의 서점)은 연회색 면 + 책 아이콘으로 같은 모양",
+      "finding": null
+    },
+    {
+      "id": "qb-04",
+      "at": "books.loading",
+      "result": "일부",
+      "observation": "books · search · history · my: 로딩 스켈레톤 · 빈 화면(2D 그림 + 첫 책 등록하기 · 책 등록하기 · ISBN으로 등록) · 오류(원인 + 다시 시도) 모두 있음. 다만 태블릿 로딩 자리표시가 실제 배치와 다르다 — 히스토리 요약 면 720 → 376 + 패널(rv-24) · 검색 2열 어긋남(rv-25) · 책 목록 패널 자리 없음(rv-23). books.filter-empty 는 그림 없이 안내 + 「필터 해제」(필터 빈 상태라 허용 범위)",
+      "finding": "rv-24"
+    },
+    {
+      "id": "qb-05",
+      "at": "history.default",
+      "result": "보임",
+      "observation": "히스토리 「정가 기준 누적 금액 203,900원」 · 연도 「9권 147,400원」 · 날짜 줄 「외 1권 | 32,500원」 · 살 책 「정가 합계 55,800원」(18,800 + 15,000 + 22,000 = 55,800 일치) · 카드 정가 — 쉼표 표기 · 라벨 있음. 숫자는 .num(tabular-nums). 요약 13권 = 책 목록 머리 13권. 키 차이는 rv-32(Minor)",
+      "finding": null
+    },
+    {
+      "id": "as-01",
+      "at": "history.default",
+      "result": "보임",
+      "observation": "src(preview 제외) Grep: /assets/ 참조는 /assets/2d-claude/ 의 login--hero.svg · register--success-book.svg · history--year-summary.svg · books--shelf-header.svg · book-list--empty.svg · icons/* 와 /assets/mock-data/books.json 뿐 — 3d-gpt · 3d-blender 참조 0건(src/preview/a/HistoryA.tsx 에만 남음 · 버리는 시안 코드), http(s) URL 0건. asset-registry: 2D 3종 포함 claude-2d 7항목 ready, 3D 3항목 rejected. 캡처에서 피크 그림 3종 · 빈 화면 · 선반 그림이 깨짐 · 늘어짐 · 흐림 없이 보임. 참고: public/assets/3d-gpt/ 에 rejected webp 9개가 남아 배포물에 실린다(코드 참조 없음)",
+      "finding": null
+    },
+    {
+      "id": "mo-01",
+      "at": "history.default",
+      "result": "보임",
+      "observation": "motion.md 3장 · design-rules 8-2 대조: 공통 탭바 아이콘 팝(AppNav.css d5 enter-expressive) · 눌림(.pressable d3 pressed-scale) · 스켈레톤→내용 fade-up / 책 목록 FLIP(hooks.ts) · 필터 칩 · ScrollHideBar / 시트 SEED 내장 + 손잡이 / 검색 묶음 fade-up d5 / 스캔 펄스 + navigator.vibrate · 대기 목록 등장 / 성공 연출 PeakArt(#book · #ribbon · #sparkles · 배지 · 체크) / 히스토리 요약 카운트업(useCountUp) · 막대 차오름(d6 enter-expressive) · 연도 화살표 회전(d5 easing) · 날짜 줄 fade-up(d4) · 표지 겹침 stack-fan(d5) · 접힘 day-out(d4 exit) · 패널 fade · idle 아이콘 pop / 로그인 히어로 책 6권 차례로 꽂힘. src(preview 제외) CSS 의 길이 · 곡선은 모두 --seed-duration · --seed-timing-function 토큰, 직접 ms · cubic-bezier 0건. TS 의 setTimeout 400(스캔 반복 · 로그인 지연 표시) · 250(검색 입력 지연)은 동작 간격이라 모션 값 아님",
+      "finding": null
+    },
+    {
+      "id": "mo-02",
+      "at": "history.default",
+      "result": "보임",
+      "observation": "prefers-reduced-motion: reduce 처리 — AppNav · BarcodeScanner · BookCard · BookFilterBar · BookGridCard · BookListHeader · BookManagePanel · DayGroup · EmptyState · FirstSuccessStage · GridBuyButton · ScrollHideBar · StatSummary · ViewToggle · YearBarRow · YearCompareBars · PeakArt.css(그룹 모션 끄고 투명도 d2) · hooks.ts(FLIP · 카운트업) · books · history · legal · register · search CSS · base.css(전역 d2). 영상 소스 없음(2D 전용)",
+      "finding": null
+    },
+    {
+      "id": "mo-03",
+      "at": "login.terms",
+      "result": "보임",
+      "observation": "눌림: .pressable · book-card · grid-card · app-nav__item · year-row__head · day-group__head · day-book · grid-buy · view-toggle · my 행 :active. 포커스: AppNav · BookCard · BookGridCard · BookManagePanel · DayGroup · GridBuyButton · ViewToggle · YearBarRow · base.css :focus-visible. 그 밖 버튼은 SEED ActionButton · Chip · Checkbox 내장 상태. 비활성: login.terms 「동의하고 가입하기」 · feedback.default 「작성 완료」 · register.bulk-select 「상태 적용」이 캡처에서 흐린 비활성으로 보임",
+      "finding": null
+    }
+  ],
+  "verdict": "FAIL",
+  "notes": "라운드 2. 코드 해시 일치(index.json = code-hash = sha256:d48e9088…). 268장(67칸 × 4개 크기)을 화면×상태마다 mobile · mobile-min / tablet · tablet-landscape 묶음으로 모두 열어 봄 — 점수는 더 나쁜 크기 기준. 라운드 1 지적 rv-01~22 는 모두 해결(rv-13 의 남은 부분은 rv-31 로 분리). 수치는 이번 라운드 measure(design/04-build/evidence/rv-*--audit.json · 현재 코드 해시)만 씀. 히스토리 화면(사용자 우선)은 모바일 · 태블릿 모두 위계 · 간격 · 2D 그림 · 표지 겹침이 정돈됐고 지적은 로딩 자리표시(rv-24) · 빈 상태 그림 중복(rv-29) · 키 차이(rv-32)만 Minor. FAIL 사유는 책 목록 태블릿 빈 · 오류 · 로딩 상태의 오른쪽 절반 빈 자리(rv-23 Major · 밀도 3점). rv-23 은 design-rules 1-1 에 해당 배치가 없어 rules-builder 가 먼저 정해야 한다(설계 변경이면 G3 재승인 대상)."
+}

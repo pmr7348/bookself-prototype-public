@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-43",
+  "phase": "after",
+  "screen": "register",
+  "state": "permission-denied",
+  "overlay": null,
+  "url": "/register?state=permission-denied",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:634a536ca17bfc2623828289c56a871675f063f434f80a5dc7e4dba73d4dba41",
+  "measuredAt": "2026-11-11T11:51:48.999Z",
+  "screenshot": "design/04-build/evidence/rv-43--register--permission-denied@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".seed-inline-banner__description",
+      "index": 0,
+      "tag": "span.seed-inline-banner__description.seed-inline-banner__description--variant_informativeWeak",
+      "text": "ISBN을 직접 입력해서 등록할 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 204,
+        "width": 287.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(11, 69, 150)",
+      "textFrom": "span.seed-inline-banner__description.seed-inline-banner__description--variant_informativeWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(239, 246, 255)",
+        "from": "div.seed-inline-banner__root.seed-inline-banner__root--variant_informativeWeak"
+      },
+      "surface": "rgb(239, 246, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 222
+          },
+          "rgb": "rgb(239, 246, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 222
+          },
+          "rgb": "rgb(239, 246, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.37,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-inline-banner__content",
+      "index": 0,
+      "tag": "div.seed-inline-banner__content.seed-inline-banner__content--variant_informativeWeak",
+      "text": "카메라를 쓸 수 없어요ISBN을 직접 입력해서 등록할 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 202,
+        "width": 311,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(11, 69, 150)",
+      "textFrom": "span.seed-inline-banner__title.seed-inline-banner__title--variant_informativeWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(239, 246, 255)",
+        "from": "div.seed-inline-banner__root.seed-inline-banner__root--variant_informativeWeak"
+      },
+      "surface": "rgb(239, 246, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 222
+          },
+          "rgb": "rgb(239, 246, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 222
+          },
+          "rgb": "rgb(239, 246, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.37,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="#FAFAF6"/>
+<path d="M210 560 C 150 500, 300 460, 230 400 S 120 320, 200 260 S 300 200, 250 150" fill="none" stroke="#2E5E4E" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/>
+<circle cx="250" cy="150" r="7" fill="#2E5E4E"/>
+<text x="40" y="88" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="36" font-weight="700" fill="#1F2A26">느리게 걷는 법</text>
+<text x="41" y="118" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="400" fill="#6B756F">하루 삼십 분, 나를 회복하는 산책의 기술</text>
+<text x="41" y="548" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#1F2A26">한도윤 지음</text>
+<text x="360" y="548" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="400" fill="#2E5E4E" text-anchor="end" letter-spacing="2">초록길</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

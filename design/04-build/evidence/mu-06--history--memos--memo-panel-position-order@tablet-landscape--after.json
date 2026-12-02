@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "mu-06",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos",
+  "overlay": "memo-panel-position-order",
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:74ec1a1cc3bee698e77631634c36807f88dd8ccf2a9096295b985f293c4bbafa",
+  "measuredAt": "2026-11-30T03:29:59.615Z",
+  "screenshot": "design/04-build/evidence/mu-06--history--memos--memo-panel-position-order@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": ".mfg__row[data-selected]",
+      "index": 0,
+      "tag": "button.mfg__row",
+      "text": "첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생각이 들어서 하루",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 149,
+        "width": 440,
+        "height": 94
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.mfg"
+      },
+      "surface": "rgb(232, 233, 233)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 196
+          },
+          "rgb": "rgb(231, 232, 233)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 196
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.98,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.23
+      }
+    },
+    {
+      "selector": ".mfg__row[data-selected] [data-testid=\"memo-feed-card-body\"]",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생각이 들어서 하루",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 161,
+        "width": 408,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "from": "button.mfg__row"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 183
+          },
+          "rgb": "rgb(231, 232, 233)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 183
+          },
+          "rgb": "rgb(231, 232, 233)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".mfg__row[data-selected] [data-testid=\"memo-feed-card-meta\"]",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t3Regular",
+      "text": "5장",
+      "disabled": false,
+      "rect": {
+        "x": 232,
+        "y": 213,
+        "width": 408,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.mfg__chapter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "from": "button.mfg__row"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 238,
+            "y": 222
+          },
+          "rgb": "rgb(102, 109, 123)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 228,
+            "y": 222
+          },
+          "rgb": "rgb(231, 232, 233)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.97,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.24
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-sort-current\"]",
+      "index": 0,
+      "tag": "span.memo-sort-btn__txt",
+      "text": "위치 순",
+      "disabled": false,
+      "rect": {
+        "x": 920.1,
+        "y": -1145,
+        "width": 36.9,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.memo-sort-btn__txt",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 926.1,
+            "y": -1136
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 916.1,
+            "y": -1136
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"memo-card-highlight\"]",
+      "index": 0,
+      "tag": "div.memo-card__face",
+      "text": "첫 문장이 오래 남는다. 천천히 읽어야 하는 책이라는 생각이 들어서 하루",
+      "disabled": false,
+      "rect": {
+        "x": 697,
+        "y": 118,
+        "width": 286,
+        "height": 130
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgb(238, 239, 241)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(238, 239, 241)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 703,
+            "y": 183
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 693,
+            "y": 183
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    }
+  ]
+}

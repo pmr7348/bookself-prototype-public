@@ -1,0 +1,222 @@
+{
+ "books@375": [
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "books.sheet@375": [
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  },
+  {
+   "tag": "button",
+   "cls": "seed-action-button seed-action-button--variant_brandSolid se",
+   "testid": "sheet-close",
+   "hits": "bg",
+   "text": "완료"
+  }
+ ],
+ "search@375": [
+  {
+   "tag": "path",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "history@375": [
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "register@375": [
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "my@375": [
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "span",
+   "cls": "shelf-tile__dot",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  },
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "books@360": [
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "books.sheet@360": [
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  },
+  {
+   "tag": "button",
+   "cls": "seed-action-button seed-action-button--variant_brandSolid se",
+   "testid": "sheet-close",
+   "hits": "bg",
+   "text": "완료"
+  }
+ ],
+ "search@360": [
+  {
+   "tag": "path",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "history@360": [
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "register@360": [
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ],
+ "my@360": [
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "rect",
+   "cls": "",
+   "testid": null,
+   "hits": "svg",
+   "text": ""
+  },
+  {
+   "tag": "span",
+   "cls": "shelf-tile__dot",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  },
+  {
+   "tag": "span",
+   "cls": "app-nav__ico",
+   "testid": null,
+   "hits": "bg",
+   "text": ""
+  }
+ ]
+}

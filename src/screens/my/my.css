@@ -1,0 +1,45 @@
+/* 마이 - 프로필 → 내 서재 요약 → 메뉴 두 묶음 (design-rules 1-10) · 제목 ↔ 내용 x4 · 프로필 ↔ 요약 x4 · 요약 ↔ 메뉴 x8 · 묶음 ↔ 묶음 x6 */
+.my { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); padding-bottom: var(--seed-dimension-x6); }
+/* 바 → 프로필 면 x1_5 (열 간격 x4 를 덜어낸다 · 면 윗선 y 62 · design-rules 0-4a) */
+.my > .main-topbar { margin-bottom: calc(var(--seed-dimension-x1_5) - var(--seed-dimension-x4)); }
+.my__cols { display: flex; flex-direction: column; gap: var(--seed-dimension-x8); }
+.my__left { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); min-width: 0; }
+.my__right { display: flex; flex-direction: column; gap: var(--seed-dimension-x6); min-width: 0; }
+
+/* 메뉴 묶음 면 */
+.my__group { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.my__group-title { margin: 0; padding: 0; font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral-muted); }
+.my__menu { display: flex; flex-direction: column; gap: 0; overflow: hidden; background: var(--seed-color-bg-layer-default); border: 1px solid var(--seed-color-stroke-neutral-muted); border-radius: var(--seed-radius-r4); }
+.my__li.seed-list-item__root { display: block; padding: 0; min-height: 0; }
+.my__row { display: flex; align-items: center; gap: var(--seed-dimension-x3); width: 100%; box-sizing: border-box; min-height: var(--seed-dimension-x14); padding: var(--seed-dimension-x2) var(--seed-dimension-x4); background: transparent; border: 0; text-align: left; color: var(--seed-color-fg-neutral); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.my__row > :nth-child(2) { flex: 1; min-width: 0; }
+.my__row [class*="seed-list-title"] { white-space: nowrap; font-size: var(--seed-font-size-t5); color: var(--seed-color-fg-neutral); }
+.my__row:active { background: var(--seed-color-bg-layer-default-pressed); }
+.my__row:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
+.my__ico { display: grid; place-items: center; flex: none; width: var(--seed-dimension-x9); height: var(--seed-dimension-x9); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); }
+.my__ico svg { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.my__chev { display: inline-flex; flex: none; color: var(--seed-color-fg-neutral-muted); }
+.my__chev svg { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+/* 구분선은 아이콘 원 오른쪽부터 */
+.my__divider { margin: 0 0 0 calc(var(--seed-dimension-x4) + var(--seed-dimension-x9) + var(--seed-dimension-x3)); list-style: none; }
+
+/* 스켈레톤 - 실제 면과 같은 모양 */
+.my__sk-profile, .my__sk-menu, .my__sk-tile, .my__sk-row { overflow: hidden; }
+.my__sk-profile-box { container-type: inline-size; container-name: profile-sk; }
+.my__sk-profile { height: calc(var(--seed-dimension-x4) * 2 + var(--seed-dimension-x12) + var(--seed-dimension-x1) + var(--seed-line-height-t3)); border-radius: var(--seed-radius-r5); }
+@container profile-sk (min-width: 512px) { .my__sk-profile { height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x5) * 2); } }
+.my__sk-summary { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.my__sk-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--seed-dimension-x2); }
+.my__sk-tile { height: calc(var(--seed-dimension-x3) * 2 + var(--seed-line-height-t3) + var(--seed-dimension-x2) + var(--seed-line-height-t11) + var(--seed-dimension-x0_5)); border-radius: var(--seed-radius-r4); }
+.my__sk-row { height: var(--seed-dimension-x12); border-radius: var(--seed-radius-r4); }
+.my__sk-menu { height: var(--seed-dimension-x14); border-radius: var(--seed-radius-r4); }
+.my__sk-menu--wide { height: calc(var(--seed-dimension-x14) * 4); }
+
+@media (min-width: 768px) {
+  .my__sk-tile { height: calc(var(--seed-dimension-x3) * 2 + var(--seed-line-height-t3) + var(--seed-dimension-x2) + var(--seed-line-height-t12) + var(--seed-dimension-x0_5)); }
+}
+/* 사이드바 오른쪽 영역에서 두 칸 - 왼쪽(프로필 · 요약) 7fr / 오른쪽(메뉴) 5fr · 읽는 순서 유지 */
+@media (min-width: 1024px) {
+  .screen.my { max-width: var(--layout-content-max-width); }
+  .my__cols { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--seed-dimension-x6); align-items: start; }
+}

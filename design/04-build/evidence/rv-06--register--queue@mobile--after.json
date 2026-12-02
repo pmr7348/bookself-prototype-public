@@ -1,0 +1,290 @@
+{
+  "tool": "measure",
+  "tag": "rv-06",
+  "phase": "after",
+  "screen": "register",
+  "state": "queue",
+  "overlay": null,
+  "url": "/register?state=queue",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:cc0fed1dee24ebe56269ae69ed92157607f454bf7f2dfe72568a0d0ec4a6472c",
+  "measuredAt": "2026-11-10T13:11:43.097Z",
+  "screenshot": "design/04-build/evidence/rv-06--register--queue@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".seed-list-item__title",
+      "index": 0,
+      "tag": "div.seed-list-item__title.seed-list-item__title--highlighted_false",
+      "text": "돈의 흐름을 읽는 법",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 89.8,
+        "width": 121.7,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-list-item__title.seed-list-item__title--highlighted_false",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 100.8
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 100.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".seed-list-item__title",
+      "index": 1,
+      "tag": "div.seed-list-item__title.seed-list-item__title--highlighted_false",
+      "text": "우주를 여행하는 아이",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 175.4,
+        "width": 131.8,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-list-item__title.seed-list-item__title--highlighted_false",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 186.4
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 186.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".seed-list-item__title",
+      "index": 2,
+      "tag": "div.seed-list-item__title.seed-list-item__title--highlighted_false",
+      "text": "생각의 정원",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 261,
+        "width": 72.8,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-list-item__title.seed-list-item__title--highlighted_false",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 272
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 272
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-list-item__detail",
+      "index": 0,
+      "tag": "div.seed-list-item__detail.seed-list-item__detail--highlighted_false",
+      "text": "강태오",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 113.8,
+        "width": 33.7,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "div.seed-list-item__detail.seed-list-item__detail--highlighted_false",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 122.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 122.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-list-item__detail",
+      "index": 1,
+      "tag": "div.seed-list-item__detail.seed-list-item__detail--highlighted_false",
+      "text": "문소희",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 199.4,
+        "width": 33.7,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "div.seed-list-item__detail.seed-list-item__detail--highlighted_false",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 208.4
+          },
+          "rgb": "rgb(200, 203, 208)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 208.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.63
+      }
+    },
+    {
+      "selector": ".seed-list-item__detail",
+      "index": 2,
+      "tag": "div.seed-list-item__detail.seed-list-item__detail--highlighted_false",
+      "text": "배준서",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 285,
+        "width": 33.7,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "div.seed-list-item__detail.seed-list-item__detail--highlighted_false",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 294
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 294
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

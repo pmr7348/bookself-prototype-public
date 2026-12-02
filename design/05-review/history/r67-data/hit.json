@@ -1,0 +1,1202 @@
+[
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 0,
+  "vis": [
+   56.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 57,
+  "text": "전체"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 1,
+  "vis": [
+   71.7,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 72.5,
+  "text": "읽기 전"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 2,
+  "vis": [
+   71.7,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 72.5,
+  "text": "읽는 중"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 3,
+  "vis": [
+   56.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 57,
+  "text": "읽음"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 4,
+  "vis": [
+   95.9,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 96.5,
+  "text": "없지만 읽음"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "보기 목록",
+  "i": 0,
+  "vis": [
+   36,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 44,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "보기 격자",
+  "i": 0,
+  "vis": [
+   36,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 44.5,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "기록 토글",
+  "i": 0,
+  "vis": [
+   72.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 81,
+  "text": "기록"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 0,
+  "vis": [
+   109,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 109.5,
+  "text": "내 책"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 1,
+  "vis": [
+   109,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 109.5,
+  "text": "빌린 책"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 2,
+  "vis": [
+   109,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 109.5,
+  "text": "사고 싶은 책"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 3,
+  "vis": [
+   167.5,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 168,
+  "text": "읽기 전"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 4,
+  "vis": [
+   167.5,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 168,
+  "text": "읽는 중"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 5,
+  "vis": [
+   167.5,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 168,
+  "text": "읽음"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "출처 링크",
+  "i": 0,
+  "vis": [
+   115.3,
+   18
+  ],
+  "hitH": 46.5,
+  "hitW": 116,
+  "text": "이 책 정보 · 예스2"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "wish-tab",
+  "ov": "book-manage-sheet",
+  "name": "구매 표시",
+  "i": 0,
+  "vis": [
+   50.5,
+   32
+  ],
+  "hitH": 44.5,
+  "hitW": 51,
+  "text": "구매"
+ },
+ {
+  "w": 375,
+  "s": "books",
+  "st": "wish-tab",
+  "ov": "book-manage-sheet",
+  "name": "출처 링크",
+  "i": 0,
+  "vis": [
+   110.8,
+   18
+  ],
+  "hitH": 46.5,
+  "hitW": 111.5,
+  "text": "이 책 정보 · 카카오"
+ },
+ {
+  "w": 375,
+  "s": "settings",
+  "st": "default",
+  "ov": null,
+  "name": "로그아웃",
+  "i": 0,
+  "vis": [
+   343,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 343.5,
+  "text": "로그아웃"
+ },
+ {
+  "w": 375,
+  "s": "settings",
+  "st": "default",
+  "ov": null,
+  "name": "회원탈퇴",
+  "i": 0,
+  "vis": [
+   76.4,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 89,
+  "text": "회원탈퇴"
+ },
+ {
+  "w": 375,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "약관 행",
+  "i": 0,
+  "vis": [
+   343,
+   57
+  ],
+  "hitH": 57.5,
+  "hitW": 343.5,
+  "text": "전체 동의"
+ },
+ {
+  "w": 375,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "약관 행",
+  "i": 1,
+  "vis": [
+   282.8,
+   48
+  ],
+  "hitH": 48.5,
+  "hitW": 283.5,
+  "text": "이용약관(필수)"
+ },
+ {
+  "w": 375,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "약관 행",
+  "i": 2,
+  "vis": [
+   282.8,
+   48
+  ],
+  "hitH": 48.5,
+  "hitW": 283.5,
+  "text": "개인정보 처리방침(필수"
+ },
+ {
+  "w": 375,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "보기",
+  "i": 0,
+  "vis": [
+   52.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 53,
+  "text": "보기"
+ },
+ {
+  "w": 375,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "보기",
+  "i": 1,
+  "vis": [
+   52.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 53,
+  "text": "보기"
+ },
+ {
+  "w": 375,
+  "s": "register",
+  "st": "permission-denied",
+  "ov": null,
+  "name": "카메라 다시 쓰기",
+  "i": 0,
+  "vis": [
+   343,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 343.5,
+  "text": "카메라 다시 쓰기"
+ },
+ {
+  "w": 375,
+  "s": "search",
+  "st": "default",
+  "ov": null,
+  "name": "스캔",
+  "i": 0,
+  "vis": [
+   44,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 44.5,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "search",
+  "st": "default",
+  "ov": null,
+  "name": "ISBN으로 등록",
+  "i": 0,
+  "vis": [
+   192,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 192.5,
+  "text": "ISBN으로 등록"
+ },
+ {
+  "w": 375,
+  "s": "register",
+  "st": "queue",
+  "ov": null,
+  "name": "일괄 등록",
+  "i": 0,
+  "vis": [
+   343,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 343.5,
+  "text": "일괄 등록"
+ },
+ {
+  "w": 375,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": null,
+  "name": "전체 선택",
+  "i": 0,
+  "vis": [
+   79.9,
+   32
+  ],
+  "hitH": 44.5,
+  "hitW": 80.5,
+  "text": "전체 선택"
+ },
+ {
+  "w": 375,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": null,
+  "name": "체크",
+  "i": 0,
+  "vis": [
+   20,
+   32
+  ],
+  "hitH": 85.5,
+  "hitW": 32,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": null,
+  "name": "체크",
+  "i": 1,
+  "vis": [
+   20,
+   32
+  ],
+  "hitH": 85.5,
+  "hitW": 32,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": null,
+  "name": "체크",
+  "i": 2,
+  "vis": [
+   20,
+   32
+  ],
+  "hitH": 86.5,
+  "hitW": 32,
+  "text": ""
+ },
+ {
+  "w": 375,
+  "s": "register",
+  "st": "bulk-done",
+  "ov": null,
+  "name": "되돌리기",
+  "i": 0,
+  "vis": [
+   343,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 343.5,
+  "text": "되돌리기"
+ },
+ {
+  "w": 375,
+  "s": "history",
+  "st": "default",
+  "ov": null,
+  "name": "보기 스위치",
+  "i": 0,
+  "vis": [
+   207.3,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 208,
+  "text": "등록 기록\n메모"
+ },
+ {
+  "w": 375,
+  "s": "history",
+  "st": "default",
+  "ov": null,
+  "name": "보기 스위치",
+  "i": 1,
+  "vis": [
+   99.6,
+   32
+  ],
+  "hitH": 44.5,
+  "hitW": 99.5,
+  "text": "등록 기록"
+ },
+ {
+  "w": 375,
+  "s": "history",
+  "st": "default",
+  "ov": null,
+  "name": "보기 스위치",
+  "i": 2,
+  "vis": [
+   99.6,
+   32
+  ],
+  "hitH": 44.5,
+  "hitW": 100.5,
+  "text": "메모"
+ },
+ {
+  "w": 375,
+  "s": "memo-edit",
+  "st": "chapter-chips",
+  "ov": null,
+  "name": "챕터 칩",
+  "i": 0,
+  "vis": [
+   68.8,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 76.5,
+  "text": "3장"
+ },
+ {
+  "w": 375,
+  "s": "memo-edit",
+  "st": "chapter-chips",
+  "ov": null,
+  "name": "챕터 칩",
+  "i": 1,
+  "vis": [
+   60.5,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 68.5,
+  "text": "제2장"
+ },
+ {
+  "w": 375,
+  "s": "memo-edit",
+  "st": "chapter-chips",
+  "ov": null,
+  "name": "챕터 칩",
+  "i": 2,
+  "vis": [
+   70.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 78,
+  "text": "2부 1장"
+ },
+ {
+  "w": 375,
+  "s": "memo-edit",
+  "st": "chapter-chips",
+  "ov": null,
+  "name": "챕터 칩",
+  "i": 3,
+  "vis": [
+   192,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 200.5,
+  "text": "7장 오래 남는 문장 "
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 0,
+  "vis": [
+   52.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 53,
+  "text": "전체"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 1,
+  "vis": [
+   67.7,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 68.5,
+  "text": "읽기 전"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 2,
+  "vis": [
+   67.7,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 68.5,
+  "text": "읽는 중"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 3,
+  "vis": [
+   52.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 53,
+  "text": "읽음"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "상태 칩",
+  "i": 4,
+  "vis": [
+   91.9,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 92.5,
+  "text": "없지만 읽음"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "보기 목록",
+  "i": 0,
+  "vis": [
+   36,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 44,
+  "text": ""
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "보기 격자",
+  "i": 0,
+  "vis": [
+   36,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 44.5,
+  "text": ""
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": null,
+  "name": "기록 토글",
+  "i": 0,
+  "vis": [
+   72.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 81,
+  "text": "기록"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 0,
+  "vis": [
+   90,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 90.5,
+  "text": "내 책"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 1,
+  "vis": [
+   90,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 90.5,
+  "text": "빌린 책"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 2,
+  "vis": [
+   90,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 90.5,
+  "text": "사고 싶은 책"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 3,
+  "vis": [
+   139,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 139.5,
+  "text": "읽기 전"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 4,
+  "vis": [
+   139,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 139.5,
+  "text": "읽는 중"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "상태 타일",
+  "i": 5,
+  "vis": [
+   139,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 139.5,
+  "text": "읽음"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "default",
+  "ov": "book-manage-sheet",
+  "name": "출처 링크",
+  "i": 0,
+  "vis": [
+   115.3,
+   18
+  ],
+  "hitH": 46.5,
+  "hitW": 116,
+  "text": "이 책 정보 · 예스2"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "wish-tab",
+  "ov": "book-manage-sheet",
+  "name": "구매 표시",
+  "i": 0,
+  "vis": [
+   50.5,
+   32
+  ],
+  "hitH": 44.5,
+  "hitW": 51,
+  "text": "구매"
+ },
+ {
+  "w": 1024,
+  "s": "books",
+  "st": "wish-tab",
+  "ov": "book-manage-sheet",
+  "name": "출처 링크",
+  "i": 0,
+  "vis": [
+   110.8,
+   18
+  ],
+  "hitH": 46.5,
+  "hitW": 111.5,
+  "text": "이 책 정보 · 카카오"
+ },
+ {
+  "w": 1024,
+  "s": "settings",
+  "st": "default",
+  "ov": null,
+  "name": "로그아웃",
+  "i": 0,
+  "vis": [
+   576,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 576.5,
+  "text": "로그아웃"
+ },
+ {
+  "w": 1024,
+  "s": "settings",
+  "st": "default",
+  "ov": null,
+  "name": "회원탈퇴",
+  "i": 0,
+  "vis": [
+   76.4,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 89,
+  "text": "회원탈퇴"
+ },
+ {
+  "w": 1024,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "약관 행",
+  "i": 0,
+  "vis": [
+   576,
+   57
+  ],
+  "hitH": 57.5,
+  "hitW": 576.5,
+  "text": "전체 동의"
+ },
+ {
+  "w": 1024,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "약관 행",
+  "i": 1,
+  "vis": [
+   515.8,
+   48
+  ],
+  "hitH": 48.5,
+  "hitW": 516.5,
+  "text": "이용약관(필수)"
+ },
+ {
+  "w": 1024,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "약관 행",
+  "i": 2,
+  "vis": [
+   515.8,
+   48
+  ],
+  "hitH": 48.5,
+  "hitW": 516.5,
+  "text": "개인정보 처리방침(필수"
+ },
+ {
+  "w": 1024,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "보기",
+  "i": 0,
+  "vis": [
+   52.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 53,
+  "text": "보기"
+ },
+ {
+  "w": 1024,
+  "s": "login",
+  "st": "terms",
+  "ov": null,
+  "name": "보기",
+  "i": 1,
+  "vis": [
+   52.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 53,
+  "text": "보기"
+ },
+ {
+  "w": 1024,
+  "s": "register",
+  "st": "permission-denied",
+  "ov": null,
+  "name": "카메라 다시 쓰기",
+  "i": 0,
+  "vis": [
+   576,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 576.5,
+  "text": "카메라 다시 쓰기"
+ },
+ {
+  "w": 1024,
+  "s": "search",
+  "st": "default",
+  "ov": null,
+  "name": "스캔",
+  "i": 0,
+  "vis": [
+   44,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 44.5,
+  "text": ""
+ },
+ {
+  "w": 1024,
+  "s": "search",
+  "st": "default",
+  "ov": null,
+  "name": "ISBN으로 등록",
+  "i": 0,
+  "vis": [
+   192,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 192.5,
+  "text": "ISBN으로 등록"
+ },
+ {
+  "w": 1024,
+  "s": "register",
+  "st": "queue",
+  "ov": null,
+  "name": "일괄 등록",
+  "i": 0,
+  "vis": [
+   784,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 784.5,
+  "text": "일괄 등록"
+ },
+ {
+  "w": 1024,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": null,
+  "name": "전체 선택",
+  "i": 0,
+  "vis": [
+   79.9,
+   32
+  ],
+  "hitH": 44.5,
+  "hitW": 80.5,
+  "text": "전체 선택"
+ },
+ {
+  "w": 1024,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": null,
+  "name": "체크",
+  "i": 0,
+  "vis": [
+   20,
+   32
+  ],
+  "hitH": 85.5,
+  "hitW": 32,
+  "text": ""
+ },
+ {
+  "w": 1024,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": null,
+  "name": "체크",
+  "i": 1,
+  "vis": [
+   20,
+   32
+  ],
+  "hitH": 86.5,
+  "hitW": 32,
+  "text": ""
+ },
+ {
+  "w": 1024,
+  "s": "register",
+  "st": "bulk-select",
+  "ov": null,
+  "name": "체크",
+  "i": 2,
+  "vis": [
+   20,
+   32
+  ],
+  "hitH": 86.5,
+  "hitW": 32,
+  "text": ""
+ },
+ {
+  "w": 1024,
+  "s": "register",
+  "st": "bulk-done",
+  "ov": null,
+  "name": "되돌리기",
+  "i": 0,
+  "vis": [
+   384,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 384.5,
+  "text": "되돌리기"
+ },
+ {
+  "w": 1024,
+  "s": "history",
+  "st": "default",
+  "ov": null,
+  "name": "보기 스위치",
+  "i": 0,
+  "vis": [
+   207.3,
+   40
+  ],
+  "hitH": 44.5,
+  "hitW": 208,
+  "text": "등록 기록\n메모"
+ },
+ {
+  "w": 1024,
+  "s": "history",
+  "st": "default",
+  "ov": null,
+  "name": "보기 스위치",
+  "i": 1,
+  "vis": [
+   99.6,
+   32
+  ],
+  "hitH": 44.5,
+  "hitW": 99.5,
+  "text": "등록 기록"
+ },
+ {
+  "w": 1024,
+  "s": "history",
+  "st": "default",
+  "ov": null,
+  "name": "보기 스위치",
+  "i": 2,
+  "vis": [
+   99.6,
+   32
+  ],
+  "hitH": 44.5,
+  "hitW": 100.5,
+  "text": "메모"
+ },
+ {
+  "w": 1024,
+  "s": "memo-edit",
+  "st": "chapter-chips",
+  "ov": null,
+  "name": "챕터 칩",
+  "i": 0,
+  "vis": [
+   68.8,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 76.5,
+  "text": "3장"
+ },
+ {
+  "w": 1024,
+  "s": "memo-edit",
+  "st": "chapter-chips",
+  "ov": null,
+  "name": "챕터 칩",
+  "i": 1,
+  "vis": [
+   60.5,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 68.5,
+  "text": "제2장"
+ },
+ {
+  "w": 1024,
+  "s": "memo-edit",
+  "st": "chapter-chips",
+  "ov": null,
+  "name": "챕터 칩",
+  "i": 2,
+  "vis": [
+   70.2,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 78,
+  "text": "2부 1장"
+ },
+ {
+  "w": 1024,
+  "s": "memo-edit",
+  "st": "chapter-chips",
+  "ov": null,
+  "name": "챕터 칩",
+  "i": 3,
+  "vis": [
+   192,
+   36
+  ],
+  "hitH": 44.5,
+  "hitW": 200.5,
+  "text": "7장 오래 남는 문장 "
+ }
+]

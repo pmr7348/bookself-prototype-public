@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580">
+<defs><linearGradient id="bind" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="400" height="580" fill="#F4F1EA"/>
+<g stroke="#2E5E4E" stroke-width="3" stroke-linecap="round"><path d="M110 520V360M200 520V300M290 520V380"/><path d="M200 420c-20-10-30-24-30-40M110 450c14-8 22-20 22-34"/></g>
+<g><circle cx="110" cy="340" r="30" fill="#E5484D"/><circle cx="110" cy="340" r="10" fill="#F5B83D"/>
+<circle cx="200" cy="270" r="40" fill="#F5B83D"/><circle cx="200" cy="270" r="14" fill="#E5484D"/>
+<circle cx="290" cy="360" r="26" fill="#2E5E4E"/><circle cx="290" cy="360" r="9" fill="#F4F1EA"/></g>
+<rect x="60" y="520" width="280" height="4" rx="2" fill="#2E5E4E" fill-opacity=".3"/>
+<text x="200" y="110" font-family="'Noto Serif KR','Nanum Myeongjo','Batang','AppleMyungjo',serif" font-size="42" font-weight="700" fill="#222" text-anchor="middle">생각의 정원</text>
+<text x="200" y="146" font-family="'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="middle">배준서 지음</text>
+<rect x="0" y="0" width="16" height="580" fill="url(#bind)"/>
+<rect x="16" y="0" width="1.5" height="580" fill="#fff" fill-opacity=".12"/>
+</svg>

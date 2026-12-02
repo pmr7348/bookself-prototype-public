@@ -1,0 +1,51 @@
+/* 2D 피크 일러스트 부분 모션 — transform · opacity 만 · SEED duration/timing 토큰만 (design-rules 8-2) */
+.peak-art { display: block; animation: pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both; }
+.peak-art[data-art="summary"] { animation-delay: var(--seed-duration-d3); }
+.peak-art > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+/* 첫 등록 성공 · 일괄 등록 완료: #book 팝 → #ribbon 흔들림 → #sparkles 반짝임 (#shadow 는 투명도만) */
+.peak-art[data-art="success"] #shadow { animation: peak-fade var(--seed-duration-d6) var(--seed-timing-function-enter) var(--seed-duration-d3) both; }
+.peak-art[data-art="success"] #book { animation: peak-hop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) var(--seed-duration-d3) both; }
+.peak-art[data-art="success"] #ribbon { transform-box: fill-box; transform-origin: 50% 0; animation: peak-wobble var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.peak-art[data-art="success"] #sparkles { transform-box: fill-box; transform-origin: center; animation: peak-twinkle var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 2) both; }
+
+/* 로그인 히어로: #shelf 먼저 → #book-1~6 차례로 위에서 꽂힘 → #sparkles */
+.peak-art[data-art="hero"] #shelf { animation: peak-shelf var(--seed-duration-d6) var(--seed-timing-function-enter) var(--seed-duration-d2) both; }
+.peak-art[data-art="hero"] :is(#book-1, #book-2, #book-3, #book-4, #book-5, #book-6) { animation: peak-drop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both; }
+.peak-art[data-art="hero"] #book-1 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d1) * 1); }
+.peak-art[data-art="hero"] #book-2 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d1) * 2); }
+.peak-art[data-art="hero"] #book-3 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d1) * 3); }
+.peak-art[data-art="hero"] #book-4 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d1) * 4); }
+.peak-art[data-art="hero"] #book-5 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d1) * 5); }
+/* 여섯째 책은 비스듬히 기대어 있다 — SVG 속성 회전이 CSS transform 에 덮이므로 같은 회전을 CSS 로 유지한다 */
+.peak-art[data-art="hero"] #book-6 { transform-box: fill-box; transform-origin: 44% 100%; transform: rotate(14deg); animation-name: peak-drop-tilt; animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d1) * 6); }
+.peak-art[data-art="hero"] #sparkles { transform-box: fill-box; transform-origin: center; animation: peak-twinkle var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d1) * 6 + var(--seed-duration-d4)) both; }
+
+/* 히스토리 연도 요약: #book-1(맨 아래)~#book-4(맨 위) 아래부터 쌓임 → #ribbon 흔들림 + #sparkles */
+.peak-art[data-art="summary"] :is(#book-1, #book-2, #book-3, #book-4) { animation: peak-drop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both; }
+.peak-art[data-art="summary"] #book-1 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 1); }
+.peak-art[data-art="summary"] #book-2 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 2); }
+.peak-art[data-art="summary"] #book-3 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 3); }
+.peak-art[data-art="summary"] #book-4 { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 4); }
+.peak-art[data-art="summary"] #ribbon { transform-box: fill-box; transform-origin: 50% 0; animation: peak-wobble var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 5) both; }
+.peak-art[data-art="summary"] #sparkles { transform-box: fill-box; transform-origin: center; animation: peak-twinkle var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d2) * 5) both; }
+
+/* 검색 시작: #book 팝(살짝 튐) → #lens 흔들림 → #sparkles 반짝임 */
+.peak-art[data-art="start"] { animation-delay: var(--seed-duration-d3); }
+.peak-art[data-art="start"] #lens { transform-box: fill-box; transform-origin: 20% 80%; animation: peak-wobble var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d4)) both; }
+.peak-art[data-art="start"] #sparkles { transform-box: fill-box; transform-origin: center; animation: peak-twinkle var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d4) + var(--seed-duration-d2)) both; }
+.peak-art[data-art="start"] #book { animation: peak-hop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+
+@keyframes peak-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes peak-hop { 0% { transform: none; } 45% { transform: translateY(calc(var(--seed-dimension-x2) * -1)); } 100% { transform: none; } }
+@keyframes peak-wobble { 0% { transform: rotate(0deg); } 25% { transform: rotate(-8deg); } 55% { transform: rotate(6deg); } 80% { transform: rotate(-3deg); } 100% { transform: rotate(0deg); } }
+@keyframes peak-twinkle { 0% { opacity: 0; transform: scale(0.5); } 55% { opacity: 1; transform: scale(1.2); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes peak-shelf { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+@keyframes peak-drop { from { opacity: 0; transform: translateY(calc(var(--seed-dimension-x4) * -1)); } to { opacity: 1; transform: none; } }
+@keyframes peak-drop-tilt { from { opacity: 0; transform: translateY(calc(var(--seed-dimension-x4) * -1)) rotate(14deg); } to { opacity: 1; transform: rotate(14deg); } }
+
+/* 움직임 줄이기: 그룹 움직임 · 흔들림 · 반짝임을 모두 끄고 완성된 모습을 투명도만(d2)으로 */
+@media (prefers-reduced-motion: reduce) {
+  .peak-art[data-art] { animation: fade var(--seed-duration-d2) both; animation-delay: 0s; }
+  .peak-art[data-art] :is(#shadow, #book, #lens, #ribbon, #sparkles, #shelf, #book-1, #book-2, #book-3, #book-4, #book-5, #book-6) { animation: none; }
+}

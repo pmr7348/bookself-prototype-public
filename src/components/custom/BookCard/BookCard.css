@@ -1,0 +1,111 @@
+/* 박스 없는 행: 표지(판 없음 · 폭 x14) + 정보 — 경계는 간격과 표지 그림자 (cmp-24 · vis-10 · design-rules 0-1d). 행 눌림 · 선택 면은 기준선 밖으로 번지고 표지 · 글자는 기준선에 선다 */
+.book-card {
+  display: flex; align-items: center; gap: var(--seed-dimension-x3); width: calc(100% + var(--seed-dimension-x4)); margin-inline: calc(var(--seed-dimension-x2) * -1); box-sizing: border-box;
+  padding: var(--seed-dimension-x2); text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  background: transparent; border: 0; border-radius: var(--seed-radius-r3);
+  transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), background-color var(--seed-duration-d3) var(--seed-timing-function-easing);
+  animation: fade-up var(--seed-duration-d4) var(--seed-timing-function-enter) both;
+}
+.book-card:active { transform: scale(0.98); background: var(--seed-color-bg-layer-default-pressed); }
+.book-card:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
+.book-card[data-selected] { background: var(--seed-color-bg-neutral-weak); }
+@media (hover: hover) { .book-card:not([data-selected]):hover { background: var(--seed-color-bg-layer-default-pressed); } }
+/* 선택 행 면(bg-neutral-weak)과 같은 색이라 묻히는 SEED Badge 는 이 범위에서만 흰 채움으로 (카탈로그 밖 — design-rules 10절) */
+.book-card[data-selected] .seed-badge__root--tone_neutral-variant_weak { background-color: var(--seed-color-bg-layer-default); }
+/* 선택 행(면 neutral-weak)의 표지 없는 자리: 면 = 흰 바탕 + 표지 공통 안쪽 1px 선(.cover::after) · 책등 띠 · 아이콘 그대로 (design-rules 0-6g · rv-189) */
+.book-card[data-selected] .cover:has(> .cover__none) { background: var(--seed-color-bg-layer-default); }
+.book-card[data-selected] .cover__none { background: linear-gradient(90deg, var(--seed-color-bg-neutral-weak-pressed) 0 var(--seed-dimension-x1_5), var(--seed-color-bg-layer-default) var(--seed-dimension-x1_5) 100%); }
+.book-card__cover { width: var(--seed-dimension-x14); border-radius: var(--seed-radius-r1); }
+.book-card__info { display: flex; flex-direction: column; align-items: flex-start; gap: var(--seed-dimension-x1); flex: 1; min-width: 0; }
+.book-card__title, .book-card__author, .book-card__pub { display: block; max-width: 100%; }
+.book-card__pub { display: none; }
+.book-card__meta { display: flex; align-items: center; gap: var(--seed-dimension-x2); min-height: var(--seed-dimension-x6); white-space: nowrap; }
+.book-card__meta > * { flex: none; }
+.book-card__rate { display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); }
+.book-card__rate-ico { display: inline-flex; width: var(--seed-dimension-x4_5); height: var(--seed-dimension-x4_5); color: var(--seed-color-fg-neutral-muted); }
+/* 지난 평가 태그: 한 덩어리(nowrap) · 배지 줄에 안 들어가면 통째로 다음 줄 · 한 줄이 열 폭을 넘을 때만 말줄임 (design-rules 1-3g C) */
+.book-card__past { white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.book-card__meta[data-past] { flex-wrap: wrap; row-gap: var(--seed-dimension-x1); }
+.book-card__rate-ico svg { width: 100%; height: 100%; }
+
+/* 넓은 행(768~): 오른쪽 열에 메타(가격 · 상태 · 평가) · 출판 정보 한 줄을 더해 행 안이 양쪽으로 찬다 */
+@media (min-width: 768px) {
+  .book-card__info { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title meta" "author meta" "pub meta"; column-gap: var(--seed-dimension-x3); row-gap: var(--seed-dimension-x1); align-content: center; align-items: start; }
+  .book-card__title { grid-area: title; }
+  .book-card__author { grid-area: author; }
+  .book-card__pub { display: block; grid-area: pub; }
+  .book-card__meta { grid-area: meta; flex-direction: column; align-items: flex-end; gap: var(--seed-dimension-x1); margin: 0; min-height: 0; }
+  /* 검색 결과 카드(소유 · 독서 · 형식 배지): 가로 한 줄 · 넘치면 줄바꿈 · 왼쪽 정렬 — 세로로 쌓지 않는다 (design-rules 1-1d) */
+  .book-card__info:has(> .book-card__meta[data-row]) { grid-template-areas: "title" "author" "pub" "meta"; grid-template-columns: minmax(0, 1fr); }
+  .book-card__meta[data-row] { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: center; width: 100%; gap: var(--seed-dimension-x2); margin-top: var(--seed-dimension-x1); white-space: normal; }
+}
+.book-card__meta[data-row] { flex-wrap: wrap; justify-content: flex-start; width: 100%; }
+/* 보기 전환 중: 표지는 JS 가 옮기고(transform) 나머지는 표지가 자리 잡을 즈음 나타난다 */
+.books__listwrap[data-morph] .book-card { animation: none; }
+.books__listwrap[data-morph] .book-card__info { animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; animation-delay: var(--seed-duration-d3); }
+@media (prefers-reduced-motion: reduce) {
+  .book-card { animation-name: fade; }
+  .book-card:active { transform: none; }
+  .books__listwrap[data-morph] .book-card__info { animation-duration: var(--seed-duration-d2); animation-delay: 0s; }
+}
+
+/* 목록에서 빠지는 카드: 투명도 + scale(0.96) 로 접히며 나간다(d4 exit) — 뒤 카드는 그다음 FLIP 으로 올라온다 */
+li[data-leaving] { pointer-events: none; animation: card-leave var(--seed-duration-d4) var(--seed-timing-function-exit) both; }
+@keyframes card-leave { to { opacity: 0; transform: scale(0.96); } }
+/* 방금 등록한 카드: 소유 배지가 팝(0.6 → 1.1 → 1) — 면 강조는 JS 가 잠깐 켠다 */
+li[data-fresh] .seed-badge__root { animation: badge-pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) both; }
+@keyframes badge-pop { 0% { opacity: 0; transform: scale(0.6); } 60% { opacity: 1; transform: scale(1.1); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  li[data-leaving] { animation-name: card-leave-fade; }
+  @keyframes card-leave-fade { to { opacity: 0; } }
+  li[data-fresh] .seed-badge__root { animation-name: fade; }
+}
+
+/* 방금 옮겨 온 책 강조 — 반납 토스트 「내 책에서 보기」 · 주소 표지 focus (design-rules 0-2e). 총 1.4초(나타남 d4 · 유지 d6 × 3 · 사라짐 d6) 한 번 · 면은 덧면(::before)의 opacity 만 움직인다 */
+@keyframes lit-pulse { 0% { opacity: 0; } 14.286% { opacity: 1; } 85.714% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes lit-pulse-fade { 0% { opacity: 0; } 7.143% { opacity: 1; } 85.714% { opacity: 1; } 100% { opacity: 0; } }
+.book-card { position: relative; }
+.book-card > * { position: relative; }
+li[data-lit] .book-card::before, li[data-lit].grid-card::before { content: ""; position: absolute; background: var(--seed-color-bg-neutral-weak); opacity: 0; pointer-events: none; animation: lit-pulse calc(var(--seed-duration-d4) + var(--seed-duration-d6) * 4) var(--seed-timing-function-enter) both; }
+li[data-lit] .book-card::before { inset: 0; border-radius: inherit; }
+/* 격자: 카드(표지 + 글자) 뒤에 둘레 x1 번진 면 — 열 간격 · 카드 크기는 그대로 */
+li[data-lit].grid-card::before { inset: calc(var(--seed-dimension-x1) * -1); border-radius: var(--seed-radius-r2); }
+li[data-lit].grid-card > * { position: relative; }
+li[data-lit].grid-card > .grid-buy { position: absolute; }
+/* 768 이상 목록: 선택 행이 이미 neutral-weak 라 한 단 진한 면으로 나타났다 선택 면으로 돌아온다 */
+@media (min-width: 768px) { li[data-lit] .book-card::before { background: var(--seed-color-bg-neutral-weak-pressed); } }
+li[data-lit="hold"] .book-card::before, li[data-lit="hold"].grid-card::before { animation: none; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { li[data-lit] .book-card::before, li[data-lit].grid-card::before { animation-name: lit-pulse-fade; } }
+
+/* ── 한 줄 평 (design-rules 1-13 D · E · 2026-11-24) ──────────────────────────────────────────── */
+/* 「한 줄 평 있음」 표시 · 글 줄 앞 아이콘: 18 · muted · 선 아이콘(currentColor) — 평가 선 아이콘과 같은 크기 · 같은 무게 */
+.one-mark { display: inline-flex; flex: none; width: var(--seed-dimension-x4_5); height: var(--seed-dimension-x4_5); color: var(--seed-color-fg-neutral-muted); }
+.one-mark svg { display: block; width: 100%; height: 100%; }
+/* 카드가 그려진 뒤 생길 때: 작게 → 제자리(0.6 → 1.1 → 1 · d5 · enter-expressive) · 없어질 때 투명도(d3 · exit) */
+.one-mark[data-phase="in"] { animation: one-mark-pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) both; }
+.one-mark[data-phase="out"] { opacity: 0; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit); }
+@keyframes one-mark-pop { 0% { opacity: 0; transform: scale(0.6); } 60% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } }
+/* 메타 줄 맨 끝 — 평가 표시와 한 덩어리로 줄이 바뀐다(홀로 다음 줄에 떨어지지 않게: 지난 평가 태그 줄과 같은 wrap 규칙) */
+.book-card__meta > .one-mark { align-self: center; }
+@media (min-width: 768px) { .book-card__meta > .one-mark { align-self: flex-end; } }
+
+/* 검색 「서재에 있는 책」 카드의 한 줄 평 줄: 배지 줄 아래 x2(정보 열 기본 x1 + x1) · 아이콘은 첫 줄에만 · 둘째 줄은 글 열 왼쪽(아이콘 밑으로 감기지 않음) · 두 줄까지 말줄임 */
+.book-card__one { display: flex; align-items: flex-start; gap: var(--seed-dimension-x1); box-sizing: border-box; width: 100%; min-width: 0; margin-top: var(--seed-dimension-x1); grid-column: 1 / -1; animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.book-card__one > .one-mark { margin-top: calc((var(--seed-line-height-t4) - var(--seed-dimension-x4_5)) / 2); }
+.book-card__one-text { flex: 1 1 0; min-width: 0; word-break: keep-all; overflow-wrap: anywhere; text-align: left; animation: fade var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+
+/* 반납 기록 단계의 책 한 줄: 눌림 · 호버 · 포커스 없음 · 메타 줄 없음 · 같은 행 모양(표지 + 제목 · 저자) */
+.book-card--readonly { cursor: default; animation: none; pointer-events: none; }
+.book-card--readonly:active { transform: none; background: transparent; }
+.book-card--readonly .book-card__title { white-space: normal; }
+@media (prefers-reduced-motion: reduce) {
+  .one-mark[data-phase="in"] { animation-name: fade; animation-duration: var(--seed-duration-d2); }
+  .book-card__one, .book-card__one-text { animation-duration: var(--seed-duration-d2); }
+}
+@media (min-width: 768px) { .book-card--readonly .book-card__info { grid-template-areas: "title" "author"; grid-template-columns: minmax(0, 1fr); } .book-card--readonly .book-card__pub { display: none; } }
+
+/* 표지 맞춤 (design-rules 1-13D · rv-155): 한 줄 평 줄이 붙은 행은 768 이상에서 표지 · 정보 열을 위 맞춤 — 2열 격자에서 같은 줄 두 카드의 표지 · 제목 윗선이 같다. 줄 없는 카드는 행이 표지 높이라 가운데 = 위 맞춤이어서 규칙을 걸지 않는다 */
+@media (min-width: 768px) {
+  .book-card:has(.book-card__one) { align-items: flex-start; }
+  .book-card:has(.book-card__one) .book-card__info { align-content: start; }
+}

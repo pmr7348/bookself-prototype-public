@@ -1,0 +1,82 @@
+{
+ "mobile|short": {
+  "hd": "manage__head manage__head--col",
+  "cover": 187.5,
+  "titleGlyph": 187.5,
+  "titleLines": 1,
+  "titleBox": 187.5,
+  "sub": 187.5,
+  "xLeft": 331,
+  "titleGlyphRight": 253.9
+ },
+ "mobile|long": {
+  "hd": "manage__head manage__head--col",
+  "cover": 187.5,
+  "titleGlyph": 187.5,
+  "titleLines": 3,
+  "titleBox": 187.5,
+  "sub": 187.5,
+  "xLeft": 331,
+  "titleGlyphRight": 279.3
+ },
+ "mobile-min|short": {
+  "hd": "manage__head manage__head--col",
+  "cover": 180,
+  "titleGlyph": 180,
+  "titleLines": 1,
+  "titleBox": 180,
+  "sub": 180,
+  "xLeft": 316,
+  "titleGlyphRight": 246.4
+ },
+ "mobile-min|long": {
+  "hd": "manage__head manage__head--col",
+  "cover": 180,
+  "titleGlyph": 180,
+  "titleLines": 3,
+  "titleBox": 180,
+  "sub": 180,
+  "xLeft": 316,
+  "titleGlyphRight": 271.8
+ },
+ "tablet|short": {
+  "hd": "manage__head manage__head--row",
+  "cover": 501,
+  "titleGlyph": 639.4,
+  "titleLines": 1,
+  "titleBox": 639.4,
+  "sub": 639.4,
+  "xLeft": 573,
+  "titleGlyphRight": 705.8
+ },
+ "tablet|long": {
+  "hd": "manage__head manage__head--row",
+  "cover": 501,
+  "titleGlyph": 647.2,
+  "titleLines": 5,
+  "titleBox": 648,
+  "sub": 647.2,
+  "xLeft": 573,
+  "titleGlyphRight": 721.3
+ },
+ "tablet-landscape|short": {
+  "hd": "manage__head manage__head--row",
+  "cover": 745,
+  "titleGlyph": 875.4,
+  "titleLines": 1,
+  "titleBox": 875.4,
+  "sub": 875.4,
+  "xLeft": 809,
+  "titleGlyphRight": 941.8
+ },
+ "tablet-landscape|long": {
+  "hd": "manage__head manage__head--row",
+  "cover": 745,
+  "titleGlyph": 890.9,
+  "titleLines": 4,
+  "titleBox": 896,
+  "sub": 890.9,
+  "xLeft": 809,
+  "titleGlyphRight": 972.9
+ }
+}

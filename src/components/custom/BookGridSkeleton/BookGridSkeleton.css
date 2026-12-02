@@ -1,0 +1,6 @@
+.grid-skel { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); min-width: 0; }
+.grid-skel__cover { display: block; width: 100%; height: auto; aspect-ratio: 400 / 580; border-radius: var(--seed-radius-r1); }
+.grid-skel__info { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); }
+.grid-skel__line { display: block; border-radius: var(--seed-radius-r1); }
+.grid-skel__line--title { width: 78%; }
+.grid-skel__line--sub { width: 52%; }

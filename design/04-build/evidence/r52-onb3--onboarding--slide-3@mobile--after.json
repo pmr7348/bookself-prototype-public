@@ -1,0 +1,135 @@
+{
+  "tool": "measure",
+  "tag": "r52-onb3",
+  "phase": "after",
+  "screen": "onboarding",
+  "state": "slide-3",
+  "overlay": null,
+  "url": "/onboarding?state=slide-3",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:a9b5062932d2ee7bb9ed8a2b003215f1803cce8bd4cfc905a564126bfe7319b3",
+  "measuredAt": "2026-11-24T11:47:03.477Z",
+  "screenshot": "design/04-build/evidence/r52-onb3--onboarding--slide-3@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=continue-with-kakao]",
+      "index": 0,
+      "tag": "button.kakao-btn",
+      "text": "카카오로 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 710,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "span.kakao-btn__label",
+      "backgroundColor": "rgb(254, 229, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(254, 229, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 734
+          },
+          "rgb": "rgb(254, 229, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 734
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 16.42,
+        "surfaceOnBackdrop": 1.28,
+        "pixelSurfaceOnBackdrop": 1.28
+      }
+    },
+    {
+      "selector": ".onb__note",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t3Regular",
+      "text": "가입하려면 다음 단계에서 필수 약관에 동의해야 합니다",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 770,
+        "width": 343,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 779
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 779
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/r52-onb3--onboarding--slide-3@mobile--before.json",
+    "beforeCodeHash": "sha256:88ab17c39e24d11ecc351dc8f44e08941d30e7d8888151b8f349a8b5a4a8c2d0",
+    "changes": [
+      {
+        "element": "[data-testid=continue-with-kakao][0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": ".onb__note[0]",
+        "field": "(요소)",
+        "before": null,
+        "after": "새로 잼"
+      },
+      {
+        "element": "[data-testid=start-onboarding][0]",
+        "field": "(요소)",
+        "before": "있었음",
+        "after": null
+      }
+    ]
+  }
+}
