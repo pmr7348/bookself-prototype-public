@@ -1,4 +1,4 @@
-import { ActionButton, Field, Text, TextField } from "@seed-design/react";
+import { ActionButton, Field, List, Text, TextField } from "@seed-design/react";
 import { useEffect, useRef, useState } from "react";
 import { SubShell } from "../../app/AppShell";
 import { StickyActionBar } from "../../components/custom/StickyActionBar/StickyActionBar";
@@ -6,7 +6,9 @@ import { EmptyState } from "../../components/custom/EmptyState/EmptyState";
 import { api } from "../../lib/api";
 import { t } from "../../lib/content";
 import { useFeedbackEventPhase } from "../../lib/eventConfig";
+import { GlyphExternal } from "../../lib/glyphs";
 import { navigate } from "../../lib/router";
+import { surveyLinkProps } from "../../lib/surveyLink";
 import "./feedback.css";
 import { StateIllustration } from "../../components/custom/StateIllustration/StateIllustration";
 
@@ -164,6 +166,28 @@ export default function FeedbackScreen() {
               {failed ? <Field.ErrorMessage>{t("screens.feedback.filled.send-error")}</Field.ErrorMessage> : !filled ? <Field.Description>{t("screens.feedback.default.feedback-helper")}</Field.Description> : null}
             </Field.Footer>
           </Field.Root>
+          </div>
+          <div className="feedback__survey">
+            <Text as="p" textStyle="t3Regular" color="fg.neutralMuted" className="feedback__survey-hint" data-testid="feedback-survey-hint">
+              {t(`screens.feedback.${filled ? "filled" : "default"}.survey-hint`)}
+            </Text>
+            <List.Root className="feedback__survey-list">
+              <List.Item className="feedback__survey-li">
+                <a className="feedback__survey-entry" {...surveyLinkProps("feedback")} data-testid="feedback-survey-entry">
+                  <List.Content>
+                    <List.Title className="feedback__survey-title">{t("common.survey.entry-name")}</List.Title>
+                  </List.Content>
+                  <span className="feedback__survey-suffix">
+                    <span className="feedback__survey-value" data-testid="feedback-survey-time">
+                      {t("common.survey.entry-time")}
+                    </span>
+                    <span className="feedback__survey-ext" aria-hidden="true">
+                      {GlyphExternal}
+                    </span>
+                  </span>
+                </a>
+              </List.Item>
+            </List.Root>
           </div>
         </div>
         <StickyActionBar>

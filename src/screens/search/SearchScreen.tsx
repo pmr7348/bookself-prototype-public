@@ -1,6 +1,7 @@
 import { ActionButton, Icon, PageBanner, ProgressCircle, Skeleton, Tabs, TextField } from "@seed-design/react";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { AppShell } from "../../app/AppShell";
+import { scrollByApp, showNav } from "../../lib/navScroll";
 import { BookCard } from "../../components/custom/BookCard/BookCard";
 import { EmptyState } from "../../components/custom/EmptyState/EmptyState";
 import { ListSourceNote } from "../../components/custom/ListSourceNote/ListSourceNote";
@@ -173,8 +174,13 @@ export default function SearchScreen() {
   useEffect(() => {
     const main = mainRef.current;
     if (!main) return;
+    let lastTop = main.scrollTop;
     const on = () => {
       if (tabRef.current) scrolls.current[tabRef.current] = main.scrollTop;
+      // 키보드가 열린 채 결과를 끌면 입력 칸 포커스를 놓아 키보드를 내린다(검색어 · 결과 탭 · 결과는 그대로) — 그때부터 하단 바 판정이 정상으로 돈다 (design-rules 0-13e · F5i 10b)
+      const a = document.activeElement;
+      if (Math.abs(main.scrollTop - lastTop) > 8 && a instanceof HTMLInputElement && a.dataset.testid === "search-input") a.blur();
+      lastTop = main.scrollTop;
     };
     main.addEventListener("scroll", on, { passive: true });
     return () => main.removeEventListener("scroll", on);
@@ -282,7 +288,12 @@ export default function SearchScreen() {
   };
   // 탭을 오가면 그 탭에서 보던 자리로 돌아온다
   useLayoutEffect(() => {
-    if (phase === "results" && tab && mainRef.current) mainRef.current.scrollTop = scrolls.current[tab];
+    const main = mainRef.current;
+    if (phase === "results" && tab && main) {
+      // 탭마다 기억한 자리로 돌아오는 것은 앱의 스크롤이다 — 하단 바는 보임 (design-rules 0-13b 첫 상태)
+      scrollByApp(main, () => (main.scrollTop = scrolls.current[tab]));
+      showNav();
+    }
   }, [tab, phase]);
 
   /** 「서재에 없는 책」 권수 자리 — 외부 조회 중 = 로딩 점 · 실패 = 「–」 · 아니면 숫자 */

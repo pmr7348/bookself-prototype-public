@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="240" viewBox="0 0 280 240" fill="none">
+  <!-- 온보딩 4장 · 메모 다시 찾기 · 크림 틀 안 달 머리 아래 메모 카드 셋 + 돋보기가 가운데 카드의 찾은 낱말(노랑 면 + 밑줄)을 비춤 · 2D 평면 · 글자 없음 (2026-12-03 v2 — 1 · 2장과 같은 크림 면 + 둥근 틀 · 카드 그룹 분리) -->
+  <!-- 모션용 그룹: #frame · #month (정지) · #card-1 · #card-2 · #card-3 (차례로 쌓임) · #lens (옆에서 들어와 멈춤) · #mark (돋보기가 멈추면 노랑 면 · 밑줄) -->
+
+  <g id="frame">
+    <ellipse cx="140" cy="222" rx="100" ry="5" fill="#1F2A26" fill-opacity=".08"/>
+    <rect x="16" y="16" width="248" height="200" rx="14" fill="#F6F1E6"/>
+  </g>
+
+  <g id="month">
+    <rect x="34" y="30" width="74" height="20" rx="10" fill="#2E5E4E" fill-opacity=".16"/>
+    <rect x="44" y="38" width="46" height="4" rx="2" fill="#2E5E4E"/>
+    <path d="M95 38l3.5 3.5L102 38" stroke="#2E5E4E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g id="card-1">
+    <rect x="34" y="60" width="212" height="42" rx="12" fill="#FFFFFF"/>
+    <rect x="46" y="69" width="14" height="22" rx="3" fill="#3C7563"/>
+    <rect x="68" y="72" width="76" height="5" rx="2.5" fill="#2F3438" fill-opacity=".55"/>
+    <rect x="68" y="83" width="118" height="5" rx="2.5" fill="#E4D9C6"/>
+    <rect x="218" y="72" width="16" height="5" rx="2.5" fill="#D3CDC2"/>
+  </g>
+
+  <g id="card-2">
+    <rect x="34" y="110" width="212" height="54" rx="12" fill="#FFFFFF"/>
+    <rect x="34" y="110" width="212" height="54" rx="12" stroke="#2E5E4E" stroke-opacity=".28" stroke-width="2"/>
+    <rect x="46" y="120" width="14" height="22" rx="3" fill="#F28C38"/>
+    <rect x="68" y="122" width="64" height="5" rx="2.5" fill="#2F3438" fill-opacity=".55"/>
+    <rect x="68" y="134" width="26" height="5" rx="2.5" fill="#E4D9C6"/>
+    <rect x="138" y="134" width="44" height="5" rx="2.5" fill="#E4D9C6"/>
+    <rect x="68" y="146" width="100" height="5" rx="2.5" fill="#E4D9C6"/>
+    <rect x="218" y="122" width="16" height="5" rx="2.5" fill="#D3CDC2"/>
+  </g>
+
+  <g id="card-3">
+    <rect x="34" y="172" width="212" height="36" rx="12" fill="#FFFFFF"/>
+    <rect x="46" y="179" width="14" height="22" rx="3" fill="#E5484D"/>
+    <rect x="68" y="182" width="58" height="5" rx="2.5" fill="#2F3438" fill-opacity=".55"/>
+    <rect x="68" y="193" width="100" height="5" rx="2.5" fill="#E4D9C6"/>
+  </g>
+
+  <g id="mark">
+    <rect x="96" y="130" width="40" height="13" rx="3" fill="#F5B83D" fill-opacity=".6"/>
+    <rect x="99" y="134" width="34" height="5" rx="2.5" fill="#2F3438" fill-opacity=".8"/>
+    <rect x="96" y="144" width="40" height="2.5" rx="1.25" fill="#2F3438" fill-opacity=".72"/>
+  </g>
+
+  <g id="lens">
+    <circle cx="116" cy="137" r="27" fill="#FFFFFF" fill-opacity=".2"/>
+    <circle cx="116" cy="137" r="27" stroke="#2E5E4E" stroke-width="7"/>
+    <path d="M135.5 156.5l20 20" stroke="#2E5E4E" stroke-width="11" stroke-linecap="round"/>
+    <path d="M101 124a20 20 0 0 1 12-6" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-opacity=".85"/>
+  </g>
+</svg>

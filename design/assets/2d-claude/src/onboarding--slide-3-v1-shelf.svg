@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="240" viewBox="0 0 280 240" fill="none">
+  <!-- 온보딩 3장 · 내 책 · 빌린 책 · 살 책을 따로 · 선반 위 세 무리 — 색 · 무리 간격 · 높이 · 기울기로 구분 · 2D 평면 · 글자 없음 -->
+  <!-- 모션용 그룹: #shelf-line (정지) · #group-mine · #group-borrowed · #group-wish (차례로 올라옴) -->
+
+  <g id="shelf-line">
+    <ellipse cx="140" cy="194" rx="118" ry="5" fill="#1F2A26" fill-opacity=".08"/>
+    <rect x="14" y="170" width="252" height="12" rx="6" fill="#D9B892"/>
+    <rect x="14" y="177" width="252" height="5" rx="2.5" fill="#C9A27A"/>
+    <rect x="22" y="172" width="70" height="3" rx="1.5" fill="#FFFFFF" fill-opacity=".35"/>
+  </g>
+
+  <!-- 내 책: 키 큰 초록 계열 3권 · 반듯하게 -->
+  <g id="group-mine">
+    <rect x="24" y="70" width="22" height="100" rx="4" fill="#2E5E4E"/>
+    <rect x="38" y="70" width="8" height="100" rx="3" fill="#1F4236"/>
+    <rect x="24" y="84" width="22" height="5" fill="#F5B83D"/>
+    <rect x="24" y="150" width="22" height="5" fill="#F5B83D"/>
+    <rect x="48" y="54" width="24" height="116" rx="4" fill="#3C7563"/>
+    <rect x="64" y="54" width="8" height="116" rx="3" fill="#2E5E4E"/>
+    <rect x="52" y="70" width="12" height="4" rx="2" fill="#F6F1E6" fill-opacity=".85"/>
+    <rect x="52" y="60" width="3" height="22" rx="1.5" fill="#FFFFFF" fill-opacity=".2"/>
+    <rect x="74" y="78" width="20" height="92" rx="4" fill="#1F4236"/>
+    <rect x="87" y="78" width="7" height="92" rx="3" fill="#163329"/>
+    <rect x="74" y="134" width="20" height="6" fill="#F5B83D"/>
+  </g>
+
+  <!-- 빌린 책: 주황 · 노랑 2권 + 기울어 기댄 한 권 (잠시 머무는 책) -->
+  <g id="group-borrowed">
+    <rect x="114" y="86" width="22" height="84" rx="4" fill="#F28C38"/>
+    <rect x="129" y="86" width="7" height="84" rx="3" fill="#DE7424"/>
+    <rect x="118" y="98" width="10" height="3" rx="1.5" fill="#FFF4E8" fill-opacity=".9"/>
+    <rect x="138" y="74" width="20" height="96" rx="4" fill="#F5B83D"/>
+    <rect x="151" y="74" width="7" height="96" rx="3" fill="#E0A229"/>
+    <rect x="138" y="86" width="20" height="4" fill="#FFF8E6" fill-opacity=".9"/>
+    <rect x="138" y="150" width="20" height="4" fill="#FFF8E6" fill-opacity=".9"/>
+    <path d="M160 170l22-82a4 4 0 0 1 4.9-2.8l12.6 3.4a4 4 0 0 1 2.8 4.9L180.5 170Z" fill="#F5B83D"/>
+    <path d="M187 86.6l7.5 2a4 4 0 0 1 2.8 4.9L177 170h-8.5Z" fill="#E0A229" fill-opacity=".9"/>
+  </g>
+
+  <!-- 살 책: 낮은 연한 중립 2권 + 빨강 포인트 한 권 (아직 없는 책) -->
+  <g id="group-wish">
+    <rect x="212" y="110" width="18" height="60" rx="4" fill="#E3DED5"/>
+    <rect x="224" y="110" width="6" height="60" rx="3" fill="#D3CDC2"/>
+    <rect x="232" y="98" width="18" height="72" rx="4" fill="#E5484D"/>
+    <rect x="244" y="98" width="6" height="72" rx="3" fill="#C9363B"/>
+    <rect x="235" y="108" width="9" height="3" rx="1.5" fill="#FFF1F1" fill-opacity=".85"/>
+    <rect x="252" y="118" width="14" height="52" rx="4" fill="#E3DED5"/>
+    <rect x="261" y="118" width="5" height="52" rx="2.5" fill="#D3CDC2"/>
+  </g>
+</svg>

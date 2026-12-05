@@ -1,3 +1,9 @@
+해결됨 — 라운드 87 PASS
+해결됨 — 라운드 86 PASS (남은 Minor rv-236 은 review.json)
+해결됨 — 라운드 85 PASS
+해결됨 — 라운드 84 PASS (남은 Minor rv-233 ~ 235 는 review.json)
+해결됨 — 라운드 83 PASS
+해결됨 — 라운드 82 PASS (남은 Minor rv-230 ~ 232 는 review.json)
 해결됨 — 라운드 81 PASS
 # fix-list · 라운드 80 (달 목록 연도 칩 첫 검수 · 브랜치 memo-years-r1 · 최대 3라운드 — 수정 1/3)
 

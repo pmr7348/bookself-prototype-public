@@ -8,15 +8,16 @@ import { ShelfSummary } from "../../components/custom/ShelfSummary/ShelfSummary"
 import { StateIllustration } from "../../components/custom/StateIllustration/StateIllustration";
 import { api } from "../../lib/api";
 import { t } from "../../lib/content";
-import { GlyphChat, GlyphChevronRight, GlyphDocument, GlyphGear, GlyphInfo, GlyphShield } from "../../lib/glyphs";
+import { GlyphChat, GlyphChevronRight, GlyphDocument, GlyphExternal, GlyphGear, GlyphInfo, GlyphShield, GlyphSurvey } from "../../lib/glyphs";
 import { navigate } from "../../lib/router";
+import { surveyLinkProps } from "../../lib/surveyLink";
 import type { Me, ShelfCounts } from "../../lib/types";
 import "./my.css";
 
 type Load = { status: "loading" } | { status: "error" } | { status: "ok"; me: Me };
 type Shelf = { status: "loading" } | { status: "error" } | { status: "ok"; counts: ShelfCounts };
 
-type Item = { id: string; key: string; to: string; icon: ReactNode };
+type Item = { id: string; key: string; to: string; icon: ReactNode; external?: boolean };
 const GROUPS: { key: string; items: Item[] }[] = [
   { key: "menu-group-account", items: [{ id: "go-settings", key: "menu-settings", to: "/settings", icon: GlyphGear }] },
   {
@@ -24,6 +25,7 @@ const GROUPS: { key: string; items: Item[] }[] = [
     items: [
       { id: "go-about", key: "menu-about", to: "/about", icon: GlyphInfo },
       { id: "go-feedback", key: "menu-feedback", to: "/feedback", icon: GlyphChat },
+      { id: "survey-entry", key: "", to: "", icon: GlyphSurvey, external: true },
       { id: "go-terms", key: "menu-terms", to: "/legal?tab=terms", icon: GlyphDocument },
       { id: "go-privacy", key: "menu-privacy", to: "/legal?tab=privacy", icon: GlyphShield },
     ],
@@ -123,17 +125,36 @@ export default function MyScreen() {
                     <Fragment key={m.id}>
                       {i > 0 && <Divider as="li" className="my__divider" />}
                       <List.Item className="my__li">
-                        <button type="button" className="my__row" onClick={() => navigate(m.to)} data-testid={m.id}>
-                          <span className="my__ico" aria-hidden="true">
-                            {m.icon}
-                          </span>
-                          <List.Content>
-                            <List.Title>{t(`screens.my.default.${m.key}`)}</List.Title>
-                          </List.Content>
-                          <span className="my__chev" aria-hidden="true">
-                            {GlyphChevronRight}
-                          </span>
-                        </button>
+                        {m.external ? (
+                          <a className="my__row" {...surveyLinkProps("my")} data-testid={m.id}>
+                            <span className="my__ico" aria-hidden="true">
+                              {m.icon}
+                            </span>
+                            <List.Content>
+                              <List.Title className="my__title">{t("common.survey.entry-name")}</List.Title>
+                            </List.Content>
+                            <span className="my__suffix">
+                              <span className="my__value" data-testid="survey-entry-time">
+                                {t("common.survey.entry-time")}
+                              </span>
+                              <span className="my__chev" aria-hidden="true">
+                                {GlyphExternal}
+                              </span>
+                            </span>
+                          </a>
+                        ) : (
+                          <button type="button" className="my__row" onClick={() => navigate(m.to)} data-testid={m.id}>
+                            <span className="my__ico" aria-hidden="true">
+                              {m.icon}
+                            </span>
+                            <List.Content>
+                              <List.Title className="my__title">{t(`screens.my.default.${m.key}`)}</List.Title>
+                            </List.Content>
+                            <span className="my__chev" aria-hidden="true">
+                              {GlyphChevronRight}
+                            </span>
+                          </button>
+                        )}
                       </List.Item>
                     </Fragment>
                   ))}

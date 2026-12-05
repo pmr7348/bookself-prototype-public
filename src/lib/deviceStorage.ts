@@ -1,6 +1,7 @@
 import { draftStore } from "./memoDraft";
 import { clearSearchMemory } from "./searchMemory";
 import { recentSearches } from "./searchRecent";
+import { hintStore } from "./memoHint";
 
 /** 이 기기에 남기는 앱 값 — 책 화면 보기 방식(목록 · 격자) · 쓰던 의견 초안 */
 const DEVICE_KEYS = ["bookself.books.view", "bookself.feedback-draft"];
@@ -18,6 +19,7 @@ export function clearDeviceData() {
   clearSearchMemory();
   // 이 계정의 이 기기 메모 최근 검색어도 함께 (screens.json history.purpose (11) ⓔ)
   recentSearches.clearAccount();
+  hintStore.clearAll();
   // 이 계정의 이 기기 쓰던 메모도 함께 — 서버에 없는 글이라 다시 로그인해도 돌아오지 않는다 (다른 계정 것은 건드리지 않는다)
   draftStore.clearAccount();
 }

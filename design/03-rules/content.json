@@ -90,6 +90,18 @@
       "scrolled": {
         "list-count": "{ownership} {count}권"
       },
+      "nav-hidden": {
+        "list-count": "{ownership} {count}권"
+      },
+      "nav-back": {
+        "list-count": "{ownership} {count}권"
+      },
+      "nav-hidden-borrowed": {
+        "list-count": "{ownership} {count}권"
+      },
+      "nav-hidden-wish": {
+        "list-count": "{ownership} {count}권"
+      },
       "reading-now": {
         "title": "지금 읽는 중 {count}권",
         "composition": "내 책 {owned}권 · 빌린 책 {borrowed}권",
@@ -165,6 +177,11 @@
         "clear-filter": "필터 해제",
         "panel-idle-title": "책을 고르면 여기서 관리해요",
         "panel-idle-description": "목록에서 책을 누르면 정보를 보고 상태를 바꿀 수 있어요"
+      },
+      "memo-first-hint": {
+        "hint": "읽다 떠오른 생각, 메모로 남겨 보세요",
+        "hint-close-aria": "메모 안내 닫기",
+        "hint-status": "메모 안내, 읽다 떠오른 생각을 메모로 남겨 보세요"
       }
     },
     "search": {
@@ -469,6 +486,9 @@
         "more-error": "메모를 더 불러오지 못했어요",
         "retry-more": "다시 불러오기"
       },
+      "scrolled": {
+        "screen-title": "히스토리"
+      },
       "memos-scrolled": {
         "screen-title": "히스토리",
         "list-aria": "내 메모, 최근 쓴 순"
@@ -604,6 +624,7 @@
         "event-notice-body": "12월 31일까지 GitHub 이메일을 적으면 하네스에 초대해요. 초대에만 쓰고 내년 1월 31일에 지워요. 디스코드로도 전달돼요. 안 적어도 돼요",
         "feedback-placeholder": "서비스에 바라는 점을 자유롭게 적어 주세요",
         "feedback-helper": "내용을 입력하면 작성 완료를 누를 수 있어요",
+        "survey-hint": "짧은 의견은 여기에, 자세한 이야기는 설문에 남겨요",
         "write-feedback": "작성 완료"
       },
       "filled": {
@@ -611,6 +632,7 @@
         "event-notice-tag": "이벤트",
         "event-notice-body": "12월 31일까지 GitHub 이메일을 적으면 하네스에 초대해요. 초대에만 쓰고 내년 1월 31일에 지워요. 디스코드로도 전달돼요. 안 적어도 돼요",
         "submit-feedback": "작성 완료",
+        "survey-hint": "짧은 의견은 여기에, 자세한 이야기는 설문에 남겨요",
         "send-error": "의견을 보내지 못했어요. 잠시 후 다시 시도해 주세요"
       },
       "sent": {
@@ -655,6 +677,7 @@
         "tos-8-body": "이 약관은 2026.11.20.부터 시행합니다.",
         "privacy-1-title": "1. 수집하는 항목",
         "privacy-1-body": "서비스는 연동 계정의 종류, 닉네임, 프로필 사진, 약관 동의 기록, 이용자가 서재에 남긴 도서 기록과 이용자가 직접 쓴 한 줄 평과 메모를 수집합니다. 한 줄 평과 메모는 공개되지 않으며 본인만 볼 수 있습니다. 또한 서비스 이용 기록으로 메모 입력 화면을 연 횟수와 문장 저장 준비 중 안내를 누른 횟수 · 시각을 수집합니다. 메모를 쓰는 중에 이 기기에 남겨 둔 글은 서버로 보내지 않습니다.",
+        "privacy-1-survey-body": "설문 입구를 누른 횟수와 누른 화면 · 시각도 서비스 이용 기록으로 수집합니다.",
         "privacy-2-title": "2. 이용 목적",
         "privacy-2-body": "수집한 정보는 로그인과 계정 확인, 서재 기록 제공, 서비스 개선에만 이용합니다.",
         "privacy-3-title": "3. 카메라 사용",
@@ -663,12 +686,13 @@
         "privacy-4-body": "회원탈퇴 시 수집한 정보와 서재 기록을 지체 없이 삭제합니다. 책의 상태 변경 이력과 한 줄 평 · 메모 작성 · 수정 · 삭제 기록(글 내용은 남기지 않습니다)은 회원탈퇴 때까지 보관합니다. 법령에 따라 보관해야 하는 정보는 예외로 합니다.",
         "privacy-5-title": "5. 외부 제공",
         "privacy-5-body": "서비스는 이용자의 동의 없이 개인정보를 외부에 제공하지 않습니다. 책을 검색하거나 바코드로 조회할 때는 검색어와 ISBN만 카카오(책 검색 API)와 예스24(Open API)에 전달하며, 계정 정보는 전달하지 않습니다. 의견 남기기로 보낸 내용은 운영 알림을 위해 본문과 보낸 시각만 운영 채널(디스코드)로 전달하며, 보낸 사람 정보는 전달하지 않습니다. 의견 남기기 이벤트에서 적은 이메일은 7항을 참고하시기 바랍니다.",
+        "privacy-5-survey-body": "설문 입구를 누르면 앱 밖의 Google 폼으로 연결될 수 있으며, 설문 답은 서재 등 앱 기록과 연결하지 않습니다.",
         "privacy-6-title": "6. 이용자의 권리",
         "privacy-6-body": "이용자는 설정에서 회원탈퇴로 정보를 삭제할 수 있으며, 의견 남기기로 열람을 요청할 수 있습니다.",
         "privacy-event-title": "7. 의견 남기기 이벤트",
         "privacy-event-body": "의견 남기기 이벤트에서 이용자가 의견 본문에 직접 적은 GitHub 이메일을 수집합니다. 이 이메일은 디자인 하네스 GitHub 저장소 초대에만 이용합니다. 이메일이 담긴 의견은 이벤트 종료일(2026년 12월 31일) 뒤 2027년 1월 31일까지 보관하며, 그날까지 의견 기록과 운영 채널에서 모두 파기합니다. 의견 본문은 운영 알림을 위해 운영 채널(디스코드)로 전달되므로 본문에 적은 이메일도 함께 전달됩니다. 이메일을 적지 않아도 의견을 보낼 수 있습니다.",
         "privacy-7-title": "부칙",
-        "privacy-7-body": "이 방침은 2026.11.27.부터 시행합니다."
+        "privacy-7-body": "이 방침은 2026.12.05.부터 시행합니다."
       }
     },
     "onboarding": {
@@ -683,22 +707,30 @@
       },
       "slide-2": {
         "title": "스캔 한 번으로 등록",
-        "description": "책장 앞에서 바코드를 비추면 서재에 바로 담겨요",
+        "description": "바코드를 비추면 서재에 담겨요. 이제 집에 있는지 바로 알 수 있어요",
         "next-slide": "다음",
         "skip-onboarding": "건너뛰기",
         "replay-skip-onboarding": "닫기",
         "progress-label": "{total}장 중 {current}장"
       },
       "slide-3": {
-        "title": "내 책 · 빌린 책 · 사고 싶은 책",
-        "description": "따로따로 깔끔하게 기록하고 읽은 만큼 책장을 채워 가요",
+        "title": "읽다가 메모 한 줄",
+        "description": "떠오른 생각을 챕터와 쪽수까지 적어 두면 이어 쓰기 쉬워요",
+        "next-slide": "다음",
+        "skip-onboarding": "건너뛰기",
+        "replay-skip-onboarding": "닫기",
+        "progress-label": "{total}장 중 {current}장"
+      },
+      "slide-4": {
+        "title": "메모 다시 찾기",
+        "description": "기억나는 단어로 찾고, 달을 골라 오래전 메모로 바로 가요",
         "continue-with-kakao": "카카오로 계속하기",
         "terms-note": "가입하려면 다음 단계에서 필수 약관에 동의해야 합니다",
         "progress-label": "{total}장 중 {current}장"
       },
-      "replay-slide-3": {
-        "title": "내 책 · 빌린 책 · 사고 싶은 책",
-        "description": "따로따로 깔끔하게 기록하고 읽은 만큼 책장을 채워 가요",
+      "replay-slide-4": {
+        "title": "메모 다시 찾기",
+        "description": "기억나는 단어로 찾고, 달을 골라 오래전 메모로 바로 가요",
         "close-replay": "다 봤어요",
         "progress-label": "{total}장 중 {current}장"
       }
@@ -1459,7 +1491,10 @@
     "memo-month.year-jump-status": "{year}년으로 이동했어요",
     "memo-month.up-loading": "위쪽 달을 불러오는 중",
     "memo-month.up-error": "위쪽 달을 불러오지 못했어요",
-    "memo-month.up-retry": "다시 시도"
+    "memo-month.up-retry": "다시 시도",
+    "survey.entry-name": "설문 참여하기",
+    "survey.entry-time": "약 8분",
+    "survey.entry-aria": "설문 참여하기, 약 8분, 새 탭에서 열려요"
   },
   "notes": {
     "common.rating.past-label": "writing:원칙1 · prd 4장 PQ-05 개정 · 사실만 말함(「다시 읽는 중」 같은 추측 금지) · {rating} 에 common.rating.good|difficult|bad 값을 넣음 · 책 관리 창 past-rating-line · 가운뎃점 짝(용어 사전) · 마침표 없음",
@@ -1563,9 +1598,9 @@
     "onboarding.default.title": "writing:원칙1 · 영상 자막 1~3번(「집에 있었나?」)의 질문을 그대로 이어 첫인상을 잇는다 · 제목 8자 안팎, 모바일 360 한 줄",
     "onboarding.default.description": "prd · 메시지 축 ① 이미 가진 책을 또 사는 문제 · 해요체 · 끝 마침표 없음 (writing:원칙6)",
     "onboarding.slide-2.title": "writing:원칙1 · 영상 자막 9번 「스캔 한 번으로 내 서재에」와 같은 말",
-    "onboarding.slide-2.description": "prd · 메시지 축 ② 바코드 스캔 한 번으로 등록 · 얻는 것을 말함 (영상 문구 원칙)",
-    "onboarding.slide-3.title": "writing:원칙6 · 기존 값 변경 「…살 책」 → 「내 책 · 빌린 책 · 사고 싶은 책」(용어 사전 확정 표기 · 가운뎃점으로 이음) · 길이가 13자 → 17자라 360 에서 두 줄이 될 수 있음 — 줄바꿈은 가운뎃점 앞에서만 되게(시각 규칙 몫) · 줄임말 금지 · llm-inferred",
-    "onboarding.slide-3.description": "prd · 메시지 축 ③ · 영상 자막 14·15·16번(따로따로 · 읽은 만큼 · 나만의 책장)을 한 줄로 · 과장 없이 실제 기능만",
+    "onboarding.slide-2.description": "writing:원칙9 · 1장 질문 「그 책, 집에 있던가?」의 답을 닫아 줌 · pc-226 · 해요체 · 문장 사이만 마침표",
+    "onboarding.slide-3.title": "writing:원칙3 · 8자 안팎 · 읽는 동안 쓰는 메모라는 뜻을 짧게(옛 slide-3 제목 「내 책 · 빌린 책 · 사고 싶은 책」 대체)",
+    "onboarding.slide-3.description": "writing:원칙3 · 챕터 · 쪽수 · 이어 쓰기를 한 문장에 · 사람이 말하듯 짧게 · 문장수집은 약속하지 않음",
     "onboarding.default.next-slide": "writing:원칙4 · 버튼 명사형 · 마침표 없음",
     "onboarding.default.skip-onboarding": "writing:원칙4 · 첫 장부터 보이는 건너뛰기 · 3장을 본 것과 같이 기록됨 (flows F7 3a)",
     "onboarding.default.replay-skip-onboarding": "llm-inferred · 다시 보기 모드 1·2장의 건너뛰기는 「닫기」 의미 (flows F7a 4a) · 코드는 replay 일 때 이 키를 쓴다",
@@ -1574,7 +1609,6 @@
     "onboarding.slide-3.continue-with-kakao": "writing:원칙6 · login.default.continue-with-kakao 와 같은 값(로그인 화면과 같은 부품 · 같은 말) · 카카오 로그인 가이드 레이블(「카카오로 계속하기」류) 안 · 옛 start-onboarding 「시작하기」 폐기 — 누르면 로그인이 이어지는데 이름이 시작이라 예측과 어긋남(usability:예측가능성) · 마침표 없음",
     "onboarding.slide-3.terms-note": "writing:약관 하십시오체 (core §6) · login.default.terms-note 와 같은 값 · 카카오 버튼 아래 한 줄 · 마침표 없음",
     "books.reading-now.composition": "writing:원칙1 · prd 4장 (i) · 이름은 카드 소유 배지(내 책 · 빌린 책)와 같은 말 · 제목 줄(지금 읽는 중 N권)보다 짧고 가벼운 보조 줄 · {owned}+{borrowed}=제목 줄 {count} · 빌린 책 0권이면 줄 생략(코드 조건) · 명사구 · 마침표 없음 · 이름 속 공백 U+00A0 · law:근접의 법칙",
-    "onboarding.replay-slide-3.close-replay": "llm-inferred · flows F7a 가 정한 임시 이름 「다 봤어요」 · 로그인이 아니라 서비스 소개로 돌아가는 끝 행동",
     "books.first-scan.title": "writing:원칙1 · 질문형 해요체 · empty(비어 있어요)와 겹치지 않는 가입 직후 안내 · 끝 마침표 없음",
     "books.first-scan.description": "prd · 스캔 방법 한 줄 (flows F7 8단계) · 안 된 일이 아니라 할 일을 말함",
     "books.first-scan.start-first-scan": "writing:원칙4 · 주 행동 · 용어 「등록」을 쓰지 않고 스캔이라는 행동을 말해 시작을 낮춤 (register.default 의 스캐너로 이동)",
@@ -1634,7 +1668,7 @@
     "legal.default.privacy-5-body": "기존 5항 문구 끝에 「이벤트 조항(7항) 참고」 한 구절 추가(기존 값 변경) · 본문 속 이메일 전달 사실과 모순 방지",
     "legal.default.tos-5-body": "writing:원칙8 · 알라딘 API 종료로 출처 예시를 카카오 · 예스24 로 바꿈 · 하십시오체 · prd 4장 도서 조회 순서",
     "legal.default.tos-8-body": "writing:원칙8 · 시행일 2026.11.20. 로 갱신(기존 형식 유지) · 하십시오체",
-    "legal.default.privacy-7-body": "writing:원칙8 · 시행일 2026.11.27. (2-2a 메모 배포일 · 메모 수집 항목 · 쓰던 글 · 측정 이용 기록 개정) · 하십시오체",
+    "legal.default.privacy-7-body": "writing:원칙8 · 시행일 2026.12.05. (개정 사유: 설문 입구 누름 수집 · Google 폼 연결 문장 추가 · 사용자 결정 2026-12-05 · 직전 개정 2026.11.27. 메모 수집 항목 · 쓰던 글 · 측정 이용 기록) · 하십시오체",
     "register.bulk-done-partial.title-all-skipped": "writing:원칙8 · 새로 넣은 책이 0권(전부 건너뜀)일 때의 제목 · 「0권 등록」 대신 결과를 그대로 말함 · {skipped}=건너뛴 권수 · 이 경우 되돌리기(undo-toast · undo-limit-note)는 보이지 않음(되돌릴 것이 없음 · 코드가 숨김) · description 과 view-in-books 는 그대로 씀 · rules-builder 제안 d",
     "common.ownership.wish": "writing:원칙6 · 기존 값 변경 「살 책」 → 「사고 싶은 책」(외부 리뷰 1라운드 · 사용자 결정 2026-11-22 · prd 4장 (b)) · 리뷰어가 「살 책」을 「산 책(이미 산)」으로 읽음 — 미래형 「살」이 과거형 「산」과 한 글자 차이라 오독 · 한 대상은 한 표기로 고정해 탭 · 마이 · 배지 · 칩 · 격자 · 검색 · 히스토리 · 토스트 모두 이 값을 씀 · 좁은 자리용 짧은 표기는 만들지 않음(아래 common.ownership.wish-short 메모)",
     "common.ownership.wish-short": "writing:원칙6 · 짧은 표기를 만들지 않기로 정함 · 이유 ① 「살」 한 글자 줄임이 오독의 원인이라 줄이면 같은 문제가 다시 생김 ② 같은 화면에 「사고 싶은 책」과 줄임말이 섞이면 둘이 다른 것으로 읽힘(원칙6) ③ 3탭이라 360 탭 폭에 7자가 들어감(측정 몫) · 좁아서 넘치면 말줄임이 아니라 칸 폭 · 줄바꿈(시각 규칙)으로 풀고, 그래도 안 되면 ux-writer 에 돌려보냄 · llm-inferred · 측정 확인 필요",
@@ -1649,7 +1683,6 @@
     "books.tab-empty.wish-description": "writing:원칙6 · 기존 값 변경 「사고 싶은 책을 검색해 살 책으로 등록해 보세요」 → 「책을 검색해 사고 싶은 책으로 등록해 보세요」 · 옛 값은 「사고 싶은 책」과 「살 책」이 한 문장에 섞여 두 이름이 따로 있는 것처럼 읽혔고 새 값은 이름 하나로 통일",
     "my.default.shelf-wish-label": "writing:원칙6 · 기존 값 변경 「살 책」 → 「사고 싶은 책」 · 탭 이름 common.ownership.wish 와 같은 말 · 타일 3개 중 가장 길어 360 폭 측정 필요(줄바꿈은 시각 규칙 몫 · 줄임말 금지)",
     "my.default.shelf-wish-aria": "writing:원칙1 · 기존 값 변경 · 보이는 글 + 이동 탭 이름 같은 틀",
-    "onboarding.replay-slide-3.title": "writing:원칙6 · 기존 값 변경 · onboarding.slide-3.title 과 같은 값",
     "about.default.paragraph-3": "writing:원칙6 · 기존 값 변경 「살 책」 → 「사고 싶은 책」 · 용어 사전 확정 표기",
     "register.bulk-select.bulk-status-wish": "writing:원칙6 · 기존 값 변경 · 위치는 register.bulk-select.bulk-status-wish · 「살 책」 → 「사고 싶은 책」",
     "books.reading-now-empty.title": "writing:원칙3 · reading-now.title 과 같은 값 재사용(머리는 reading-now 와 같음 · count=0 이어도 0 그대로 · 마이 reading-link 와 같은 말) · 명사형 · 마침표 없음 · prd 4장 (a')",
@@ -1773,6 +1806,11 @@
     "common.memo-feed.group-more-aria": "writing:원칙6 · 보이는 글로 시작 + 어느 책 묶음인지 · aria-expanded=false 와 짝",
     "common.memo-feed.group-less": "writing:원칙6 · 용어 사전 「접기」 · 묶음 이름은 aria 가 밝힘 · aria-expanded=true 와 짝",
     "history.memos-scrolled.list-aria": "writing:원칙6 · memos 와 같은 값 · 붙는 월 머리는 common.memo-feed.month-head 를 재사용",
+    "books.nav-hidden.list-count": "writing:원칙6 · books.scrolled 와 같은 방식 · 스크롤한 모습이라 새 문구 없음 · 같은 값 재사용",
+    "books.nav-hidden-borrowed.list-count": "writing:원칙6 · books.scrolled 와 같은 방식 · 새 문구 없음",
+    "books.nav-hidden-wish.list-count": "writing:원칙6 · books.scrolled 와 같은 방식 · 새 문구 없음",
+    "books.nav-back.list-count": "writing:원칙6 · books.scrolled 와 같은 방식 · 새 문구 없음",
+    "history.scrolled.screen-title": "writing:원칙6 · history.memos-scrolled 와 같은 방식 · 새 문구 없음 · 같은 값 재사용",
     "history.memos-group-expanded.list-aria": "writing:원칙6 · memos 와 같은 값 · 펼침 버튼은 common.memo-feed.group-more · group-less",
     "common.memo-feed.panel-idle-description": "writing:원칙6 · 기존 값 변경(rv-211) · 카드가 없어지고 월 머리 + 묶음(머리 · 메모 줄)이 되어 「카드」를 뺌 · 메모 줄 → 그 메모 · 묶음 머리(책 제목) → 그 책 목록 · 용어 사전 「메모」",
     "common.date.short": "writing:원칙5 · 피드 · 메모 목록 모든 크기 같은 「11.30」 꼴 · 그해가 아니면 date.with-year(「2025.11.30」) · 월 · 일은 코드가 두 자리로 채움 · 피드는 월 머리가 연도를 맡아 늘 short",
@@ -1812,6 +1850,21 @@
     "common.memo-month.year-chip-current-aria": "writing:원칙1 · 색에만 기대지 않게 지금 보는 해를 낭독으로 알림",
     "common.memo-month.year-jump-status": "writing:원칙1 · 이동 끝 낭독 · 달 이동의 「월로 이동했어요」와 같은 틀",
     "common.memo-month.up-error": "writing:원칙9 · 어디가 안 됐는지(위쪽 달) + 회복 「다시 시도」 · 사용자 탓 없음",
-    "common.memo-month.jump-more-cta": "사용 중지 표시(memo-years-r1) · jump-more 와 함께 쓰이지 않음 · 키는 지우지 않음"
+    "common.memo-month.jump-more-cta": "사용 중지 표시(memo-years-r1) · jump-more 와 함께 쓰이지 않음 · 키는 지우지 않음",
+    "onboarding.slide-4.title": "writing:원칙2 · 「메모」를 앞에 두어 책 찾기로 읽히지 않게 · pc-226",
+    "onboarding.slide-4.description": "writing:원칙3 · 단어로 찾기 + 먼 달로 바로 가기 두 가지만 · 문장 수집 언급 없음",
+    "onboarding.slide-4.continue-with-kakao": "옛 slide-3 값을 slide-4 로 옮김 · pc-222",
+    "onboarding.slide-4.terms-note": "옛 slide-3 값을 slide-4 로 옮김 · 하십시오체 · pc-222",
+    "onboarding.replay-slide-4.title": "slide-4 와 같은 글 · 다시 보기 마지막 장",
+    "onboarding.replay-slide-4.close-replay": "옛 replay-slide-3 값을 옮김 · pc-222",
+    "books.memo-first-hint.hint": "writing:원칙3 · 말풍선 한 줄 · 쓰는 곳은 곁의 「메모 쓰기」 줄이라 행동 지시 없이 권함 · 모든 창에서 이 키를 읽음",
+    "common.survey.entry-name": "writing:원칙3 · 답하는 사람 쪽 말(「설문하기」는 질문하는 쪽 말) · 마이와 의견 남기기가 같은 키 하나 · 명사형 · 마침표 없음 · 외부로 나감은 아이콘과 aria 로 알림",
+    "common.survey.entry-time": "writing:원칙9 · 사용자 결정 2026-12-05 설문 입구 A안으로 옛 common.survey.entry-description(약 8분 · 답은 다음 업데이트에 써요)을 대체 · 입구는 한 줄 · 이름 왼쪽 · 외부 링크 표시 앞에 흐린 값 · 마이와 의견 남기기가 같은 키 하나 · 참여 이유(다음 업데이트)는 구글 폼 첫 화면 설명에 둠 · 값이라 마침표 없음 · 코드가 옛 키를 읽고 있음(MyScreen · FeedbackScreen) → /build 에서 함께 뺌",
+    "common.survey.entry-aria": "writing:원칙8 · 이름 + 시간 + 새 탭으로 열림을 낭독에 알림 · prd 8장 새 탭",
+    "feedback.default.survey-hint": "writing:원칙10 · prd 8장 · 짧은 의견은 여기 · 자세한 이야기는 설문 · 입력 칸 아래 보조 문구 · 360 에서 한 줄(약 22자) · 위쪽 이벤트 안내와 겹치지 않게 짧게 · 해요체 · 마침표 없음 · filled 도 같은 말",
+    "feedback.filled.survey-hint": "feedback.default.survey-hint 와 같은 말 · 입력 칸이 보이는 모든 필수 상태에 같은 값",
+    "legal.default.privacy-1-survey-body": "prd 8장 설문 입구 개인정보 · 1항 수집 항목 뒤에 한 문장 이어 붙임 · 하십시오체 · 마침표 · 키 추가",
+    "legal.default.privacy-5-survey-body": "prd 8장 설문 입구 개인정보 · 5항 외부 제공 뒤에 한 문장 이어 붙임 · 「구글」은 용어 사전 금지라 Google 표기 · 하십시오체 · 마침표 · 키 추가",
+    "books.memo-first-hint.hint-status": "writing:원칙1 · 포커스를 옮기지 않고 aria-live 로만 읽는 말 · 「메모 안내」로 시작해 무슨 알림인지 밝힘"
   }
 }

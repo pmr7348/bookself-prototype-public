@@ -1904,3 +1904,92 @@
 - rv-228: 연도 칩 줄 화살표를 칩 줄 위에 얹지 않고 양쪽 32 자리를 따로 차지하게 바꿈(칩이 줄 폭을 넘을 때만 · flex 칸 · 끝에 닿은 쪽은 visibility hidden 으로 자리만 · 칩 줄 안쪽 여백 x1). 원인: 화살표가 position:absolute 로 칩 글자 위에 겹쳤음. 증거(scratch · 화살표 사각형 ∩ 보이는 칩 글자 사각형 면적 · 칩 줄 가시 영역으로 자름): 360 · 375 화살표 없음(칩 4개가 328 · 343 안에 듦) 0 · 768 · 1024 가운데 창 시작/끝 스크롤 모두 0(칩 줄 폭 208 + 화살표 자리 32 × 2) · 1024 캡처 눈 확인(「2026 2025 2024 ›」 깨짐 없음)
 - rv-229: books.default.memo-first-saved-view 첫 클릭 시간 초과 — 원인 확정 못 함. 시도: 단독 반복 24회(4크기 × 6) · 캡처처럼 크기마다 한 브라우저 컨텍스트를 재사용하며 memo-first 계열 겹침 순서대로 3바퀴(1024) — 모두 재현 안 됨(실패 순간 inert · 덮임 · 애니메이션 기록 장치까지 넣었으나 걸리지 않음). 캡처는 크기마다 컨텍스트 하나를 모든 페이지가 공유한다는 점에서 서비스 워커가 새 페이지를 아직 맡지 못한 채 앱이 그려져 모의 응답 대신 개발 서버 404 를 받는 경주가 가장 유력한 가설 → src/mocks/browser.ts startMocking 에서 worker.start 뒤 controller 가 없으면 controllerchange 를 최대 3초 기다림(안전 장치). 이 가설은 증명하지 못함 — 캡처 한 번(첫 시도)에서는 실패 0 이었으나 원래 발생률이 3~4번 중 1~2번이라 확신은 못 함. routes.json 겹침 여는 방법은 계약과 같아야 해서 건드리지 않음
 - 게이트: tsc 0 · build 0 · eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · capture PASS(933장 · sha256:bb37d5c8dc2791da69634739301c8b7aad739dd8cfd6626f084f0905107a8838 · 첫 시도 통과)
+
+## 라운드 84 · 2026-12-03 · 온보딩 4장 · 메모 첫 안내 (onboarding-r1 · 0-11a · 0-11b)
+- 온보딩 4장: OnboardingScreen 4칸(default · slide-2 · slide-3 · slide-4 / 다시 보기 replay-slide-4) · 진행 점 4 · 건너뛰기 1~3장(4장은 자리만) · 4장 카카오 + 약관 · 다시 보기 4장 「다 봤어요」 · 4장 도착(change)에서 본 것 기록(3장 건너뛰기도 4장 도착) · 로그인에서 뒤로 오면 4장(resume 3) · 뒤로가기 앞 장(replay 4장 한 칸 추가) · HeroVisual 에 slide-4 그림 + 3 · 4장 모션(#note → #lines 차례 → #pencil 기울었다 제자리 → #chip / #month → #cards → #lens → #mark · transform · opacity 만 · ?state= 에서 건너뜀 · 움직임 줄이기는 기존 data-still · @media 처리 그대로) · 옛 3장 그룹 모션 제거 · 장 도착 측정 api.onboardingEvent(slide, total) — 모의 POST /api/onboarding-events · 실제 모드는 로그인 전이라 서버에 안 보냄(기기 안 · 코디네이터가 저장 방식 결정) · `#cards` 는 그림 파일에서 카드가 낱개 그룹이 아니라 한 덩어리로 등장(카드 3개 간격 등장은 그림 그룹 분리가 필요 — 그림 담당)
+- 메모 첫 안내(MemoRow 안 · SEED Callout neutral · 새 Custom 없음): 「메모 쓰기」 줄 아래 x2 · 닫기 눌림 44(::after) · 안내 전체 누름 닫기 · 포커스 안 뺏음 · 읽는 영역 role=status · 닫으면 줄로 포커스 · 뜰 때 창 본문 스크롤(줄 우선 · 이미 보이면 안 움직임 · 직접 스크롤하면 중단) · 나타남 d4 / 사라짐 d3 투명도 · 밀림 FLIP 은 미구현(아래 요소가 즉시 밀림) · 자격: 읽는 중/대여중 + 메모 0개 + 안 본 계정 + 계정 메모 0개(api.memoHint: 실제 = 기기 기록(계정별 키) + 메모 수 head 쿼리 · 모의 = /api/memo-hint) · 태블릿 패널은 처음부터 책이 골라져 있어 「연 것」이 아니므로 상태를 읽는 중으로 바꾼 순간에만 · 줄이 바로 다시 그려져도(0.5초 안) 안내 유지 · 「보였을 때 기록」: IntersectionObserver 0.5 + 나타남 모션 끝 + 문서 보임 + 창 열림 때 한 번 본 것 기록(+ memo_first_hint_shown) · 닫기 memo_first_hint_closed · 첫 메모 저장 때 memo_first_after_hint(실제 모드는 본 뒤 7일 안 · 한 번) — 실제 모드 memo_events insert 는 DB kind 허용 전까지 조용히 실패(기존 방식) · 모의 모드는 memo-first-hint 상태만 안 본 계정(메모 0개) · 다른 상태는 본 것 · book-card-unread(읽기 전 내 책 · 메모 0개) 는 읽는 중으로 바꾼 뒤에도 같은 카드(unreadId ref) · 로그아웃 때 본 기록 지움
+- 측정(브라우저 scratch): 4장 진행 점 4개 · 점 · 버튼 슬롯 위치가 1~4장 모두 같음(360: 점 16,668 · 슬롯 16,696 328×52 / 375: 16,680 · 16,708 / 768: 192,892 · 192,920 384×52 / 1024: 320,636 · 320,664) · 세로 스크롤 없음 · 건너뛰기 48 높이 · 메모 첫 안내(360 · 375 · 768 · 1024): 높이 50 · 형식 칩 · 완료 버튼 등 창 안 버튼과 겹침 0 · 창 본문 안에 들어옴 · 줄이 안내 위 · 닫기 몸 40 + ::after 44 · 닫으면 포커스 = memo-row-empty · 닫고 창 닫았다 다시 열면 안내 없이 memo-row-empty · 문서가 안 보이는(hidden) 채 닫으면 본 것 기록 POST 없음(shown 이벤트도 없음) 이고 다시 열면 안내가 다시 뜸
+- 그 밖: 날짜가 12월로 넘어가 모의 「오늘」 묶음이 12월 구간이 되자 memos-scrolled 의 memo-feed-card-month2 표지가 비어(두 번째 월 구간 마지막 줄이 지난 메모 표지와 겹침) 캡처 11장이 실패 → 두 번째 월 구간 이후 표지 없는 줄을 고르도록 바꿈(월 구성이 날짜에 따라 달라져도 표지가 비지 않음) · 5853 서버가 꺼져 있어 캡처가 서버를 띄웠다 닫음(처음 한 번은 콜드 스타트로 간헐 시간 초과 11장 → 다시 돌려 통과)
+- 게이트: tsc 0 · build 0 · eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS(115칸) · capture PASS(949장 · sha256:b409e000a1029c5c4351898d4eb37ade0bffce5b6110d1076273f68ce04ba058)
+- 미확인: 실제 Supabase 에서 memoHint(head 쿼리) · IntersectionObserver 기록 · 안내 나타남/밀림 모션의 눈 확인(캡처는 모션 건너뜀)
+
+## 라운드 85 · 2026-12-03 · 온보딩 라운드 다듬기 (rv-230 · rv-231 · rv-232)
+- rv-230: 메모 첫 안내를 SEED Callout tone="informative"(면 bg-informative-weak)로 · 앞 GlyphInfo 20 · 글 t3 Regular · 안 여백 x3 · 모서리 r2 · 윗변 왼쪽 작은 꼬리(정사각 x2 rotate 45 · 같은 면 색 · 아이콘 중심선) · › 없음 · ✕ 닫기만(fg-neutral-muted · 눌림 ::after 44). 측정(브라우저 scratch · 360 · 375 · 768 · 1024 × 글자 100% · 150%): 안내 폭 328 · 343 · 278 · 286 · 높이 50(150% 53) · 창 안 버튼과 겹침 0 · 줄 + 안내가 창 본문 안 · 닫기 몸 40 + ::after 44 (한 줄 문구라 3줄 높이 예산 78 은 쓰지 않음)
+- rv-231: 안내가 나타날 때 · 사라질 때(떼어낸 순간) 줄 아래 모든 요소(줄의 다음 형제 + 조상들의 다음 형제 · 창 본문 스크롤 영역 안)가 밀린 높이 → 0 으로 translate FLIP(d5 · easing). 높이는 애니메이션하지 않음 · 움직임 줄이기 · ?state= 에서는 즉시. 확인(브라우저 · data-instant 제거 후): 나타날 때 translate 애니메이션 4개 · 사라질 때 4개
+- rv-232: HeroVisual 4장 모션을 새 그림 그룹(#frame 정지 · #month → #card-1 → #card-2 → #card-3 → #lens → #mark)에 맞춤 — 카드 d1 간격 차례 등장. 3장은 #frame · #book 정지 + 기존 #note → #lines → #pencil → #chip 그대로. 재생 확인(Web Animations 값): 4장 month 0 · card-1 50 · card-2 100 · card-3 150ms 지연(rise) · lens slide-in 150 · mark draw 350. 눈으로 본 재생은 안 함(값 확인만)
+- 게이트: tsc 0 · build 0 · eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · capture PASS(949장 · sha256:dc1498a844738ffe7529936a15922ede2b1e87674ebceb4501bb1cfc70c0d1e6)
+
+## 라운드 86 · 2026-12-05 · 설문 입구 (0-12a ~ 0-12g)
+- 화면: 마이(default · shelf-empty · summary-error · loading) · 의견 남기기(default · filled) · 처리방침 1항 · 5항 끝 문장 · 화면×필수 상태 115칸(바뀜 없음) · Custom 0개 새로 구현
+- 설치: 없음
+- 구현: `src/lib/surveyConfig.ts`(설문 주소 한 곳 · PRD 8장 그대로) · `src/lib/surveyLink.ts`(두 입구 공통 `href` · `target="_blank"` · `rel="noopener noreferrer"` · `aria-label`=common.survey.entry-aria · 누름 기록은 await · preventDefault 없이 `void api.surveyEntryTap(screen)`) · `api.ts` surveyEntryTap(모의 POST /api/app-events · 실제 `dataReal.appEvent` → app_events insert · 실패는 삼킴) · `mocks/handlers.ts` appEvent 204 · `glyphs.tsx` GlyphSurvey · `MyScreen.tsx` survey-entry(`a` · List.Detail · GlyphExternal · 「서비스 · 약관」 의견 남기기 아래) · `my.css` · 로딩 뼈대 4줄 → 5줄 · `FeedbackScreen.tsx` feedback-survey-hint · feedback-survey-entry(입력 블록 뒤 · default · filled 같은 문구 · sent 없음) · `feedback.css` · `LegalScreen.tsx` 처리방침 1항 · 5항 본문 `p` 안 `span`(testid privacy-1-survey-body · privacy-5-survey-body).
+- 운영 데이터베이스: 건드리지 않음(마이그레이션 원격 적용 · 푸시 없음). 실제 모드 insert 는 표가 없으면 실패하고 조용히 무시됨.
+- 증거(전부 `--phase after` · `design/04-build/evidence/survey-entry--{screen}--{state}@{크기}--after.json`):
+  - ① 의견 남기기 안내: 360 · 375 모두 높이 18(한 줄) · 폭 328 · 343 (default · filled)
+  - ② 작성 완료 첫 화면 노출: 360×800 버튼 y 736 + 높이 52 = 788 ≤ 800 · 375×812 y 748 + 52 = 800 ≤ 812 (default 비활성 · filled 활성) · 설문 입구 아랫선 360 default y 461 · filled 442
+  - ③ 마이 입구 설명: 360 · 375 · 1024(오른쪽 열) 에서 **두 줄**(설명 높이 36 · 줄 높이 76 > 56 · 필요 폭 약 228.3 > 글 폭 208 · 223 · 196.7) · 768 은 한 줄(18 · 줄 높이 58). 의견 남기기 입구 설명은 360 · 375 한 줄(폭 228.3 · 높이 18)
+  - 오른쪽 표시 끝선: 마이 survey-entry 와 go-feedback 의 오른쪽 표시 x 가 같음(360: 311 · 375: 326 · 768: 639 · 1024: 967)
+- 반송·질문: ux-writer: `common.survey.entry-description`(「약 8분 · 답은 다음 업데이트를 정하는 데 써요」)이 360 · 375 · 1024 에서 두 줄(실측) — 글 폭 약 196 이하(1024 오른쪽 열 기준 · 한글 약 17자 이하)로 줄여 달라(두 화면 같은 키 · 「약 8분」 앞에 둔 채). 문구는 고치지 않았다 · rules-builder 참고: 한 줄일 때 입구 줄 높이가 58(다른 줄 56 · 이름 줄 높이가 22 가 아니라 SEED 기본 값으로 잡힘) — 규칙 0-12b 「56」과 2 차이.
+- 미확인(참고): 처리방침 1항 · 5항 끝 문장의 줄 수 · 마지막 줄 외톨이 글자는 measure 로 재지 못함(탭 전환 조작 없음) · 링크를 누르지 않음(캡처 · measure 규칙)
+- 검사 때문에 바꾼 값: 없음
+- 자체 확인(참고): 마이 360 캡처에서 설명이 두 줄로 줄바꿈된 것을 눈으로도 확인
+- 게이트: tsc 0 · build 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS(115칸) · capture PASS(949장 · sha256:a9cb9451dc581979a2b83ca94f3138c8c4649f2548f27ef3b14786496a87ad27)
+- 재작업: capture 시간 초과 2회(첫 번째: books.default.memo-first-saved-view 2곳 · 두 번째: memo-edit.typing.memo-draft-kept-toast 1곳 · 서로 다른 겹침 화면 · 코드와 무관한 되풀이 증상 · rv-229 와 같은 종류) 뒤 세 번째 통과
+
+### 라운드 86 추가 · 2026-12-05 · 설문 입구 문구 변경 뒤 다시 실측 (content.json common.survey.entry-description 「약 8분 · 답은 다음 업데이트에 써요」 · G3 재승인 10:35)
+- 코드 수정: 없음 (content.json 을 직접 읽음)
+- 증거(`--phase after` 덮어씀 · `design/04-build/evidence/survey-entry--{screen}--{state}@{크기}--after.json`):
+  - 마이 입구 설명(`.my__detail`): 360 · 375 · 768 · 1024 모두 **한 줄** (높이 18 · 글 폭 176.8). 이전 두 줄(높이 36 · 필요 폭 약 228)이 풀림
+  - 마이 입구 줄 높이: 4개 크기 모두 58 (이전 360 · 375 · 1024 는 76 · 768 은 58)
+  - 의견 남기기 입구(`feedback-survey-entry`): 360 · 375 높이 58 · 설명(`.feedback__survey-detail`) 높이 18 · 폭 176.8 · 안내(`feedback-survey-hint`) 높이 18 (default · filled)
+  - 「작성 완료」 첫 화면 노출: 360×800 y 736 + 52 = 788 ≤ 800 · 375×812 y 748 + 52 = 800 ≤ 812 (default · filled 모두). 입구 아랫선 default 461 · filled 442 (이전과 같음)
+  - 오른쪽 표시 끝선: 마이 survey-entry 와 go-feedback 의 `.my__chev` x 가 같음 (360: 311 · 375: 326 · 768: 639 · 1024: 967)
+- 넘침: 없음
+- 참고(rules-builder): 입구 줄 높이가 4개 크기 모두 58 이다. design-rules 0-12b 의 「56」과 2 차이 (이전 라운드 지적 그대로 · 고치지 않음)
+- 검사 때문에 바꾼 값: 없음
+- 게이트: lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · capture PASS(949장 · sha256:1f626ad5e4a838d05c774bf00521155aa7599f551eac2a2e867b5f7db0a85c67)
+- 재작업: 0
+
+## 라운드 87 · 2026-12-05 · 설문 입구 A안 구현 이어서 (한 줄 입구 · 약 8분 값 · rv-233~235 · 규칙 0-12b · 0-12c · 0-12d · 0-12g)
+- 화면: 마이 · 의견 남기기 두 곳 수정 · Custom 0개 · 새 화면 없음
+- 설치: 없음
+- 이어 쓴 수정(지난 실행): `MyScreen.tsx` · `my.css` · `FeedbackScreen.tsx` · `feedback.css` — 0-12g 와 대조해 맞음(entry-description 읽기 없음 · 오른쪽 묶음 [entry-time 값 + 외부 링크 표시] · 이름 선택자 `.seed-list-item__title` · `a` 링크 · 새 탭 · rel · 기다리지 않는 기록은 그대로 · `Field.Footer` 항상 렌더)
+- 이번에 고친 것: `feedback.css:26` 도움말 줄 자리 유지 `min-height` — 지난 실행 값 `--seed-line-height-t4`(19) → 규칙 값 `--seed-line-height-t3`(18) 로 맞춰 실측했더니 default 의 도움말 줄(Field.Description 14px · 줄 높이 19)이 18 칸보다 커 default 도움말 줄 19 · filled 18 → 설문 안내 · 입구 y 가 1px 달랐다. 그래서 `--seed-line-height-t4`(19) 로 되돌려 y 변화 0 을 맞춤
+- 증거(`design/04-build/evidence/survey-entry--{screen}--{state}@{크기}--after.json`):
+  - 마이 입구 줄 높이 4개 크기(360 · 375 · 768 · 1024) 모두 56 · go-feedback 56 · 차이 0
+  - 이름(`.seed-list-item__title`) 16px · 높이 22 · 한 줄 · 값(`survey-entry-time`) 13px · 높이 18 · 한 줄. 이름 오른쪽 끝 ↔ 값 왼쪽 끝 간격: 360 103 · 375 118 · 768 351 · 1024 92 (모두 12 이상)
+  - 외부 링크 표시 오른쪽 끝선 = 다른 줄 `›` 오른쪽 끝선 (360 327 · 375 342 · 768 655 · 1024 983 · 차이 0)
+  - 의견 남기기 입구 높이 48 · 이름 14px · 굵기 500 · 높이 19 · 값 13px · 안내 한 줄(높이 18)
+  - default → filled: 안내 y 377 · 입구 y 403 · 같음(360 · 375 모두 변화 0) · 입력 아래 줄 y 334 높이 19 둘 다
+  - 「작성 완료」: 360×800 y 736 + 52 = 788 ≤ 800 · 375×812 y 748 + 52 = 800 ≤ 812 (default · filled)
+  - 처리방침 시행일: content.json `legal.default.privacy-7-body` 「2026.12.05.」 를 코드가 직접 읽음 — 화면 캡처 측정은 못 함(legal 은 탭 조작이 필요한 상태라 measure 라우트 지정이 안 됨 · 확인 대기)
+- 검사 때문에 바꾼 값: 없음 (위 min-height 는 검사가 아니라 실측 때문 · 규칙 숫자와 실측이 어긋남)
+- 반송·질문: rules-builder — design-rules 0-12c 「도움말 줄 자리 유지」 숫자 `--seed-line-height-t3`(18) 가 실측과 어긋남(default 도움말 줄 = Field.Description 줄 높이 19 · t4). 값을 t4(19)로 고치거나 내용 설명을 맞춰 주세요. 0-12c 첫 화면 입구 아랫선 계산도 +1 (450 → 451)
+- 자체 확인(참고): 없음
+- 게이트: tsc 0 · build 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS(115/115) · capture FAIL — 6회 시도 모두 설문 입구와 무관한 겹침 화면 시간 초과 1~2곳(books.default.wish-undo-toast · book-manage-sheet-ebook-locked · memo-first-saved-view · history.memos-month-jump-loading · memo-edit.typing.memo-draft-kept-toast) · 시도마다 다른 곳 · index.json 못 씀 · G4 미충족
+- 재작업: 1
+
+## 라운드 88 · 2026-12-05 · 처음 구현 (스크롤 내비게이션 · scroll-nav-r1)
+- 화면: 8개 · 화면×필수 상태 120칸 (새 상태 5칸: books nav-hidden · nav-back · nav-hidden-borrowed · nav-hidden-wish · history scrolled) · Custom 0개 새로 구현 (기존 AppNav · BookFilterBar · StickyHead · StickyActionBar · MemoSearchBar 고침)
+- 설치: 없음
+- 증거: 측정 54건 `design/04-build/evidence/sn-*--after.json` — sn-01 books.nav-hidden@mobile 바 y 812(화면 밖)·필터 바 y 0 · sn-12 register.bulk-select@mobile 하단 바 없음(app-nav 0×0)·행동 막대 y 735 · sn-13 history.scrolled@mobile 머리 y 0 높이 56·연도 줄 y 72 부터 · sn-16 태블릿 두 크기 바 그대로 (sn-02·06·09·13·14 도 같은 폴더)
+- 검사 때문에 바꾼 값: base.css `--op-nav-h` `… + 1px` → 제거 · lint-tokens 직접값 금지 (±1 허용으로 둠) / navScroll.ts `"767px"` 글자 → 바의 실제 배치(position absolute)로 판정 · lint-tokens / base.css `var(--snackbar-region-offset)` → `var(--op-nav-h)` · 알 수 없는 토큰
+- 반송·질문: 없음 — 알림 2건: ① `design/stack.json` projectVars 에 `--op-nav-h` · `--op-history-bar-h` · `--op-filter-bar-h` 등록(편집 범위 밖이지만 0-13k 가 /build 에서 등록하라 함 · lint-tokens 필요) ② 바 높이 76 에 1px 선 포함 여부는 ±1 허용으로 처리
+- 자체 확인(참고): Playwright 직접 조작으로 문턱(숨김 40·보임 24)·방향 바뀜 누적 초기화·얼림(시트·입력·행동 토스트·바 포커스)·휠 스크롤·768/1024 불변·600 모바일 범위·바 transform 시간(숨김 0.2s exit · 보임 0.25s enter)을 확인. sn-05·07·10·11 은 이 확인만 있고 measure 증거 없음. 움직임: 바 숨김/보임 d4/d5 transform 만 · 줄이기는 즉시 · 토스트·아래 고정 막대가 바를 따라 이동
+- 게이트: tsc 0 · build 0 · eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS · check-coverage PASS(120/120) · capture PASS (969/969장 · 겹침 489/489 · 코드 해시 sha256:5be40a1b6adba9ffa505f53dcdd48c115a6dafb8ca2fd672cfe92318fe8f5bc4)
+- 재작업: 3 (lint-tokens 4건 수정 · 캡처 포트 충돌로 수동 vite 사용)
+
+## 라운드 · 2026-12-05 · fix rv-236 (모의 데이터 · 브랜치 mock-data-r1)
+- 화면: 변경 없음 · 화면×필수 상태 칸 수 변경 없음 · Custom 0개
+- 설치: 없음
+- fix-list: rv-236 → 수정 (모의 데이터만 · 화면 코드 · content.json · 규칙 · 구조 변경 없음)
+- 바꾼 파일: src/mocks/scenarios.ts (PAD_POOL · padBook 신설 · navPad · historyPad) · src/mocks/data/db.ts (FALLBACK_COLORS 내보내기)
+- 내용: 스크롤 확인용 책 18권 → 서로 다른 제목 · 저자 · 출판사 · 출간월 · 값(11,500 ~ 19,800원)의 책 24권 풀에서 배정(내 책 · 빌린 책 · 사고 싶은 책이 다른 구간). history.scrolled 의 해별 책 수 1 · 2 · 1 · 3 … 으로 다양화(2024 4권 · 2023 3권 …). 연도 수 12 · 시나리오 책 id 규칙 · nav 목록 길이 18권 유지
+- 표지: 기존 표지 그림(/mock/covers 12종)에는 제목이 그림에 박혀 있어 다른 제목에 붙이면 표지와 제목이 어긋나므로 쓰지 않고 표지 없음(대표색 자리 이미지 · 기존 「도시의 새벽」과 같은 방식)으로 둠. 다른 표지가 필요하면 새 2D 소스가 필요 → 반송(코디네이터 · 소스 제작). 외부 URL 표지 없음
+- 증거: mk-01 → evidence/mk-01--history--scrolled@mobile--after.json · mk-01--books--nav-{hidden · back · hidden-borrowed · hidden-wish}@mobile--after.json — 바뀐 값 0개: 하단 바 812/76 (보임 736/76) · 상단 막대 높이 88/44 · history 연도 줄 y 72 … 640 높이 71 · 머리 56 이 이전 sn 측정과 동일 (스크롤 판정 조건 유지)
+- 같은 원인: 없음 (scenarios.ts 에서 「확인용」 · 「확인 」 · tpl 복사 Grep — navPad · historyPad 두 곳만)
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 새 표지 소스 필요 시 코디네이터(2d-claude) · ux-writer 반송 없음
+- 자체 확인(참고): history.scrolled · books.nav-hidden-wish 캡처에서 해마다 권수 · 금액 · 책 이름이 서로 다르게 보임
+- 게이트: tsc exit 0 · build exit 0 · lint(eslint src/mocks exit 0 · lint-tokens PASS · lint-code-copy PASS) · check-coverage PASS · capture PASS 969/969장 (concurrency 2 · 코드 해시 sha256:16ce712da2cc…)
+- 재작업: 1 (표지 그림 제목 어긋남을 캡처에서 발견해 표지 없음으로 바꿈)

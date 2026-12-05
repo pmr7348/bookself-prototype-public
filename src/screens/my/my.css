@@ -13,7 +13,11 @@
 .my__li.seed-list-item__root { display: block; padding: 0; min-height: 0; }
 .my__row { display: flex; align-items: center; gap: var(--seed-dimension-x3); width: 100%; box-sizing: border-box; min-height: var(--seed-dimension-x14); padding: var(--seed-dimension-x2) var(--seed-dimension-x4); background: transparent; border: 0; text-align: left; color: var(--seed-color-fg-neutral); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
 .my__row > :nth-child(2) { flex: 1; min-width: 0; }
-.my__row [class*="seed-list-title"] { white-space: nowrap; font-size: var(--seed-font-size-t5); color: var(--seed-color-fg-neutral); }
+.my__row .seed-list-item__title { white-space: nowrap; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); font-weight: var(--seed-font-weight-regular); color: var(--seed-color-fg-neutral); }
+/* 설문 입구 줄(a) — 링크 색 · 밑줄 없음 · 오른쪽 값 한 줄(자르지 않는다 · 0-12b) */
+a.my__row { text-decoration: none; color: inherit; }
+.my__suffix { display: inline-flex; align-items: center; flex: none; gap: var(--seed-dimension-x1_5); }
+.my__value { flex: none; white-space: nowrap; font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-regular); color: var(--seed-color-fg-neutral-muted); }
 .my__row:active { background: var(--seed-color-bg-layer-default-pressed); }
 .my__row:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
 .my__ico { display: grid; place-items: center; flex: none; width: var(--seed-dimension-x9); height: var(--seed-dimension-x9); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); }
@@ -33,7 +37,7 @@
 .my__sk-tile { height: calc(var(--seed-dimension-x3) * 2 + var(--seed-line-height-t3) + var(--seed-dimension-x2) + var(--seed-line-height-t11) + var(--seed-dimension-x0_5)); border-radius: var(--seed-radius-r4); }
 .my__sk-row { height: var(--seed-dimension-x12); border-radius: var(--seed-radius-r4); }
 .my__sk-menu { height: var(--seed-dimension-x14); border-radius: var(--seed-radius-r4); }
-.my__sk-menu--wide { height: calc(var(--seed-dimension-x14) * 4); }
+.my__sk-menu--wide { height: calc(var(--seed-dimension-x14) * 5); }
 
 @media (min-width: 768px) {
   .my__sk-tile { height: calc(var(--seed-dimension-x3) * 2 + var(--seed-line-height-t3) + var(--seed-dimension-x2) + var(--seed-line-height-t12) + var(--seed-dimension-x0_5)); }

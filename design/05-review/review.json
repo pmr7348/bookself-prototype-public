@@ -1,8 +1,8 @@
 {
-  "round": 81,
-  "reviewedAt": "2026-11-30",
-  "captureHash": "sha256:bb37d5c8dc2791da69634739301c8b7aad739dd8cfd6626f084f0905107a8838",
-  "currentHash": "sha256:bb37d5c8dc2791da69634739301c8b7aad739dd8cfd6626f084f0905107a8838",
+  "round": 87,
+  "reviewedAt": "2026-12-05",
+  "captureHash": "sha256:16ce712da2ccd54d3693039e7247294e955693a7f49491543cde9ccc5c1c143e",
+  "currentHash": "sha256:16ce712da2ccd54d3693039e7247294e955693a7f49491543cde9ccc5c1c143e",
   "viewports": {
     "mobile": {
       "width": 375,
@@ -25,7 +25,8 @@
     "onboarding.default",
     "onboarding.slide-2",
     "onboarding.slide-3",
-    "onboarding.replay-slide-3",
+    "onboarding.slide-4",
+    "onboarding.replay-slide-4",
     "login.default",
     "login.terms",
     "login.loading",
@@ -75,6 +76,10 @@
     "books.tab-empty",
     "books.filter-empty",
     "books.scrolled",
+    "books.nav-hidden",
+    "books.nav-back",
+    "books.nav-hidden-borrowed",
+    "books.nav-hidden-wish",
     "books.reading-now",
     "books.reading-now.book-manage-sheet",
     "books.reading-now.moved-out-toast",
@@ -91,6 +96,9 @@
     "books.filter-record-with-status.book-manage-sheet",
     "books.filter-record-scrolled",
     "books.filter-record-empty",
+    "books.memo-first-hint",
+    "books.memo-first-hint.memo-first-hint",
+    "books.memo-first-hint.memo-first-hint-reopen",
     "memo-list.default",
     "memo-list.default.memo-sort-sheet",
     "memo-list.loading",
@@ -176,6 +184,7 @@
     "history.date-selected.book-manage-sheet",
     "history.date-selected.wish-undo-toast",
     "history.date-selected.book-manage-sheet-one-liner",
+    "history.scrolled",
     "history.loading",
     "history.empty",
     "history.error",
@@ -267,14 +276,19 @@
       "score": 5,
       "evidence": [
         {
-          "at": "history.memos-many-years.month-sheet-years",
-          "where": "가운데 창 칩 줄 (768 · 1024)",
-          "observation": "rv-228 해결 — 칩 · 화살표가 따로 서고 숫자가 깨지지 않는다. 지금 위치 칩(옅은 면 + 띠)이 첫 칩으로 보인다."
+          "at": "books.nav-hidden",
+          "where": "화면 맨 위 붙는 막대 · mobile · mobile-min",
+          "observation": "아래로 훑은 자리에서 메인 상단 바 · 서재 제목 줄은 지나가고 탭 줄 + 칩 줄 막대만 맨 위에 남는다. 막대(.filter-bar__sticky) 높이 96 · y 0, 하단 바 윗선 y 812 = 화면 높이(화면 밖) — 측정: design/04-build/evidence/a88-bar--books--nav-hidden@mobile--audit.json · design/04-build/evidence/sn-01--books--nav-hidden@mobile--after.json. 목록이 화면 높이 812 전부를 쓴다(.shell__main 높이 812)."
         },
         {
-          "at": "history.memos-many-years.month-sheet-years",
-          "where": "바닥 시트 (360 · 375)",
-          "observation": "칩 4개가 화살표 없이 다 보인다."
+          "at": "history.scrolled",
+          "where": "고정 상단 바 · mobile-min · tablet-landscape",
+          "observation": "제목 「히스토리」 + 등록 기록 / 메모 스위치가 아래로 내린 자리에서도 위에 그대로 있다(.hist__head y 0 · 높이 56). 접힌 이전 해 연도 줄이 y 72 부터 71 간격으로 이어져 주 행동(펼침 ›)이 바 아래 화면 안에 온전히 보인다 — 측정: design/04-build/evidence/sn-13--history--scrolled@mobile-min--after.json · design/04-build/evidence/sn-16--history--scrolled@tablet-landscape--after.json."
+        },
+        {
+          "at": "register.bulk-select",
+          "where": "맨 아래 행동 막대 · 4크기",
+          "observation": "하단 바가 사라져 「상태 적용」 막대가 화면 맨 아래 하나의 주 행동으로 선다(375: 막대 y 735 · 높이 77 · 아랫선 812 · app-nav 0×0 / 768: 947 + 77 = 1024 / 1024: 사이드바 192×768 유지) — 측정: design/04-build/evidence/sn-12--register--bulk-select@mobile--after.json · @tablet · @tablet-landscape after.json."
         }
       ]
     },
@@ -282,14 +296,14 @@
       "score": 5,
       "evidence": [
         {
-          "at": "history.memos-many-years.month-sheet-year-chip-tap",
-          "where": "창 (768)",
-          "observation": "「2023년」 도착 면 · 연도 머리 아래 월 이름 · 개수 한 줄이 그대로다."
+          "at": "books.nav-hidden-borrowed",
+          "where": "목록 · mobile · tablet-landscape",
+          "observation": "글자 크기 · 대비는 바뀌지 않았다(막대 글자 16px · 대비 17.06 — 측정: design/04-build/evidence/sn-09--books--nav-hidden-borrowed@mobile--after.json). 고정 막대 아래로 지나가는 행 글자가 막대 면(흰 바탕) 뒤로 가려져 겹쳐 읽히지 않는다(캡처)."
         },
         {
-          "at": "history.memos-many-years",
-          "where": "피드 (375)",
-          "observation": "변화 없음."
+          "at": "history.memos-month-jumped",
+          "where": "고정 바 아래 월 머리 · mobile",
+          "observation": "도착한 월 머리 「2025년 3월」이 바 바로 아래 y 56 에 서서 바 · 머리 글자가 겹치지 않는다 — 측정: design/04-build/evidence/a88-hist--history--memos-month-jumped@mobile-min--audit.json."
         }
       ]
     },
@@ -297,14 +311,19 @@
       "score": 5,
       "evidence": [
         {
-          "at": "history.memos-many-years.month-sheet-years",
-          "where": "창 칩 줄 폭 208 (768 · 1024)",
-          "observation": "칩이 약 2.5개 보이고 나머지는 화살표 · 가로 스크롤로 닿는다. 가장 넓은 화면에서 칩이 가장 적게 보이는 것은 창 폭 320 때문이다 — 사용자 확인 후보(notes · 지적 아님)."
+          "at": "books.nav-hidden-borrowed",
+          "where": "붙는 막대 · mobile-min",
+          "observation": "안내 줄 「다 읽고 반납하면 내 책에 남아요」가 목록과 함께 지나가(y −292) 붙는 막대가 탭 줄 44 만 남는다(.filter-bar__sticky 높이 44 · 0-13h 의 52 절약) — 측정: design/04-build/evidence/a88-bar--books--nav-hidden-borrowed@mobile-min--audit.json."
         },
         {
-          "at": "history.memos",
-          "where": "375×812",
-          "observation": "라운드 79 판정 그대로다."
+          "at": "history.memos-scrolled",
+          "where": "위 고정 합 · mobile-min",
+          "observation": "고정 상단 바 56 + 붙은 월 머리 44 = 100(바 y 0 · 월 머리 y 56) · 하단 바는 숨음(y 800) — 360×800 의 12.5%. 0-13g 의 계산과 같다 — 측정: design/04-build/evidence/sn-13--history--memos-scrolled@mobile-min--after.json."
+        },
+        {
+          "at": "history.memo-search-results-long",
+          "where": "검색 머리 · tablet-landscape",
+          "observation": "메모 찾기 중 검색 머리 높이 90 · 상단 바는 같은 자리에서 불투명도 0 으로 빠져 예산(0-10b)이 그대로다 — 측정: design/04-build/evidence/a88-hist--history--memo-search-results-long@tablet-landscape--audit.json."
         }
       ]
     },
@@ -312,14 +331,19 @@
       "score": 5,
       "evidence": [
         {
-          "at": "history.memo-search-results.month-jump-in-search",
-          "where": "검색 결과 안 먼 달 (브라우저 375 · 1024)",
-          "observation": "「메모」로 찾은 1,925개 결과 → 「찾은 메모가 있는 달」 시트 → 칩 2023 → 안 받은 달 줄 → 도착 「2023년 12월」 머리가 검색 머리 바로 아래(y 90 = 검색 머리 아래끝 90)에 붙는다. 검색어 · 개수 · 찾은 낱말 강조(29곳)가 그대로이고 「메모 찾기」 칸은 없다 — 피드와 같은 방식이다(0-10m ④ ⓒ)."
+          "at": "books.nav-hidden-borrowed",
+          "where": "목록 행 표지 · 제목 · 4크기",
+          "observation": "시나리오 전용 책이 「늦여름의 기억 / 어소율」 · 「정원사의 질문 / 채건우」 · 「하루 한 줄 습관 / 표하린」처럼 모두 다른 제목 · 저자로 서고, 표지는 목록의 다른 표지 없는 책(nav-hidden 의 「접어 둔 페이지의 지도」 · 「밑줄 긋는 오후」)과 같은 자리 모양이다. 표지 틀 폭 56 · 높이 81.2(목록 표지와 같은 400:580) — 측정: design/04-build/evidence/rv-236--books--nav-hidden-borrowed@mobile-min--audit.json. 태블릿 가로의 메타 줄도 출판사 · 연월이 줄마다 다르다(「여백 2025.01」 · 「서랍 2021.02」 · 캡처). rv-236 해결."
         },
         {
-          "at": "history.memos-many-years.month-jump-old-year",
-          "where": "피드 먼 달",
-          "observation": "라운드 80 판정 그대로다."
+          "at": "history.scrolled",
+          "where": "접힌 이전 해 연도 줄 · 4크기",
+          "observation": "2013 ~ 2022 해가 1 · 2 · 3권으로 섞이고 금액이 해마다 다르며(14,800 · 37,500 · 19,800 · 28,200원 …) 책등 색이 표지 없음 대체 6색에서 섞여 반복 무늬로 읽히지 않는다(캡처). 연도 수 · 고정 상단 바 · 줄 간격은 앞 라운드와 같다 — 측정: design/04-build/evidence/mk-01--history--scrolled@mobile--after.json."
+        },
+        {
+          "at": "books.nav-hidden",
+          "where": "하단 바 · 태블릿",
+          "observation": "768 하단 바 · 1024 사이드바는 스크롤 상태에서도 위치 · 크기가 같다(768 app-nav y 948 · 높이 76 / 1024 192×768) — 측정: design/04-build/evidence/sn-16--books--nav-hidden@tablet--after.json · design/04-build/evidence/sn-16--books--nav-hidden@tablet-landscape--after.json."
         }
       ]
     },
@@ -327,19 +351,24 @@
       "score": 5,
       "evidence": [
         {
-          "at": "history.memo-search-results.month-jump-in-search",
-          "where": "검색 결과 안 위로 이어 받기 (375 · 1024)",
-          "observation": "도착 뒤 150씩 30걸음 위로 올리며 매 걸음 8프레임 기준 줄을 쟀다 — 요청 밖 밀림 0px. 도착까지 419~876ms(탐침 클릭 · 대기 포함)."
+          "at": "books.nav-back",
+          "where": "하단 바 · mobile · mobile-min",
+          "observation": "위로 올린 자리에서 하단 바만 돌아오고(app-nav y 736 · 높이 76 → 아랫선 812) 메인 상단 바는 내려오지 않는다(y −400) — 측정: design/04-build/evidence/sn-02--books--nav-back@mobile--after.json · design/04-build/evidence/sn-02--books--nav-back@mobile-min--after.json. 숨김 · 보임 앞뒤 .shell__main 높이 812 같음(sn-04 의 clientHeight 부분)."
         },
         {
-          "at": "history.memos-many-years.month-sheet-years",
-          "where": "화살표 누르기 (768 · 1024)",
-          "observation": "오른쪽 화살표 → 칩 줄 끝(2024 · 2023 온전) · 끝 쪽 화살표는 숨는다 · 칩을 누르면 지금 위치가 옮겨 간다."
+          "at": "my.default",
+          "where": "짧은 내용 · mobile-min",
+          "observation": "내용(.screen) 높이 778 < 본문 800 이라 스크롤 여유가 196 미만 — 하단 바 늘 보임(y 724) — 측정: design/04-build/evidence/sn-06--my--default@mobile-min--after.json."
         },
         {
-          "at": "books.default.memo-first-saved-view",
-          "where": "캡처 안정성",
-          "observation": "rv-229 닫음 — 이번 capture 첫 시도 통과(관찰 유지)."
+          "at": "books.nav-hidden",
+          "where": "판정 · 얼림 · 포커스 (코드 확인)",
+          "observation": "sn-05(맨 위 근처 · 맨 끝) · sn-07(포커스 진입) · sn-10(얼림) · sn-11(앱 스크롤 · 돌아옴)은 measure 증거가 없다. 코드로만 확인했다: src/lib/navScroll.ts alwaysShown(맨 위 40 · 남은 거리 ≤ 바 높이 · 여유 < 바 + 120) · frozen(dialog · menu · 입력 포커스 · 바 안 포커스 · snackbar 행동 버튼) · scrollByApp 한 길 · focusin 에서 바 보임 · AppNav.css :not(:focus-within) 일 때만 translateY(100%) · aria-hidden · inert 없음. 실제 조작 결과는 재지 않았다(notes)."
+        },
+        {
+          "at": "register.bulk-error",
+          "where": "맨 아래 막대 · tablet · tablet-landscape",
+          "observation": "768 은 하단 바 없이 「상태 바꾸기 · 다시 시도」 막대가 맨 아래에 서고, 1024 는 사이드바가 남아 다른 화면으로 가는 길이 있다. 출구는 머리 뒤로 하나(캡처)."
         }
       ]
     },
@@ -347,14 +376,9 @@
       "score": 5,
       "evidence": [
         {
-          "at": "history.memo-search-results.month-sheet-in-search",
-          "where": "시트 제목",
-          "observation": "검색 안 시트 제목이 「찾은 메모가 있는 달」(content.json 과 같음)이다."
-        },
-        {
-          "at": "history.memos-many-years.month-sheet-years",
-          "where": "칩 낭독",
-          "observation": "앞 라운드와 같다."
+          "at": "books.nav-hidden",
+          "where": "개수 줄 · 제목",
+          "observation": "새 상태 5개는 새 문구 없이 기존 키를 재사용한다(content.json books.nav-hidden · nav-back · nav-hidden-borrowed · nav-hidden-wish 의 list-count = 「{ownership} {count}권」 · history.scrolled screen-title 「히스토리」). 캡처의 탭 · 칩 · 바 라벨이 앞 라운드와 같다. 시나리오 전용 책 이름은 모의 데이터라 문구 판정 밖(rv-236 에서 다룸)."
         }
       ]
     }
@@ -1991,7 +2015,7 @@
     },
     {
       "id": "rv-103",
-      "at": "onboarding.replay-slide-3",
+      "at": "onboarding.replay-slide-4",
       "where": "하단 「다 봤어요」 · 1·2장 위 「닫기」 → about 의 「<」",
       "dimension": "usability",
       "severity": "Major",
@@ -2000,7 +2024,7 @@
         "pyramid-3",
         "prd"
       ],
-      "observation": "다시 보기를 닫는 두 행동이 navigate(\"/about\") 로 새 history 항목을 쌓는다(OnboardingScreen.tsx leave). 장을 넘길 때 쌓은 겹침 항목은 go() 가 목록만 비우고 history 에는 /onboarding?replay=1 항목으로 남는다(router.ts go · pushOverlay). 그래서 about 으로 돌아온 뒤 「<」(AppShell goBack = history.back) · 기기 뒤로를 누르면 온보딩 1장이 다시 열리고(넘긴 장 수만큼 되풀이), 거기서 「닫기」를 누르면 about 이 또 쌓여 앱 안 조작만으로는 마이로 돌아가지 못하는 고리가 된다(mobile about 에는 하단 탭이 없음 — about.default@mobile 캡처). flows F7a 「끝나면 서비스 소개로 돌아온다」 · 다시 보기 계약 「1장에서 뒤로는 about」의 뜻(지나온 길로 돌아감)과 어긋남. 온보딩 1장에서 기기 뒤로를 한 번 더 누르면 빠질 수는 있어 Critical 은 아님 / 라운드 26 해결: router.ts leaveTo(to) — go() 가 push 때 떠나온 경로(entryFrom)를 기억, 다시 보기 닫기(OnboardingScreen leave → leaveTo(\"/about\"))는 entryFrom 이 /about 이면 n = 쌓인 겹침 칸 수(overlays.length · 1장 0 · 2장 1 · 3장 2 — useOverlayBack 두 개가 index ≥1 · ≥2 에서 한 칸씩 push) + 1(온보딩 항목) 만큼 history.go(-n) 으로 about 항목까지 되감고, popstate 한 번(pendingPops = 1)을 받은 뒤 그 about 항목을 replace 로 갱신 — 새 항목이 쌓이지 않아 about 「<」 는 마이로 감. overlays 를 먼저 비워 언마운트 정리(pushOverlay 반환 함수)가 history.back 을 더 부르지 않음. about 아닌 곳에서 들어온 경우 · 주소로 바로 연 ?replay=1(entryFrom null) · 겹침 닫는 중(pendingPops > 0)은 navigate(\"/about\", { replace: true }). 온보딩 진입 push 는 AboutScreen.tsx:23 하나뿐이라 entryFrom 은 들어올 때마다 /about 으로 새로 적힘. 빌드 증거 playwright(build-log 라운드 32 — 다 봤어요 · 1장 닫기 · 2장 닫기 → about 「<」 → /my · 기기 뒤로 3→2→1→about · 직접 주소 닫기 → about replace) 와 코드 대조 일치",
+      "observation": "다시 보기를 닫는 두 행동이 navigate(\"/about\") 로 새 history 항목을 쌓는다(OnboardingScreen.tsx leave). 장을 넘길 때 쌓은 겹침 항목은 go() 가 목록만 비우고 history 에는 /onboarding?replay=1 항목으로 남는다(router.ts go · pushOverlay). 그래서 about 으로 돌아온 뒤 「<」(AppShell goBack = history.back) · 기기 뒤로를 누르면 온보딩 1장이 다시 열리고(넘긴 장 수만큼 되풀이), 거기서 「닫기」를 누르면 about 이 또 쌓여 앱 안 조작만으로는 마이로 돌아가지 못하는 고리가 된다(mobile about 에는 하단 탭이 없음 — about.default@mobile 캡처). flows F7a 「끝나면 서비스 소개로 돌아온다」 · 다시 보기 계약 「1장에서 뒤로는 about」의 뜻(지나온 길로 돌아감)과 어긋남. 온보딩 1장에서 기기 뒤로를 한 번 더 누르면 빠질 수는 있어 Critical 은 아님 / 라운드 26 해결: router.ts leaveTo(to) — go() 가 push 때 떠나온 경로(entryFrom)를 기억, 다시 보기 닫기(OnboardingScreen leave → leaveTo(\"/about\"))는 entryFrom 이 /about 이면 n = 쌓인 겹침 칸 수(overlays.length · 1장 0 · 2장 1 · 3장 2 — useOverlayBack 두 개가 index ≥1 · ≥2 에서 한 칸씩 push) + 1(온보딩 항목) 만큼 history.go(-n) 으로 about 항목까지 되감고, popstate 한 번(pendingPops = 1)을 받은 뒤 그 about 항목을 replace 로 갱신 — 새 항목이 쌓이지 않아 about 「<」 는 마이로 감. overlays 를 먼저 비워 언마운트 정리(pushOverlay 반환 함수)가 history.back 을 더 부르지 않음. about 아닌 곳에서 들어온 경우 · 주소로 바로 연 ?replay=1(entryFrom null) · 겹침 닫는 중(pendingPops > 0)은 navigate(\"/about\", { replace: true }). 온보딩 진입 push 는 AboutScreen.tsx:23 하나뿐이라 entryFrom 은 들어올 때마다 /about 으로 새로 적힘. 빌드 증거 playwright(build-log 라운드 32 — 다 봤어요 · 1장 닫기 · 2장 닫기 → about 「<」 → /my · 기기 뒤로 3→2→1→about · 직접 주소 닫기 → about replace) 와 코드 대조 일치 (라운드 82: 상태 이름이 replay-slide-3 → replay-slide-4 로 바뀌어 at 만 옮김 · 0-11a)",
       "suggestion": "다시 보기에서 닫을 때는 새 항목을 쌓지 말고 들어온 about 항목으로 되돌아간다 — 예: 쌓인 장 항목 수 + 1 만큼 history.go(-n)(pendingPops 처리 포함) 또는 about 진입 항목을 기억해 그리로 돌아가기. 주소로 바로 연 ?replay=1(앞 항목 없음)일 때만 navigate(\"/about\", { replace: true }). 닫은 뒤 about 「<」 → 마이로 가는지 플레이라이트로 확인",
       "owner": "prototype-builder",
       "status": "resolved"
@@ -3777,73 +3801,178 @@
       "suggestion": "capture 연속 실행에서 실패할 때 그 순간 book-card-reading-no-memo 의 inert · 덮개(elementFromPoint) · 애니메이션 상태를 기록해 원인을 확인한다. 화면 결함이면 고치고, 캡처 쪽 문제면 기다릴 요소를 보강한다. 5853 단독 사용도 함께.",
       "owner": "prototype-builder",
       "status": "resolved"
+    },
+    {
+      "id": "rv-230",
+      "at": "books.memo-first-hint.memo-first-hint",
+      "where": "책 관리 창 「메모 쓰기」 줄과 그 아래 안내 (360 · 375 · 768 · 1024)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H",
+        "usability:행동유도성"
+      ],
+      "observation": "안내(Callout neutral)의 면 · 높이 · 모서리가 바로 위 「메모 쓰기」 줄과 거의 같다. 면은 둘 다 rgb(243,244,245), 모서리 10 / 12, 높이 50 / 52 안팎이다(브라우저 계산값). 그래서 안내가 「두 번째 줄」처럼 읽힌다. 규칙대로 안내를 누르면 닫히기만 하고 쓰러 가지 않으므로(0-11b), 줄로 읽고 누른 사람은 「눌렀는데 사라졌다」를 겪을 수 있다. 줄 쪽 오른쪽 끝 › 와 안내 쪽 오른쪽 끝 ✕ 가 유일한 구별이다. → 라운드 83: 해결. 안내가 Callout informative(옅은 파랑 rgb(239,246,255) · 줄은 회색 rgb(243,244,245)) + 앞 ⓘ 아이콘 + 글자 13px(t3) + 왼쪽 위 작은 꼬리 + 오른쪽 ✕ 로 바뀌었다(360 · 1024 캡처 · 브라우저 계산값). 줄(회색 면 · 문서 아이콘 · ›)과 색 · 아이콘 · 글자 크기 · 끝 표시가 모두 달라 「두 번째 줄」로 읽히지 않는다. 꼬리는 줄 왼쪽 아이콘 밑을 가리켜 「이 줄에 대한 말」로 이어 주고 어색하지 않다. 다만 면이 아주 옅어 360 에서는 꼬리가 작고 흐리게 보인다(참고).",
+      "suggestion": "안내를 줄과 다른 모양으로 둔다 — 예: 면 없이 들여쓴 글 + 왼쪽 가는 띠, 또는 줄보다 한 단계 옅은 면 · 작은 글자. 0-11b 의 「Callout 기본 면」을 바꾸는 일이라 rules-builder 판단.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-231",
+      "at": "books.memo-first-hint.memo-first-hint",
+      "where": "안내가 나타나고 사라질 때 아래 정보 줄 · 완료 영역",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:변화제시성",
+        "law:도허티 임계"
+      ],
+      "observation": "구현 담당 보고 ① 판정 — 0-11b 는 안내가 나타나고 사라질 때 아래 요소가 translateY FLIP(d5)으로 밀리고 올라온다고 정한다. 구현은 즉시 밀린다(FLIP 없음). 안내 자체의 투명도 d4 / d3 는 있다. 높이 50 정도가 한 프레임에 튀어 상태 칩을 누른 직후 아래 줄이 갑자기 내려가 보인다. 캡처는 모션을 건너뛰어 화면 근거는 없고, 코드 · 구현 보고로 판정했다. → 라운드 83: 해결. BookManagePanel.tsx:434~451 이 안내가 나타나고 사라질 때 아래 요소를 element.animate translate(밀린 높이 → 0 · --seed-duration-d5 · easing)로 옮긴다. 움직임 줄이기와 ?state= 에서는 즉시. 브라우저 탐침은 ?state= 경로라 모션이 건너뛰어져, 구현 담당의 애니메이션 4개 확인 + 코드로 판정했다.",
+      "suggestion": "0-8d 의 FLIP 방식(밀린 높이 → 0 · --seed-duration-d5 · easing)으로 정보 줄 · 삭제 · 완료 영역을 옮긴다. 움직임 줄이기는 즉시.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-232",
+      "at": "onboarding.slide-4",
+      "where": "3 · 4장 그림 (4크기)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "law:심미적 사용성 효과"
+      ],
+      "observation": "구현 담당 보고 ② + 캡처 판정. ① 4장 #cards 가 카드 3장을 한 묶음으로 넣어, 규칙 0-11a 의 「카드 최대 3개가 d1 간격으로」 차례 등장이 안 되고 한꺼번에 나타난다(브라우저: cards 그룹 하나가 0 → 1). ② 3장 메모 카드(흰 면 + 오른쪽 아래 6% 그림자)는 흰 바탕 위에서 위 · 왼쪽 가장자리가 보이지 않는다. 4장 가운데(찾은) 카드도 면 없이 줄 · 띠만 떠 있어, 1 · 2장의 「크림 면 + 둥근 틀」 그림보다 덜 닫혀 보인다. 같은 결(앱 팔레트 · 평면 2D · 글자 없음)은 맞고 모션 순서 · 시간도 맞다(아래 mo-01). → 라운드 83: 해결. 그림 v2 — 3 · 4장 모두 1장과 같은 크림 둥근 틀(#frame)에 담기고, 흰 메모 카드 · 흰 줄 카드가 크림 위에서 가장자리가 보인다. 4장 가운데(찾은) 카드는 초록 옅은 테두리로 강조된다(375 캡처). 4장 카드가 #card-1 · 2 · 3 으로 나뉘어 브라우저 재생에서 차례로 올라온다(120ms 때 투명도 0.53 · 0.00 · 0 → 200ms 0.91 · 0.78 · 0.53 → 400ms 모두 1). 이어 돋보기 → 강조가 그려진다.",
+      "suggestion": "그림 소스 담당(코디네이터 · 2d-claude)이 slide-4 의 #cards 를 카드별 하위 그룹으로 나누고, 3장 메모 카드에 옅은 테두리(또는 1 · 2장의 크림 면)를 더한다. 4장 가운데 카드는 강조 면을 둔다. 그 뒤 prototype-builder 가 카드별 지연(d1)을 연결한다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-233",
+      "at": "feedback.default",
+      "where": "입력칸 아래 설문 입구 이름 「설문 참여하기」 · mobile-min · mobile (filled 도 같음)",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:A",
+        "law:유사의 법칙"
+      ],
+      "observation": "입구 이름이 16px · 굵기 400 으로 그려진다(글자 출처 div.seed-list-item__title — 측정: design/04-build/evidence/survey-entry--feedback--default@mobile-min--after.json · design/04-build/evidence/survey-entry--feedback--filled@mobile-min--after.json). design-rules 0-12c 는 List.Title t4 · medium 으로 정했고 위계를 「입력 글 t5 > 입구 이름 t4 > 안내 t3」로 두었는데, 지금은 입구 이름이 입력 글(16px)과 같은 크기다. 원인(코드): feedback.css 22줄 선택자 [class*=\"seed-list-title\"] 가 SEED 실제 클래스 seed-list-item__title 과 맞지 않아 글자 크기 · 굵기 · nowrap 이 적용되지 않는다(my.css 16줄도 같은 선택자). 「작성 완료」와 경쟁하지는 않아 과업에는 영향이 없다. → 라운드 85: 해결. 선택자가 .feedback__survey-entry .seed-list-item__title 로 바뀌어 입구 이름 「설문 참여하기」가 14px · 굵기 500 · 높이 19 로 그려진다(360 · 375 · default · filled 같음). 입력 글 16px > 입구 이름 14px > 안내 13px 위계가 선다. 마이 이름 줄도 .my__row .seed-list-item__title 로 16px · 400 · 높이 22(규칙 t5 값) — 측정: design/04-build/evidence/survey-entry--feedback--default@mobile-min--after.json · design/04-build/evidence/survey-entry--feedback--filled@mobile-min--after.json · design/04-build/evidence/survey-entry--my--default@mobile-min--after.json. 캡처(feedback default · filled @mobile-min · @tablet · @tablet-landscape)에서도 이름이 안내보다 진하고 조금 크게 보이고, 「작성 완료」와 경쟁하지 않는다.",
+      "suggestion": "선택자를 .seed-list-item__title(또는 List.Title 에 className)로 바꿔 0-12c 값(t4 · medium · nowrap)이 실제로 적용되게 한다. my.css 의 같은 선택자도 함께 고친다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-234",
+      "at": "my.default",
+      "where": "「서비스 · 약관」 묶음 설문 입구 줄 · 360 · 375 · 768 · 1024",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:C",
+        "law:유사의 법칙"
+      ],
+      "observation": "설문 입구 줄 높이 58, 바로 위 의견 남기기 줄 56(오른쪽 표시 y 570 → 628 · 줄 윗선 607 — 측정: design/04-build/evidence/survey-entry--my--default@mobile-min--after.json · 다른 세 크기 after.json 도 58). 0-12b 는 위아래 x2 × 2 + 이름 줄 t5 줄 높이 22 + 설명 18 = 56 으로 다른 줄과 같은 높이로 서게 정했고 0-12d 가 「다른 줄과 높이가 같은지」를 재도록 했다. 이름 줄 줄 높이가 22 가 아니라 SEED 기본 값으로 잡힌 것으로 보인다(build-log 라운드 86 의 빌더 메모와 같다 · 위 rv-233 과 같은 선택자 문제 가능성). 눈으로는 거의 드러나지 않는다. → 라운드 85: 해결. 사용자 결정 A안으로 설명 줄을 빼고 오른쪽에 값 「약 8분」을 둔 한 줄 줄이 되어, 설문 입구 줄 높이 56 = 바로 위 의견 남기기 줄 56(차이 0 · 360 · 375 · 768 · 1024 모두). 값 13px · 높이 18 · 한 줄 · 외부 링크 표시 x = 의견 남기기 › x(360: 311 · 375: 326 · 768: 639 · 1024: 967 · 차이 0). 줄 · 이름 · 값 · 표시의 세로 가운데가 모두 같다(360: 줄 607 + 28 = 635 · 이름 624 + 11 · 값 626 + 9 · 표시 627 + 8) — 측정: design/04-build/evidence/survey-entry--my--default@mobile-min--after.json 외 my--default@mobile · @tablet · @tablet-landscape after.json.",
+      "suggestion": "이름 줄 line-height 를 --seed-line-height-t5 로 맞춰 줄 높이 56 을 measure 로 확인한다. 규칙을 58 로 바꾸는 쪽을 고르면 rules-builder 가 0-12b 값을 고친다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-235",
+      "at": "feedback.filled",
+      "where": "입력칸 아래 설문 안내 · 입구 · mobile-min · mobile",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:C",
+        "usability:예측가능성"
+      ],
+      "observation": "default → filled 에서 설문 안내 y 377 → 358 · 입구 y 403 → 384 로 19 올라간다(측정: design/04-build/evidence/survey-entry--feedback--default@mobile-min--after.json · design/04-build/evidence/survey-entry--feedback--filled@mobile-min--after.json · 375 도 같은 값). 첫 글자를 쓰는 순간 입력칸 아래 도움말 줄 「내용을 입력하면 작성 완료를 누를 수 있어요」가 사라지면서 그 아래 설문 묶음이 튄다. 0-12c 는 default · filled 를 「같은 자리 · 같은 문구」로 정했다. 사용자 시선은 입력칸에 있어 과업 영향은 작다. → 라운드 85: 해결. 규칙 0-12c 「도움말 줄 자리 유지」(G3 2026-12-05T16:16 · 자리 19)대로 filled 에서도 입력 아래 줄이 y 334 · 높이 19 로 남아, 설문 안내 y 377 · 입구 y 403 이 default · filled 에서 같다(360 · 375 모두 변화 0) — 측정: design/04-build/evidence/survey-entry--feedback--default@mobile-min--after.json · design/04-build/evidence/survey-entry--feedback--filled@mobile-min--after.json · feedback default · filled @mobile after.json. 캡처 feedback--filled@mobile-min · @tablet 에서도 도움말이 빠진 자리가 비어 있고 설문 묶음이 같은 높이에 있다.",
+      "suggestion": "도움말 줄 자리를 filled 에서도 비워 두거나(높이 유지 · 1-14 아래 줄 「상태가 바뀌어도 높이가 변하지 않는다」와 같은 방식) 0-12c 의 「같은 자리」를 「입력 블록 뒤 순서」로 고쳐 적는다 — 어느 쪽인지 규칙이 먼저 정한다.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-236",
+      "at": "books.nav-hidden-borrowed",
+      "where": "목록 행 표지 · 제목 · 저자 (nav-hidden-borrowed · nav-hidden-wish · history.scrolled · 4크기)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "law:심미적 사용성 효과"
+      ],
+      "observation": "스크롤 확인용 시나리오 책이 표지와 다른 이름으로 그려진다. 빌린 책 18권이 모두 「작은 습관의 과학」 표지인데 제목은 「스크롤 확인용 책 1 ~ 17」 · 저자 「확인 N」, 사고 싶은 책은 「생각의 정원」 표지에 같은 이름 · 22,000원이 반복된다(src/mocks/scenarios.ts navPad). history.scrolled 도 2013 ~ 2022 해마다 「1권 · 16,000원」이 같은 빨간 책등으로 반복된다(historyPad). 화면 동작(스크롤 · 고정 · 숨김) 판정에는 영향이 없고 사용자가 실제로 보는 데이터도 아니다. 다만 이 캡처가 기록 · 영상 소재로 쓰일 때 임시 화면처럼 보인다(quality-bar 「초안도 최상급」). [라운드 87 해결] 시나리오 전용 책이 서로 다른 24권 풀(제목 · 저자 · 값 · 출판사 · 출간 연월이 모두 다름 · 「확인용」 같은 말 없음)에서 오고, 표지는 표지 없음 자리 모양(같은 크기 · 왼쪽 책등 띠 · 책 윤곽 아이콘)으로 그려져 제목과 어긋나는 표지가 없다. history.scrolled 는 해마다 1 ~ 3권 · 금액이 해마다 다르고(13,000 ~ 48,600원) 책등 색도 섞인다(4크기 캡처).",
+      "suggestion": "시나리오 전용 책을 기존 표지 세트에서 돌려 쓰되 표지와 같은 제목 · 저자 · 출판사를 붙이고(제목에 「확인용」 같은 말 없이), 가격 · 해마다 권수를 조금씩 다르게 둔다. 상태 정의(18권 이상 · 스크롤 여유 ≥ 196)는 그대로.",
+      "owner": "prototype-builder",
+      "status": "resolved"
     }
   ],
   "fixedChecks": [
     {
       "id": "qb-01",
-      "at": "history.memos-many-years.month-sheet-years",
+      "at": "books.nav-hidden-borrowed",
       "result": "보임",
-      "observation": "768 · 1024 칩 줄 겹침이 사라졌다. 4크기 새 칸에 임시처럼 보이는 요소가 없다.",
+      "observation": "수정 대상 5상태(books nav-hidden · nav-back · nav-hidden-borrowed · nav-hidden-wish · history scrolled)를 열었다(nav-hidden-borrowed@mobile · @mobile-min · @tablet-landscape · nav-hidden-wish@mobile · @tablet · nav-hidden@mobile-min · nav-back@mobile · history scrolled@mobile · @mobile-min · @tablet). 「스크롤 확인용 책 N」 · 「확인 N」 · 같은 표지 반복이 사라졌고, 제목 · 저자 · 값 · 출판사가 줄마다 다르다. 표지 없는 줄은 기본 브라우저 모양이나 빈 박스가 아니라 design-rules 의 표지 없음 자리 모양(책등 띠 + 책 윤곽)이라 임시 화면으로 읽히지 않는다. 빌린 책 탭은 한 화면이 거의 표지 없음 자리로 채워져 기본 목록보다 단조롭지만, 실제 사용자에게도 생길 수 있는 모습이고 정렬 · 간격은 다른 줄과 같다. 붙는 막대 · 고정 상단 바 · 하단 바 모양은 앞 라운드와 같다.",
       "finding": null
     },
     {
       "id": "qb-02",
-      "at": "history.memos-many-years.month-sheet-years",
+      "at": "register.bulk-error",
       "result": "보임",
-      "observation": "초록 · 빨강 쓰임에 변화가 없다.",
+      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] 초록은 하단 바 · 사이드바 등록 원과 화면의 주 행동(bulk-error 「다시 시도」 · already-registered 「상태 확인하기」)에만 있다. 선택 탭 · 스위치 · 칩 「전체」 · 패널 소유 상태 선택은 진한 중립. 빨강은 패널 「삭제」뿐. 이번 라운드에 새 색 쓰임 없음.",
       "finding": null
     },
     {
       "id": "qb-03",
-      "at": "history.memos-many-years",
+      "at": "books.nav-hidden-borrowed",
       "result": "보임",
-      "observation": "표지 자리 그대로다.",
+      "observation": "시나리오 책의 표지 없음 자리가 표지와 같은 틀(폭 56 · 높이 81.2 = 400:580)이다 — 측정: design/04-build/evidence/rv-236--books--nav-hidden-borrowed@mobile-min--audit.json. 면(rgb(243, 244, 245))과 흰 바탕(rgb(255, 255, 255))의 면 대비는 1.1:1 로 낮지만, 같은 측정의 틀 안쪽 선 · 왼쪽 책등 띠 · 가운데 책 윤곽 아이콘(글자색 rgb(134, 139, 148))이 있어 캡처에서 자리 모양이 바탕과 구분된다(375 · 360 · 768 · 1024). design-rules 7절 「표지 없는 자리」 정의(면 bg-neutral-weak · 안쪽 1px · 책등 띠 · 아이콘 · 그림자 없음)와 같다. 구현 보고의 「대표색」은 목록 표지가 아니라 히스토리 책등 색(coverColor)에만 쓰인다 — 목록은 회색 자리 모양(캡처). 흰 표지(고요한 시간에 대하여 · 느리게 걷는 법)도 nav-hidden@mobile-min 에서 그림자 · 선으로 구분된다.",
       "finding": null
     },
     {
       "id": "qb-04",
-      "at": "history.memos-many-years",
+      "at": "books.nav-hidden",
       "result": "보임",
-      "observation": "로딩 · 오류 · 이동 실패 · 위로 이어 받기 자리표시/실패 줄(코드)이 앞 라운드와 같다.",
+      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] 검수 칸 248(앞 라운드 243 + 새 상태 5) 모두 캡처가 있다. 새 상태는 데이터가 있는 스크롤 모습이고, books · history · register 의 loading(스켈레톤) · empty · error(다시 시도) 캡처는 그대로 있다. 빈 · 짧은 목록은 0-13b 대로 하단 바 늘 보임(my.default@mobile-min 측정 — sn-06).",
       "finding": null
     },
     {
       "id": "qb-05",
-      "at": "history.memo-search-results",
+      "at": "books.nav-hidden-wish",
       "result": "보임",
-      "observation": "「메모 1,925개」 쉼표 · 라벨이 붙는다.",
+      "observation": "사고 싶은 책 값 「14,600원」 · 「16,800원」 · 「17,200원」 · 「12,500원」 등 줄마다 다르고 쉼표 · 단위가 붙으며 오른쪽 끝선이 맞는다(nav-hidden-wish@tablet). 히스토리 연도 줄 「64,300원」 · 「28,500원」 · 「14,800원」 … 「15,900원」과 「4권」 · 「3권」 · 「1권」이 라벨 붙은 채 오른쪽 끝선이 맞는다(history.scrolled 4크기).",
       "finding": null
     },
     {
       "id": "as-01",
-      "at": "history.memos-many-years",
+      "at": "books.nav-hidden",
       "result": "보임",
-      "observation": "새 그림 소스가 없다.",
+      "observation": "이번 라운드 새 그래픽 파일 없음 — 바뀐 파일은 src/mocks/scenarios.ts · src/mocks/data/db.ts 뿐이고 추가 줄에 /assets/ · http 가 없다(coverUrl: null). 기존 표지(밤의 도서관 · 오래된 별의 노래 · 생각의 정원 등)가 캡처에서 깨짐 · 늘어짐 · 흐림 없이 보인다.",
       "finding": null
     },
     {
       "id": "mo-01",
-      "at": "history.memos-many-years.month-sheet-years",
+      "at": "books.nav-hidden",
       "result": "보임",
-      "observation": "화살표 칸 분리에 새 모션 값이 없다. 칩 줄 스크롤 · 눌림은 앞 라운드 토큰 그대로다.",
+      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] 0-13d 필수 모션이 코드에 있고 SEED 토큰만 쓴다: AppNav.css 숨김 transform translateY(100%) var(--seed-duration-d4) var(--seed-timing-function-exit) · 나타남 var(--seed-duration-d5) var(--seed-timing-function-enter) · StickyActionBar.css 같은 시간 · 곡선으로 위치만 · base.css 토스트 영역 transform 따라가기 · history.css 붙은 선 opacity d3 easing · BookFilterBar.css 안내 줄 나감 opacity d3 exit. 추가 줄에 직접 ms · cubic-bezier 0. 실제 재생 시간은 재지 않았다(build-log 자체 확인만).",
       "finding": null
     },
     {
       "id": "mo-02",
-      "at": "history.memos-many-years.month-sheet-year-chip-tap",
+      "at": "books.nav-hidden",
       "result": "보임",
-      "observation": "reduced-motion 처리가 그대로 있다.",
+      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] prefers-reduced-motion: reduce 에서 하단 바(AppNav.css .app-nav transition none) · 아래 고정 막대(StickyActionBar.css) · 토스트 영역(base.css) 모두 transition none — 미끄러짐 없이 바로. 앱 스크롤 부드러움도 motionOff() 면 건너뛴다(navScroll.ts scrollByApp).",
       "finding": null
     },
     {
       "id": "mo-03",
-      "at": "history.memos-many-years.month-sheet-years",
+      "at": "books.nav-hidden",
       "result": "보임",
-      "observation": "화살표는 마우스 · 터치용 보조 단추다(aria-hidden · tabIndex -1 · 누르면 그쪽 끝으로 이동 · 끝 쪽은 숨김). 키보드는 칩 자체가 탭 순서에 있다. 칩은 SEED ActionChip 이다.",
+      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] 하단 바 항목 :active(scale 0.94 · 등록 원 bg-brand-solid-pressed) · :focus-visible(stroke-focus-ring) 정의 그대로이고, 숨은 바에 포커스가 들어오면 :not(:focus-within) 조건이 풀려 바로 나타난다(AppNav.css) — aria-hidden · inert · visibility 를 쓰지 않는다. 탭 · 칩 · 스위치 · 「상태 적용」(bulk-select 비활성 회색 · 캡처) · 「다시 시도」 · 「상태 바꾸기」 상태 구분이 캡처에 보인다.",
       "finding": null
     }
   ],
   "verdict": "PASS",
-  "notes": "라운드 81 — 달 목록 연도 칩 수정 1/3 재검수(빌드 라운드 83). 코드 해시 = 캡처 해시 sha256:bb37d5c8dc2791da69634739301c8b7aad739dd8cfd6626f084f0905107a8838(code-hash.mjs 재계산 일치) · 933장 · 검수 칸 239. 앞 라운드: design/05-review/history/review-r80.json. 「빠르게」 → 바뀐 칩 줄 캡처 2장 + 브라우저 탐침(scratchpad probe14.mjs · 읽기 전용)으로 판정했다.\n[검색 결과 안 그 달부터 받기 · 지난 라운드에 못 본 것] 확인함 — 위 consistency · usability 근거.\n[사용자 확인 후보 · 지적 아님] 768 · 1024 가운데 창(320)의 칩 줄은 폭 208 이라 4년이면 약 2.5칩만 보이고, 360 · 375 바닥 시트(4칩 모두)보다 적다. 창 폭이나 칩 여백을 늘려 넓은 화면에서 다 보이게 할지는 rules-builder · 사용자 판단이다.\n[rv-229 관찰] 다음 capture 에서 books.default.memo-first-saved-view 가 다시 click 시간 초과로 실패하면 rv-229 를 다시 연다.\n[판정] rv-228 · rv-229 resolved · 새 지적 없음 · 모든 차원 5 → PASS."
+  "notes": "라운드 87 — fix 재검수(브랜치 mock-data-r1 · rv-236 시나리오 모의 데이터). 코드 해시 = 캡처 해시 sha256:16ce712da2ccd54d3693039e7247294e955693a7f49491543cde9ccc5c1c143e(code-hash.mjs 재계산 일치) · 검수 칸 248(앞 라운드와 같음). 바뀐 파일은 src/mocks/scenarios.ts · src/mocks/data/db.ts(FALLBACK_COLORS export)뿐 — 화면 코드 · CSS · content.json · 규칙 그대로(git diff HEAD -- src). 앞 라운드: design/05-review/history/review-r86.json.\n[본 방법] books nav-hidden-borrowed@mobile · @mobile-min · @tablet-landscape · nav-hidden-wish@mobile · @tablet · nav-hidden@mobile-min · nav-back@mobile · history scrolled@mobile · @mobile-min · @tablet 를 열었다. 다른 칸은 코드 변경이 모의 데이터에 한정되어 해시 · 범위만 맞췄다.\n[측정] 구현 증거 mk-01--*--after.json 5건(mobile · 코드 해시 현재와 같음)은 sn 측정과 같은 선택자 · 자리다(app-nav y 812 숨음 · nav-back y 736 · .hist__head y 0). 검수에서 rv-236--books--nav-hidden-borrowed@mobile-min--audit.json 1건(표지 틀 · 표지 없음 자리)을 더 쟀다.\n[표지 판단] 기존 표지 그림에는 제목이 박혀 있어 다른 제목에 붙이면 어긋난다는 구현 판단에 동의한다. 표지 없음 자리 모양은 design-rules 에 정의된 디자인된 자리이고 qb-03 · qb-01 을 지킨다. 다만 빌린 책 탭 한 화면이 표지 없음 자리로 채워지는 것은 기록 · 영상 소재로는 단조로울 수 있다 — 지적으로 올리지 않았고, 소재로 쓸 때는 기본 상태 캡처를 쓰는 편이 낫다.\n[판정] rv-236 resolved · 새 지적 없음 · 미해결 Critical 0 · Major 0 · Minor 0 · 6차원 모두 5 → PASS."
 }

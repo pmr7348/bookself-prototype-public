@@ -26,6 +26,7 @@ import { draftStore } from "../../lib/memoDraft";
 import { useToast } from "../../app/ToastProvider";
 import { PanelIdleBody, PanelSkeletonBody } from "../_shared/PanelSlots";
 import { useBookManage, type GoTarget, type ManageEvent } from "../_shared/useBookManage";
+import { resetListToTop, scrollByApp, showNav, startNavHidden } from "../../lib/navScroll";
 import "./books.css";
 import { ReadingComposition } from "./ReadingComposition";
 import { StateIllustration } from "../../components/custom/StateIllustration/StateIllustration";
@@ -64,7 +65,7 @@ const scrollerOf = (el: HTMLElement): HTMLElement | null => {
 /** 저장된 탭이 옛 「읽는 책」이면 내 책으로 */
 const ownTabOf = (tab: TabId): OwnTab => (tab === "reading" ? "own" : tab);
 
-type Load = { status: "loading" } | { status: "error" } | { status: "ok"; scrolled: boolean };
+type Load = { status: "loading" } | { status: "error" } | { status: "ok"; scrolled: boolean; scrollAt?: number; navHidden?: boolean };
 
 /** 고른 보기를 기억한다 (목록이 기본) */
 const storedView = (): View => {
@@ -172,7 +173,7 @@ export default function BooksScreen() {
         // 다른 화면의 토스트 행동으로 옮겨 온 책은 강조한다
         const flashed = takeFlash("highlight");
         if (flashed) setHl({ id: flashed, via: "entry" });
-        setLoad({ status: "ok", scrolled: res.view.scrolled });
+        setLoad({ status: "ok", scrolled: res.view.scrolled, scrollAt: res.view.scrollAt, navHidden: res.view.navHidden });
       })
       .catch(() => setLoad({ status: "error" }));
   }, []);
@@ -281,9 +282,16 @@ export default function BooksScreen() {
 
   const ok = load.status === "ok";
   // 스크롤 위치 복원(books.scrolled) — 막대는 숨지 않고 붙은 채 보인다
-  const restoreAt = ok && returned.current ? returned.current.scroll : ok && load.scrolled ? SCROLLED_AT : null;
+  const restoreAt = ok && returned.current ? returned.current.scroll : ok && load.scrollAt !== undefined ? load.scrollAt : ok && load.scrolled ? SCROLLED_AT : null;
   useEffect(() => {
-    if (restoreAt !== null && mainRef.current) mainRef.current.scrollTop = restoreAt;
+    const main = mainRef.current;
+    if (restoreAt === null || !main) return;
+    // 자리를 되찾는 것은 앱이 한 스크롤이다 — 하단 바는 보임(pc-239) · 시나리오가 숨긴 채 열라고 하면 숨긴 채 (nav-hidden 계열 · design-rules 0-13e)
+    scrollByApp(main, () => {
+      main.scrollTop = restoreAt;
+    });
+    if (ok && load.navHidden && !returned.current) startNavHidden(true);
+    else showNav();
   }, [restoreAt]);
 
   const inThisTab = books.filter((b) => inTab(b, tab));
@@ -333,6 +341,7 @@ export default function BooksScreen() {
   const firstNoOneLinerId = shownList.find((b) => !taken.has(b.id) && b.ownership === "own" && canRate(b) && !currentOneLiner(b))?.id;
   const firstPastOneLinerId = shownList.find((b) => !taken.has(b.id) && pastOneLiner(b))?.id;
   // 메모 창 줄 · 확인 창 · 사고 싶은 책 토스트를 여는 표지들 (design-rules 1-15 · 메모 모의 책은 사고 싶은 책 토스트 변형을 보인다)
+  const unreadId = useRef<string | null>(null);
   const memoCards = new Map<string, string>();
   {
     // 메모 모의 책 = 종이책 · 평가 없음 · 한 줄 평 없음인 읽는 중 책 (rv-174 · 형식은 늘 지울 값으로 센다)
@@ -343,6 +352,13 @@ export default function BooksScreen() {
     };
     const drafts = (b: Book) => draftStore.hasAny(b.id);
     const writable = (b: Book) => b.ownership === "own" && b.status === "reading" && noValues(b);
+    // 읽기 전 내 책 · 메모 0개 — 메모 첫 안내를 보이는 카드. 읽는 중으로 바꾼 뒤에도 같은 카드를 가리킨다(상태가 바뀌어도 testid 는 그대로 · pc-223)
+    if (unreadId.current) memoCards.set(unreadId.current, "book-card-unread");
+    else {
+      pick("book-card-unread", (b) => b.ownership === "own" && b.status === "before" && b.format === "paper" && !b.rating && !b.oneLiner && !b.memoCount && !drafts(b));
+      const u = [...memoCards].find(([, v]) => v === "book-card-unread")?.[0];
+      if (u) unreadId.current = u;
+    }
     pick("book-card-memos", (b) => writable(b) && (b.memoCount ?? 0) > 0 && !drafts(b));
     pick("book-card-memos-draft", (b) => writable(b) && (b.memoCount ?? 0) > 0 && drafts(b));
     pick("book-card-reading-no-memo", (b) => writable(b) && !b.memoCount && !drafts(b));
@@ -444,7 +460,8 @@ export default function BooksScreen() {
       }
       const to = sc.scrollTop + (r.top - top);
       if (motionOff()) {
-        sc.scrollTo({ top: to, behavior: "auto" });
+        const target = sc;
+        scrollByApp(target, () => target.scrollTo({ top: to, behavior: "auto" }));
         window.requestAnimationFrame(light);
         return;
       }
@@ -458,7 +475,7 @@ export default function BooksScreen() {
       target.addEventListener("scrollend", done, { once: true });
       // scrollend 를 지원하지 않는 곳 · 이미 끝에 닿아 움직이지 않는 경우 — 스크롤 시작 뒤 d6 에 시작
       fallback = window.setTimeout(done, tokenMs("--seed-duration-d6", 300) * 2);
-      target.scrollTo({ top: to, behavior: "smooth" });
+      scrollByApp(target, () => target.scrollTo({ top: to, behavior: "smooth" }), { smooth: true });
     }, wait);
     return () => {
       alive = false;
@@ -481,6 +498,8 @@ export default function BooksScreen() {
     setHl(null);
     setTabRaw(next);
     setFilter(null);
+    // 탭을 바꾸면 목록은 모션 없이 맨 위에서 시작하고 하단 바는 보인다 (design-rules 0-13b 첫 상태)
+    resetListToTop(mainRef.current);
     // 사고 싶은 책 탭으로 가면 토글은 숨으면서 꺼진 채 돌아온다(보이지 않는 필터가 남지 않게)
     if (next === "wish") setRecordOn(false);
     void api.saveView({ tab: next, filter: null });
@@ -490,12 +509,14 @@ export default function BooksScreen() {
     changeRecord(false);
   };
   const changeRecord = (next: boolean) => {
+    resetListToTop(mainRef.current);
     focusRef.current = null;
     setLit(null);
     setHl(null);
     setRecordOn(next);
   };
   const changeFilter = (next: FilterId | null) => {
+    resetListToTop(mainRef.current);
     focusRef.current = null;
     setLit(null);
     setHl(null);
@@ -506,6 +527,7 @@ export default function BooksScreen() {
   // 보기 바꾸기 — 바뀌기 전 표지 위치를 적어 두고, 바뀐 뒤 표지가 옛 자리에서 새 자리로 옮겨 간다 (transform 만 · d6 · easing). 움직임 줄이기면 건너뜀
   const changeView = (next: View) => {
     if (next === view) return;
+    resetListToTop(mainRef.current);
     const root = listRef.current;
     if (root && !motionOff()) {
       const m = new Map<string, DOMRect>();
@@ -756,11 +778,11 @@ export default function BooksScreen() {
   const showPanel = panelMode && !single && !idleKind && ok && !!manage.book;
   return (
     <AppShell current="books" mainRef={mainRef}>
-      <div className="books" data-panel={panelMode && !single ? "" : undefined} data-single={single ? "" : undefined} data-reading={readingMode ? "" : undefined} data-composition={readingMode && load.status === "ok" && shownList.some((b) => b.ownership === "borrowed") ? "" : undefined} data-leaving={leaving ? "" : undefined} style={{ "--books-count": list.length } as CSSProperties}>
+      <div className="books" data-tab={tab} data-panel={panelMode && !single ? "" : undefined} data-single={single ? "" : undefined} data-reading={readingMode ? "" : undefined} data-composition={readingMode && load.status === "ok" && shownList.some((b) => b.ownership === "borrowed") ? "" : undefined} data-leaving={leaving ? "" : undefined} style={{ "--books-count": list.length } as CSSProperties}>
         <div className="books__col">
           <h1 className="sr-only">{t("common.nav.books")}</h1>
           {head}
-          {!readingMode && <BookFilterBar tab={tab} onTab={setTab} filter={filter} onFilter={changeFilter} recordOn={recordActive} headHidden={headHidden} onRecordOff={() => changeRecord(false)} slot={load.status === "loading" ? "loading" : ok && books.length > 0 ? "ready" : "none"} hasChips={ok && tab === "own" && books.length > 0 && inThisTab.length > 0} onBorrowedGuide={() => { setTabRaw("own"); setFilter("read_not_owned"); void api.saveView({ tab: "own", filter: "read_not_owned" }); }} />}
+          {!readingMode && <BookFilterBar tab={tab} onTab={setTab} filter={filter} onFilter={changeFilter} recordOn={recordActive} headHidden={headHidden} onRecordOff={() => changeRecord(false)} slot={load.status === "loading" ? "loading" : ok && books.length > 0 ? "ready" : "none"} hasChips={ok && tab === "own" && books.length > 0 && inThisTab.length > 0} onBorrowedGuide={() => { resetListToTop(mainRef.current); setTabRaw("own"); setFilter("read_not_owned"); void api.saveView({ tab: "own", filter: "read_not_owned" }); }} />}
           {content}
         </div>
         {showPanel && manage.book && (

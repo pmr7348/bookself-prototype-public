@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "sn-16",
+  "phase": "after",
+  "screen": "books",
+  "state": "nav-hidden",
+  "overlay": null,
+  "url": "/books?state=nav-hidden",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:5be40a1b6adba9ffa505f53dcdd48c115a6dafb8ca2fd672cfe92318fe8f5bc4",
+  "measuredAt": "2026-12-05T12:17:22.218Z",
+  "screenshot": "design/04-build/evidence/sn-16--books--nav-hidden@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"app-nav\"]",
+      "index": 0,
+      "tag": "nav.app-nav",
+      "text": "책 검색 등록 히스토리 마이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 948,
+        "width": 768,
+        "height": 76
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.app-nav__label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 986
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 772,
+            "y": 986
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"book-filter-bar\"]",
+      "index": 0,
+      "tag": "div.filter-bar",
+      "text": "내 책 빌린 책 사고 싶은 책 전체 읽기 전 읽는 중 읽음 없지만 읽음",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 0,
+        "width": 376,
+        "height": 88
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button#tabs:own:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.filter-bar__sticky"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 44
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 44
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

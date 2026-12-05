@@ -61,3 +61,10 @@
 .filter-bar__sticky { margin-inline: calc(50% - 50vw); }
 /* 768~: 막대 배경이 선택 행 면(양옆 x2 바깥)까지 덮는다 — 안쪽 내용은 같은 자리 */
 @media (min-width: 768px) { .filter-bar__sticky { margin-inline: calc(var(--seed-dimension-x2) * -1); padding-inline: var(--seed-dimension-x2); } }
+/* 막대는 탭 줄만(빌린 책 · 사고 싶은 책) — 아래 여백 없음 · 탭 바닥선이 막대 맨 아래라 붙는 선을 켜지 않는다 (design-rules 0-13h) */
+.sticky-head.filter-bar__sticky--tabs { padding-bottom: 0; }
+/* 안내 줄 — 막대 밖 흐름 안 · 슬롯 높이 x9 · 위 x2 · 아래 x2 (맨 위에서 [탭 줄 + 슬롯] 합 96 이 세 탭이 같다) · 위로 올려도 내려오지 않는다 */
+.filter-bar__guide { margin-block: var(--seed-dimension-x2); transition: opacity var(--seed-duration-d3) var(--seed-timing-function-exit); }
+.filter-bar__guide[data-leaving] { opacity: 0; }
+/* 막대 안 줄은 막대가 맡던 좌우 풀폭을 쓰지 않는다 — 안내 줄은 열 안(.books 안 여백 x4)이라 글 시작은 칩 줄 첫 칩과 같은 기준선이 되게 안 여백을 더하지 않는다 */
+.filter-bar__guide .tab-guide { padding-inline: 0; }

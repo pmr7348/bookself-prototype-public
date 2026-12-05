@@ -124,7 +124,9 @@ html[data-instant] .books__panel, html[data-instant] .hist__panel { animation-du
    스크롤하는 곳은 앱 셸 본문(.shell__main) 이라 같은 값을 둘 다에 건다 */
 :root { --op-feed-sticky-h: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); }
 /* 글자 크게(150%)에서는 t4 줄 높이 + x4 가 44 보다 커져 월 머리 상자가 따라 커진다(design-rules 0-10e · max) — 변수 정의는 calc 만 허용이라 max() 는 쓰는 곳에서 한다 */
-:root:has(.memo-feed), .shell__main:has(.memo-feed) { scroll-padding-top: calc(max(var(--op-feed-sticky-h), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))) + var(--seed-dimension-x2)); }
+/* 히스토리 — 고정 상단 바(--op-history-bar-h) 아래에서 잰다 (design-rules 0-13g): 등록 기록 보기 = 바 + x2 · 메모 보기 = 바 + 월 머리 + x2 · 검색 중은 검색 머리가 바 자리를 포함하므로 아래 식 그대로 */
+.shell__main:has(.hist__bar) { scroll-padding-top: calc(var(--op-history-bar-h) + var(--seed-dimension-x2)); }
+:root:has(.memo-feed), .shell__main:has(.memo-feed) { scroll-padding-top: calc(var(--op-history-bar-h) + max(var(--op-feed-sticky-h), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))) + var(--seed-dimension-x2)); }
 /* 메모 찾기 — 검색 머리(검색 줄 56 + 「메모 n개」 칸 t3 줄 높이 + x4 = 90)의 높이. 검색 중 월 머리는 이 아래에 붙고 scroll-padding-top 은 그 위에 월 머리 + x2 를 더한다 (design-rules 0-10b · 0-10h) */
 :root { --op-search-head-h: calc(var(--seed-dimension-x14) + var(--seed-line-height-t3) + var(--seed-dimension-x4)); }
 :root:has(.memo-feed--search), .shell__main:has(.memo-feed--search) { scroll-padding-top: calc(var(--op-search-head-h) + max(var(--op-feed-sticky-h), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))) + var(--seed-dimension-x2)); }
@@ -167,3 +169,36 @@ aside.panel-idle, .panel-idle-sk, .panel-sk { padding-inline: var(--op-container
 :is(.seed-action-button--variant_neutralOutline, .seed-action-button--variant_brandOutline).seed-action-button--size_medium::after { inset-block: calc(var(--seed-dimension-x0_5) * -1 - 1px); }
 :is(.seed-action-button--variant_neutralOutline, .seed-action-button--variant_brandOutline).seed-action-button--size_small::after { inset-block: calc(var(--seed-dimension-x1) * -1 - 1px); }
 :is(.seed-action-button--variant_neutralOutline, .seed-action-button--variant_brandOutline).seed-action-button--size_xsmall::after { inset-block: calc(var(--seed-dimension-x1_5) * -1 - 1px); }
+
+/* ═════════ 스크롤 내비게이션 (design-rules 0-13) ═════════ */
+/* 새 앱 변수 셋 — SEED 토큰 + calc 만 (0-13k). 하단 바 높이 = 1-2 탭바 높이 식(위 여백 + 아이콘 칸 + 간격 + 라벨 줄 + 아래 여백 + 안전 영역) · 막대 높이 상한 · 책 막대 높이 */
+:root {
+  --op-nav-h: calc(var(--seed-dimension-x1_5) + var(--seed-dimension-x10) + var(--seed-dimension-x1) + var(--seed-dimension-x0_5) + var(--seed-line-height-t1) + var(--seed-dimension-x2) + var(--seed-safe-area-bottom));
+  --op-history-bar-h: var(--seed-dimension-x14);
+  /* 내 책 = 탭 줄 + x2 + 칩 줄 x9 + x2 = 96 · 빌린 책 · 사고 싶은 책 = 탭 줄만(안내 줄은 막대 밖) = 44 */
+  --op-filter-bar-h: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1) + var(--seed-dimension-x2) + var(--seed-dimension-x9) + var(--seed-dimension-x2));
+}
+.books[data-tab="borrowed"], .books[data-tab="wish"] { --op-filter-bar-h: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); }
+.books { scroll-margin-top: 0; }
+/* 책 행 · 카드가 포커스 · 이동으로 막대 밑에 깔리지 않는다 — 막대 높이 + x4 (0-13h) */
+.books :is(.book-card, .grid-card, [data-card]) { scroll-margin-top: calc(var(--op-filter-bar-h) + var(--seed-dimension-x4)); }
+
+/* 모바일(< 768): 하단 바는 본문 위로 얹힌다 — 본문은 늘 화면 전체 높이라 바가 숨고 나타나도 clientHeight · scrollHeight · scrollTop 이 바뀌지 않는다 (0-13a 불변식) */
+@media (max-width: 767px) {
+  .shell__main--navbar { padding-bottom: calc(var(--op-nav-h) + var(--seed-dimension-x6)); scroll-padding-bottom: calc(var(--op-nav-h) + var(--seed-dimension-x4)); }
+  /* 아래 고정 막대가 마지막이면 본문 끝 여백은 막대가 맡는다 */
+  .shell__main--navbar:has(> .sticky-action[data-above-nav]) { padding-bottom: 0; }
+  /* 토스트 영역은 하단 바를 따라 위치만 움직인다(transform · 숨김 d4 exit · 나타남 d5 enter) — 영역 offset 은 SEED 가 바 높이로 정한다 */
+  :root .seed-snackbar-region { transition-property: bottom, transform; transition-duration: var(--seed-duration-d4), var(--seed-duration-d5); transition-timing-function: var(--seed-timing-function-easing), var(--seed-timing-function-enter); }
+  :root[data-nav-hidden="true"] .seed-snackbar-region { transform: translateY(var(--op-nav-h)); transition-duration: var(--seed-duration-d4), var(--seed-duration-d4); transition-timing-function: var(--seed-timing-function-easing), var(--seed-timing-function-exit); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root .seed-snackbar-region { transition: none !important; }
+}
+@media (max-width: 767px) {
+  .shell__main--navbar > :has(+ .sticky-action[data-above-nav]) { padding-bottom: calc(var(--op-nav-h) + var(--seed-dimension-x6)); }
+}
+/* 본문 끝 여백은 본문(.shell__main)이 한 번만 — 목록 끝과 하단 바 사이 x6 (1-2). 화면마다 둔 아래 여백은 모바일에서 중복이라 걷는다 */
+@media (max-width: 767px) {
+  .shell__main--navbar :is(.books, .hist, .reg, .my, .search) { padding-bottom: 0; }
+}

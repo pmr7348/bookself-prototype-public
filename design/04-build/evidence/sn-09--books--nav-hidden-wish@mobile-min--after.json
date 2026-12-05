@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "sn-09",
+  "phase": "after",
+  "screen": "books",
+  "state": "nav-hidden-wish",
+  "overlay": null,
+  "url": "/books?state=nav-hidden-wish",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:5be40a1b6adba9ffa505f53dcdd48c115a6dafb8ca2fd672cfe92318fe8f5bc4",
+  "measuredAt": "2026-12-05T12:17:01.542Z",
+  "screenshot": "design/04-build/evidence/sn-09--books--nav-hidden-wish@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"app-nav\"]",
+      "index": 0,
+      "tag": "nav.app-nav",
+      "text": "책 검색 등록 히스토리 마이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 800,
+        "width": 360,
+        "height": 76
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.app-nav__label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 838
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 838
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"book-filter-bar\"]",
+      "index": 0,
+      "tag": "div.filter-bar",
+      "text": "내 책 빌린 책 사고 싶은 책",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button#tabs:own:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.sticky-head.filter-bar__sticky"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 22
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 22
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".shell__main",
+      "index": 0,
+      "tag": "main.shell__main.shell__main--nav",
+      "text": "책 내 서재 33 권 지금 읽는 중 10권 내 책 빌린 책 사고 싶은 책",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 800
+      },
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.sr-only",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 400
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 400
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

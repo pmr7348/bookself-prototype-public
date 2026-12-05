@@ -59,6 +59,9 @@ export default function LegalScreen() {
               </Text>
               <Text as="p" textStyle="articleBody" color="fg.neutral">
                 {t(bodyKey)}
+                {doc === "privacy" && (id === "privacy-1" || id === "privacy-5") && (
+                  <span data-testid={`${id}-survey-body`}> {t(`screens.legal.default.${id}-survey-body`)}</span>
+                )}
               </Text>
             </section>
           ))}

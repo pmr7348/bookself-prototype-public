@@ -43,7 +43,7 @@ export type LibraryResponse = {
   /** 이 계정에 등록 이력이 있는가 — 지금 0권이어도 한 번이라도 등록했다면 true (books.first-scan ↔ books.empty 를 가른다 · 계정 기준) */
   hadHistory: boolean;
   /** 마지막으로 보던 화면 상태 — 탭 · 필터 · 스크롤 위치를 다시 열 때 되살린다 */
-  view: { tab: TabId; filter: FilterId | null; scrolled: boolean; /** 모의 시나리오만 — 「기록」 토글이 켜진 채 시작(토글은 저장하지 않는 화면 상태 · design-rules 1-16 I) */ record?: boolean; /** 실제 모드에서만 — 마지막으로 고른 보기(목록 · 격자) */ mode?: "list" | "grid" };
+  view: { tab: TabId; filter: FilterId | null; scrolled: boolean; /** 모의 시나리오만 — 이 자리(scrollTop)로 열고, navHidden 이면 하단 바를 숨긴 채 연다 (books nav-hidden · nav-back 계열 · design-rules 0-13) */ scrollAt?: number; navHidden?: boolean; /** 모의 시나리오만 — 「기록」 토글이 켜진 채 시작(토글은 저장하지 않는 화면 상태 · design-rules 1-16 I) */ record?: boolean; /** 실제 모드에서만 — 마지막으로 고른 보기(목록 · 격자) */ mode?: "list" | "grid" };
 };
 
 /** 마이 요약 — books 각 탭 머리 권수와 같은 집계(labels.shelfCountsOf). total 은 서재 전체 권수(0이면 shelf-empty) */
@@ -73,7 +73,7 @@ export type BulkResult = { count: number; skipped: number; first: boolean; batch
 
 export type HistoryDate = { date: string; books: Book[] };
 export type HistoryYear = { year: number; count: number; price: number; dates: HistoryDate[] };
-export type HistoryResponse = { total: number; price: number; years: HistoryYear[]; selectedDate: string | null; /** 처음 열 보기 — 모의 시나리오가 「메모」 보기로 시작할 때만 memos (실제 모드는 늘 records · design-rules 1-16 A) */ view?: "records" | "memos" };
+export type HistoryResponse = { total: number; price: number; years: HistoryYear[]; selectedDate: string | null; /** 처음 열 보기 — 모의 시나리오가 「메모」 보기로 시작할 때만 memos (실제 모드는 늘 records · design-rules 1-16 A) */ view?: "records" | "memos"; /** 모의 시나리오만 — 이 자리로 열고(접힌 이전 해 연도 줄이 고정 상단 바 아래에 온전히 보이게) 하단 바는 숨긴 채 연다 (history scrolled · design-rules 0-13g) */ scroll?: "year-row" };
 
 export type AuthSession = { status: "signed-out" | "pending-terms" | "signed-in"; provider: "kakao" | null };
 export type Me = { name: string; provider: "kakao"; avatarUrl?: string | null };
@@ -126,4 +126,4 @@ export type MonthRow = { key: string; year: number; month: number; count: number
 /** 모의 전용 — 주소(?state=)로 연 「메모 찾기」의 시작 모습 (검색 열림 · 검색어 · 모의 키보드 막 · 심어 둔 최근 검색어) */
 export type MemoSearchContext = { open?: boolean; query?: string; keyboard?: boolean; recent?: string[] };
 /** 측정 이벤트 종류 — 검색어 내용은 수집하지 않는다 (screens.json history.purpose (8)) */
-export type MemoEventKind = "quote_coming_tap" | "edit_open" | "search_open" | "search_query" | "search_result_tap" | "month_open" | "month_pick";
+export type MemoEventKind = "quote_coming_tap" | "edit_open" | "search_open" | "search_query" | "search_result_tap" | "month_open" | "month_pick" | "memo_first_hint_shown" | "memo_first_hint_closed" | "memo_first_after_hint";

@@ -148,3 +148,24 @@
 .memo-feed__month-head .mk-month__search[data-hidden] { opacity: 0; pointer-events: none; transition-duration: var(--seed-duration-d3); transition-timing-function: var(--seed-timing-function-exit); }
 @media (prefers-reduced-motion: reduce) { .memo-feed__month-head .mk-month__search.seed-action-button { transition-duration: var(--seed-duration-d2); } }
 .memo-feed--up { margin-bottom: var(--seed-dimension-x3); }
+
+/* ═════════ 고정 상단 바 (design-rules 0-13g · 사용자 결정 2026-12-05) ═════════
+   history 만 상단 바(제목 + 등록 기록 / 메모 스위치)가 늘 위에 고정이다 — 스크롤 요소 안 sticky(자리 56 은 그대로라 scrollTop 좌표 · 저장 · 복원 값이 같다) · 높이 상한 --op-history-bar-h(56) · 붙은 순간에만 아래 1px 선(StickyHead 규칙) */
+.sticky-head.hist__bar { z-index: 5; /* z: topbar-pinned — design-rules 0-13k */ top: 0; padding-bottom: 0; margin-bottom: var(--seed-dimension-x1_5); }
+.hist__bar > .hist__head { margin-bottom: 0; }
+/* 검색 줄이 이 자리를 이어받는 동안 머리 줄은 자리를 차지하지 않는다 — 검색 줄이 같은 자리 · 같은 높이(56) */
+.hist__bar:has(> .hist__head[data-search]) { margin-bottom: 0; }
+/* 모바일: 바탕 면 · 선은 창 전폭(글자는 열 안) · 768 이상은 목록 열 폭 안 */
+@media (max-width: 767px) { .sticky-head.hist__bar { margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%); } }
+/* 줄이기 ③(글자 크게 150%) — 제목 줄은 흐름 안에서 목록과 지나가고, 스위치 줄(스위치 40 + 위 · 아래 x2 = 56)만 늘 고정한다. 고정되는 높이가 56 을 넘지 않는다 */
+.hist__bar:has(> .hist__head[data-stack]:not([data-search])) { display: contents; }
+.hist__head[data-stack]:not([data-search]) { display: contents; }
+.hist__head[data-stack]:not([data-search]) .hist__head-right {
+  position: sticky; top: 0; z-index: 5; /* z: topbar-pinned — design-rules 0-13g */ box-sizing: border-box; align-self: stretch; justify-content: flex-end; max-width: none; height: var(--op-history-bar-h); margin: 0 0 var(--seed-dimension-x1_5); padding-block: var(--seed-dimension-x2);
+  background: var(--seed-color-bg-layer-default);
+}
+@media (max-width: 767px) { .hist__head[data-stack]:not([data-search]) .hist__head-right { margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%); } }
+.hist__head[data-stack]:not([data-search]) .hist__head-right::after { content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 1px; background: var(--seed-color-stroke-neutral-muted); opacity: 0; transition: opacity var(--seed-duration-d3) var(--seed-timing-function-easing); pointer-events: none; }
+.hist__bar[data-stuck] .hist__head[data-stack]:not([data-search]) .hist__head-right::after { opacity: 1; }
+/* 메모 보기 월 머리 — 고정 상단 바 바로 아래에 이어 붙는다(서로 가리지 않음 · 앞 월 머리는 밀려 올라가며 바 밑으로 들어간다 · 검색 중은 아래 규칙이 검색 머리 아래로) */
+.memo-feed__month-head.sticky-head { top: var(--op-history-bar-h); }

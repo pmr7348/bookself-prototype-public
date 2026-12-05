@@ -31,6 +31,7 @@ import { MemoFlow, type MemoChange } from "../_shared/memo/MemoFlow";
 import { PanelIdleBody, PanelIdleSkeleton } from "../_shared/PanelSlots";
 import { useBookManage, type ManageEvent } from "../_shared/useBookManage";
 import { useMemoSearch } from "./useMemoSearch";
+import { cssPx, scrollByApp, showNav, startNavHidden } from "../../lib/navScroll";
 import "./history.css";
 
 type Phase = "loading" | "ok" | "error";
@@ -337,8 +338,12 @@ export function MemoFeedView({ head, swapOut }: Props) {
       }),
     );
     if (deep) out.set((deep as FeedMemo).id, "memo-feed-card-deep");
-    const m2 = shown[1]?.groups[shown[1].groups.length - 1]?.rows[0];
-    if (m2 && !out.has(m2.id)) out.set(m2.id, "memo-feed-card-month2");
+    // 두 번째 월 구간 안 줄 — 그 구간의 마지막 묶음 첫 줄 · 이미 다른 표지(지난 메모 · deep …)가 붙은 줄이면 그 구간의 다른 묶음 줄 · 구간 안에 없으면 다음 구간(오늘 날짜에 따라 월 구성이 달라져도 표지가 비지 않게)
+    const m2 = shown
+      .slice(1)
+      .flatMap((m) => [...m.groups].reverse().map((g) => g.rows[0]))
+      .find((x) => x && !out.has(x.id));
+    if (m2) out.set(m2.id, "memo-feed-card-month2");
     const open = flat.find((g) => foldable(g) && expanded.has(g.key));
     if (open) out.set(open.rows[GROUP_SHOWN].id, "memo-feed-card-revealed");
     const land = landedFeed ? shown.find((m) => m.key === landedFeed)?.groups[0]?.rows[0] : null;
@@ -397,6 +402,8 @@ export function MemoFeedView({ head, swapOut }: Props) {
   };
   const closeOpened = () => {
     clearSwap();
+    // 다른 화면(메모 목록 · 쓰기)에서 돌아와 자리를 되찾으면 하단 바는 보인다 — 돌아온 직후 다른 탭으로 갈 길이 바로 보인다 (design-rules 0-13e · pc-239)
+    showNav();
     setOpened(null);
     setPanelManage(false);
     setManageShown(false);
@@ -457,13 +464,19 @@ export function MemoFeedView({ head, swapOut }: Props) {
       startScroll.current = undefined;
       const sticky = secs[1].querySelector<HTMLElement>(".sticky-head")?.offsetHeight ?? 0;
       const at = secs[2] ? top(secs[2]) - (sticky + 260) : top(secs[1]) + 200;
-      main.scrollTop = Math.max(at, top(secs[1]) + 1);
+      scrollByApp(main, () => {
+        main.scrollTop = Math.max(at, top(secs[1]) + 1);
+      });
+      // 시작 모습 = 아래로 훑어 내려온 자리라 모바일 하단 바는 숨어 있다 (design-rules 0-13 · memos-scrolled)
+      startNavHidden(true);
       return;
     }
     const btn = root.querySelector<HTMLElement>('.mfg__more[aria-expanded="true"]');
     if (!btn) return;
     startScroll.current = undefined;
-    main.scrollTop = Math.max(0, top(btn) + btn.offsetHeight - main.clientHeight + parseFloat(getComputedStyle(btn).minHeight || "0") / 2);
+    scrollByApp(main, () => {
+      main.scrollTop = Math.max(0, top(btn) + btn.offsetHeight - main.clientHeight + parseFloat(getComputedStyle(btn).minHeight || "0") / 2);
+    });
   }, [phase, months, expanded]);
   /** 묶음 펼침 여부를 바꾼다 */
   const setOpen = (key: string, on: boolean) =>
@@ -539,14 +552,14 @@ export function MemoFeedView({ head, swapOut }: Props) {
   useLayoutEffect(() => {
     if (searchPhase === "open") {
       const main = mainEl();
-      if (main) main.scrollTop = 0;
+      if (main) scrollByApp(main, () => (main.scrollTop = 0));
     }
   }, [searchPhase === "open"]);
   useLayoutEffect(() => {
     if (searchPhase !== "closed" || !restoreScroll.current) return;
     restoreScroll.current = false;
     const main = mainEl();
-    if (main) main.scrollTop = savedScroll.current;
+    if (main) scrollByApp(main, () => (main.scrollTop = savedScroll.current));
     // 포커스는 닫는 순간 정해 둔 단추(스크롤 복원 뒤 보일 돋보기)가 inert 가 풀려 눌릴 수 있게 되면 한 번에 옮긴다 — 입력 → BODY → 화면 밖 단추를 거치지 않는다 (design-rules 0-10k ①)
     const sel = focusTarget.current === "stuck" ? ".mk-month__search:not([inert])" : '[data-testid="memo-find-field"]';
     let tries = 0;
@@ -671,14 +684,16 @@ export function MemoFeedView({ head, swapOut }: Props) {
       const list = scope === "search" ? searchListRef.current : listRef.current;
       const sec = list?.querySelector<HTMLElement>(`:scope > [data-month="${key}"]`);
       if (!main || !sec) return resolve(false);
-      const offset = scope === "search" ? (document.querySelector<HTMLElement>(".msb")?.offsetHeight ?? 0) : 0;
+      // 도착한 월 머리 윗선은 고정 상단 바 아랫선(56)에 맞붙는다 — 검색 중에는 검색 머리(바 자리 포함)의 아랫선 (design-rules 0-13g · pc-234)
+      const offset = scope === "search" ? (document.querySelector<HTMLElement>(".msb")?.offsetHeight ?? 0) : cssPx("var(--op-history-bar-h)");
       const target = Math.max(0, sec.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop - offset);
       if (motionOff()) {
-        main.scrollTop = target;
+        scrollByApp(main, () => (main.scrollTop = target));
         return resolve(true);
       }
       const dist = Math.abs(target - main.scrollTop);
-      if (dist > main.clientHeight * 3) main.scrollTop = target + (target > main.scrollTop ? -main.clientHeight : main.clientHeight);
+      // 이동 전체가 앱의 스크롤이다 — 끊어 뜀 · 부드러운 이동이 끝날 때까지 하단 바 상태를 건드리지 않는다 (0-13e)
+      const jumpFrom = dist > main.clientHeight * 3 ? target + (target > main.scrollTop ? -main.clientHeight : main.clientHeight) : null;
       let done = false;
       const end = () => {
         if (done) return;
@@ -688,7 +703,14 @@ export function MemoFeedView({ head, swapOut }: Props) {
       };
       main.addEventListener("scrollend", end);
       window.setTimeout(end, 900);
-      main.scrollTo({ top: target, behavior: "smooth" });
+      scrollByApp(
+        main,
+        () => {
+          if (jumpFrom !== null) main.scrollTop = jumpFrom;
+          main.scrollTo({ top: target, behavior: "smooth" });
+        },
+        { smooth: true },
+      );
     });
 
   /**
@@ -755,7 +777,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
     const main = mainEl();
     const list = scope === "search" ? searchListRef.current : listRef.current;
     const mt = main?.getBoundingClientRect().top ?? 0;
-    const headOff = scope === "search" ? (document.querySelector<HTMLElement>(".msb")?.offsetHeight ?? 0) : 0;
+    const headOff = scope === "search" ? (document.querySelector<HTMLElement>(".msb")?.offsetHeight ?? 0) : cssPx("var(--op-history-bar-h)");
     let anchor: HTMLElement | null = null;
     list?.querySelectorAll<HTMLElement>("[data-memo-id]").forEach((el) => {
       if (!anchor && el.getBoundingClientRect().bottom > mt + headOff + 1) anchor = el;
@@ -767,7 +789,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
     const again = (scope === "search" ? searchListRef.current : listRef.current)?.querySelector<HTMLElement>(`[data-memo-id="${id}"]`);
     if (again) {
       const d = again.getBoundingClientRect().top - top;
-      main.scrollTop += d;
+      scrollByApp(main, () => (main.scrollTop += d));
       // 보정으로 움직인 만큼은 사용자가 스크롤한 것이 아니다 — 도착 표시가 풀리지 않게 기준도 같이 옮긴다
       landedAt.current += d;
     }
@@ -832,14 +854,14 @@ export function MemoFeedView({ head, swapOut }: Props) {
       if (searching) {
         if (sRes.up) {
           search.run(sRes.forQuery);
-          if (main) main.scrollTop = 0;
-        } else main?.scrollTo({ top: 0, behavior: motionOff() ? "auto" : "smooth" });
+          if (main) scrollByApp(main, () => (main.scrollTop = 0));
+        } else if (main) scrollByApp(main, () => main.scrollTo({ top: 0, behavior: motionOff() ? "auto" : "smooth" }), { smooth: true });
         return;
       }
       if (feedUp) {
         load();
-        if (main) main.scrollTop = 0;
-      } else main?.scrollTo({ top: 0, behavior: motionOff() ? "auto" : "smooth" });
+        if (main) scrollByApp(main, () => (main.scrollTop = 0));
+      } else if (main) scrollByApp(main, () => main.scrollTo({ top: 0, behavior: motionOff() ? "auto" : "smooth" }), { smooth: true });
     };
     window.addEventListener("history:top", on);
     return () => window.removeEventListener("history:top", on);

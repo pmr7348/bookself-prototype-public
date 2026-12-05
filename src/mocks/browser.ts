@@ -56,6 +56,7 @@ export async function startMocking() {
     db.feedback = { ...db.feedback, sent: false };
     // 히스토리는 새로 열 때마다 「등록 기록」으로 시작한다 — 시나리오가 건 「메모」 시작 보기는 그 주소에서만 (design-rules 1-16 A)
     db.historyView = "records";
+    db.historyScroll = undefined;
     const next = split(to);
     apply(next.screen, next.state, false);
   });

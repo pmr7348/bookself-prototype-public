@@ -62,7 +62,7 @@ const COVER_COLOR: Record<string, string> = {
   "tiny-habits": "#FFD43B",
 };
 /** 표지가 없어 색을 못 뽑은 책 — 로고 책등 색 6색에서 ISBN 해시로 고정 배정 */
-const FALLBACK_COLORS = ["#E5484D", "#F5B83D", "#F28C38", "#2A2D31", "#2E5E4E", "#2E3866"];
+export const FALLBACK_COLORS = ["#E5484D", "#F5B83D", "#F28C38", "#2A2D31", "#2E5E4E", "#2E3866"];
 const coverColorOf = (b: RawBook) => {
   const slug = b.coverUrl?.match(/\/([\w-]+)\.\w+$/)?.[1];
   return (slug && COVER_COLOR[slug]) || FALLBACK_COLORS[hashId(b.isbn13) % FALLBACK_COLORS.length];
@@ -152,7 +152,7 @@ type Db = {
   library: Book[];
   /** 이 계정의 등록 이력 — 지금 0권이어도 한 번이라도 등록했다면 true (실제 모드는 user_book_events 로 판정) */
   hadHistory: boolean;
-  view: { tab: TabId; filter: FilterId | null; scrolled: boolean; record?: boolean };
+  view: { tab: TabId; filter: FilterId | null; scrolled: boolean; record?: boolean; scrollAt?: number; navHidden?: boolean };
   lastQuery: string;
   searchPick: string[];
   touched: string[];
@@ -175,6 +175,8 @@ type Db = {
   memoContext: MemoContext;
   /** 히스토리가 처음 열 보기 — 모의 시나리오(memos*)가 「메모」 보기로 시작할 때만 memos */
   historyView: "records" | "memos";
+  /** history scrolled — 응답이 알려 주는 시작 자리 */
+  historyScroll?: "year-row";
 };
 
 const fresh = (): Db => ({

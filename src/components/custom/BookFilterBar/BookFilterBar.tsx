@@ -166,8 +166,11 @@ export function BookFilterBar({ tab, onTab, filter, onFilter, slot, hasChips, on
     // 규칙 1-16 I ⑤ — 브라우저 부드러운 스크롤(그동안 snap 은 브라우저가 맡는다)
     el.scrollTo({ left: to, behavior: "smooth" });
   }, [offW]); // 고른 칩 맞춤 효과보다 뒤에 둬서 마지막 위치를 이 효과가 정한다
+  // 빌린 책 · 사고 싶은 책의 안내 줄은 막대 밖 — 막대 바로 아래 흐름 안의 줄이라 목록과 함께 지나가고 위로 올려도 내려오지 않는다 (design-rules 0-13h)
+  const guideOut = slot === "ready" && shown !== "own";
   return (
-    <StickyHead className="filter-bar__sticky">
+    <>
+    <StickyHead className={`filter-bar__sticky${guideOut ? " filter-bar__sticky--tabs" : ""}`} showLine={!guideOut}>
       <div className="filter-bar" data-testid="book-filter-bar">
         <Tabs.Root ref={tabsRef} className="filter-bar__tabs" data-small={small ? "" : undefined} value={tab} onValueChange={(v) => onTab(v as TabId)} triggerLayout="fill" size="medium">
           <Tabs.List aria-label={t("common.ownership.group-label")}>
@@ -179,7 +182,7 @@ export function BookFilterBar({ tab, onTab, filter, onFilter, slot, hasChips, on
             <Tabs.Indicator />
           </Tabs.List>
         </Tabs.Root>
-        {slot !== "none" && (
+        {slot !== "none" && !guideOut && (
           <div className="filter-bar__slot" data-leaving={leaving ? "" : undefined}>
             {slot === "loading" ? (
               shown === "own" && (
@@ -220,5 +223,11 @@ export function BookFilterBar({ tab, onTab, filter, onFilter, slot, hasChips, on
         )}
       </div>
     </StickyHead>
+    {guideOut && (
+      <div className="filter-bar__guide" data-leaving={leaving ? "" : undefined}>
+        <Guide tab={shown} onBorrowedGuide={onBorrowedGuide} />
+      </div>
+    )}
+    </>
   );
 }

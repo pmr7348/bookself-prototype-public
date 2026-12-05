@@ -305,3 +305,22 @@
 /* 소유 · 독서 · 형식 · 평가 타일 눌림 44 — 보이는 높이 40 은 두고 위아래 x0_5 씩 투명하게 넓힌다 (design-rules 0-6e) */
 .manage__tiles > button { position: relative; }
 .manage__tiles > button::after { content: ""; position: absolute; inset-inline: 0; inset-block: calc(var(--seed-dimension-x0_5) * -1); }
+
+/* 메모 첫 안내 — 「메모 쓰기」 줄 바로 아래(x2) · SEED Callout neutral 줄 안 · 꼬리 없음 · 닫기 눌림 44 (design-rules 0-11b) */
+.manage__hint { margin-top: var(--seed-dimension-x2); word-break: keep-all; cursor: pointer; animation: manage-hint-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.manage__hint[data-leaving] { animation: manage-hint-out var(--seed-duration-d3) var(--seed-timing-function-exit) both; pointer-events: none; }
+.manage__hint-close { position: relative; }
+.manage__hint-close::after { content: ""; position: absolute; inset: 50% auto auto 50%; width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); translate: -50% -50%; }
+@keyframes manage-hint-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+@keyframes manage-hint-out { from { opacity: 1; } to { opacity: 0; } }
+:root[data-instant] .manage__hint { animation: none; }
+@media (prefers-reduced-motion: reduce) { .manage__hint, .manage__hint[data-leaving] { animation-name: fade; animation-duration: var(--seed-duration-d2); } }
+
+/* rv-230 — 줄과 확실히 다르게: informative 면 · 앞 GlyphInfo 20 · 글 t3 · 안 여백 x3 · 모서리 r2 · 윗변 왼쪽 꼬리 · 오른쪽 ✕ (0-11b 모양) */
+.manage__hint { position: relative; box-sizing: border-box; display: flex; align-items: flex-start; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x3); border-radius: var(--seed-radius-r2); }
+.manage__hint-ico { flex: none; display: inline-grid; place-items: center; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); color: var(--seed-color-fg-neutral); }
+.manage__hint-ico svg { width: 100%; height: 100%; display: block; }
+.manage__hint .seed-callout__content, .manage__hint > [class*="content"] { flex: 1 1 0; min-width: 0; }
+.manage__hint-txt { font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-regular); color: var(--seed-color-fg-neutral); }
+.manage__hint-close { flex: none; margin-inline-start: var(--seed-dimension-x2); color: var(--seed-color-fg-neutral-muted); }
+.manage__hint-tail { position: absolute; top: calc(var(--seed-dimension-x1) * -1); left: calc(var(--seed-dimension-x2_5) - var(--seed-dimension-x1)); width: var(--seed-dimension-x2); height: var(--seed-dimension-x2); background: inherit; rotate: 45deg; pointer-events: none; }

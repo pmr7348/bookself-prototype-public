@@ -2,6 +2,7 @@ import { PeakArt } from "../../../lib/PeakArt";
 import slide1 from "../../../../public/assets/2d-claude/onboarding--slide-1.svg?raw";
 import slide2 from "../../../../public/assets/2d-claude/onboarding--slide-2.svg?raw";
 import slide3 from "../../../../public/assets/2d-claude/onboarding--slide-3.svg?raw";
+import slide4 from "../../../../public/assets/2d-claude/onboarding--slide-4.svg?raw";
 import firstScan from "../../../../public/assets/2d-claude/books--first-scan.svg?raw";
 import "./HeroVisual.css";
 
@@ -10,6 +11,7 @@ const ART = {
   "onboarding--slide-1": slide1,
   "onboarding--slide-2": slide2,
   "onboarding--slide-3": slide3,
+  "onboarding--slide-4": slide4,
   "books--first-scan": firstScan,
 } as const;
 

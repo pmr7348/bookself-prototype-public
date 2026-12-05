@@ -8,5 +8,6 @@
     "tablet-landscape": { "width": 1024, "height": 768 }
   },
   "layout": { "contentMaxWidth": 1024 },
-  "referenceSource": ["uibowl", "capture"]
+  "referenceSource": ["uibowl", "capture"],
+  "capture": { "concurrency": 2 }
 }

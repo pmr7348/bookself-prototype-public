@@ -353,12 +353,27 @@
       "screens": [
         "onboarding.slide-3"
       ],
-      "purpose": "소개 3장 — 내 책 · 빌린 책 · 살 책 세 무리로 나뉜 책등",
-      "spec": "2D 플랫 · 외곽선 없음 · 2~3톤 · 앱 팔레트 · 모션용 그룹 id 분리 · 소개 영상(promo-video/02-assets/svg)과 같은 그림 언어",
+      "purpose": "소개 3장 — 읽는 동안 메모 남기기: 펼친 책 위로 메모 카드 · 연필이 한 줄을 씀 · 챕터 칩 (2026-12-03 교체 · 옛 판 = 선반 위 세 무리 · src/onboarding--slide-3-v1-shelf.svg)",
+      "spec": "280×240 · 투명 배경 · SVG · 2D 플랫 · 외곽선 없음 · 앱 팔레트 · 모션용 그룹 id(#frame · #book · #note · #lines · #chip · #pencil)",
       "source": "design/assets/2d-claude/src/onboarding--slide-3.svg",
       "output": "public/assets/2d-claude/onboarding--slide-3.svg",
       "status": "ready",
-      "review": "2026-11-18 코디네이터 제작 — visual-spec screens.onboarding.illustrations 규격(viewBox · 그룹 id · 여백 12+) · 소개 영상과 같은 그림 언어"
+      "review": "2026-11-18 코디네이터 제작 — visual-spec screens.onboarding.illustrations 규격(viewBox · 그룹 id · 여백 12+) · 소개 영상과 같은 그림 언어 · 2026-12-03 코디네이터 재제작(온보딩 4장 개정 · 사용자 결정) · 렌더 확인 · ready · 2026-12-03 v2(검수 82 rv-232 — 크림 면 + 둥근 틀 · 카드 가장자리 보이게)"
+    },
+    {
+      "id": "onboarding--slide-4",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "onboarding.slide-4",
+        "onboarding.replay-slide-4"
+      ],
+      "purpose": "소개 4장 — 메모 다시 찾기: 달 머리 아래 메모 카드 묶음 + 돋보기가 찾은 낱말(노랑 면 + 밑줄)을 비춤 (2026-12-03 신규)",
+      "spec": "280×240 · 투명 배경 · SVG · 2D 플랫 · 외곽선 없음 · 앱 팔레트 · 모션용 그룹 id(#frame · #month · #card-1 · #card-2 · #card-3 · #lens · #mark)",
+      "source": "design/assets/2d-claude/src/onboarding--slide-4.svg",
+      "output": "public/assets/2d-claude/onboarding--slide-4.svg",
+      "status": "ready",
+      "review": "2026-12-03 코디네이터 제작(온보딩 4장 개정 · 사용자 결정) · 렌더 확인 · ready · 2026-12-03 v2(검수 82 rv-232 — 크림 면 + 둥근 틀 · 카드 그룹 분리 · 가운데 카드 면 · 테두리)"
     },
     {
       "id": "books--first-scan",

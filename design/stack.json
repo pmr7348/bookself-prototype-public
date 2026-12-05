@@ -22,6 +22,9 @@
     "--op-container-inset-x": "src/styles/base.css",
     "--op-column-box": "src/styles/base.css",
     "--op-feed-sticky-h": "src/styles/base.css",
-    "--op-search-head-h": "src/styles/base.css"
+    "--op-search-head-h": "src/styles/base.css",
+    "--op-nav-h": "src/styles/base.css",
+    "--op-history-bar-h": "src/styles/base.css",
+    "--op-filter-bar-h": "src/styles/base.css"
   }
 }

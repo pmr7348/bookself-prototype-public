@@ -14,3 +14,11 @@
 .sticky-action--row > button { animation: bar-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
 @keyframes bar-in { from { opacity: 0; transform: translateX(calc(var(--seed-dimension-x2) * -1)); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .sticky-action--row > button { animation-name: fade; animation-duration: var(--seed-duration-d2); } }
+
+/* 모바일(< 768) 하단 바 위에 얹히는 막대 — 막대 높이 · 안 여백은 그대로 두고 위치만 따라간다: 바 보임 = 바 윗선 위(−--op-nav-h) · 바 숨김 = 화면 맨 아래. transform 만 · 숨김 d4 exit · 나타남 d5 enter · 움직임 줄이기는 바로 (design-rules 0-13f).
+   하단 바가 본문 위로 얹혀 있어 흐름의 끝에서는 막대가 바 높이만큼 본문 끝에 겹치므로 앞 본문이 그만큼 아래 여유를 둔다(base.css) */
+@media (max-width: 767px) {
+  .sticky-action[data-above-nav] { transform: translateY(calc(var(--op-nav-h) * -1)); transition: transform var(--seed-duration-d5) var(--seed-timing-function-enter); }
+  :root[data-nav-hidden="true"] .sticky-action[data-above-nav] { transform: none; transition: transform var(--seed-duration-d4) var(--seed-timing-function-exit); }
+}
+@media (prefers-reduced-motion: reduce) { .sticky-action[data-above-nav] { transition: none !important; } }

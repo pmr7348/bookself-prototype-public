@@ -4,7 +4,11 @@ seedVersion: 2.6.1
 ---
 # 디자인 규칙 (SSOT)
 
-> **메모 찾기 라운드 (2026-11-30 · 브랜치 memo-find-r1 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 그대로 · screens.json history.purpose [메모 찾기] (0)~(13) · 새 상태 16 · 사용자 결정 「책 메모 목록 접힘은 지금(5줄)대로」)**: **새 절 0-10 신설** — ① 0-10a 돋보기 · 검색 줄 · 열고 닫는 전환 ② 0-10b 높이 예산 · 모의 키보드 막(모바일 0.38 · 태블릿 0.5 · 1024×768 여유 82) ③ 0-10c 최근 검색어 · 찾는 중 · 흐린 이전 결과 · 빈 · 오류 ④ 0-10d 결과(피드와 같은 묶음 · 접지 않음 · 옅은 노랑 강조 · 조각 · 챕터 · 제목) ⑤ 0-10e 월 머리 누르는 모양(높이 35 → 44) ⑥ 0-10f 달 목록 시트 ⑦ 0-10g 이동 · 진행 · 오류 · 상한 · 도착 표시 ⑧ 0-10h 포커스 · scroll-padding ⑨ 0-10i **rv-217 — 지난 메모 Badge 자리 규칙 글을 구현값에 맞춤**(0-8b · 0-8f · 0-9a · 0-9k 의 해당 문장 정정). **status 는 `draft` — 새 절 승인은 사용자가 `confirmed` 로 직접 표시한다.** ⑫ 0-10m **달 목록 연도 칩(memo-years-r1 · 연도 머리 해 2개 이상 · 칩 줄 · 그 달부터 받기 · 위로 이어 받기)** ⑪ 0-10l **진입점 바꾸기(memo-find-r3 · 머리 줄 돋보기 → 목록 맨 위 「메모 찾기」 칸 · 붙은 머리 단추 · 스위치 ① 복귀)** ⑩ 0-10k **검수 라운드 75 반영**(rv-220 붙은 월 머리 돋보기 채택 · rv-218 앱 쌓임 순서 한 표(숫자 직접 + 주석 이름) · rv-219 찾는 중 진행 원 조건 · 지연 `--seed-duration-d6`). 앞선 절과 다르면 0-10 이 우선.
+> **스크롤 내비게이션 라운드 (2026-12-05 · 브랜치 scroll-nav-r1 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 그대로 · G2 승인 2026-12-05T17:52 · 사전 점검 78 · 79 pc-230 ~ pc-239)**: **새 절 0-13 신설** — ① 0-13a ~ 0-13e 모바일(폭 < 768) 하단 바 숨김(아래로) · 보임(위로) 판정(맨 위 근처 · 숨김 · 보임 문턱 · 맨 끝 · 짧은 내용 · 흔들림) · 전환(`transform` 만 · `--seed-duration-d4` exit · `d5` enter · 움직임 줄이기는 바로) · 본문 아래 여유 · 안전 영역 · 포커스 진입 때 나타남 · 얼림(시트 · 입력 · 행동 토스트) · 앱이 움직인 스크롤 · 화면 옮김 뒤 보임 ② 0-13f 아래 고정 막대 · 토스트가 바를 따라 위치만 · register `bulk-select` · `bulk-error` 하단 바 없음(306줄 유지 · 768 판정) ③ 0-13g history 상단 바 고정(`pinned` · 높이 상한 56 · 월 머리 `top` · `scroll-padding-top` · 메모 찾기 중 예산 불변) ④ 0-13h books 안내 줄 고정 해제(막대 높이 · `scroll-margin`) ⑤ 0-13i 화면별 일관 적용표 ⑥ 0-13j 측정 기준 ⑦ 0-13k 쌓임(z) 개정 · 새 앱 변수 · `/build` 항목. 앞 절 0-4a · 0-4c · 0-4g · 0-8a · 0-10b · 0-10e · 0-10k · 1-2 · 228줄 · 306줄 · 6 · 8-1 · 8-3 에는 가리키는 줄을 달았다. 값은 위임받아 정한 것이라 `llm-inferred` 이고 P4 `measure` 로 확인한다. 기존 방향 · 그 밖 규칙 값은 바꾸지 않는다.
+
+> **설문 입구 라운드 (2026-12-05 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 그대로 · G2 승인 2026-12-05T02:39 · 사전 점검 77 pc-227 · pc-228 · PRD 8장 설문 입구)**: **새 절 0-12 신설** — ① 0-12a 두 입구 공통 링크 동작(`<a>` · `target="_blank"` · `rel="noopener noreferrer"` · 누름 기록은 기다리지 않고 따로 보냄 · 측정 정의 한 줄) ② 0-12b 마이 설문 입구 줄(다른 메뉴 줄과 같은 박스 · 같은 최소 높이 56 · 같은 원형 아이콘 · 설명 한 줄 · 오른쪽은 `›` 대신 `GlyphExternal`) ③ 0-12c 의견 남기기 입력 블록 뒤 설문 안내 + 입구(면 없는 보조 위계 · `작성 완료` 와 경쟁하지 않음) ④ 0-12d 360 실측 대상(사용자 결정 · 안내 한 줄 · 마이 설명 줄 폭 · 첫 화면 노출) ⑤ 0-12e 처리방침 두 문장(같은 문단 이어 붙임) ⑥ 0-12f 새 선 아이콘 `GlyphSurvey`. 기존 값은 바꾸지 않는다.
+
+> **메모 찾기 라운드 (2026-11-30 · 브랜치 memo-find-r1 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 그대로 · screens.json history.purpose [메모 찾기] (0)~(13) · 새 상태 16 · 사용자 결정 「책 메모 목록 접힘은 지금(5줄)대로」)**: **새 절 0-10 신설** — ① 0-10a 돋보기 · 검색 줄 · 열고 닫는 전환 ② 0-10b 높이 예산 · 모의 키보드 막(모바일 0.38 · 태블릿 0.5 · 1024×768 여유 82) ③ 0-10c 최근 검색어 · 찾는 중 · 흐린 이전 결과 · 빈 · 오류 ④ 0-10d 결과(피드와 같은 묶음 · 접지 않음 · 옅은 노랑 강조 · 조각 · 챕터 · 제목) ⑤ 0-10e 월 머리 누르는 모양(높이 35 → 44) ⑥ 0-10f 달 목록 시트 ⑦ 0-10g 이동 · 진행 · 오류 · 상한 · 도착 표시 ⑧ 0-10h 포커스 · scroll-padding ⑨ 0-10i **rv-217 — 지난 메모 Badge 자리 규칙 글을 구현값에 맞춤**(0-8b · 0-8f · 0-9a · 0-9k 의 해당 문장 정정). **status 는 `draft` — 새 절 승인은 사용자가 `confirmed` 로 직접 표시한다.** ⑬ 0-11 **온보딩 4장 · 메모 첫 안내(onboarding-r1)** ⑫ 0-10m **달 목록 연도 칩(memo-years-r1 · 연도 머리 해 2개 이상 · 칩 줄 · 그 달부터 받기 · 위로 이어 받기)** ⑪ 0-10l **진입점 바꾸기(memo-find-r3 · 머리 줄 돋보기 → 목록 맨 위 「메모 찾기」 칸 · 붙은 머리 단추 · 스위치 ① 복귀)** ⑩ 0-10k **검수 라운드 75 반영**(rv-220 붙은 월 머리 돋보기 채택 · rv-218 앱 쌓임 순서 한 표(숫자 직접 + 주석 이름) · rv-219 찾는 중 진행 원 조건 · 지연 `--seed-duration-d6`). 앞선 절과 다르면 0-10 이 우선.
 
 > **메모 사용성 QA 수정 라운드 (2026-11-30 · 브랜치 memo-ux-r1 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 방향 그대로 · MU-03 ~ MU-09 · 사용자 결정 2026-11-30)**: **새 절 0-9 신설** — ① 0-9a 묶음 머리 범위 날짜(날짜 안 잘림 · 제목 최소 6자) ② 0-9b 「n개 더 보기」 힌트 줄(글자 → 펼침 표시 → 인용 힌트) ③ 0-9c 태블릿 피드 선택 = 옅은 면 + 왼쪽 2px 중립 띠 ④ 0-9d 책 메모 목록 카드 날짜 「11.30」 ⑤ 0-9e 패널 위치 순 열림 ⑥ 0-9f 「다음 장」 칩 ⑦ 0-9g 글 종류 줄 「메모」가 앞 ⑧ 0-9h 「보기」 토스트 · 시간 멈춤 앱 공통. **status 를 draft 로 되돌렸다 — 새 절 승인은 사용자가 `confirmed` 로 직접 표시한다.** 앞선 절과 다르면 0-9 가 우선. **검수 라운드 73 반영(rv-214 · rv-215 · rv-212 · 0-9k)**: 태블릿 패널 목록 머리 줄 고정 · 다음 장 칩 글리프 교체는 들어오는 쪽만 · 지난 메모 Badge 는 모든 폭에서 제목 글자 바로 뒤.
 
@@ -223,7 +227,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 1. **탭 · 칩**: 내 책 탭으로 가고 칩 「없지만 읽음」이 선택된 상태가 된다(선택 면 이동 `--seed-duration-d3`). 다른 필터는 풀린다. **칩 값 이름**: 필터 값 = `read_not_owned`(주소 표지 `filter=read_not_owned` 와 코드의 `FilterId` · 칩 `data-testid` `filter-read-not-owned` · content 키 `readNotOwned` 가 같은 칩을 가리킨다 — seed-map `status-filter-chip` 의 한 값이고 새 칩이 아니다). 칩 줄이 가로 스크롤이면 선택된 칩이 화면 안에 보이게 맞춘다 — **칩 줄 안 여백(`--seed-dimension-x4`)과 가장자리 흐림 폭(`--seed-dimension-x8`)을 뺀 자리에서 완전히 보이게**(흐림과 겹침 0 · 마지막 칩이면 끝까지 스크롤 · rv-143 · 구현 몫)(`inline: nearest` · 화면 전환 중이면 첫 그리기 전에 미리 맞춰 움직임이 보이지 않게).
 2. **강조 모양**: 방금 반납한 책의 **행(목록형) · 카드(격자형)** 에 선택 면이 나타났다 사라진다. 면 값은 크기에 따라 하나씩: 모바일(~767) `--seed-color-bg-neutral-weak` · 768 이상은 목록 선택 행이 이미 `--seed-color-bg-neutral-weak` 이므로(7절 선택 행 · 7-1 격자) 강조 면은 한 단 진한 `--seed-color-bg-neutral-weak-pressed` 로 나타났다가 선택 면으로 돌아온다(강조가 끝나도 선택 표시는 남는다). 목록형은 행 면이 기준선 밖으로 `--seed-dimension-x2` 번지는 기존 선택 면 규칙 그대로. **격자형**은 카드(표지 + 글자) 뒤에 면이 둘레 `--seed-dimension-x1` 번져 `--seed-radius-r2` 로 나타난다 — 카드 뒤 덧면(`::before`)의 `opacity` 만 움직이므로 열 간격 · 카드 크기는 변하지 않는다. 768 이상 격자에서 패널로 열린 카드의 **표지 둘레 2px 진한 선**(1-5 · 7-1 선택 표시)은 강조와 별개로 계속 켜져 있다(선 = 지금 열린 책 · 면 = 방금 옮겨 온 자리 — 겹쳐도 서로 가리지 않는다).
 3. **강조 시간(끝나는 때)**: 나타남 `--seed-duration-d4` · 유지 `--seed-duration-d6` × 3 · 사라짐 `--seed-duration-d6` = 총 1.4초(1-6 그대로)이고 **한 번만** 한다(반복 · 깜빡임 없음). 시작은 스크롤이 멈춘 순간이다(`scrollend` · 지원하지 않으면 스크롤 시작 뒤 `--seed-duration-d6`) — 스크롤 중에 강조가 먼저 지나가 놓치지 않게. 이미 화면 안에 있으면 바로 시작. 강조가 끝나면 `book-card-highlight` 표시도 함께 걷힌다(주소 · 저장된 값은 바뀌지 않음). 같은 책에 「내 책에서 보기」를 다시 누르면(토스트가 남아 있는 동안) 강조를 처음부터 한 번 더 한다(겹쳐 쌓이지 않음).
-4. **스크롤**: 행 · 카드가 붙는 탭 + 칩 막대 **아래**에 보이게 스크롤한다 — 행 위쪽 여유 = 막대 높이 + `--seed-dimension-x4`(`scroll-margin-top`), 아래 여유는 탭바 높이(`--seed-dimension-x10`) + `--seed-safe-area-bottom` + `--seed-dimension-x4`. 이미 그 안에 있으면 움직이지 않는다. 격자형도 같다(카드 단위). 움직임 줄이기: 즉시 이동 · 강조는 투명도만(`--seed-duration-d2`).
+4. **스크롤**: 행 · 카드가 붙는 탭 + 칩 막대 **아래**에 보이게 스크롤한다 — 행 위쪽 여유 = **실제 붙는 막대 높이 `--op-filter-bar-h`**(내 책 96 · 빌린 책 · 사고 싶은 책 44 — 안내 줄 고정 해제 · 0-13h) + `--seed-dimension-x4`(`scroll-margin-top` 100 · 48), 아래 여유 = 하단 바 높이 `--op-nav-h`(안전 영역 포함 · 약 76) + `--seed-dimension-x4`(`scroll-padding-bottom` · 0-13c · 옛 서술의 「탭바 높이 `--seed-dimension-x10`」은 40 이라 정정 · 숨은 채에도 같은 값). 이미 그 안에 있으면 움직이지 않는다. 격자형도 같다(카드 단위). 움직임 줄이기: 즉시 이동 · 강조는 투명도만(`--seed-duration-d2`).
 5. **순서(같은 화면 안)**: 탭 · 칩 바뀜(선택 면 이동 d3 · 옛 목록 나감 d3 exit) → 새 목록 들어옴(`--seed-duration-d5` enter) → 스크롤 → 강조. 목록 교체가 끝난 뒤 스크롤하므로 스크롤 길이를 새 목록 기준으로 계산한다.
 6. **강조할 책이 목록에 없을 때**(주소 표지의 isbn 이 없거나 칩 목록 밖): 강조 · 스크롤 없이 목록만 열린다(맨 위). 안내 · 토스트를 더하지 않는다 — 책이 없어진 것이 아니라 표지가 낡은 것이라 사용자에게 할 일이 없다(`usability:오류예방`).
 7. 768 이상: 패널은 목록 첫 책이 아니라 **방금 반납한 책**으로 열린다(1-6 「패널은 목록 선택과 짝」의 첫 책 규칙에서 이 이동만 예외 — 강조 행 = 선택 행). 패널 내용은 페이드 없이 바로 그 책(화면이 막 열린 것과 같다) · 같은 화면 안 이동이면 패널 내용 페이드 `--seed-duration-d4`.
@@ -301,7 +305,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | history `default` · `date-selected` | 탭바 등록 원(최근 해 선반 받침은 진한 중립 · 해석 카드 `up` 은 중립 면) | 1 |
 | history `empty` · `error` | 주 행동 1(`go-register` · `retry`) + 등록 원 | 2 (주 행동 1 + 원) |
 | register `default` · `queue` · `loading` | 탭바 등록 원 | 1 |
-| register `bulk-select` · `bulk-error`(탭바 없음) | 하단 주 버튼 하나(「상태 적용」 또는 「n권 등록」 — 같은 자리 · 한 번에 하나 · `bulk-error` 는 「다시 시도」). 체크박스 · 칩은 중립 | 1 |
+| register `bulk-select` · `bulk-error`(탭바 없음 — 모바일 · 768 하단 바 없음 · 1024 사이드바는 유지 · 0-13f) | 하단 주 버튼 하나(「상태 적용」 또는 「n권 등록」 — 같은 자리 · 한 번에 하나 · `bulk-error` 는 「다시 시도」). 체크박스 · 칩은 중립 | 1 |
 | register `bulk-done` · `bulk-done-partial` · `first-success`(탭바 없음) | `view-in-books` · `continue-register` 하나 | 1 |
 | register `not-found` · `already-registered` · `error` · `permission-denied` | 주 행동 1 + 등록 원 | 2 (주 행동 1 + 원) |
 | my `default` · `loading` · `shelf-empty` · `summary-error` | 탭바 등록 원. 색 점(`--op-spine-*`) · 프로필 책장 그림의 책등 색은 데이터 · 그림 색이라 세지 않는다 | 1 |
@@ -376,7 +380,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | 위치 | 화면 맨 위(y 0). 지금 `.screen` 의 위 여백 `--seed-dimension-x4` 와 제목 아래 여백(`.screen__title` · `.hist__title`)은 **바가 대신한다**(두 번 더하지 않는다) | `ui-detail:C` |
 | 안 구성 | **왼쪽 제목 자리 + 오른쪽 보조 자리(최대 1개).** 오른쪽 자리는 비면 폭 0(자리를 예약하지 않는다) — 제목이 말줄임으로 줄어드는 일 없이 한 줄 | `law:힉스의 법칙` |
 | 세로 정렬 | **줄 높이 `--seed-line-height-t8`(30)의 글자 줄 하나가 바 안 세로 가운데**(위 13 · 아래 13)에 놓이고, 그 줄의 **baseline(글자 아랫선)이 모든 메인 화면에서 같은 y**다. books 의 세 글자 조각(「내 서재」 · 숫자 · 「권」) · 다른 화면의 제목 · 오른쪽 링크 글자가 모두 이 baseline 에 선다(0-3c ① ⑤ 와 같은 방식 — 가운데 맞춤 금지). 로고 표식은 books 에만 있고 20 × 20 · 아래 끝(선반 아랫선) = 이 baseline(0-3c 로고 표식 개정 r46 — 전 cap 가운데 맞춤 16 폐기). 아이콘 버튼(뒤로 · 오른쪽 아이콘) · **history 의 보기 스위치(높이 40)** 는 글자가 아니라 바 세로 가운데(스위치 가운데 = 제목 줄 상자 가운데 · y 28) | `ui-detail:D` · 0-3c |
-| 바 아래 | **구분선 · 그림자 · 면 구분 없음.** 바 면 = 화면 바탕 `--seed-color-bg-layer-default` 와 같은 한 면(`vis-10`). 스크롤로 사라지는 바라서 「붙는 선」도 없다(고정 예외 0-4c 만 붙은 순간에 선) | `vis-10` |
+| 바 아래 | **구분선 · 그림자 · 면 구분 없음.** 바 면 = 화면 바탕 `--seed-color-bg-layer-default` 와 같은 한 면(`vis-10`). 스크롤로 사라지는 바라서 「붙는 선」도 없다(고정 예외 0-4c 만 붙은 순간에 선 · **history 의 `pinned` 도 같은 예외 — 0-13g**) | `vis-10` |
 | 바 → 다음 요소 | books = 0(탭 막대가 바로 이어진다 · 탭 줄이 자기 높이 44 를 가짐) · search = 검색창 줄 안쪽 위 여백 `--seed-dimension-x2`(StickyHead 안 · 지금 `.search__bar` 의 위 여백 그대로) · history · my = 첫 면 위 `--seed-dimension-x1_5`(제목 줄 아랫선 → 면 윗선 13 + 6 = 19 · 이전 16 · 20 과 같은 리듬 · 아래 0-4f 계산) · register = 화면 상태별(0-4d). 값은 줄마다 다르지만 「한 묶음 안」(`law:근접의 법칙`)이라 섹션 사이 `--seed-dimension-x8` 보다 가깝다 | `law:근접의 법칙` |
 
 ### 0-4b. 제목 위계
@@ -407,11 +411,12 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | 안 | 얻는 것 | 잃는 것 |
 |---|---|---|
 | (가) 모든 바 고정 | 제목이 늘 보임 | 상시 56 소모 — books 스크롤 뒤 목록 영역 639 → 583(약 6.6권 → 6.0권) · search 는 바 + 검색창 + 탭이 항상 약 165(화면 위 20%) · history · my 는 붙는 줄이 없어 얻는 것이 제목뿐 |
-| (나) **모두 스크롤로 사라지고, 아래 붙는 줄만 남는다 — 채택** | 스크롤 영역 최대(밀도 목표 그대로) · 지금 books 동작과 같아 규칙이 하나 · 붙는 줄(탭 · 칩 · 검색창 + 탭)은 바가 올라간 만큼 화면 맨 위에 붙음 | 스크롤 중 제목이 안 보임 — 하단 탭바(1024 사이드바)의 현재 탭 표시가 위치를 계속 알려 주어 길을 잃지 않는다(`usability:가시성`) |
+| (나) **모두 스크롤로 사라지고, 아래 붙는 줄만 남는다 — 채택** | 스크롤 영역 최대(밀도 목표 그대로) · 지금 books 동작과 같아 규칙이 하나 · 붙는 줄(탭 · 칩 · 검색창 + 탭)은 바가 올라간 만큼 화면 맨 위에 붙음 | 스크롤 중 제목이 안 보임 — **(2026-12-05 근거 갱신 · 0-13g)** 옛 근거(하단 탭바 현재 탭이 위치를 알려 줌)는 모바일에서 하단 바가 숨으면 맞지 않는다. 지금은 위에 붙는 줄(books 탭 줄 · 내 책 칩 줄 · search 검색창 + 결과 탭 · 뒤로 머리)과 **history 의 고정 상단 바**가 위치를 알리고, 하단 바는 위로 한 번 올리면 돌아온다(768 · 1024 는 내비가 늘 보임). 길 잃음 지적은 아니다(`usability:가시성`) |
 | (다) 내리면 접히고 올리면 바로 복귀 | 둘 다 | 2026-11-10 개선 라운드가 ScrollHideBar 를 폐기한 이유(숨었다 돌아오기를 기다림)가 그대로 · 스크롤 이벤트 구동 · 쓰지 않는다 |
 
 - **규칙**: 바는 **본문 스크롤 안 일반 내용의 맨 위 줄**이다(`position: static` · 자기 모션 없음 — 스크롤 따라 올라갈 뿐 `transform` · `opacity` 를 따로 움직이지 않는다 · motion.md 4 「레이아웃 애니메이션 금지」). 위로 사라진 뒤 books 탭 + 칩 막대 · search 검색창 + 탭은 `top: 0`(화면 맨 위)에 붙고 붙는 순간의 1px 선 규칙은 1-2 그대로. 맨 위로 돌아오면 바가 다시 보인다. `books.scrolled` = 「바 · 개수 줄이 사라지고 막대만 붙은 상태」(1-2 그대로).
 - **고정 예외 = 뒤로 변형**(reading-now · reading-now-empty · register.queue · bulk-select · bulk-error): **그 화면 안에서 돌아가는 유일한 출구**라서(하단 탭은 같은 탭이라 이전 상태로 못 돌아간다 · 일괄 선택은 뒤로가 유일 — 1-7) `position: sticky; top: 0` · 바탕 `--seed-color-bg-layer-default` · **붙은 순간에만** 아래 1px `--seed-color-stroke-neutral-muted`(투명도 0 → 1 · `--seed-duration-d3` · `--seed-timing-function-easing` · 1-2 StickyHead 규칙 · 0-1e 그대로). 이 변형은 같은 틀(높이 · 기준선 · 제목 칸)이고 **뒤로 버튼 자리와 고정 여부만 다르다** — 사용자 확인(10절 47번 a). 일괄 선택의 알림(`bulk-error-notice`)은 지금처럼 바 아래 같은 고정 묶음에 든다.
+- **history 만 (가) 로 둔다(사용자 결정 2026-12-05 정정 · 0-13g)**: 등록 기록 ↔ 메모 전환 스위치가 상단 바에 있어 어디서든 눌러야 한다(`usability:단축성`). 비용 상시 56 은 이 화면만 낸다. 다른 화면은 (나) 그대로이고 **위로 올려도 상단 바가 내려오지 않는다**. 하단 바는 모바일에서 아래로 숨고 위로 보인다(0-13b).
 - 사용자가 모든 바를 고정으로 바꾸고 싶으면 위 (가) 계산(밀도 · 검색 화면 점유)을 알고 정한다 — 이 규칙의 스위치는 「스크롤 안」 ↔ 「sticky」 한 곳이다.
 - **하단 탭 다시 누르기 → 맨 위로(2026-11-29)**: 위 「스크롤로 사라진다」의 짝 규칙이다 — 지금 보는 탭(books · search · history · my)을 다시 누르면 창이 맨 위로 올라가 사라졌던 바 · 스위치가 다시 보인다(등록 탭은 예외). 값 · 모션 · 움직임 줄이기는 **0-8e** 가 정본.
 
@@ -447,7 +452,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 4. 큰 글자 `getComputedStyle`: 크기 22 · 굵기 700 · 색 `--seed-color-fg-neutral` 해석값(카메라 변형은 흰색) — books 숫자와 다른 제목이 같다 · **제목 묶음(왼쪽) 안** 글자 크기 종류 ≤ 2(books: 숫자 22 · 라벨 = 단위 13) · 1(그 밖: 22). 오른쪽 보조 자리(0-4b 표 t4 = 14 — books 「지금 읽는 중 N권 ›」 · register.queue 「n권 남음」)는 따로 세고 이 수에 넣지 않는다(실제 books 13 · 22 · 14 · queue 22 · 14 와 일치)
 5. 오른쪽 자리 요소 오른쪽 끝 = 오른쪽 여백 선 ± 1(눌림 면 제외) · 눌림 영역 세로 ≥ 44
 6. 바 아래 `border-bottom` · `box-shadow` 없음 · 바 면 = 화면 바탕 색(뒤로 변형은 붙은 순간에만 선 · 위치 아래 가장자리)
-7. 스크롤: 본문을 56 이상 내렸을 때 일반 바의 아래 가장자리 y ≤ 0(사라짐) · 붙는 줄 윗선 y = 0 ± 1 · 뒤로 변형은 바 윗선 y = 0 유지
+7. 스크롤: 본문을 56 이상 내렸을 때 일반 바의 아래 가장자리 y ≤ 0(사라짐) · 붙는 줄 윗선 y = 0 ± 1 · 뒤로 변형은 바 윗선 y = 0 유지 · **위로 조금 올려도 일반 바는 내려오지 않는다(아랫선 y ≤ 0 · 0-13j sn-02)** · **history 는 `pinned` 라 바 윗선 y = 0 유지 · 월 머리 윗선 y = 56 ± 1(0-13g · sn-13)**
 8. 바 아래 간격: books 탭 막대 윗선 = 56 · history · my 첫 면 윗선 y = 62 ± 1(history 는 줄이기 ③ 만 예외) · search 검색창 윗선 y = 64 ± 1
 9. register 카메라 변형: 높이 56 · 면 계산색 · 글자색 흰색 · 흰 프레임(최악) 위 대비 ≥ 3:1(큰 글자)
 10. 0-1d 합격선(books 5권) · reading-now 6권 그대로
@@ -708,11 +713,11 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | 머리 줄 ↔ 첫 월 머리 | 히스토리 머리 줄 아래 `--seed-dimension-x1_5`(0-4a 「history · my = 첫 면 위」 그대로) → 첫 월 머리 상자 → 글자 윗선까지 x1_5 + x2 = 14 | 0-4a |
 | 왼쪽 기준선 | 화면 좌우 여백(`--seed-dimension-spacing-x-global-gutter` · 모바일 x4 · 768 이상 x6) = **묶음 면 왼쪽 가장자리와 같은 선**(글자는 면 안쪽 x4 가 아니라 면 가장자리에 선다 — 면 밖 글자라 면과 한 선) | `ui-detail:D` |
 | 붙는 방식 | 월 구간(`section`) 안에서 **머리 요소 자신이 `position: sticky; top: 0`**(StickyHead 그대로 · 복제 없음 · `z-index: 1` 로 묶음 면 위) — 다음 달 머리가 올라오면 구간이 끝나며 앞 머리가 **자연히 밀려 올라간다**(두 줄로 쌓이지 않음 · 별도 모션 없음 — 스크롤 따라 움직일 뿐) | 구조 계약 · `ux-28` |
-| 붙는 자리 | 스크롤하는 요소는 창이 아니라 **`.shell__main`**(rv-209 · 구현이 맞음)이고 위 바(`MainTopBar`)는 그 안에서 스크롤로 사라지므로(0-4c) **모든 폭에서 그 요소 안 `top: 0`** — 모바일(375 · 360 · 600~767) = 상태 표시줄 아래 화면 맨 위 · **768 이상 = 목록 열 맨 위**(머리 줄도 스크롤로 사라져 영역 맨 위 = 화면 맨 위). 머리 줄이 스크롤 영역 밖에 고정으로 바뀌어 있으면 그 높이만큼 `top` 을 더한다(`/build` 가 측정 · 아래 `/build` 항목). 오른쪽 패널(sticky `top: --seed-dimension-x4`)은 영향 없음 | 구조 계약 (2) |
+| 붙는 자리 | **[개정 2026-12-05 · 0-13g 가 대신한다 — history 의 상단 바는 늘 고정(`pinned`)이라 월 머리 `top` = `--op-history-bar-h`(56) · 아래 옛 서술은 상단 바가 사라지던 때의 것]** 스크롤하는 요소는 창이 아니라 **`.shell__main`**(rv-209 · 구현이 맞음)이고 위 바(`MainTopBar`)는 그 안에서 스크롤로 사라지므로(0-4c) **모든 폭에서 그 요소 안 `top: 0`** — 모바일(375 · 360 · 600~767) = 상태 표시줄 아래 화면 맨 위 · **768 이상 = 목록 열 맨 위**(머리 줄도 스크롤로 사라져 영역 맨 위 = 화면 맨 위). 머리 줄이 스크롤 영역 밖에 고정으로 바뀌어 있으면 그 높이만큼 `top` 을 더한다(`/build` 가 측정 · 아래 `/build` 항목). 오른쪽 패널(sticky `top: --seed-dimension-x4`)은 영향 없음 | 구조 계약 (2) |
 | 붙은 상태 | StickyHead 문법 그대로 — 뒤 면 `--seed-color-bg-layer-default` · **붙은 순간에만** 아래 1px `--seed-color-stroke-neutral-muted`(투명도 0 → 1 · `--seed-duration-d3` · `--seed-timing-function-easing` · 그림자 없음 · 높이 · 위치 변화 없음) · 붙음 판정 = 바로 위 감시 요소 교차(IntersectionObserver · 스크롤 이벤트로 높이를 재지 않음) **+ 막대가 화면 안에 있을 때만 붙음으로 친다**(rv-209 · 구현이 맞음 — 화면 위로 밀려난 앞 구간 머리가 붙은 표시로 남지 않게) · `data-stuck` 속성이 월 머리 요소(`memo-feed-month-head`)에 켜진다(측정이 읽음) | 1-2 StickyHead 규칙 · `ux-28` 반례 routine(면 없이 띄우지 않음) |
 | 면의 폭 | 모바일(< 768): 바탕 면 · 선은 **창 전폭**(0-6d 「전폭으로 남는 것」) · 글자는 열 안 / 768 이상: **목록 열 폭 안**(StickyHead 1-2 와 같음) | 0-6d · 1-2 |
 | 높이 | 한 줄 = `--seed-line-height-t4` + x2 + x2 = **35**(100% 글자 · **0-10e 가 44 로 개정** — 월 머리를 누를 수 있게 하는 메모 찾기 라운드) · 글자 크게(150%)에서는 줄 높이 토큰이 같이 커져 커진다(고정 높이 없음) | — |
-| 붙는 높이 변수 (앱 변수 하나) | **`--op-feed-sticky-h`** = `calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))`(붙은 머리 높이 35 · **0-10e 가 `max(calc(x10 + x1), …)` = 44 로 개정**) · **`scroll-padding-top`** = `calc(var(--op-feed-sticky-h) + var(--seed-dimension-x2))`(= 43 · 붙은 머리 + 간격 8) — 「메모」 보기가 있을 때만 스크롤 요소 `.shell__main` 에 건다(창 `html` 이 아님 · 「메모」 보기가 있을 때만 `:has(.memo-feed)`). 포커스 이동 · 스크롤 복원 · 강조 이동 · `scrollIntoView` 때 줄이 붙은 머리 밑에 가려지지 않는다 | 구조 계약 (7) · `usability:가시성` |
+| 붙는 높이 변수 (앱 변수 하나) | **`--op-feed-sticky-h`** = `calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))`(붙은 머리 높이 35 · **0-10e 가 `max(calc(x10 + x1), …)` = 44 로 개정**) · **`scroll-padding-top`** = `calc(var(--op-feed-sticky-h) + var(--seed-dimension-x2))`(= 43 · 붙은 머리 + 간격 8 · **개정 → 0-13g: 상단 바 `--op-history-bar-h` 를 앞에 더한다 · 값 108**) — 「메모」 보기가 있을 때만 스크롤 요소 `.shell__main` 에 건다(창 `html` 이 아님 · 「메모」 보기가 있을 때만 `:has(.memo-feed)`). 포커스 이동 · 스크롤 복원 · 강조 이동 · `scrollIntoView` 때 줄이 붙은 머리 밑에 가려지지 않는다 | 구조 계약 (7) · `usability:가시성` |
 | 접근성 | 머리 = 제목(heading · 레벨은 P4 가 페이지 구조에서 맞춤) · 복제 없음 · 붙었다 풀리는 변화는 알림(aria-live)으로 읽지 않는다 | 구조 계약 (7) |
 
 ### 0-8b. 묶음 면 · 머리 · 메모 줄 (`MemoFeedGroup` · 새 Custom · `ux-29` · `ux-30` · `vis-17` · `vis-19` · `law:근접의 법칙` · `law:공통 영역의 법칙` · `law:피츠의 법칙` · `law:멘탈 모델`)
@@ -1073,6 +1078,8 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 
 글자 크게(150%) 1024×768: 검색 머리 56 + 43 = 99 → 결과 영역 285 · 첫 결과 = 월 머리 `max(44, 31.5 + 16 = 47.5)` 48 + 묶음 머리 52 + 첫 줄 세 줄 158 = **258 ≤ 285(여유 27)**. 최근 검색어(5줄 × 48 = 240) · 빈 · 오류 안내(0-10c)도 1024×768 에서 결과 영역 294 안에 든다(최근 240 · 안내 묶음 242 · 여유 54 · 52). 통과 기준(measure): ① `memo-search-input` · `memo-search-count` 사각형이 막 윗변 위 ② 첫 `memo-search-group-head` 윗변이 막 윗변 위 ③ 첫 결과 줄의 윗변 ~ 막 윗변 사이 ≥ 44.
 
+**[스크롤 내비게이션 개정 2026-12-05 · 0-13g · pc-235 ①]** history 상단 바가 늘 고정이 됐어도 **예산은 불변**이다 — 메모 찾기가 열린 동안은 상단 바 자리 56 을 검색 줄이 그대로 쓰므로(위 검색 머리 90 = 검색 줄 56 + 개수 칸 34 이 상단 바 자리를 포함) 표의 결과 영역 · 여유 숫자(1024×768 = 294 · 여유 82 · 150% = 285 vs 258)가 그대로다. 상단 바를 따로 더 두는 안은 1024×768 에서 294 → 238 · 여유 82 → 26 · 150% 285 → 229 로 첫 결과가 다 안 보여 채택하지 않았다. 확인은 0-13j sn-15.
+
 ### 0-10c. 최근 검색어 · 안내 · 찾는 중 · 흐린 이전 결과 · 결과 수 · 빈 결과 · 오류 (history.purpose (2) (11) ⓓ ⓔ · `ux-24` · `usability:사전방지성` · `usability:기억성` · `usability:오류회복성` · `law:도허티 임계` · `law:힉스의 법칙`)
 
 | 상태 · 요소 | 모양 |
@@ -1113,7 +1120,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | 항목 | 값 |
 |---|---|
 | 상자 높이 | `max(calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)), calc(var(--seed-line-height-t4) + var(--seed-dimension-x4)))` = **44**(글자 100% · 150% 에서는 줄 높이 토큰이 커져 약 48). 글자는 상자 안 **세로 가운데**(위아래 약 11.5) |
-| 앱 변수 (개정) | **`--op-feed-sticky-h`** 값 = 위 식(옛 `calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))` 35 → 44) · `scroll-padding-top` = `calc(var(--op-feed-sticky-h) + var(--seed-dimension-x2))` = **52**(이름 · 걸 자리 그대로 · 0-8a) |
+| 앱 변수 (개정) | **`--op-feed-sticky-h`** 값 = 위 식(옛 `calc(var(--seed-line-height-t4) + var(--seed-dimension-x4))` 35 → 44) · `scroll-padding-top` = `calc(var(--op-feed-sticky-h) + var(--seed-dimension-x2))` = **52**(이름 · 걸 자리 그대로 · 0-8a · **개정 → 0-13g: 상단 바가 늘 고정이라 `--op-history-bar-h` 를 앞에 더해 108(150% 112)**) |
 | 구간 사이 간격 (개정) | 월 구간 `margin-top` `--seed-dimension-x6` → **`--seed-dimension-x5`**(20) — 앞 구간 끝에서 글자 윗선까지 20 + 11.5 = **약 31.5 ≈ x8(32)**(0-8a 의 「글자 윗선까지 x8 = 섹션 간격」을 지킴 · 아래 간격은 11.5 라 머리가 **아래 묶음 편**으로 읽힘 · `law:근접의 법칙`). 첫 구간은 0 · 머리 줄 ↔ 첫 월 머리 `--seed-dimension-x1_5` 그대로. **375×812 첫 화면의 메모 5개 이상**(0-8b · rv-208 통과 기준)은 `/build` 가 다시 측정한다(월 머리가 9 커진 만큼 줄어드는 한 화면 몫) |
 | 누를 수 있는 월 머리 (`memo-month-open` · 붙으면 같은 요소의 testid 가 `memo-month-open-stuck` 으로 바뀐다 — 복제 없음 · 0-8a) | 머리 상자 안 **`button` 하나**: [월 머리 글(`--seed-font-size-t4` · `--seed-font-weight-regular` · `--seed-color-fg-neutral` · 불변)] + `--seed-dimension-x1` + **펼침 표시 `GlyphChevronDown`**(`--seed-dimension-x4`(16) · `--seed-color-fg-neutral-muted` — 글자 곁에서 한 덩어리로 읽힘 · 0-9b 와 같은 이유 · 장식 `aria-hidden`). 버튼 상자 = **머리 상자 높이 44 × (글자 + 펼침 표시 + 좌우 `--seed-dimension-x2`)** — 눌림 면은 기준선 밖으로 x2 번지고 글자는 기준선(화면 여백 선)에 선다(0-6e · 1-1) · 눌림 44 이상 |
 | 눌림 · 포커스 | 눌림 면 `--seed-color-bg-layer-default-pressed`(`--seed-radius-r2` · 들어감 `--seed-duration-d1` · 복귀 `--seed-duration-d3` · `--seed-timing-function-easing` · `scale` 없음) · 키보드 포커스 링 = 2px `--seed-color-stroke-focus-ring`(버튼 상자 바깥 · 둥근 r2) |
@@ -1195,7 +1202,9 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | 부품 안 장식 | `z: part-1` · `z: part-2` · `z: part-3`(주석 이름 뒤에 부품 이름 · 예: `/* z: part-2 MemoScreenBar */`) | 1 · 2 · 3 | 표지 쌓임 · 배지 · 선 · `register` 체크 · `MainTopBar` camera · `MemoScreenBar` · `StickyActionBar` · `MemoFeedGroup` 안 선 | **부품 루트가 `isolation: isolate`(또는 `position` + `z-index` 로 쌓임 맥락을 만든 요소) 안에서만** 쓴다 — 밖 층(`list-head` · `sticky` ...)과 비교되지 않는다. 부품 루트가 쌓임 맥락을 만들 수 없는 곳(화면 고정 막대가 형제와 직접 비교되는 `StickyActionBar` · `MemoScreenBar` 의 루트 자신)은 **루트의 `z-index` 가 표의 층 값**(`list-head` 1 · `sticky` 4)이고 안쪽 장식만 `part-*` 다 |
 | 목록 머리 줄(전환용) | `z: list-head` | 1 | `books__listhead` 같은 목록 제목 · 전환 줄 | 목록 형제보다 위 · **붙는 머리보다 아래**(칩 막대 아래로 들어가 겹치지 않는다) |
 | 붙는 머리 | `z: sticky` | 4 | `StickyHead`(칩 막대 · 검색창 + 탭 · 월 머리 · 패널 머리 줄) | **목록 형제(≤ 3)보다 위 · 화면 고정 오버레이보다 아래** |
-| 검색 머리 | `z: sticky-top` | 5 | `MemoSearchBar`(0-10b) | 붙는 머리(월 머리)보다 위 · 오버레이보다 아래 |
+| 고정 상단 바(history) | `z: topbar-pinned` | 5 | history `MainTopBar` `pinned`(0-13g) | 붙는 머리(월 머리 4)보다 위 — 앞 달 머리가 밀려 올라가며 바 밑으로 들어간다 · 검색 머리보다 아래 |
+| 검색 머리 | `z: sticky-top` | 6 | `MemoSearchBar`(0-10b) | 붙는 머리(월 머리)보다 위 · 오버레이보다 아래 |
+| 하단 바(모바일 얹힘) | `z: nav` | 7 | `AppNav`(모바일에서 본문 위로 얹힌 하단 바 · 0-13c) | 검색 머리 위 · 아래 고정 막대 · 토스트 따라가기와 겹치지 않음(0-13f) · 오버레이보다 아래 |
 | 화면 고정 오버레이 | `z: screen-overlay` | 10 | `success-stage`(`data-overlay`) · `bulk-done` 연출 · `memo-flow` `window` · `feed` 변형(전체 덮음) | **붙는 머리 · 검색 머리보다 위**. 켜져 있는 동안 아래 본문 · 하단 탭바(사이드바)를 **`inert` 로 둔다**(눌림 · 포커스 · 낭독이 뒤로 새지 않게 — 연출은 `role="dialog"` · `aria-modal`) |
 | 키보드 막(캡처 전용) | `z: keyboard-pad` | 20 | `KeyboardStandIn` · `memo-kb-capture-toggle` | 오버레이 위(입력 화면 위에 그려져야 한다) |
 | 드롭다운 메뉴 | `z: menu`(바깥 누르기 받이 `z: menu-catcher`) | 99999 · 99998(기존 값 유지) | 정렬 메뉴 등 | 오버레이 안에서도 위 |
@@ -1281,6 +1290,273 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 4. 이동 도착 강조를 **월 머리 버튼 면**(1-15 K 와 같은 값)으로 둔 것 · `data-landed` 를 강조가 끝난 뒤에도 남긴 것(`llm-inferred` · 계약 ⓐ 의 「유지」 해석).
 5. 찾는 중 흐림 투명도 `0.4` — SEED 에 흐림 토큰이 없어 직접 숫자(캡처 막 비율 0.38 · 0.5 와 같은 종류 · 전환 `--seed-duration-d3`)
 6. **8번(책 메모 목록 접힘 5줄)은 바꾸지 않았다**(사용자 결정) — 이 라운드 어느 규칙도 `MemoCard` 5줄 접힘을 건드리지 않는다.
+
+## 0-11. 온보딩 4장 · 메모 첫 안내 (2026-12-03 · 브랜치 onboarding-r1 · 규칙만 · G2 승인 · screens.json onboarding `default` · `slide-2` · `slide-3` · `slide-4` · `replay-slide-4` · purpose [온보딩 4장 개정] · books `memo-first-hint` · 겹침 `memo-first-hint` · `memo-first-hint-reopen` · 사전 점검 76 pc-224 ~ pc-226 · PRD 「온보딩 (첫 방문 소개)」 2026-12-03 개정 · `law:청킹` · `law:힉스의 법칙` · `law:목표 구배 효과` · `law:점진적 공개` · `usability:학습성` · `usability:사용자 주도권` · 1-9 · 1-12 와 다르면 이 절이 우선 · 새 Custom 없음 · 새 SEED 토큰 이름 없음)
+
+**한 줄 요약**: 온보딩은 **4장**이 된다 — 1 · 2장은 그대로, **3장 메모 남기기**(새), **4장 메모 다시 찾기 + 카카오**(옛 마지막 장의 카카오 · 약관 안내가 옮겨 옴). 책 관리 창에는 처음 한 번 **메모 첫 안내**(SEED `Callout` — 「메모 쓰기」 줄 바로 아래 **줄 안에 서는** 안내 · 아무것도 덮지 않는다)가 뜬다.
+
+### 0-11a. 온보딩 4장 (1-9 · 1-12 를 4장으로 확장 · 옛 「3장 · 마지막 장」은 「4장」으로 읽는다)
+
+| 항목 | 값 |
+|---|---|
+| 장 구성 | 1 그 책, 집에 있던가?(`default`) → 2 스캔 한 번으로 등록(`slide-2`) → **3 읽는 동안 메모 남기기(`slide-3` · 새)** → **4 메모 다시 찾기 + 카카오(`slide-4`)**. 장 이동 · 스와이프 양방향 · 뒤로가기(2 · 3 · 4장에서 앞 장 · 1장 기기 기본) · 장 전환 모션은 1-9 · 1-12 C 그대로(트랙 `--seed-duration-d6` · `--seed-timing-function-easing` · 그림 등장 · 문구 올라옴 `--seed-duration-d5`) |
+| 진행 점 | Custom `ProgressDots` **4개**(지름 `--seed-dimension-x2` · 사이 `--seed-dimension-x2` · 현재 점 `--seed-color-bg-neutral-inverted` × 1.25 · 나머지 `--seed-color-fg-neutral-subtle` · 눌리지 않음 · 값 불변 — 개수만 3 → 4) · 읽는 도구 「n / 4」(content 키 · ux-writer) · 점 묶음 폭 약 `--seed-dimension-x2` × 7 = 56 이라 모든 크기에서 가운데 |
+| 주 행동 · 건너뛰기 | **1 · 2 · 3장**: `next-slide` = SEED `ActionButton` `neutralSolid` `large`(보조 위계 · 초록 아님 · 같은 슬롯 높이 `--seed-dimension-x13`) · 건너뛰기 `skip-onboarding` = 머리 줄 오른쪽 위 `ActionButton` `ghost` `small`(눌림 `--seed-dimension-x12` 이상) — **3장에도 있다**(「1 · 2장만」 → 「1 ~ 3장」). **4장**: `continue-with-kakao`(`KakaoLoginButton` · 유일한 채움색) + 약관 안내 한 줄(`--seed-dimension-x3` 아래 · 1-12 C 그대로 · 아래 묶음 폭 `calc(var(--seed-dimension-x16) * 6)`) · 건너뛰기는 **두지 않고 줄 높이만 비운다**(점 · 버튼이 움직이지 않게) |
+| 다시 보기(`?replay=1`) | 4장 `replay-slide-4`: 주 행동 `close-replay`(「다 봤어요」 · `neutralSolid` `large` · 카카오 · 약관 안내 없음) · 1 ~ 3장 건너뛰기 = 「닫기」 뜻(about 으로) · 뒤로가기 = 앞 장 · 1장에서 about · 옛 `replay-slide-3` 이름은 `replay-slide-4` 로 바뀐다 |
+| 본 기록 · 측정 | 「본 것」 기록은 **4장에 도착한 순간**(PQ-16 의 마지막 장 규칙 그대로 · 3장 건너뛰기도 4장을 본 것과 같이 기록) · **pc-225**: 장 도착 이벤트(이름은 구현 몫)에 **`slide`(1~4) · `total`(4) 를 함께 남긴다**(「끝까지 본 비율」 = `slide = total` 도착 ÷ 첫 장 도착 · 건너뛰기는 건너뛴 시점의 `slide` · 개수만 늘어난 옛 3장 기록과 섞이지 않게 `total` 로 구분) |
+| 레이아웃 · 크기 | 1-9 의 쌓기 · 크기 그대로(일러스트 280×240 / 768 이상 336×288 · 제목 `--seed-font-size-t8` bold · 본문 `--seed-font-size-t5` · 4장 아래 묶음 폭 · 360×800 · 1024×768 스크롤 없음). 4장만 약관 안내 줄이 더해져 세로가 가장 길다(옛 마지막 장과 같은 높이) |
+
+**새 그림 2점**(이미 `public/assets/2d-claude/` · asset-registry `ready` · viewBox 0 0 280 240 · 글자 없음 · 앱 팔레트 · 1 · 2장과 같은 그림 언어): `onboarding--slide-3.svg`(책 + 쓰는 메모 · 모션 그룹 `#book` · `#note` · `#lines` · `#chip` · `#pencil` + 바탕 `#frame`) · `onboarding--slide-4.svg`(월 머리 + 카드 + 돋보기 · `#month` · `#card-1` · `#card-2` · `#card-3` · `#lens` · `#mark` + 바탕 `#frame`). **두 장 모두 1 · 2장처럼 크림 면(`#F6F1E6`) + 둥근 틀(`rx` 14) `#frame` 위에 그림**(rv-232 · 코디네이터가 다시 그림 · `#frame` 은 정지 — 그림 등장 때 함께 나타나고 따로 움직이지 않는다). 옛 `onboarding--slide-3`(세 무리 책등)은 대체 · 쓰는 곳 없음.
+
+**그림 모션 — 1 · 2장과 같은 결**(전환 단계 · 한 번 · 루프 없음 · `transform` · `opacity` 만 · 장에 도착할 때마다 한 번 · `?state=` 주소는 건너뜀 · 모두 `--seed-duration-d6` 이하 + 지연 합 약 0.55초 이하): 그림 등장 0.9 → 1 + 투명도(`--seed-duration-d6` · `--seed-timing-function-enter-expressive`) 다음 그룹 모션이 차례로 —
+
+| 장 | 순서 | 값 |
+|---|---|---|
+| 3 (`slide-3`) | `#frame` · `#book`(정지) → `#note` 책에서 위로 올라옴 → `#lines` 줄이 차례로 그려짐 → `#pencil` 쓰는 동작 → `#chip` 튀어나옴 | `#note` 투명도 + `translateY` `--seed-dimension-x4` → 0 · `--seed-duration-d5` · `--seed-timing-function-enter` / `#lines` 줄마다 `scaleX` 0 → 1(왼쪽 기준 · `--seed-duration-d5` · `--seed-timing-function-easing` · 줄 사이 지연 `--seed-duration-d1`) / `#pencil` 살짝 기울었다 제자리(`rotate` −6° → 0 한 번 · `--seed-duration-d5` · easing · 흔들림 반복 없음) / `#chip` `scale` 0.6 → 1 + 투명도(`--seed-duration-d5` · `--seed-timing-function-enter-expressive`) |
+| 4 (`slide-4`) | `#frame`(정지) → `#month` → `#card-1` → `#card-2` → `#card-3` → `#lens` → `#mark` | `#month` 투명도 + `translateY` `--seed-dimension-x2` → 0(`--seed-duration-d5` · enter) / `#card-1` · `#card-2` · `#card-3` 카드가 **그룹마다 차례로**(`--seed-duration-d1` 간격 · 각 투명도 + `translateY` `--seed-dimension-x2` → 0 · `--seed-duration-d5` · enter) / `#lens` 투명도 + `translateX` `--seed-dimension-x4` → 0(`--seed-duration-d5` · enter) / `#mark`(찾은 낱말 노랑 강조) `scaleX` 0 → 1 왼쪽 기준(`--seed-duration-d5` · `--seed-timing-function-easing`) |
+| 움직임 줄이기 | 두 장 모두 이동 · 크기 모션 없이 **완성된 모습 + 투명도 `--seed-duration-d2`** |
+
+### 0-11b. 메모 첫 안내 (`memo-first-hint` · books · 책 관리 창 모바일 모달 · 태블릿 패널 공통 · `law:점진적 공개` · `law:목표 구배 효과` · `usability:학습성` · `usability:사용자 주도권` · `law:힉스의 법칙`)
+
+**부품 결정**: SEED 에 있는 것을 먼저 확인했다 — `HelpBubble`(말풍선 · 화살표 있음)은 **떠 있는 팝오버**라 「메모 쓰기」 줄 위에 서면 바로 위의 **형식 칩**을, 아래에 서면 정보 줄 · 삭제를 덮고 창이 스크롤되면 따라 움직인다(1-3 본문 순서: … 형식 → (평가 · 한 줄 평) → **메모 줄** → 정보 줄 → 삭제). 그래서 **줄 안에 서는 SEED `Callout`**(`CalloutRoot` · `CalloutContent` · `CalloutDescription` · `CalloutCloseButton` · `tone="neutral"` · seed-inventory 에 이미 있음)을 쓴다 — 새 Custom 없음. 말풍선의 「줄 곁」 관계는 **줄 바로 아래 + 윗변 왼쪽의 작은 꼬리**로 보인다(아래 「모양」).
+
+| 항목 | 값 |
+|---|---|
+| 자리 | 「메모 쓰기」 줄(`memo-row-empty`) **바로 아래**(줄 ↔ 안내 `--seed-dimension-x2`) · 안내 아래는 기존 간격 그대로 정보 줄이 **밀려 내려간다**(줄 안 요소라 형식 칩 · 상태 칩 · 완료 버튼 · 아래 고정 영역을 **덮지 않는다**) · 폭 = 창 본문 폭(모바일 360 에서 328 · 태블릿 패널 안 폭 278 / 286 — 1-1f `--op-container-inset-x` 그대로) · 좌우 여백은 본문 기준선 |
+| 모양 (**rv-230 · 줄과 확실히 다르게**) | 「메모 쓰기」 줄은 `bg-neutral-weak` 면 · `--seed-radius-r3` · 아이콘 + 글 + 오른쪽 ›(누르는 줄)이라 같은 면 · 같은 반경 · 비슷한 높이면 두 번째 줄로 읽힌다. 그래서 안내는 **SEED `Callout` `tone="informative"`**(설치된 `callout.d.ts` 의 톤 · 면 `--seed-color-bg-informative-weak` — 줄의 중립 회색 면과 색조가 다르다) + ① **앞 아이콘 `GlyphInfo`**(`--seed-dimension-x5`(20) · `--seed-color-fg-informative`가 아니라 글자와 같은 `--seed-color-fg-neutral` · `src/lib/glyphs.tsx` 에 이미 있음) ② **더 작은 글** `CalloutDescription` `--seed-font-size-t3` · `--seed-font-weight-regular` · `--seed-color-fg-neutral`(줄 제목 `t5` Medium 보다 한 단계 작고 가볍다 · 면 위 대비 4.5:1 이상 measure) ③ **줄보다 좁은 안 여백** `--seed-dimension-x3`(줄 위아래 x3 · 좌우 x4 보다 좁음) 사방 · 모서리 `--seed-radius-r2`(줄 r3 보다 작음) ④ **연결 표시**: 줄 바로 아래 `--seed-dimension-x2` + 안내 면 윗변 왼쪽에 줄 아이콘 중심선에 맞춘 **작은 꼬리**(정사각 `--seed-dimension-x2` 를 `rotate(45deg)` · 같은 면 색 · 윗변 밖으로 `--seed-dimension-x1` · 아이콘 중심선 = 본문 기준선 + `--seed-dimension-x2_5` · 장식 `aria-hidden`) — 「메모 쓰기」 줄을 가리키는 말풍선 꼬리 ⑤ **줄의 오른쪽 › 가 안내에는 없다**(눌러서 가는 곳이 아님 · 오른쪽 끝에는 ✕ 만) · 글 `CalloutDescription` 한 덩어리 **최대 3줄**(문구 ux-writer · **40자 이내** — 아래 폭 계산) · 제목 줄 없음 · 링크 없음 · **누르는 곳은 닫기뿐**(쓰러 가는 길은 곁의 「메모 쓰기」 줄 · 주 행동 하나) |
+| 닫기 | `memo-first-hint-close` = `CalloutCloseButton` · 오른쪽 위 · **보이는 ✕ 아이콘**(SEED 크기 · `--seed-color-fg-neutral-muted` · 줄의 › 와 모양이 다르고 닫기임이 분명하다 · 읽는 이름 「닫기」 ux-writer) · 글과 `--seed-dimension-x2` 이상 떨어짐 · 눌림 **44 × 44 이상**(보이는 아이콘은 SEED 크기 그대로 · `::after` 로 눌림만 넓힘 · 0-6e) · 포커스 링 SEED 기본 · **안내 전체(`memo-first-hint`)를 눌러도 닫힌다**(닫기와 같은 효과 · 쓰러 가지는 않는다 · 루트에 `onClick` · 루트는 포커스를 받지 않는다 — 탭 정지가 둘이 되지 않게) |
+| 탭 · 읽기 · 포커스 | 포커스를 빼앗지 않는다(상태 칩에 있던 포커스 그대로) · 읽는 영역 `role="status"` `aria-live="polite"` 로 알림 · 탭 순서 = 「메모 쓰기」 줄 → 안내 닫기 · 닫으면 포커스는 「메모 쓰기」 줄로 |
+| 뜰 때 스크롤 | 안내가 나타나는 순간(상태를 읽는 중으로 바꾼 직후) **창 본문(모바일 `ResponsiveDialogBody` · 태블릿 패널 본문)을 스크롤해 「메모 쓰기」 줄 + 안내가 함께 보이게** 한다: 안내 아랫변 ≤ 본문 보이는 아랫변 − `--seed-dimension-x4`(아래 고정 완료 영역 높이를 뺀 값 · `scroll-padding-bottom` = 고정 영역 + x4) · 줄 윗변 ≥ 본문 윗변 + `--seed-dimension-x4` · **둘이 한 번에 안 들어가면 줄이 우선**(줄 + 안내 첫 줄) · `behavior: "smooth"`(브라우저 길이 · 움직임 줄이기 `auto`) · 이미 모두 보이면 움직이지 않는다 · 사용자가 그 사이 직접 스크롤하면 이어서 움직이지 않는다 |
+| 나타남 · 사라짐 모션 | 나타남 투명도 0 → 1 + `translateY` `--seed-dimension-x1` → 0(`--seed-duration-d4` · `--seed-timing-function-enter`) · 아래 요소가 밀려 내려가는 것은 `translateY`(밀린 높이 → 0 · `--seed-duration-d5` · `--seed-timing-function-easing` · FLIP · 높이를 애니메이션하지 않는다 · 0-8d 와 같은 방식) · 사라짐 투명도 1 → 0(`--seed-duration-d3` · `--seed-timing-function-exit`) 뒤 떼어내고 아래 요소가 같은 FLIP 로 올라온다 · 움직임 줄이기: 투명도만 `--seed-duration-d2` · `?state=` 주소는 모션을 건너뛴다 |
+| **「보였을 때 기록」 (pc-224 · 구현 조건)** | 「본 것」(+ `memo_first_hint_shown` 1번)은 **안내가 실제로 화면에 보였을 때** 한 번만 남긴다: 안내 루트에 `IntersectionObserver`(`threshold: 0.5` · 관찰 루트 = 창 본문 스크롤 영역) + 나타남 모션이 끝난(`--seed-duration-d4`) 뒤 **절반 이상 보이고** · 문서가 보이는 상태(`document.visibilityState === "visible"`) · 창이 열려 있을 때 한 번 기록한다. 떠 있지만 가려진 채(스크롤 밖 · 창 닫힘 · 다른 탭) 닫히면 **기록하지 않는다**(다음에 다시 뜬다). 닫기 · 안내 누름 · 창 닫기 · 「메모 쓰기」 어느 쪽이든 이미 기록된 뒤라면 다시 안 뜬다. 상태를 되돌려 읽는 중이 아니게 되면 안내도 사라진다(본 것으로 기록되었던 경우만 다시 안 뜸) |
+| 뜨지 않는 때 · 캡처 | 이미 본 계정 · 메모를 쓴 계정 · 읽는 중 · 대여중이 아님 · 지난 메모 읽기만 책 · 창이 바로 닫히는 길(등록 직후 · 일괄 등록). `?state=memo-first-hint` 는 안내를 안 본 모의 계정 · 대기 요소 `memo-first-hint` · 겹침 `memo-first-hint-reopen`(닫고 창을 닫았다 다시 열면 안내 없이 `memo-row-empty` — 「안 뜸」 확인) · 다른 모든 상태의 모의 계정은 이미 본 것 |
+| 크기 · 높이 예산 (rv-230 재계산 · 글 `t3` 100%) | **글 폭**: 안내 폭 − 안 여백 x3 × 2 − 아이콘 20 − 간격 `--seed-dimension-x2` − 닫기 약 32 → **360 모달** 328 − 24 − 20 − 8 − 32 = **약 244**(한 줄 약 17자 · 3줄 약 51자) / **태블릿 패널** 278 → **약 194**(한 줄 약 13자 · 3줄 약 41자 · 286 은 약 202) → 문구는 **40자 이내**. **높이**: 3줄 = `--seed-line-height-t3`(18) × 3 + x3 × 2 = **78**(옛 약 80) · 줄(48) + 간격 8 + 안내 78 = **134** 가 본문 보이는 영역 안(360×800 모달 본문 약 600 · 1024×768 패널 본문 약 560 에서 스크롤 없이도 들어감) · 글자 크게(150%)는 줄 높이 토큰이 같이 커져 3줄 약 105 · 같은 스크롤 규칙. 같은 Callout · 패널 본문 스크롤 · 같은 규칙 |
+
+**`/build` 가 고칠 것**: 온보딩 4장(`slide-3` 새 · `slide-4` · `replay-slide-4` 이름 · 진행 점 4 · 3장 건너뛰기 · 그림 모션 2종 · `slide` · `total` 이벤트) · `memo-first-hint`(`Callout` · 닫기 눌림 44 · 전체 누름 닫기 · 자리 · 스크롤 · 모션 · `IntersectionObserver` 기록 · 창 닫힘 전 보임 확인) · 측정(360 · 375 · 768 · 1024: 안내가 형식 칩 · 완료 버튼과 겹치지 않음 `getBoundingClientRect` · 닫기 눌림 ≥ 44 · 줄 + 안내가 본문 보이는 영역 안). **ux-writer**: 3 · 4장 제목 · 본문 · 안내 글 · 닫기 이름 · 「n / 4」. **사용자 확인 후보**: 안내를 줄 안 `Callout`(informative · 작은 꼬리)으로 한 것(`HelpBubble` 은 형식 칩 · 정보 줄을 덮어 버림).
+
+## 0-12. 설문 입구 (2026-12-05 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 그대로 · G2 승인 2026-12-05T02:39 · screens.json my `survey-entry` · feedback `feedback-survey-hint` · `feedback-survey-entry` · legal `privacy-1-survey-body` · `privacy-5-survey-body` · flows 「설문 입구 2026-12-05」 · 사전 점검 77 pc-227 · pc-228 · PRD 3장 과업 8 · 8장 설문 입구 · `usability:예측가능성` · `usability:디자인시스템` · `usability:일반화 가능성` · `law:유사의 법칙` · `law:근접의 법칙` · `law:선택적 주의` · `ui-detail:A` · `ui-detail:C` · `ui-detail:F` · `ui-detail:G` · `ui-detail:H`)
+
+**한 줄 요약**: 설문 입구는 새 화면이 아니라 **외부 링크 두 개**다 — 마이 메뉴 「서비스 · 약관」 묶음의 **한 줄**(`survey-entry`)과 의견 남기기 입력칸 아래 **안내 한 줄 + 입구**(입구 = 설명 줄 없는 **한 줄** · 이름 왼쪽 · 오른쪽 흐린 값 「약 8분」 + 외부 링크 표시 — 사용자 결정 2026-12-05 「설문 입구 A안」 · 참여 이유는 구글 폼 첫 화면에 둔다)(`feedback-survey-hint` · `feedback-survey-entry`). 둘 다 **보조 위계**(채움색 없음 · 브랜드 초록 없음)이고 화면의 주 행동(마이 = 없음 · 의견 남기기 = `작성 완료`)을 바꾸지 않는다. 새 Custom 없음(SEED `List` · `Text` 조합) · 새 그래픽은 선 아이콘 하나(`GlyphSurvey` · 아래 F) · 새 모션 없음. 이 절은 **더하는 것만** 정한다 — 0-4 · 0-11 · 1-10 · 1-14 의 기존 값은 바꾸지 않는다(다르면 마이 메뉴 줄 · 의견 남기기 입력칸 아래에 한해 이 절이 우선). 문구는 ux-writer 가 쓴 `common.survey.entry-name` · `entry-time` · `entry-aria` · `screens.feedback.default.survey-hint`(filled 도 같은 값) · `screens.legal.default.privacy-1-survey-body` · `privacy-5-survey-body` 를 그대로 쓰고, 이 절은 모양만 정한다.
+
+### 0-12a. 두 입구 공통 — 링크 동작 (pc-228 · 사용자 결정 「측정이 실패해도 설문은 열린다」 · `usability:정확성` · `usability:예측가능성`)
+
+| 항목 | 결정 | 근거 |
+|---|---|---|
+| 요소 종류 | 마이 · 의견 남기기 **두 입구 모두 `<a>` 링크**다(`<button>` · 라우터 이동 · `window.open` 아님). `href` = PRD 8장의 설문 주소 그대로 · **쿼리 · 해시 · 사용자 정보를 붙이지 않는다**(설문 답과 앱 기록을 잇지 않는다). 주소는 설정값 **한 곳**에만 두고 두 입구가 같은 값을 읽는다(`eventConfig` 와 같은 방식 · 파일 이름은 구현 몫 · 규칙 · 코드 어디에도 주소를 따로 적지 않는다) | `prd` |
+| 새 탭 · 앱 주소 보호 | `target="_blank"` + **`rel="noopener noreferrer"`**(앱 주소가 설문 쪽으로 따라가지 않는다) | `prd` · `usability:정확성` |
+| 누름 기록 | 링크 `click` 에서 **기다리지 않고 따로 보낸다**(`await` 없음 · `preventDefault` 없음 · 기록 성공 · 실패 · 느림과 상관없이 링크의 기본 동작으로 새 탭이 열린다). 기록 실패를 사용자에게 알리지 않는다(토스트 · 오류 문구 · 로딩 · 비활성 없음). 기록 호출이 화면 이동 · 현재 화면 상태 · 입력을 바꾸지 않는다(의견 남기기의 쓰던 글 · 스크롤 위치 · `작성 완료` 활성 조건 그대로) | `prd` · 사용자 결정 2026-12-05 |
+| 측정 정의 (한 줄) | **누른 횟수 = 이 링크의 `click` 이벤트 수**다. 링크를 길게 눌러 「새 탭에서 열기」 · 가운데(휠) 클릭은 세지 않을 수 있다(과소 계수 — 알고 정한 한계) | `usability:정확성` (pc-228 ②) |
+| 앱 안 흔적 | 앱 화면 이동 기록에 남지 않는다 — 앱 탭에서 뒤로를 눌러도 설문 때문에 한 걸음이 늘지 않는다 · 설문을 닫고 앱 탭으로 돌아오면 화면이 열린 그대로다 | `prd` · flows 5a · 6c |
+| 읽어 주는 말 | 링크의 `aria-label` = `common.survey.entry-aria`(이름 + 시간 + 새 탭으로 열림 — 보이는 글자 안 이름 · 설명을 포함하므로 읽는 이름과 보이는 말이 어긋나지 않는다). 외부 링크 아이콘은 장식(`aria-hidden`) | `usability:예측가능성` |
+| 키보드 · 포커스 | 일반 링크라 Enter 로 열린다(스페이스 아님) · 포커스 링 = 기존 메뉴 줄과 같은 `--seed-color-stroke-focus-ring`(마이 줄: 안쪽 선 · 의견 남기기: 면 둘레 `--seed-radius-r3`) · 새 탭이 열려도 앱 탭의 포커스는 그 링크에 남는다 | `ds-spec` · 0-5a |
+| 개발 · 캡처 모드 | msw · 캡처 · measure 모드에서도 링크 모양 · `href` 는 같다. 누름 기록은 모의 응답으로 받고 실제 표에 쓰지 않는다(설문이 실제로 열려도 캡처가 막히지 않게 캡처는 링크를 **누르지 않는다**) | `llm-inferred`(검증 방식 · 아래 G) |
+
+### 0-12b. 마이 설문 입구 줄 (`survey-entry` · my `default` · `shelf-empty` · `summary-error` · pc-227 · 1-10 메뉴 묶음 규칙 위에 더함)
+
+**부품**: 다른 메뉴 줄과 같은 SEED `List` 조합(`List.Item` > `a` > 앞 아이콘 원 + `List.Content`(`List.Title` 하나) + 오른쪽 묶음(값 + 외부 링크 표시))이다. 새 Custom 이 아니다. 2026-12-05 A안으로 **설명 줄(`List.Detail`)을 뺐다** — 줄 안에 글이 이름 하나라 높이가 SEED 줄 간격에 흔들리지 않고(rv-234 의 58 은 이름 22 + `List.Content` 줄 간격 `--seed-dimension-x0_5` 2 + 설명 18 + 위아래 16 이었다) 다른 메뉴 줄과 같은 한 줄 모양이 된다(`usability:디자인시스템` · `law:유사의 법칙`).
+
+| 항목 | 결정 | 근거 |
+|---|---|---|
+| 자리 · 순서 | 「서비스 · 약관」 묶음 안 **의견 남기기(`go-feedback`) 바로 아래**: 서비스 소개 → 의견 남기기 → **설문 입구** → 이용약관 → 개인정보 처리방침. 줄 사이 SEED `Divider`(위 줄과의 사이 · 아이콘 칸 폭 + `--seed-dimension-x3` 안쪽부터)는 다른 줄과 같다 | `prd` · `law:근접의 법칙` |
+| 같은 것 (pc-227) | **같은 박스**(묶음 면 `--seed-color-bg-layer-default` · 테두리 · `--seed-radius-r4`) · **같은 최소 높이 `--seed-dimension-x14`**(56) · **같은 좌우 여백 `--seed-dimension-x4`** · 위아래 `--seed-dimension-x2` · 아이콘 ↔ 글 `--seed-dimension-x3` · 눌림 영역 = 줄 전체(44 이상) · 눌림 면 `--seed-color-bg-layer-default-pressed`(`--seed-duration-d3`) · 포커스 링 같음. 높이는 **`min-height` 로 56 에 고정**된다: 줄 안 내용은 이름 줄 `--seed-line-height-t5`(22) 하나 + 위아래 `--seed-dimension-x2` × 2 = 38 이라 `--seed-dimension-x14`(56)에 못 미치므로 `min-height` 가 높이를 정한다 — 오른쪽 값(18 · `--seed-line-height-t3`)이 이름보다 낮아 높이를 올리지 않는다. 다른 줄과 높이 차이 **0**(rv-234 해소 기준 · 실측 0-12d) | `usability:일반화 가능성` · `law:유사의 법칙` · `ui-detail:C` |
+| 앞쪽 아이콘 | **다른 줄과 같은 원형 아이콘**(원 지름 `--seed-dimension-x9` · `--seed-color-bg-neutral-weak` · 안 선 아이콘 `--seed-dimension-x5` · `--seed-color-fg-neutral` · `aria-hidden`) — 아이콘이 빠지면 이 줄만 글이 왼쪽으로 당겨져 줄 정렬이 깨진다. 아이콘 그림 = 새 선 아이콘 **`GlyphSurvey`**(체크 목록 · 아래 F) | `law:유사의 법칙` · `ui-detail:A` |
+| 이름 줄 | 다른 줄 이름과 같다: `List.Title` `--seed-font-size-t5` · `--seed-line-height-t5` · `--seed-font-weight-regular` · `--seed-color-fg-neutral` · 한 줄(`white-space: nowrap`) — `common.survey.entry-name`. **선택자 규칙(rv-233 · rv-234 원인)**: SEED 가 `List.Title` 에 실제로 붙이는 클래스는 **`seed-list-item__title`**(상세 설명 줄은 `seed-list-item__detail`) 이다 — `[class*="seed-list-title"]` 같은 추측 이름은 걸리지 않아 규칙이 적용되지 않았다. `List.Title` 에 **프로젝트 클래스를 직접 달고**(이름은 구현 몫) 선택자는 `.{줄 클래스} .seed-list-item__title`(클래스 둘 = SEED 한 클래스 값보다 우선) 또는 그 프로젝트 클래스로 건다. 적용 뒤 측정으로 글자 크기 · 줄 높이 · 굵기가 이 칸 값인지 확인한다(0-12d) | `ui-detail:A` |
+| 오른쪽 값 (`survey-entry-time` · `common.survey.entry-time`) | **설명 줄을 대신하는 한 줄 값**이다. SEED `List` 의 오른쪽 값 방식(`List.Suffix` = 값 글자 + 아이콘이 가로로 붙는 오른쪽 묶음 · 보조 글자)을 따르되 **색은 `--seed-color-fg-neutral-muted`**(흰 면 위 6.6:1 — SEED 기본 `--seed-color-fg-neutral-subtle` 은 3.4:1 이라 「걸리는 시간」이라는 뜻을 전하는 값에 못 쓴다 · 0-12c 와 같은 판단). 값: `--seed-font-size-t3` · `--seed-line-height-t3` · `--seed-font-weight-regular` · `white-space: nowrap` · `flex: none`(줄어들거나 줄바꿈되지 않는다 · 자르지 않는다 · `ui-detail:G`). 값은 **외부 링크 표시 바로 앞(왼쪽)** 에 붙고 값 ↔ 표시 간격 `--seed-dimension-x1_5`(오른쪽 묶음 안). 이름 칸은 남는 폭 전부(`flex: 1` · `min-width: 0`)를 차지하므로 값 묶음은 오른쪽 끝에 서고, 이름 칸 ↔ 값 묶음 사이 줄 간격 `--seed-dimension-x3`(앞 아이콘 ↔ 이름과 같은 값)이 최소 간격이다. 글 폭 계산(13px 한글 한 자 약 11.2 · 16px 한 자 16): 이름 약 100 + 값 약 33 + 간격 6 + 표시 16 = **약 155** — 안 글 폭 360: 234 · 375: 249 · 768: 482 · 1024 오른쪽 열(약 320): 226 → 여유 약 70 이상(실측 0-12d) | `ui-detail:A` · `ui-detail:G` · `ui-detail:H` |
+| 오른쪽 표시 | 행 오른쪽 `›`(`GlyphChevronRight`) **대신** 외부 링크 표시 **`GlyphExternal`**(`--seed-dimension-x4` · `--seed-color-fg-neutral-muted` · `aria-hidden` · `src/lib/glyphs.tsx` 에 이미 있는 선 아이콘 · 새 그림 없음) — 같은 크기 · 같은 색 · 같은 칸(오른쪽 끝 = 줄 안 오른쪽 여백 `--seed-dimension-x4` 안쪽)이라 **표시의 오른쪽 끝선이 다른 줄의 `›` 와 같다** — 값이 더해져도 값은 표시의 **왼쪽**에 붙을 뿐 표시 칸을 밀지 않는다. 「앱 안 이동(›) ↔ 앱 밖으로 열림(↗)」을 모양으로 가른다 | `ui-detail:H` · `usability:예측가능성` |
+| 링크 글자 모양 | 링크 색 · 밑줄을 쓰지 않는다(`color: inherit` · `text-decoration: none`) — 이 줄은 메뉴 줄이지 본문 속 링크가 아니다. 아이콘 ↗ 와 읽어 주는 말이 「앱 밖」을 알린다 | `ui-detail:H` |
+| 주 행동 | **채움색 · 브랜드 초록 · 눈에 띄는 꼬리표(`Badge` 「NEW」 따위) 없음** — 메뉴 줄은 모두 동등한 한 번 누르는 길이고(1-10 · `law:힉스의 법칙` 5줄 → 6줄) 마이 세 상태의 주 행동 none 은 그대로다 | `prd` · `ui-detail:F` · 0-3a |
+| 상태별 | `default` · `shelf-empty` · `summary-error` **세 곳 모두 같은 줄**(요약이 오류여도 메뉴는 눌린다). `loading` = 「서비스 · 약관」 메뉴 뼈대 높이를 4줄 → **5줄**로 늘린다(`calc(var(--seed-dimension-x14) * 5)` · 56 × 5 · 줄 자리 뼈대만 · 1-1b 「자리표시는 실제 배치와 같은 모양」 · 실제 묶음 높이와 다르면 측정 값으로 맞춘다). `error`(화면 전체 오류) = 메뉴가 없으므로 줄도 없다 | `prd` · flows 5a |
+| 크기별 | 375 · 360 · 768: 한 칸 세로 흐름 그대로(줄 폭 = 묶음 폭). 1024 이상: 오른쪽 5fr 열(약 320) 안 그대로 — **오른쪽 열이 가장 좁다**(아래 D 실측 대상) | 1-10 |
+| 모션 | **새 모션 없음** — 눌림 면 색 전환 `--seed-duration-d3`(다른 줄과 같음) 뿐이다. 새 탭이 열리는 전환 연출 없음 · 움직임 줄이기에서 바꿀 것 없음 | `ui-detail:F` · motion.md |
+
+### 0-12c. 의견 남기기 설문 안내 · 입구 (`feedback-survey-hint` · `feedback-survey-entry` · feedback `default` · `filled` · 1-14 「입력칸 아래는 비워 둔다」를 이 항목에 한해 갱신 · `law:오컴의 면도날` · `law:선택적 주의` · `law:근접의 법칙` · `law:손실 회피`)
+
+**한 줄 요약**: 입력칸 · 입력 안내(도움말 · 전송 실패) · 글자 수 줄 **뒤**에 **안내 한 줄 → 입구** 한 묶음이 온다. 두 부품 모두 **면 없음**(입력칸이 이 화면의 유일한 면) · 채움색 없음 · `작성 완료`(하단 고정 막대)의 위치 · 활성 조건은 그대로다. 이벤트 안내(입력칸 위 · 1-14)와 짝이 되는 보조 글자지만 **자리 · 말이 다르다**(이벤트 안내 = 쓰기 전에 읽을 전달 범위 / 설문 안내 = 쓰고 난 뒤 다른 길).
+
+| 항목 | 결정 | 근거 |
+|---|---|---|
+| 자리 · 순서 | `.feedback` 열 안 **입력 블록(`Field.Root` = 입력칸 + 아래 줄) 뒤**에 한 묶음(`안내 → 입구`). `sent` 에는 두지 않는다(전송 완료 확인이 주 목적 · 이미 `default` 에서 알림). `default` · `filled` 두 곳 모두 같은 자리 · 같은 문구 | `prd` · flows 6c |
+| 간격 | 입력 블록 아랫선 ↔ 안내 윗줄 = **`--seed-dimension-x6`**(입력 블록과 다른 덩어리 · 위 단 `--seed-dimension-x8` 보다 작게 — 보조 묶음) · 안내 ↔ 입구 = **`--seed-dimension-x2`**(한 묶음 · 이벤트 안내 ↔ 입력칸과 같은 값) · 입구 아래는 기존 `.feedback` 아래 여백(`--seed-dimension-x6`) 그대로 | `ui-detail:B` · `ui-detail:C` · `law:근접의 법칙` |
+| 도움말 줄 자리 유지 (rv-235 · **`llm-inferred`** — 아래 근거 · 입력 아래 줄 한 줄 높이 고정) | 입력칸 아래 줄(`Field.Footer` · 도움말 「입력하면 작성 완료를 누를 수 있어요」 — 첫 글자를 쓰면 사라지는 줄)은 **도움말이 없는 `filled` 에서도 한 줄 높이(`--seed-line-height-t4` = 19 · `min-height` · 도움말 `Field.Description` 이 실제로 14px · 줄 높이 19 로 그려지므로 t3(18)이 아니라 이 값 — build 라운드 87 실측)를 비워 둔다** — `Field.Footer` 를 항상 렌더하고 높이만 유지한다(내용은 없어도 됨). 그래서 `default` ↔ `filled` 에서 입력 블록 아랫선 · 설문 안내 · 입구의 y 가 **같다**(「같은 자리」 = **자리 유지**, 순서만 같다는 뜻이 아니다). 전송 실패 문구(`failed`)가 두 줄로 늘면 그만큼 늘어도 된다(실패는 알려야 하는 일회 사건이고 사용자가 타이핑 중이 아니다) — 그 경우만 허용한다. 모션 없음(높이를 애니메이션하지 않는다 · motion.md 4장 「레이아웃 속성 애니메이션 금지」와 충돌 없음). **근거(솔직히)**: 이 화면 아래 줄의 높이 고정을 직접 정한 기존 규칙은 없다. 다만 ① 1-14 A-2 계산표가 「아래 줄(+8 + 18)」을 입력칸 아랫선에 항상 더해 놓고 안내 · 입구 자리를 계산했고(도움말이 사라지면 그 계산이 어긋난다) ② 같은 앱의 입력 아래 줄 규칙(`one-liner-footer` · `memo-footer` — 「상태가 바뀌어도 높이가 변하지 않는다」)이 같은 이유로 높이를 고정한다 — 이 두 가지를 이 화면에 **적용 확대한 판단**이라 `llm-inferred` 로 표시한다(`motion.md` 에는 이 경우의 조항이 없다) | `usability:예측가능성` · `ui-detail:C` · `law:근접의 법칙` · `llm-inferred` |
+| 안내 `feedback-survey-hint` | SEED `Text` `t3Regular` · `--seed-font-size-t3` · `--seed-line-height-t3` · `--seed-color-fg-neutral-muted` · 면 · 아이콘 · 꼬리표 없음 · `word-break: keep-all` · `text-wrap: pretty` · 문단 하나 · 누르는 요소가 아니다(링크 · 닫기 없음). 위계: 제목 t8 > 입력 글 t5 > 입구 이름 t4 > 안내 · 설명 t3 | `ui-detail:A` · `ui-detail:F` · `ui-detail:G` |
+| 입구 `feedback-survey-entry` | SEED `List` 조합(`List.Root` > `List.Item` > `a`)에서 **앞 아이콘 원 없음**(입력 아래 보조 줄이라 아이콘이 없어야 입력칸 · `작성 완료`와 경쟁하지 않는다). **한 줄**(설명 줄 없음 · 2026-12-05 A안): 이름 `List.Title` `--seed-font-size-t4` · `--seed-line-height-t4` · `--seed-font-weight-medium` · `--seed-color-fg-neutral` · 한 줄(`white-space: nowrap`) **왼쪽** + 오른쪽 묶음 = 값 「약 8분」(`common.survey.entry-time` · 값 모양은 0-12b 「오른쪽 값」과 **같다**: `--seed-font-size-t3` · `--seed-line-height-t3` · `--seed-font-weight-regular` · `--seed-color-fg-neutral-muted` · `nowrap` · `flex: none`) + **`GlyphExternal`**(`--seed-dimension-x4` · `--seed-color-fg-neutral-muted` · `aria-hidden` · 값 ↔ 표시 `--seed-dimension-x1_5`) · 줄 왼쪽 끝 = 화면 좌우 여백선(안내와 같은 선) · 오른쪽 끝 = 열 오른쪽 끝(표시 오른쪽 끝) · 좌우 안 여백 0 · 이름 칸 ↔ 오른쪽 묶음 최소 간격 `--seed-dimension-x3`. 면 · 테두리 · 그림자 없음 · 링크 색 · 밑줄 없음(`color: inherit` · `text-decoration: none`). **위계 적용(rv-233 원인 수정)**: 입구 이름이 t4 · medium 으로 실제 그려져야 「입력 글 t5 > 입구 이름 t4 > 안내 t3」이 선다 — SEED 가 `List.Title` 에 붙이는 클래스는 **`seed-list-item__title`**(기본 `--seed-font-size-t5` · `regular`)이므로, `List.Title` 에 프로젝트 클래스를 직접 달고 선택자를 `.feedback__survey-entry .seed-list-item__title`(클래스 둘 · SEED 한 클래스 값보다 우선) 또는 그 프로젝트 클래스로 건다. `[class*="seed-list-title"]` 처럼 SEED 실제 클래스에 안 맞는 이름은 쓰지 않는다. 적용 뒤 입구 이름의 계산된 글자 크기 = `--seed-font-size-t4` 값 · 굵기 = `--seed-font-weight-medium` 값이어야 한다(0-12d) | `ui-detail:A` · `ui-detail:F` · `ui-detail:H` · `law:선택적 주의` |
+| 눌림 영역 | **높이 `--seed-dimension-x12`(48) 이상**(44 이상 · 0-6e) · 폭 = 열 폭 전체 · 보이는 글 · 아이콘 크기는 그대로 · 눌림 면 `--seed-color-bg-neutral-weak-alpha-pressed`(`--seed-radius-r3` · `--seed-duration-d3`) · 포커스 링 `--seed-color-stroke-focus-ring` | `law:피츠의 법칙` · 0-6e |
+| `작성 완료`와의 관계 | 입구는 눌러도 `작성 완료` 활성 · 입력 · 스크롤이 바뀌지 않는다(0-12a) · 키보드가 열려도 입구 때문에 입력칸 맞춤 스크롤 · 칸 높이 줄임(1-14 A-3)이 달라지지 않는다 — 설문 묶음은 **입력 블록 뒤**라 「칸 블록이 막대 위 `--seed-dimension-x4` 이상」 계산에 들어가지 않고, 키보드가 가리면 **스크롤로 닿는다**(자동 스크롤 · 포커스 이동 없음) | `usability:사전방지성` · `law:손실 회피` |
+| 첫 화면 위치 (계산 · 실측 대상) | 입력 블록 아랫선 = 1-14 A-2 의 「아래 줄 아랫선」(1-14 A-2 의 값 352 · 352 · 334 · 334 에 도움말 줄 자리 19 − 18 = +1 을 더해 360 × 800 · 이벤트 안내 3줄: 353 · 375: 353 · 768: 335 · 1024: 335 · 도움말 줄 자리 유지로 `default` · `filled` 같음) → 안내 윗줄 = 거기 + 24 → 안내(18) → 8 → 입구(**48** = `--seed-dimension-x12` `min-height` · 이름 한 줄 `--seed-line-height-t4`(19) + 위아래 `--seed-dimension-x2` 는 35 라 `min-height` 가 정함) → 360 × 800 에서 입구 아랫선 약 **451**(353 + 24 + 18 + 8 + 48) < 하단 막대 윗선 723, 1024 × 768 에서 약 **433**(335 + 24 + 18 + 8 + 48) < 691 — 설명 줄이 빠져 이전 계산(458 · 440)보다 7 짧다. 모든 크기에서 **스크롤 없이 첫 화면에 함께 보일 것으로 계산**된다(규칙이 아니라 참고 계산 · 실측은 0-12d) | `prd`(첫 화면 실측 · 사용자 결정) |
+| 이벤트 종료 뒤 | 이벤트 안내(위)가 빠지면 입력 블록 윗선이 위로 올라가지만 설문 묶음은 입력 블록 **뒤**라 영향이 없다(1-14 B 종료 처리와 독립 · 설문 묶음은 날짜로 숨기지 않는다) | `prd` |
+| 모션 | 새 모션 없음 · 눌림 색 전환만(`--seed-duration-d3`) · 화면 전환 때 본문과 함께 들어올 뿐 | `ui-detail:F` |
+
+### 0-12d. 실측 대상 (사용자 결정 · 구현 뒤 `measure` 로 판정 · 지금 숫자는 계산 · 참고)
+
+글자 폭 계산은 1-14 A-1 과 같은 기준(13px 한글 한 자 약 11.2px · 숫자 약 7 · 「·」 약 5 · 공백 약 3.6).
+
+| 대상 | 계산(참고) | 판정 기준 · 실패 시 |
+|---|---|---|
+| 의견 남기기 안내 `feedback-survey-hint`(26자 · 한글 21자 + 쉼표 + 공백 4 ≈ **253**) | 360 의 한 줄 폭 328 안 → **한 줄 예상** | 360 · 375 에서 **한 줄**인지 `measure`. 두 줄이면 ux-writer 가 줄인다 |
+| 마이 입구 줄 — 한 줄 · 겹침 없음 (`survey-entry` · 값 `common.survey.entry-time`) | 줄 안 글 폭 = 360: 328 − 테두리 2 − 좌우 여백 32 − 아이콘 원 36 − 간격 12 − 간격 12 = **234** · 375: **249** · 768(열 576): **482** · 1024 오른쪽 열(약 320): **약 226**. 필요 폭 = 이름 약 100 + 값 약 33 + 간격 6 + 표시 16 = **약 155** → 모든 크기에서 여유 약 70 이상 | **360 · 375 · 768 · 1024 에서**: ① 이름 · 값이 각각 **한 줄**(`Range.getClientRects()` 줄 수 1) ② **이름 글자 오른쪽 끝 < 값 글자 왼쪽 끝**(겹치지 않음 · 두 글자 상자가 교차하지 않고 간격 ≥ `--seed-dimension-x3` = 12) ③ 값 · 표시 세로 가운데가 줄 세로 가운데와 ±1 이내. 실패하면 **값을 줄바꿈 · 말줄임으로 받아들이지 않는다** — 값 문구 길이는 ux-writer · 이름 칸 규칙은 rules-builder 로 보고 |
+| 의견 남기기 입구 — 한 줄 · 위계 · 겹침 없음 (`feedback-survey-entry` · 같은 키 · 앞 아이콘 없음) | 안 글 폭 = 360: 328 · 375: 343 · 768 · 1024: 576 → 필요 폭 약 100(이름 t4 14자 미만이라 약 90~100) + 값 약 33 + 간격 6 + 표시 16 = **약 150** → 여유 큼 | 360 · 375 · 768 · 1024 에서 ① 이름 · 값 한 줄 ② 이름과 값 글자 상자 겹침 없음(간격 ≥ 12) ③ **입구 줄 높이 48**(`min-height` · 눌림 영역 48 이상) ④ **이름 계산된 글자 크기 = `--seed-font-size-t4` · 굵기 = `--seed-font-weight-medium`**(rv-233 해소 기준 · 입력 글 `--seed-font-size-t5` 보다 작다) ⑤ `default` → `filled` 에서 안내 · 입구 y 변화 **0**(rv-235 해소 기준 · 도움말 줄 자리 유지 0-12c) |
+| 첫 화면 노출 | 위 0-12c 계산 | 360 × 800 · 375 × 812 에서 `작성 완료` 버튼이 보임 · 입력칸 전체가 보임 · 설문 묶음(안내 + 입구)이 입력 안내(위) · 이벤트 안내와 겹쳐 글자가 한 덩어리로 뭉치지 않음(묶음 사이 간격 24 · 면이 서로 다름) |
+| 마이 입구 줄 높이 · 정렬 | 56 | **줄 높이가 바로 위 다른 메뉴 줄(`go-feedback`)과 정확히 같다**(`getBoundingClientRect().height` 차이 0 · 둘 다 56 · rv-234 해소 기준) · 이름 글자 크기 · 줄 높이 = `--seed-font-size-t5` · `--seed-line-height-t5` · **오른쪽 표시(`GlyphExternal`) 오른쪽 끝선 = 다른 줄 `›` 오른쪽 끝선**(차이 0~1px) · 눌림 영역 높이 44 이상 · 4개 크기 360 · 375 · 768 · 1024 |
+
+### 0-12e. 처리방침 두 문장 (`privacy-1-survey-body` · `privacy-5-survey-body` · legal `default` · `usability:정확성` · `ui-detail:G`)
+
+기존 1-11 · 1-14 C 의 조항 모양 그대로다 — **새 항 · 새 부품 · 새 간격 · 새 모션이 없다**. 문장 두 개가 **기존 항 본문 끝에 같은 문단으로 이어 붙는다**: 1항 「수집하는 항목」 본문 뒤(`privacy-1-survey-body`) · 5항 「외부 제공」 본문 뒤(`privacy-5-survey-body`) — 각각 본문 `p` 안의 `span`(앞에 공백 한 칸 · 문장마다 줄을 나누지 않는다 · `law:근접의 법칙`). 글자 · 색 · 줄 높이는 `Article` 본문과 같다(`--seed-color-fg-neutral` · `word-break: keep-all` · `text-wrap: pretty`) — 5항 끝 「Google 폼」 같은 이름은 쪼개지 않는다(0-2a). 이용약관 탭에는 더하지 않는다. 줄 수 · 마지막 줄 외톨이 글자는 구현 뒤 360 · 1024 에서 `measure` 로 확인한다(5항은 스크롤 아래라 요소를 보이게 스크롤해 잰다 · 기존 조작 그대로).
+
+### 0-12f. 새 선 아이콘 `GlyphSurvey` (마이 입구 줄 앞 아이콘 · pc-227 「아이콘 종류는 P3 · P4」)
+
+SEED 아이콘 패키지가 설치돼 있지 않으므로(seed-inventory.md) 마이 메뉴 아이콘 5종(`GlyphGear` · `GlyphInfo` · `GlyphChat` · `GlyphDocument` · `GlyphShield` · 1-10)과 **같은 방식**으로 프로젝트 글리프를 새로 그린다: 24 격자 · 선 아이콘 · 같은 굵기 · 같은 모서리 처리 · 의미 = **체크 목록**(클립보드 윤곽 + 체크 표시 두 줄) · `src/lib/glyphs.tsx` 에 `GlyphSurvey` 로 추가(prototype-builder). 다른 메뉴 아이콘 5종과 같은 크기(`--seed-dimension-x5` · 원 `--seed-dimension-x9`) · 같은 색(`--seed-color-fg-neutral`) · `aria-hidden`. 의미는 이름 글자가 전하므로 아이콘은 장식이다. **어떤 그림이 좋은지는 사용자 확인 후보**(10절 59번).
+
+### 0-12g. `/build` 가 고칠 항목 · ux-writer 와 맞출 것
+
+- **`/build`**: ① my 메뉴 「서비스 · 약관」 묶음 `survey-entry`(`a` 링크 · testid `survey-entry` · `GlyphSurvey` + 오른쪽 묶음[값 `common.survey.entry-time` + `GlyphExternal`])에서 **`List.Detail` · `common.survey.entry-description` 읽기를 빼고** 값을 더한다 · 로딩 뼈대 5줄 ② feedback 입구도 같은 형식(`List.Detail` · 옛 키 읽기 빼고 값 더함 · 앞 아이콘 없음) · **도움말 줄 자리 유지**(`Field.Footer` 항상 렌더 + 한 줄 높이 `--seed-line-height-t3` `min-height` · 0-12c) ③ **이름 선택자 수정**: `my.css` 16줄 · `feedback.css` 22줄의 `[class*="seed-list-title"]` 를 SEED 실제 클래스 `seed-list-item__title`(또는 `List.Title` 에 단 프로젝트 클래스)에 걸리게 바꾼다 — 걸린 뒤 마이 이름 줄 높이 = 22 · 줄 높이 56 · 의견 남기기 이름 t4 medium 을 `measure` 로 확인 ④ 두 입구 공통 동작 0-12a(href 한 곳 · `target` · `rel` · 기다리지 않는 기록 · `aria-label`) ⑤ legal 1항 · 5항 끝 문장 두 개(`span` testid) ⑥ `GlyphSurvey` 추가 ⑦ 0-12d 측정(4개 크기 · 증거 `design/04-build/evidence/`). 캡처 · measure 는 링크를 **누르지 않는다**.
+- **ux-writer 와 맞출 것**: 없음. 설명 줄이 빠져 「한 줄을 넘기는 설명」 문제가 사라졌다(옛 `common.survey.entry-description` 은 `content.json` 에서 이미 지워졌고 새 값 `common.survey.entry-time` 「약 8분」이 있다 · 코드가 옛 키를 아직 읽는 곳은 `/build` 가 뺀다). 0-12d 실측에서 이름 · 값이 겹치거나 줄바꿈되면 그때만 값 문구 길이를 ux-writer 에게 보낸다.
+
+## 0-13. 스크롤 내비게이션 (2026-12-05 · 브랜치 scroll-nav-r1 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 그대로 · G2 승인 2026-12-05T17:52 · 사전 점검 78 · 79 pc-230 ~ pc-239 · screens.json books · search · register · history · my 「스크롤 내비게이션」 문단 · flows.md F5i)
+
+**한 줄 요약**: 모바일(폭 < 768)에서 목록을 **아래로 훑으면 하단 바가 아래로 숨고, 위로 올리면 하단 바만 다시 나타난다.** 상단 머리는 **히스토리만 늘 고정**(등록 기록 · 메모 스위치)이고 나머지 화면의 머리는 목록과 함께 지나가며 다시 내려오지 않는다. 빌린 책 · 사고 싶은 책 **안내 줄도 고정을 푼다**(탭 줄 · 칩 줄 · 검색창 + 결과 탭은 그대로 고정). 태블릿(768 · 1024)은 내비가 늘 보여 바뀌지 않는다. 사용자 결정 2026-12-05(「스크롤 내비게이션 가안」 + 같은 날 정정 「히스토리만 상단 머리 고정」 · 세부 기준 위임) · 근거 `law:점진적 공개` · `usability:단축성` · `law:피츠의 법칙` · `usability:오류회복성` · `usability:예측가능성` · `law:선택적 주의`. 아래 **값**(문턱 · 시간 · 높이 상한)은 위임받아 정한 것이라 `llm-inferred` 이고 P4 `measure` 로 확인한다. 이 절은 앞 절(0-4c · 0-4g · 0-8a · 0-10b · 0-10e · 1-2 · 6 · 8)과 어긋나는 곳에서 **이 절이 우선**한다(앞 절 해당 자리에 가리키는 줄을 달았다).
+
+### 0-13a. 대상 · 용어
+
+| 항목 | 값 |
+|---|---|
+| 스크롤 요소 | `.shell__main` 하나(0-8e 와 같음). 책 관리 창 · 시트 · 메뉴 안의 스크롤은 세지 않는다 |
+| 「모바일」 | 폭 **< 768**(360 · 375 · 600~767). 하단 바 **숨김은 여기서만** 동작한다. 768(하단 바) · 1024(사이드바)는 내비가 늘 보이고 위치 · 크기가 그대로다(`usability:일관성` — 같은 줄이 기기마다 다르게 움직이지 않는 것은 머리 · 안내 줄 규칙만 모든 크기에 같이 적용) |
+| 대상 화면 | books · search · register · history · my 의 **하단 바가 있는 모든 상태**. 하단 바가 없는 상태(register `bulk-select` · `bulk-error` · 전체 화면 연출 · 하위 화면)는 대상이 아니다(0-13f · 6) |
+| 하단 바 높이 | 앱 변수 **`--op-nav-h`** = `calc(var(--seed-dimension-x1_5) + var(--seed-dimension-x10) + var(--seed-dimension-x1) + var(--seed-dimension-x0_5) + var(--seed-line-height-t1) + var(--seed-dimension-x2) + var(--seed-safe-area-bottom))`(1-2 탭바 높이 식 그대로 · 375×812 에서 윗선 y 736 → 약 76 · 실제 `AppNav` 높이와 ± 1 이내 · 위 1px 선 포함은 측정이 정본). 768 이상에서는 흐름 안 요소라 이 변수를 본문 여유에 쓰지 않는다 |
+| 불변식 (g · pc-232) | **하단 바가 숨거나 나타나도 `.shell__main` 의 `clientHeight` · `scrollHeight` · `scrollTop` 이 바뀌지 않는다.** 그래서 모바일에서 하단 바는 본문 흐름 밖에 **본문 위로 얹힌다**(본문은 늘 화면 전체 높이 · 아래 예약 여백이 `--op-nav-h`). 구현 방식은 `/build` 가 고르되 이 불변식을 `measure` 로 보인다(sn-04). 높이가 바뀌어 생기는 스크롤 값 변화를 방향으로 오해하는 깜빡임을 구조로 없앤다 |
+
+### 0-13b. 하단 바 숨김 · 보임 판정 (모바일 · 값은 `llm-inferred` · `measure` 로 확인)
+
+| 항목 | 값 | 이유 |
+|---|---|---|
+| 맨 위 근처 (a) | `scrollTop` ≤ `--seed-dimension-x10`(40) → **늘 보임**. 맨 위 도달(지금 탭 다시 누르기 · 자리 복원 포함)도 이 범위라 보임 | 머리가 원래 자리에 있는 동안 하단 바도 있어야 첫 화면이 기존과 같다 |
+| 숨김 (아래로) | 같은 방향(아래)으로 **누적 ≥ `--seed-dimension-x10`(40)** 이고 맨 위 근처가 아닐 때 숨김 | 40 ≈ 목록 한 행 피치(약 97)의 0.4 — 손가락이 한 번 스치는 정도로는 숨지 않는다 |
+| 보임 (위로) | 위로 **누적 ≥ `--seed-dimension-x6`(24)** 면 보임. 숨김보다 문턱이 작다 | 되돌아가려는 손에는 빨리 돌려준다(`law:피츠의 법칙` · 위로 = 탐색을 마치고 돌아감) |
+| 작은 흔들림 (c) | 방향이 바뀌면 **누적을 0 에서 다시 센다.** 문턱에 못 미치는 되돌림(예: 아래 30 → 위 10)은 상태를 바꾸지 않는다 · 이미 목표 상태면 누적하지 않는다 | 깜빡임 방지 |
+| 맨 끝 (b) | 남은 거리(`scrollHeight − clientHeight − scrollTop`) ≤ `--op-nav-h` → **보임** (막다른 목록 끝에서 탭을 잃지 않는다) | 본문 아래 예약 여백이 `--op-nav-h` 라 「남은 거리 ≤ 바 높이」 = 마지막 내용이 화면 안 |
+| 짧은 내용 (h · pc-236) | 스크롤 여유(`scrollHeight − clientHeight`)가 `calc(var(--op-nav-h) + var(--seed-dimension-x10) * 3)`(≈ 76 + 120 = **196**) **미만이면 늘 보임** | 맨 위 근처 40 + 숨김 문턱 40 + 숨어 있을 수 있는 구간 40 + 끝 구간(바 높이)이 안 들어가면 내리자마자 숨었다 곧 다시 나타나 깜빡인다. 마이처럼 내용이 조금만 넘치는 화면은 늘 보임 |
+| 판정 시점 | 스크롤 이벤트(수동 리스너)에서 **프레임당 한 번** 읽는다. `scrollTop` 은 `0` ~ 최대값으로 잘라 읽는다(iOS 끝 튕김이 방향으로 읽히지 않게 · `overscroll-behavior: contain` 그대로) | |
+| 판정 건너뜀 | 본문 `clientHeight` 가 바뀐 프레임(키보드 · 회전 · 주소 막대) · 앱이 움직인 스크롤(0-13e) · 얼림(0-13e) | (g) |
+| 첫 상태 | 화면을 열면 **보임**. 탭 · 상태 칩 · 기록 토글 · 보기를 바꾸면 목록은 **모션 없이 즉시 맨 위**에서 시작하고(내용 교체 모션이 가린다 · 0-13h) 하단 바는 보임. 단 search 결과 탭은 탭마다 스크롤 자리를 기억하는 기존 동작(1-1d)을 따르고 그때도 하단 바는 보임 | pc-232 |
+
+### 0-13c. 위치 · 본문 아래 여유 · 안전 영역 · 접근성
+
+- **숨는 자리**: `transform: translateY(100%)`(막대 **자기 높이 전부** — `--seed-safe-area-bottom` 포함이라 화면 아래로 1px 도 남지 않는다 · 그림자 없음 · 평평한 막대 6절 그대로). 보임 = `translateY(0)`. **`transform` 만 움직인다**(`top` · `height` · `bottom` 애니메이션 금지 · motion.md 4).
+- **본문 아래 여유**(모바일 · 하단 바가 있는 상태): 본문 끝 여백 `padding-bottom` = `calc(var(--op-nav-h) + var(--seed-dimension-x6))`(1-2 「목록 끝과 탭바 사이 x6」 그대로) · **`scroll-padding-bottom` = `calc(var(--op-nav-h) + var(--seed-dimension-x4))`** — 바가 숨어 있어도 같은 값이다(상태에 따라 바뀌면 숨은 채 포커스가 이동한 카드가 바가 나타날 때 밑에 깔린다 · pc-231). 하단 바가 없는 상태(`bulk-select` · `bulk-error`)와 768 이상에서는 이 예약이 없다(흐름 안 · 막대는 맨 아래 안전 영역에 붙음).
+- **안전 영역**: 막대 안 아래 여백에 `--seed-safe-area-bottom`(6절 그대로). 숨은 막대는 이 영역까지 화면 밖이라 본문이 홈 표시 막대 뒤로 이어진다(OS 관례).
+- **접근성 (pc-231)**: 숨은 하단 바를 **낭독 · 포커스 트리에서 빼지 않는다**(`aria-hidden` · `inert` · `visibility: hidden` · `display: none` 금지 · `transform` 만). 바 안으로 포커스가 들어오면(Tab · 낭독 이동 · `focusin`) **바로 나타나고**(움직임 줄이기 · 일반 모두 지연 없이 시작) **포커스가 바 안에 있는 동안은 숨기지 않는다**(`:focus-within`). 포커스가 나간 뒤에는 다음 사용자 스크롤부터 다시 판정한다. 숨김 · 나타남은 `aria-live` 로 읽지 않는다. 낭독 순서에서 바는 늘 같은 자리(본문 뒤)의 `nav` 이다.
+- **확인용 속성**: 측정이 읽도록 `AppNav` 뿌리에 `data-nav-hidden`(`true` | `false`)을 둔다. 스타일 판단에는 쓰지 않는다.
+
+### 0-13d. 전환 모션 · 움직임 줄이기 (motion.md 3단계 「전환」 · 8-1 에 행 추가)
+
+| 순간 | 값 |
+|---|---|
+| 숨김 | `translateY(0 → 100%)` · `--seed-duration-d4`(200ms) · `--seed-timing-function-exit` |
+| 나타남 | `translateY(100% → 0)` · `--seed-duration-d5`(250ms) · `--seed-timing-function-enter` — 들어오기가 나가기보다 길다(motion.md 1) |
+| 전환 도중 반대 판정 | 지금 위치에서 반대로 이어 간다(CSS `transition` 이 새 목표로 이어짐 · 끊김 없음) |
+| 아래 고정 막대 · 토스트 | 같은 순간 · 같은 시간 · 같은 곡선으로 **위치만**(0-13f) |
+| **움직임 줄이기** (`prefers-reduced-motion: reduce`) | **미끄러짐 없이 바로** 숨고 나타난다(`transition: none` · 중간 위치 없음 · 투명도 전환도 두지 않음). 막대 · 토스트 위치도 바로 |
+| 모션 한계 | 화면 안 UI 모션 `--seed-duration-d6`(300ms) 이내 · `will-change: transform` 은 전환 중에만 |
+
+### 0-13e. 얼림 · 앱이 움직인 스크롤 · 화면을 옮겼다 돌아옴
+
+**얼림 (d · pc-233)** — 아래 어느 하나라도 참인 동안 하단 바 상태를 **바꾸지 않는다**(숨은 채 · 보인 채 · 전환도 시작하지 않는다 · 그동안 한 위 · 아래 스크롤은 큐에 쌓지 않고 버린다 · 풀리면 누적 0 에서 다시 센다):
+
+| 얼리는 것 | 풀릴 때 |
+|---|---|
+| **시트 · 다이얼로그 · 메뉴가 열림**(책 관리 창 · 반납 질문 · 상태 시트 · 정렬 시트 · 달 목록 시트 · 일괄 상태 시트 · SEED `ContentDialog` · 드롭다운 메뉴) | 닫으면 **열기 직전 상태 그대로**(F5i 5) |
+| **입력 중**(입력 칸 포커스 · 화면 키보드 열림 — `visualViewport` 높이 감소) | 포커스가 빠지면. **search**: 키보드가 열린 채 결과를 끌어 스크롤하면(첫 스크롤 이벤트) 입력 칸 포커스를 놓아 키보드를 내리고(검색어 · 결과 탭 · 결과 그대로 · F5i 10b) 그때부터 정상 판정 |
+| **행동이 있는 토스트가 떠 있음**(`SnackbarActionButton` 이 있는 것 — 「되돌리기」 · 「보기」 · 「내 책에서 보기」: `return-toast` · `delete-done-toast` · `wish-undo-toast` · `moved-out-toast` · `memo-saved-toast` · `queue-removed-toast` · `bulk-undone-toast` · `unread-return-toast` · 드래프트 안내 토스트 중 행동 있는 것) — 들어오기 시작부터 나가기 끝까지 | 토스트가 사라지면(되돌리기는 지운 책 · 옮긴 책을 살리는 유일한 길이라 누르려는 순간 목록 · 바가 움직여 글자가 비켜 가거나 그 자리에 탭이 들어오지 않게 한다 · `usability:오류회복성` · `law:손실 회피` · pc-233). 행동 없는 토스트는 얼리지 않는다(바를 따라 위치만 · 0-13f) |
+| **포커스가 하단 바 안**(`:focus-within`) | 포커스가 나가면 |
+
+**화면을 옮김 vs 같은 화면 안 이동 (pc-232 · pc-239)**
+
+| 경우 | 하단 바 |
+|---|---|
+| **사용자가 끈 스크롤**(손가락 · 휠 · 키보드 · 스크롤 막대 끌기 · 그 관성) | 0-13b 대로 판정 |
+| **같은 화면 안에서 앱이 움직인 스크롤**(토스트 「보기」의 강조 카드 이동 · 메모 달 바로 가기 · 메모 찾기를 닫으며 자리 복원 · 결과 안 이동 · 포커스 이동에 따른 스크롤) | **상태 그대로**(숨었으면 숨은 채 · 보이면 보인 채 · 누른 것과 무관한 곳이 함께 바뀌지 않음 · `law:선택적 주의`). 앱이 스크롤하는 코드는 **한 길**(`scrollByApp`)로만 불러 판정이 그 동안 건너뛴다(부드러운 스크롤은 끝날 때까지 · 끝나는 시점 판정은 맨 위 근처 · 맨 끝 구간에 닿았을 때만 보임으로 바꾼다) |
+| **다른 화면에서 돌아와 자리를 되찾음**(메모 목록 · 메모 쓰기 · 지금 읽는 중 · 등록 대기 · 일괄 선택에서 뒤로 · 돌아오기 겹침 `memo-feed-back-scrolled` · `memo-list-back`) | **보임**(공통 (e) · 돌아온 직후 다른 탭으로 갈 길이 바로 보이고 탭 이동과 결과가 같다 · pc-239 · 모바일 기대값 = 하단 바 보임). 자리(스크롤 위치)는 그대로 복원하되 바 상태는 기억하지 않는다 |
+| **다른 하단 탭으로 감 · 화면 열기** | 보임(새 화면은 맨 위 근처 또는 기억된 자리 — 어느 쪽이든 보임) |
+| **지금 탭 다시 누르기**(0-8e) | 숨은 바는 누를 수 없으니 위로 조금 올려 나타낸 뒤 누른다 · 맨 위 도착 = 맨 위 근처라 보임 |
+
+### 0-13f. 아래 고정 막대 · 토스트 · register 일괄 선택 (pc-230 · pc-233)
+
+| 항목 | 값 |
+|---|---|
+| 따라가기 (모바일) | 하단 바 위에 놓이는 **아래 고정 막대**(`StickyActionBar` — register 조회 결과 · `already-registered` · `queue` 등)와 **토스트**는 막대 높이 · 안 여백 · 토스트 크기가 **바뀌지 않고 위치만** 움직인다: 바 보임 = 하단 바 윗선 위(= `translateY(calc(var(--op-nav-h) * -1))`) · 바 숨김 = 화면 맨 아래(막대 · 토스트는 안전 영역 위 · 같은 간격 1-6). **`transform` 만**, 하단 바와 **같은 시간 · 같은 곡선**(숨김 `--seed-duration-d4` exit · 나타남 `--seed-duration-d5` enter) · 움직임 줄이기에서는 바로(막대 · 토스트 · 바가 같은 프레임) |
+| 토스트가 뜨는 때의 자리 | 뜰 때의 하단 바 상태 위(바가 숨은 채 뜨면 화면 맨 아래 쪽 · 안전 영역 위). 행동 토스트가 떠 있는 동안은 바가 얼어(0-13e) 토스트가 움직이지 않는다. 행동 없는 토스트는 바를 따라 오르내린다(눈에 거슬리지 않게 짧게) |
+| 768 이상 | 바 · 사이드바가 안 움직이므로 막대 · 토스트도 기존 자리 그대로(탭바 위로 쌓임 · 6절) |
+| **register `bulk-select` · `bulk-error` — 하단 바 없음 (306줄 「탭바 없음」 유지 · pc-230)** | 체크칸을 하나씩 누르며 목록을 오르내리는 화면이라 막대 자리에 하단 바(가운데 등록 원 = 일괄 선택을 떠나는 버튼)가 미끄러져 들어오면 안 된다(`law:피츠의 법칙` · `usability:사전방지성`). **모바일(< 768)과 768(하단 바 형태)에서는 하단 바 요소를 그리지 않는다**(6절 하위 화면 규칙과 같은 방식 — 모바일 · 768 하단 바 없음 · **1024 사이드바는 유지**: 사이드바는 막대 자리와 겹치지 않고 · 같은 화면이 크기마다 다르게 읽히지 않는다 — `usability:일관성`). **768 판정 = 없음**(306줄에 맞춤 · 지금 빌드는 모든 크기에서 바를 그리므로 모바일 · 768 이 바뀐다) |
+| 일괄 선택의 아래 막대 · 토스트 | 막대(`apply-bulk-status` · `bulk-register-button` · `retry-bulk`)는 **화면 맨 아래 안전 영역 위에 고정**(`--op-nav-h` 예약 없음 · `aboveNav` 거짓) · 스크롤 · 되돌림에 움직이지 않는다 · 막대 위 토스트도 그 막대 위 고정 자리 · 토스트가 막대를 가리지 않는다(기존 1-6) · 출구는 머리 뒤로(`bulk-back`) 하나(막다른 길 아님) · 대기 목록으로 돌아가면(하단 바 있음) 바는 보임 |
+| 확인 | `bulk-select` 에서 아래로 끝까지 내렸다 위로 조금 되돌린 앞뒤로 막대 아랫선 y 가 같고 하단 바 요소(`app-nav`)가 화면에 없다(375 · 360 · 600~767 · 768 · sn-12). 1024 는 사이드바가 보인다 |
+
+### 0-13g. history 상단 바 고정 (사용자 결정 2026-12-05 정정 · pc-234 · pc-235 · pc-238)
+
+**채택 근거 갱신(0-4c (나) 대신)**: 옛 근거 「스크롤 중 제목이 안 보여도 하단 탭바 현재 탭이 위치를 알려 준다」는 모바일에서 하단 바가 숨으면 맞지 않는다. 지금 근거 = 히스토리는 **등록 기록 ↔ 메모 전환 스위치를 스크롤 위치와 상관없이 누르는 것**이 과업이라 상단 바(제목 + 스위치)를 늘 고정한다(`usability:단축성`). 위치 신호는 고정 상단 바의 선택 칸 · 붙은 월 머리가 맡는다. 비용 = 상시 56(0-4c 표 (가)와 같은 계산 — 360×800 에서 화면 높이 800 중 56 = 7%)이고 **history 에만 낸다** — 다른 화면은 (나) 그대로.
+
+| 항목 | 값 |
+|---|---|
+| 부품 | `MainTopBar` 새 변형 **`pinned`**(history 전용 · 뒤로 버튼 없음). `position: sticky; top: 0` — 스크롤 요소 `.shell__main` **안**(흐름 자리 56 은 그대로라 `scrollTop` 좌표 · 저장 · 복원 값이 옛 값과 같다) · 바탕 `--seed-color-bg-layer-default` · **붙은 순간에만** 아래 1px `--seed-color-stroke-neutral-muted`(투명도 0 → 1 · `--seed-duration-d3` · `--seed-timing-function-easing` · `data-stuck` · 위치 · 높이 변화 없음 — back 변형 0-4c 와 같은 규칙) · 쌓임 층 `z: topbar-pinned`(0-13k). 모든 크기에서 같다(768 이상은 **목록 열 폭 안** · 0-4a 폭 기준 그대로) |
+| 높이 상한 (pc-235 ②) | 앱 변수 **`--op-history-bar-h`** = `var(--seed-dimension-x14)`(56) — **고정되는 높이의 상한**이고 모든 글자 크기 · 줄이기 단계(① ② ③)에서 같다. 줄이기 ③(글자 크게 150% 등 · 머리 약 96)에서는 **제목 줄은 흐름 안에서 목록과 지나가고, 스위치 줄(스위치 `--seed-dimension-x10` + 위 · 아래 `--seed-dimension-x2` = 56)만 `sticky top: 0`** 으로 남는다 — 스위치를 늘 누른다는 결정을 지키면서 고정 높이가 56 을 넘지 않는다(맨 위에서는 지금 ③ 모습 그대로 · 높이 56 한 줄 규칙의 예외 0-4a 그대로). 한 번 정해진 단계는 스크롤 · 로딩으로 바뀌지 않는다(0-4a (h)) |
+| 월 머리 (0-8a · 0-10e 대신) | `memo-feed-month-head` 의 `position: sticky` **`top: var(--op-history-bar-h)`**(상단 바 바로 아래에 이어 붙음 · 서로 가리지 않음) · 높이 44(0-10e · 150% 약 48) 그대로 · 붙음 판정 기준선도 **바 아랫선**(IntersectionObserver `rootMargin` 위 = `calc(var(--op-history-bar-h) * -1)` · 막대가 화면 안에 있을 때만 붙음 · 0-8a). 다음 달 머리가 올라오면 앞 머리가 밀려 올라가며 **바 밑으로 들어간다**(바 층이 위 · 두 줄로 쌓이지 않음). 고정되는 위 줄 합 = 56 + 44 = **100**(150%: 56 + 48 = 104) |
+| `scroll-padding-top` (0-8a 대신) | 메모 보기 = `calc(var(--op-history-bar-h) + var(--op-feed-sticky-h) + var(--seed-dimension-x2))` = 56 + 44 + 8 = **108**(150%: 112 · `--op-feed-sticky-h` 이름 · 값 0-10e 그대로 · 걸 자리 `.shell__main` · `:has(.memo-feed)`) · 등록 기록 보기 = `calc(var(--op-history-bar-h) + var(--seed-dimension-x2))` = **64** · 검색 중(`.memo-feed--search`) = `--op-search-head-h` 가 상단 바 자리를 포함하므로 **식 그대로**(`--op-search-head-h + max(--op-feed-sticky-h …) + --seed-dimension-x2` = 142 · 아래) |
+| 도착 · 복원 · 포커스 (pc-234) | 모든 위 여유는 **고정 상단 바 아랫선**에서 잰다. ① 달 바로 가기 도착(`memos-month-jumped` · 겹침 `month-jump-far`): 도착한 월 머리 **윗선 y = 56 ± 1**(바 아랫선과 맞붙음 · 바 밑에 깔리지 않음) · 강조 줄 · 포커스 줄은 월 머리 아랫선 아래 ② 돌아올 때 자리 복원(`memo-feed-back-scrolled` · `search-close-restore`): `scrollTop` 값은 그대로 복원(좌표계가 같다) · 붙은 월 머리 · 펼침 · 바 상태 규칙은 0-13e ③ 포커스 이동 · `scrollIntoView` · 키보드 이동이 바 · 월 머리 밑에 깔리지 않는다(위 `scroll-padding-top`) ④ 달 바로 가기 목표 `scrollTop` 계산에는 바 높이를 뺀다 |
+| 메모 찾기가 열린 동안 (pc-235 ①) | **상단 바 자리 56 을 검색 줄이 대신 쓴다**(0-10a 그대로 — 머리 줄 안 내용이 투명도 0 으로 빠지고 같은 자리 · 같은 높이 56 의 검색 줄이 들어온다 · 검색 머리 `z: sticky-top` 이 상단 바 위). 그래서 **검색 머리 90(검색 줄 56 + 개수 칸 34 · 150% 43) 불변 · 0-10b 예산 불변**: 1024×768 결과 영역 **294** · 첫 결과 최대 212 · 여유 **82** · 150% 285 vs 258(여유 27) 그대로. (대안 · 채택 안 함: 상단 바를 따로 두면 1024×768 결과 영역 294 → 238 · 여유 82 → 26 · 150% 285 → 229 로 첫 결과(258)가 다 안 보인다.) 검색 중에는 스위치를 누를 일이 없다(스위치는 「메모」 보기를 떠나 검색이 닫히는 길이라 닫기가 먼저 · 0-10a 그대로). 검색 닫으면 상단 바 내용이 돌아온다(0-10a) |
+| 360 · 글자 크게 밀도 (pc-235) | 위 고정 합 100(150%: 104) — 360×800 에서 화면의 12.5%(아래로 훑는 동안 하단 바가 숨어 있으므로 아래 몫은 0 · 하단 바가 보일 때 100 + 76 = 176 = 22%). 768×1024: 100 + 76 = 17% · 1024×768(사이드바): 100 = 13%. 판정은 P5 가 `memos-scrolled@mobile-min` · 150% 캡처로 한다 |
+| 등록 기록 보기 | 고정 줄은 **바 하나**뿐이다(연도 줄 `year-row` 는 흐름 안). `scrolled` 상태 = 접힌 이전 해 연도 줄이 **바 아래 화면 안에 온전히 보이는 위치**(주 행동 `expand-year` 가 보임 · pc-237) · 스위치로 「메모」를 누르면 보기만 바뀌고 바는 제자리 |
+| 다른 화면 (books · search · register · my) | 메인 상단 바는 `default` 그대로 **흐름 안**: 아래로 = 지나감 · 위로 올려도 **다시 내려오지 않음** · 맨 위 = 원래 자리. 붙는 줄(탭 줄 · 칩 줄 · 검색창 + 결과 탭)은 바가 지나간 뒤 `top: 0`(0-4c · 1-2 그대로) |
+| 구조 문서의 옛 문장 (pc-238) | 0-4c (나) 근거 · 0-8a 「붙는 자리」 · 0-4a 「스크롤로 사라지는 바라서 붙는 선도 없다」 · 0-4g 7 은 history 에서 이 절이 대신한다(해당 자리에 가리키는 줄을 달았다) |
+
+### 0-13h. books 안내 줄 고정 해제 (1-2 TabGuideRow · 사용자 결정 2026-12-05 · pc-237)
+
+| 항목 | 값 |
+|---|---|
+| 구조 | `BookFilterBar`(sticky) 안에는 **탭 줄 + 「내 책」의 상태 칩 줄**(칩 줄 슬롯 + 아래 여백)만 남는다. **빌린 책 · 사고 싶은 책의 안내 줄(`borrowed-guide-link` · `guide-borrow` · `guide-wish`)은 막대 밖 — 막대 바로 아래 흐름 안의 줄**이다(`position: static` · 슬롯 높이 `--seed-dimension-x9` · 위 `--seed-dimension-x2` · 아래 `--seed-dimension-x2`). 목록과 함께 위로 올라가 사라지고 **위로 올려도 내려오지 않는다**. 줄 모양(박스 없음 · `--seed-font-size-t3` · `--seed-color-fg-neutral-muted` · 링크 줄만 `›` · 왼쪽 기준선)은 1-2 그대로 |
+| 맨 위에서 탭 사이 같은 높이 (ft-11 유지) | 맨 위(`scrollTop` 0)에서 **[탭 줄 + 슬롯]의 합은 세 탭이 같다** = 44 + 8 + 36 + 8 = **96**(`calc(var(--seed-dimension-x10) + var(--seed-dimension-x1))` + x2 + x9 + x2) — 내 책은 칩 줄이 막대 안에서, 나머지는 안내 줄이 막대 밖 흐름에서 이 자리를 쓴다. 탭을 바꿔도 목록 첫 요소(개수 줄 · 정가 합계 면)의 윗선이 튀지 않는다. 사고 싶은 책의 정가 합계 면은 안내 줄 아래 흐름 안이라 같이 지나간다 |
+| 붙는 막대 높이 | 앱 변수 **`--op-filter-bar-h`**: 내 책 = **96**(탭 + x2 + 칩 줄 x9 + x2 · 붙은 순간 아래 1px 선 켬 — `showLine` 참) / 빌린 책 · 사고 싶은 책 = **44**(탭 줄만 · 탭 바닥선이 막대 맨 아래라 붙는 선을 켜지 않음 — `showLine` 거짓 · 선 겹침 금지). 안내 줄이 지나간 뒤 막대는 52 줄어 목록 영역이 그만큼 넓다. 탭 바꿈 때 막대 안 칩 줄 ↔ 막대 밖 안내 줄 교체는 **같은 프레임**에서 일어나고 옛 줄은 투명도로 나가며(`--seed-duration-d3` · `--seed-timing-function-exit`) 새 줄은 투명도 + `--seed-dimension-x1` 올라옴(`--seed-duration-d4` · `--seed-timing-function-enter` · 움직임 줄이기 `--seed-duration-d2` 투명도만 · 1-2 그대로)이며 맨 위로 즉시 이동(0-13b)이 같은 순간이라 튀지 않는다 |
+| scroll-margin (1-2 · 228줄 정정) | 행 · 카드 `scroll-margin-top` = **`calc(var(--op-filter-bar-h) + var(--seed-dimension-x4))`** — 내 책 100 · 빌린 책 · 사고 싶은 책 **48**(안내 줄이 고정일 때의 100 에서 줄었다). 아래 여유 = `scroll-padding-bottom`(0-13c) `calc(var(--op-nav-h) + var(--seed-dimension-x4))`. **옛 서술의 「탭바 높이(`--seed-dimension-x10`)」는 탭바 높이(약 76)가 아니라 40 이라 틀렸다 — 이 값으로 정정한다.** 실제 막대 높이와 어긋나지 않는지는 `measure`(막대 `book-filter-bar` 높이 − `scroll-margin-top` + 16 = 0 ± 1 · 탭마다 · sn-09) |
+| 모든 크기 | 안내 줄 고정 해제는 모바일 · 768 · 1024 같다(같은 줄이 기기마다 다르게 움직이지 않는다 · 768 이상은 목록 열 폭 안에서만). 하단 바 숨김만 모바일 전용 |
+| 확인 상태 | `nav-hidden-borrowed` · `nav-hidden-wish` = 그 탭 책이 **18권 이상**(시나리오 전용 · 360×800 에서도 스크롤 여유 ≥ 0-13b 짧은 내용 문턱 + 문턱 · 모의 데이터 변경은 prototype-builder) · 위치 = 안내 줄이 완전히 지나가고 하단 바가 숨은 자리 |
+
+### 0-13i. 화면별 일관 적용표
+
+| 화면 | 상단 머리 | 늘 고정인 줄 | 하단 바 (모바일 < 768) | 아래 고정 막대 · 토스트 | 짧은 내용 (h) | 지금 탭 다시 누르기 | 768 · 1024 | 확인 (상태 · measure) |
+|---|---|---|---|---|---|---|---|---|
+| books | **지나감 · 안 내려옴**: 메인 상단 바 · 서재 제목 줄 · 「지금 읽는 중 N권 ›」 줄 · 안내 줄(0-13h) | 탭 줄 · 내 책 칩 줄(기록 ✕ 포함) · 뒤로 변형(`reading-now`) | 아래로 숨김 · 위로 보임 · 맨 위 · 맨 끝 보임 | 막대 없음 · 토스트는 바 따라 위치만(행동 토스트는 얼림) | 빈 · 짧은 목록(`empty` · `tab-empty` · `first-scan`)은 늘 보임 | 맨 위로(0-8e) | 바 · 사이드바 늘 보임 · 머리 · 안내 줄 규칙은 같음 | `nav-hidden` · `nav-back` · `nav-hidden-borrowed` · `nav-hidden-wish` · sn-01 ~ sn-11 |
+| search | 지나감 · 안 내려옴: 메인 상단 바 | 검색창 + 결과 탭 | 결과 스크롤 때 적용 · **키보드 열림 동안 얼림** · 끌면 키보드 내리고 정상 | 막대 없음 · 토스트 따라감 | 결과가 몇 개뿐이면 늘 보임 | 맨 위로만(검색어 · 탭 · 결과 유지 · 초기화 아님) | 같음 | `results` 단계 9a · 10b |
+| register | 일반 변형은 지나감 · 카메라 변형(스캔 대기)은 스크롤 없음 | 뒤로 변형(`queue` · `bulk-select` · `bulk-error`) | 대기 목록 · 조회 결과 등이 길 때만 적용 · 스캔 대기는 늘 보임 · **`bulk-select` · `bulk-error` 는 하단 바 없음**(모바일 · 768 · 0-13f) | 하단 바 상태를 따라 **위치만**(`already-registered` · `queue` 의 막대) · 일괄 선택은 맨 아래 고정 | 스캔 대기 · 조회 결과 한 개는 늘 보임 | **예외** — 스캔 대기로 돌아감(맨 위 아님) | 바 늘 보임(`bulk` 계열 768 은 없음) · 1024 사이드바 유지 | `queue` · `bulk-select` · sn-12 |
+| history | **고정**: `MainTopBar` `pinned`(제목 + 등록 기록 / 메모 스위치) 모든 크기 | 월 머리(바 아래 이어 붙음) · 메모 찾기 검색 머리(바 자리를 대신) | 아래로 숨김 · 위로 보임 · **입력(검색) 중 얼림** | 막대 없음 · 토스트 따라감 | 메모가 적은 보기는 늘 보임 | 맨 위로(보기 안 바뀜 · 검색 중이면 검색 본문 맨 위) | 바 늘 보임 · 머리 고정은 같음 | `memos-scrolled` · `scrolled` · `memos-month-jumped` · sn-13 ~ sn-15 |
+| my | 지나감 · 안 내려옴(프로필 · 요약 포함) | 없음 | 내용이 길 때만 적용 · **짧으면 늘 보임**(`default@mobile-min` 스크롤 여유를 재어 기록) | 없음 | **적용 대상**(pc-236) | 맨 위로(스크롤 있을 때만) | 같음 | `default` 짧음 확인 · sn-06 |
+| 하위 화면 · 메모 목록 · 메모 쓰기 · 소개 · 로그인 | 해당 없음 | — | **대상 아님**(하단 바 없음 · 6) | — | — | — | — | — |
+
+### 0-13j. 측정 기준 (`measure` · 증거 `design/04-build/evidence/` · 새 id `sn-NN`)
+
+| id | 확인 | 합격 |
+|---|---|---|
+| sn-01 | books 모바일(375 · 360) 아래로 문턱 이상 | `app-nav` 윗선 y ≥ 화면 높이(완전 밖) · `data-nav-hidden="true"` · 전환 `transition-property` 가 `transform` 뿐 · 시간 = `--seed-duration-d4` |
+| sn-02 | 위로 보임 문턱 이상 | `app-nav` 아랫선 y = 화면 높이(± 1) · 시간 = `--seed-duration-d5` · 맨 위가 아니어도 보임 · 머리는 내려오지 않음(메인 상단 바 아랫선 y ≤ 0) |
+| sn-03 | 흔들림 | 아래 30 → 위 10 처럼 문턱 못 미침 · 상태 불변(깜빡임 0) |
+| sn-04 | 불변식 (g) | 숨김 앞뒤 `.shell__main` 의 `clientHeight` · `scrollHeight` · `scrollTop` 이 같다 |
+| sn-05 | 맨 위 근처 · 맨 끝 | `scrollTop` ≤ 40 에서 늘 보임 · 맨 끝(남은 거리 ≤ `--op-nav-h`)에서 보임 · 마지막 카드 아랫선이 바 윗선 위 |
+| sn-06 | 짧은 내용 (pc-236) | `my.default@mobile-min` · `search.results`(몇 개) 의 스크롤 여유를 기록하고 < 196 이면 아래로 내려도 늘 보임 · ≥ 196 이면 숨김이 동작 |
+| sn-07 | 접근성 (pc-231) | 숨은 채 Tab → 바 안 포커스 · 바 윗선 y ≤ 화면 높이 − `--op-nav-h` · `aria-hidden` · `inert` 없음 · 포커스가 안에 있는 동안 숨지 않음 · 숨김 알림(`aria-live`) 없음 |
+| sn-08 | 움직임 줄이기 | 같은 조작에서 중간 위치 없음(`transition-duration` 0 · 막대 · 토스트도 같은 프레임) |
+| sn-09 | books 안내 줄 · 막대 높이 | 맨 위에서 세 탭의 [탭 줄 윗선 → 그 아래 첫 요소 윗선] 거리 같음(± 1) · `book-filter-bar` 높이 내 책 96 · 나머지 44 · `scroll-margin-top` − 높이 = 16(± 1) · 스크롤 후 안내 줄 아랫선 y ≤ 막대 아랫선 · 위로 올려도 안 내려옴 |
+| sn-10 | 얼림 | 시트 열린 동안 · 입력 중 · 행동 토스트 중 `data-nav-hidden` 이 바뀌지 않음 · 시트를 닫으면 열기 직전 값 · 토스트가 사라진 뒤 정상 판정 |
+| sn-11 | 앱 스크롤 · 돌아옴 | 토스트 「보기」 · 달 바로 가기 앞뒤 `data-nav-hidden` 같음 · 메모 목록 · 읽는 중에서 뒤로 돌아오면 `false`(보임) |
+| sn-12 | register 일괄 선택 | 375 · 360 · 768 에서 `app-nav` 없음 · 1024 사이드바 있음 · 막대 아랫선 y 가 끝까지 내림 · 위로 조금 되돌림 앞뒤로 같음 |
+| sn-13 | history 머리 고정 | 아래로 내려도 바 윗선 y = 0 · 월 머리 윗선 y = 56 ± 1 · 바 · 월 머리가 겹치지 않음 · 붙은 순간 선(투명도 0 → 1) · 360 · 150% 에서 고정 높이 ≤ 56 |
+| sn-14 | history 도착 · 복원 | `month-jump-far` · `memo-feed-back-scrolled` 에서 도착 머리 윗선 ≥ 바 아랫선 · `scroll-padding-top` 값(108 · 150% 112 · 등록 기록 64) |
+| sn-15 | 메모 찾기 예산 | 1024×768 · 150% 에서 0-10b 통과 기준 ① ② ③ 불변(결과 영역 294 · 285 · 첫 결과 전체 보임) |
+| sn-16 | 태블릿 | 768 하단 바 · 1024 사이드바 위치 · 크기가 스크롤 앞뒤로 같다 |
+
+### 0-13k. 쌓임(z) 개정 · 새 앱 변수 · `/build` 가 고칠 것 · 사용자 확인 후보
+
+- **쌓임(z) 표 개정(0-10k ② 에 반영)**: 새 층 둘 — `z: topbar-pinned` = **5**(history 고정 상단 바 · 붙는 머리 4 위 · 앞 달 머리가 밀려 올라가며 바 밑으로 들어가야 한다) · `z: nav` = **7**(모바일에서 본문 위로 얹힌 하단 바 · 검색 머리 위 · 오버레이 10 아래 — 오버레이가 켜지면 바도 `inert`). 기존 `z: sticky-top`(검색 머리)은 **5 → 6**(상단 바 위여야 검색 줄이 바 자리를 가린다). 부품 CSS 는 표의 숫자 + 주석 이름만 쓴다.
+- **새 앱 변수**(`src/styles/base.css` · SEED 토큰 · `calc` 만 · `design/stack.json` `projectVars` 등록은 `/build`): `--op-nav-h` · `--op-history-bar-h` · `--op-filter-bar-h`. 새 SEED 토큰 없음(쓰는 이름 전부 seed-inventory 에 있음: `--seed-duration-d3` · `d4` · `d5` · `--seed-timing-function-easing` · `enter` · `exit` · `--seed-dimension-x1` · `x1_5` · `x2` · `x4` · `x6` · `x9` · `x10` · `x14` · `--seed-line-height-t1` · `--seed-safe-area-bottom` · `--seed-color-bg-layer-default` · `--seed-color-stroke-neutral-muted`).
+- **Custom 명세 변경(custom-registry)**: `AppNav`(숨김 · 보임 · 포커스 진입 상태) · `MainTopBar`(변형 `pinned`) · `StickyActionBar`(바 따라 위치만) · `TabGuideRow`(막대 밖 흐름 줄) · `StickyHead`(검색 중 top · 월 머리 top 은 `--op-history-bar-h`).
+- **`/build` 가 고칠 것**: ① `AppShell` 모바일 하단 바 얹힘 + 판정 훅(문턱 · 얼림 · 앱 스크롤 한 길 `scrollByApp`) + `data-nav-hidden` ② 본문 `padding-bottom` · `scroll-padding-bottom` ③ 아래 막대 · 토스트가 바를 따라 위치만(`transform`) ④ 탭 · 칩 · 기록 토글 · 보기 바꿈 때 맨 위로(books 는 새로 · search 결과 탭은 기존) + search 끌면 키보드 내림 ⑤ history `pinned` 상단 바 · 줄이기 ③ 제목 줄만 지나감 · 월 머리 `top` · `scroll-padding-top` · 붙음 판정 기준선 · 달 바로 가기 목표 계산 ⑥ books 안내 줄을 막대 밖으로 · `--op-filter-bar-h` · `scroll-margin-top` ⑦ register `bulk-select` · `bulk-error` 하단 바 없음(모바일 · 768) ⑧ z 표 숫자 ⑨ 모의 데이터(books 내 책 14권 이상 · 빌린 책 18 · 사고 싶은 책 18 · history `scrolled` 이전 해 2개 이상 · 시나리오 전용 · prototype-builder).
+- **사용자 확인 후보**: ① 숨김 40 · 보임 24 · 맨 위 근처 40 · 짧은 내용 196(위임받아 정한 값 · 실기기에서 느낌 확인) ② history 줄이기 ③ 에서 제목 줄이 지나가고 스위치 줄만 고정(고정 상한 56) ③ 메모 찾기 중 상단 바 자리를 검색 줄이 대신(예산 불변 · 대안 계산 위) ④ register 일괄 선택 768 하단 바 없음(지금 빌드는 바를 그림) ⑤ 행동 토스트 중 위로 올려도 하단 바가 안 나타남(토스트가 사라진 뒤 정상).
 
 ## 1. 레이아웃
 
@@ -1448,6 +1724,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
   - **숨김 동작 없음(ScrollHideBar 폐기)**: 스크롤 방향에 반응해 막대가 나가고 돌아오던 동작을 없앤다. 막대는 위로 올라가다 화면 맨 위(`top: 0`)에 닿으면 거기서 멈춘다. 「내 서재 n권」 머리(BookListHeader)와 정가 합계 면은 일반 내용이라 스크롤로 사라진다.
   - **붙는 순간의 구분선(StickyHead 규칙 · 1-1d 검색 막대도 같다)**: 막대가 화면 맨 위에 **붙은 순간에만** 막대 맨 아래에 1px `--seed-color-stroke-neutral-muted` 선이 나타나고(투명도 0 → 1 · `--seed-duration-d3` · `--seed-timing-function-easing`), 다시 맨 위로 돌아가 붙지 않으면 사라진다. 붙기 전에는 선이 없어 머리와 막대가 한 면으로 이어진다(`vis-10`). 그림자는 쓰지 않는다(면에 그림자 금지). 선 한 장만 `opacity` 로 움직인다(레이아웃 속성 애니메이션 금지) · 움직임 줄이기에서도 같다(투명도 변화라 그대로). 붙음 판정은 스크롤 이벤트로 높이를 재지 않고 막대 바로 위 감시 요소(IntersectionObserver)나 스크롤 타임라인으로 한다.
   - **탭 사이 같은 높이 (flow test ft-11 · 사용자 결정 2026-11-11 · `usability:일반화 가능성` · `usability:예측가능성` · `law:멘탈 모델` · `law:제이콥의 법칙`)** — 막대(탭 + 칩 줄 자리 + 막대 아래 여백)는 **모든 탭에서 높이가 같다.** 칩 줄은 「내 책」 탭에만 의미가 있으므로(PRD 4장 「빌린 책 목록에는 대여중인 책만」 규칙은 그대로 둔다) 칩이 없는 탭은 그 자리에 **안내 줄(TabGuideRow · Custom)** 을 둔다 — 탭을 바꿔도 막대가 늘고 줄지 않아 목록이 위로 튀지 않는다.
+    - **[개정 2026-12-05 · 0-13h · 사용자 결정 「안내 줄 고정 해제」]** 아래 「높이가 같다」는 **맨 위에서** 그렇다. 안내 줄(빌린 책 · 사고 싶은 책)은 막대 밖 흐름 안의 같은 슬롯에 서서 목록과 함께 지나가고 다시 내려오지 않으며(탭 줄 · 내 책 칩 줄만 붙는다), 붙는 막대 높이는 내 책 96 · 나머지 44 다(`--op-filter-bar-h` · `scroll-margin-top` 도 이 값을 따른다).
     - **자리(슬롯)**: 탭 바닥선 아래 높이 `--seed-dimension-x9`(= SEED `Chip` `medium` 36 · 칩 줄과 같은 값) 하나. 칩 줄 · 안내 줄이 이 슬롯 하나를 나눠 쓴다(탭에 맞는 것 하나만 그린다). 슬롯 ↔ 탭 `--seed-dimension-x2` · 슬롯 ↔ 막대 아래 `--seed-dimension-x2`(막대 안쪽 · 위 규칙 그대로). **로딩에서도 슬롯 높이는 그대로**(`books.loading` · 내 책 = 칩 자리표시, 그 밖 = 빈 슬롯).
     - **줄 모양(TabGuideRow)**: 박스 · 면 · 테두리 없음(칩처럼 보이면 조작으로 읽힌다 — `ui-detail:H`) · 글자 `--seed-font-size-t3` · `--seed-color-fg-neutral-muted`(6.6:1) · 한 줄 유지(`ui-detail:G` · 넘치면 말줄임) · 글자가 화면 왼쪽 기준선(`--seed-dimension-x4` · 768 이상 열 기준선)에 선다(`ui-detail:D` — 칩 줄의 첫 칩과 같은 선). 세로 가운데.
     - **링크 줄 vs 정보 줄 (`ui-detail:H`)**: **누를 수 있는 줄에만 「›」**(2D 글리프 `GlyphChevronRight` · 표시 `--seed-dimension-x4` · 글자 오른쪽 `--seed-dimension-x0_5`)를 단다. 글자 + 「›」 = 링크 · 글자만 = 안내(눌림 없음 · 포인터 없음 · `button` 아님). 링크 줄은 눌림 면 `--seed-color-bg-neutral-weak` · `--seed-radius-r2` 가 글자 둘레로 `--seed-dimension-x2` 번지고(`ui-detail:D` 눌림 면 예외), 눌림 영역은 세로로 `--seed-dimension-x1` 씩 더 넓혀 44(36 + 8) 이상 — 넓힌 영역은 탭 줄 · 막대 아래 여백(`--seed-dimension-x2`) 안에 머물러 다른 조작과 겹치지 않는다(ViewToggle 와 같은 방식 · `law:피츠의 법칙`). 눌림 = `scale(0.98)`(`--seed-duration-d3` · `--seed-timing-function-pressed-scale`) · 포커스 링 `--seed-color-stroke-focus-ring`.
@@ -2790,6 +3067,8 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 
 ## 6. 하단 탭바 (AppNav, Custom)
 
+- **스크롤 내비게이션(2026-12-05 · 0-13)**: 모바일(폭 < 768)에서 아래로 스크롤하면 이 막대가 **`transform` 만으로 화면 아래로 숨고**(`--seed-duration-d4` · `--seed-timing-function-exit`) 위로 올리면 다시 나타난다(`--seed-duration-d5` · `--seed-timing-function-enter` · 움직임 줄이기는 바로). 숨어도 낭독 · 포커스 대상에서 빼지 않고 포커스가 들어오면 나타난다. 판정 값 · 얼림 · 본문 여유 · 쌓임(`z: nav` 7)은 0-13. 768 · 1024 는 늘 보인다. **register `bulk-select` · `bulk-error` 는 모바일 · 768 에서 이 막대를 그리지 않는다**(아래 하위 화면 규칙과 같은 방식 · 0-13f).
+
 - **지금 탭을 다시 누르면(2026-11-29)** books · search · history · my 는 창이 **맨 위로** 올라간다(등록 탭 예외 · 값 · 모션 · 움직임 줄이기 = 0-8e). 구현은 이 부품 한 곳.
 
 - 5칸 균등 그리드: 책 · 검색 · **등록** · 히스토리 · 마이. 평평한 막대 — `--seed-color-bg-layer-default` + 위쪽 1px `--seed-color-stroke-neutral-muted`(그림자 없음).
@@ -2853,6 +3132,10 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | 행 배경 · 탭바 색 · 선택 면 · 호버 면 전환 | `--seed-duration-d3` | `--seed-timing-function-easing` |
 | 목록 행 · 날짜 줄 · 날짜 안 책 행 등장(페이드 + `--seed-dimension-x1` 올라옴 · 간격 `--seed-duration-d1`) | `--seed-duration-d4` | `--seed-timing-function-enter` |
 | 위쪽 막대(books 탭 + 칩 · search 검색창 + 탭)가 붙는 순간의 아래 1px 선 나타남 / 사라짐 (`opacity` 만 — 막대는 움직이지 않음 · 숨김 동작 없음) | `--seed-duration-d3` | `--seed-timing-function-easing` |
+| **하단 바 숨김**(모바일 · `transform: translateY(0 → 100%)` 만 · 0-13d) | `--seed-duration-d4` | `--seed-timing-function-exit` |
+| **하단 바 나타남**(`translateY(100% → 0)` · 포커스 진입 때도 같음 · 움직임 줄이기에서는 바로) | `--seed-duration-d5` | `--seed-timing-function-enter` |
+| 아래 고정 막대 · 토스트가 하단 바를 따라 위치만(`transform` · 하단 바와 같은 순간 · 같은 시간 · 같은 곡선 · 0-13f) | 숨김 `--seed-duration-d4` / 나타남 `--seed-duration-d5` | `--seed-timing-function-exit` / `--seed-timing-function-enter` |
+| history 고정 상단 바가 붙은 순간의 아래 1px 선 나타남 / 사라짐(`opacity` 만 · 0-13g) | `--seed-duration-d3` | `--seed-timing-function-easing` |
 | 검색 결과 탭 전환: 옛 목록 페이드아웃 → 새 목록 페이드인 + `--seed-dimension-x1` 올라옴 (밑줄 이동은 SEED `Tabs` 내장) | `--seed-duration-d3` · exit / `--seed-duration-d5` · enter (순차 등장 없음) | `--seed-timing-function-exit` / `--seed-timing-function-enter` |
 | 검색 탭 권수 숫자 바뀜(등록 · 삭제) 페이드 · 0권 탭 색 전환(흐림 ↔ 호버 진해짐) | `--seed-duration-d4` / `--seed-duration-d3` | `--seed-timing-function-enter` / `--seed-timing-function-easing` |
 | 필터 · 상태 변경 행 자리 이동 (FLIP) | `--seed-duration-d5` | `--seed-timing-function-easing` |
@@ -2921,6 +3204,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | 화면 | 단계 | 모션 |
 |---|---|---|
 | 공통 | 전환 | **메인 상단 바(0-4)**: 바 자체는 스크롤 모션 없음(일반 내용처럼 올라감). 뒤로 변형은 붙은 순간 아래 선 투명도 0 → 1(d3 · easing · `opacity` 만). 같은 바 안에서 왼쪽 자리가 바뀌는 전환(books ↔ reading-now · queue ↔ bulk-select)은 옛 내용 투명도 1 → 0(d3 · exit) → 새 내용 투명도 0 → 1 + `translateX` `--seed-dimension-x1` → 0(d4 · enter) · 바 높이 · 위치는 움직이지 않는다 · register 카메라 변형 ↔ 일반 변형은 면 색 투명도 교차(d4 · enter). 탭을 오가는 화면 전환은 화면 전체 페이드(바 포함 · 제목이 따로 움직이지 않는다 — 같은 y 에 같은 크기라 이어 보인다). 움직임 줄이기: 이동 없이 투명도만(d2) |
+| 공통 | 전환 | **스크롤 내비게이션(0-13d)**: 모바일 하단 바 아래로 숨김(`translateY(0 → 100%)` · d4 · exit) · 위로 나타남(d5 · enter) · 아래 고정 막대 · 토스트는 같은 순간 위치만 · 포커스 진입 때 나타남 · 움직임 줄이기는 바로. history 고정 상단 바 붙은 순간 선(d3 · easing · `opacity`) |
 | 공통 | 반응 | 탭바 · 사이드바 항목 눌림 0.94(d3) · 색 전환(d3) · 현재 탭 아이콘 팝(d5) |
 | 책 목록 | 연출(정보) | 머리 서재 권수 올라감(d6 × 2) · 진입점 지연 없이 함께 보임(그림 없음 · 0-1a) |
 | 책 목록 | 전환 | 탭 전환 시 밑줄 이동(SEED `Tabs` 내장) + 목록 행 차례로 올라옴(d4 · 간격 d1) · 필터 칩 선택(SEED `Chip` 내장) + 칩 줄 등장(d4) · 칩 결과로 행 자리 이동(FLIP d5 · easing) · 목록 제목 바뀜 페이드(d4) · 스크롤로 막대가 맨 위에 붙는 순간 아래 1px 선 나타남(d3 · easing · 막대 숨김 없음) · 빈 상태 일러스트 팝(d6) |
@@ -2996,6 +3280,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 이동 · 크기 모션은 모두 끄고 투명도만 `--seed-duration-d2` 로 바꾼다.
 - **온보딩 · 첫 책 스캔 안내(1-9절)**: 트랙 이동 · 문구 올라옴 · 그룹 이동 · 스캔 라인 · 점 크기 변화를 모두 끄고 장 교체는 **투명도만 `--seed-duration-d2`** · 일러스트는 완성된 모습(물음표 · 인식 표시 · 반짝임이 이미 보임) · 진행 점은 색만 바뀜 · 끌어서 넘기기는 유지(손가락을 따라가는 것은 사용자 조작이라 모션이 아님 — 놓은 뒤 장 교체만 투명도).
 - 투명도만 남김: **메모 모아 보기 전 장면(1-16 J — 보기 내용 교체 · 이어 불러오기 새 카드 · 피드 → 메모 목록 이동 · 누른 메모 강조(면 색만) · 제목 줄 눌림 · 패널 idle 교체)** · **격자 카드 등장 · 구매 버튼 등장 · 보기 전환 때 글자 · 배지 · 구매 버튼 나타남** · 목록 행 · 날짜 줄 · 날짜 안 책 행 · 표지 겹침 · 요약 면 · 2D 연도 요약 그림 · 선반 그림 · 연도별 아코디언(낙하 · 판 늘어남 · 띠 올라옴 대신 페이드 · 숫자는 값만) · 패널 · idle 안내 · 목록 제목 · 탭바 아이콘 · 평가 타일 · 연도 접힘(페이드아웃만) · 날짜 「모두 보기」(이어 들어옴 · 버튼 교체는 투명도만 · 지연 없음 · 위로 움직임 없음).
+- **스크롤 내비게이션(2026-12-05 · 0-13d · 0-13f)**: 하단 바 숨김 · 나타남과 그를 따라가는 아래 고정 막대 · 토스트 위치는 미끄러짐 · 투명도 전환 없이 **바로**(`transition: none` · 같은 프레임). 포커스가 바에 들어오면 지연 없이 나타난다. history 상단 바 붙은 순간 선은 투명도라 그대로.
 - 완전히 끔: **히스토리 스위치 선택 칸 미끄러짐(즉시 바뀜) · 칸 눌림 축소(2026-11-29 · 1-16 A)** · **보기 전환 표지 이동** · **전환 아이콘 선택 면 이동** · **격자 카드 눌림 · 호버 올라감 · 구매 버튼 눌림 · 호버** · 눌림 축소 · 표지 겹침 호버 펼침 · 탭 전환 내용의 올라옴(투명도만 · 검색) · FLIP 자리 이동 · 화살표 회전 전환 · 숫자 올라감(바로 값).
 - **QA 1회차 추가(2026-11-20 · 1-3f · 1-3e · 1-6 · 1-7c)**: 이유 줄 올라옴 · 안내 줄 내려옴 · 토스트 올라옴 · FLIP 은 끄고 투명도만(`--seed-duration-d2`) · 비활성 칩 글자색 전환은 즉시 · 이어짐 옅어짐 변화는 즉시(값만) · `undo-limit-note` 는 투명도만.
 - **출처 표기 · 외부 조회 표시(2026-11-19 · 1-3e · 1-7a · 1-7b)**: 안내 줄 내려옴 · 화살표 이동 · FLIP 은 끄고 투명도만(`--seed-duration-d2`) · 로딩 점은 움직임 없이 세 점 고정 · 진행 원은 SEED 내장 회전 그대로(진행 표시라 유지) · 목록 끝 줄 · 출처 한 줄은 투명도만.
@@ -3095,3 +3380,5 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 57. **(새 · 2026-11-29 히스토리 머리 줄 C안 라운드 · 1-16 A · 0-4a · 0-4b · 0-4d · 0-4g · visual-spec `history` `uncataloged` 와 같은 항목 · screens.json history.purpose (2) (g) (h) (i) · pc-160 ~ pc-164)** 사용자 결정 반영 + 확인 후보 — (a) **결정됨 · 시안 C 채택**(사용자 2026-11-29): 보기 전환은 별도 줄이 아니라 머리 줄 오른쪽 끝 작은 두 칸 알약 스위치(높이 40 · 칸마다 눌림 44 · 반경 20 / 16 동심 · 두 칸 같은 폭 · 아이콘 + 글자 `t4` bold). 지금 앱의 SEED `SegmentedControl` 을 유지하고 토큰으로만 덮는다(카탈로그 밖 · `llm-inferred`) (b) **결정됨 · 768 이상(pc-164)**: 머리 줄 높이는 책 화면과 같고 패널 윗선은 books · history 같다 — 스위치 윗선(y 8)과 패널 윗선(y 16)의 어긋남 8 은 받아들인다(시안 C 의 패널 정렬 · 제목 8 아래는 따르지 않음) (c) **결정됨 · 줄이기 ③ 은 높이 56 한 줄 규칙의 예외**이고 아이콘이 다시 보인다(시안 `@360-text150` 의 아이콘 없는 모습은 따르지 않음) (d) **결정됨 · 「메모」 새 기능 알림은 스위치의 아이콘 + 글자뿐**(배지 · 안내 없음 · pc-163) (e) [가정 · 구현 뒤 `measure`] 줄이기 ③ 머리 높이 약 96 · 첫 날짜 묶음 윗선 508 (f) [가정] 비선택 글 대비 5.97:1 은 옅은 면 위 실측이고 기준 4.5 를 넘는다 — 구현 뒤 `measure` 로 재확인
 
 58. **(새 · 2026-11-29 메모 피드 「메모가 많을 때」 라운드 · 0-8 · screens.json history.purpose [메모가 많을 때] · visual-spec `history` `uncataloged` 와 같은 항목)** 사용자 확인 후보 — (a) 월 머리 글자 = `t4` **Regular**(구조 계약의 「책 제목보다 한 단계 낮은 굵기」를 책 제목 Medium 기준으로 읽음 · 바탕 위에서 약해 보이면 책 제목 Bold · 월 머리 Medium 으로 한 단계씩 올리는 안) (b) 묶음 안 줄 눌림 = 면 색만(`scale` 없음) (c) 선택 표시 = 줄 · 머리 안쪽 2px 둘레 선 (d) 더 보기 줄 = 면 안 아코디언 끝 줄(등록 기록 버튼과 다름 · 구조 계약 (4) 의 알려진 차이) (e) 탭 다시 누르기 = 부드러운 스크롤 + 멀리서는 화면 한 장 위로 즉시 뛴 뒤 올림. (f) **[검수 71 · rv-208] 묶음 머리 한 줄**(사용자 결정 2026-11-29 「작은 표지 + 한 줄 머리」): 표지 28 × 40 · 높이 52 · 「지난 메모」 Badge 는 제목 뒤(제목이 먼저 말줄임 · 360 지난 메모 묶음 제목 약 142) · 150% 에서 날짜가 둘째 줄로 내려가는 기준(제목 최소 128) · 머리 제목은 Medium 유지(월 머리 Regular 와 한 단계 차이 그대로).
+
+59. **(새 · 2026-12-05 설문 입구 라운드 · 0-12 · visual-spec `my` · `feedback` · `legal` `uncataloged` 와 같은 항목 · pc-227 · pc-228)** 사용자 확인 후보 — (a) 마이 입구 앞 아이콘 `GlyphSurvey`(체크 목록 · 새 선 아이콘 · `llm-inferred` · pc-227 이 「아이콘 종류는 P3 · P4」로 위임) — 다른 그림을 원하면 알려 주세요. (b) 의견 남기기 입구의 모양(앞 아이콘 없음 · 면 없음 · 이름 t4 Medium · 설명 t3 · 오른쪽 `GlyphExternal` · 눌림 48) — 「보조 링크 위계」를 가이드 룰(`ui-detail:F` · `H`)로 풀어 낸 값이며 사용자가 모양을 따로 정한 적은 없다. (c) 캡처 · measure 는 설문 링크를 누르지 않고 누름 기록은 모의 응답으로 받는다(`llm-inferred` · 검증 방식). (d) 마이 입구 설명이 360 · 1024 오른쪽 열에서 한 줄을 넘길 것으로 계산됨(0-12d) — 실측 뒤 ux-writer 가 줄이거나, 줄 높이를 받아들이는 쪽으로 규칙을 바꿀지 결정이 필요할 수 있다.

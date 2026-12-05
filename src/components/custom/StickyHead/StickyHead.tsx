@@ -32,16 +32,18 @@ export function StickyHead({ showLine = true, className = "", testId, children }
     const el = sentinel.current;
     if (!el) return;
     const root = scroller(el);
+    // 붙는 자리가 맨 위가 아니면(고정 상단 바 아래 · 검색 머리 아래) 붙음 판정 기준선도 그만큼 내린다 — 막대가 실제로 붙는 순간에 맞춘다 (design-rules 0-13g)
+    const off = Math.max(0, Math.round(parseFloat(getComputedStyle(bar.current ?? el).top) || 0));
     const io = new IntersectionObserver(
       ([e]) => {
         const top = e.rootBounds?.top ?? 0;
         setAbove(!e.isIntersecting && e.boundingClientRect.top < top);
       },
-      { root, threshold: 0 },
+      { root, rootMargin: off ? `-${off}px 0px 0px 0px` : undefined, threshold: 0 },
     );
     io.observe(el);
     const bel = bar.current;
-    const io2 = new IntersectionObserver(([e]) => setShown(e.isIntersecting), { root, threshold: 0 });
+    const io2 = new IntersectionObserver(([e]) => setShown(e.isIntersecting), { root, rootMargin: off ? `-${off}px 0px 0px 0px` : undefined, threshold: 0 });
     if (bel) io2.observe(bel);
     return () => {
       io.disconnect();

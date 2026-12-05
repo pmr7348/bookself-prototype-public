@@ -1,10 +1,11 @@
-import type { ReactNode, Ref } from "react";
+import { useCallback, useRef, type ReactNode, type Ref } from "react";
 import { AppNav, type NavId } from "../components/custom/AppNav/AppNav";
 import { backOr, navigate, useRoute } from "../lib/router";
 import { t } from "../lib/content";
 import { Text } from "@seed-design/react";
 import { GlyphChevronLeft } from "../lib/glyphs";
 import { StickyHead } from "../components/custom/StickyHead/StickyHead";
+import { useScrollNav } from "../lib/navScroll";
 
 const PATH: Record<NavId, string> = { books: "/books", search: "/search", register: "/register", history: "/history", my: "/my" };
 
@@ -16,9 +17,20 @@ type Props = { current: NavId; children: ReactNode; mainRef?: Ref<HTMLElement>; 
 /** 탭바(또는 사이드바)가 붙는 앱 셸 — 높이 100dvh · 본문만 내부 스크롤 */
 export function AppShell({ current, children, mainRef, className = "", sub = false }: Props) {
   const route = useRoute();
+  // 본문 스크롤 요소 — 화면이 넘긴 ref 와 하단 바 숨김 · 보임 판정이 같이 쓴다 (design-rules 0-13a)
+  const local = useRef<HTMLElement | null>(null);
+  const setMain = useCallback(
+    (el: HTMLElement | null) => {
+      local.current = el;
+      if (typeof mainRef === "function") mainRef(el);
+      else if (mainRef) (mainRef as { current: HTMLElement | null }).current = el;
+    },
+    [mainRef],
+  );
+  useScrollNav(local, !sub);
   return (
     <div className="shell">
-      <main ref={mainRef} className={`shell__main shell__main--nav ${className}`}>
+      <main ref={setMain} className={`shell__main shell__main--nav ${sub ? "" : "shell__main--navbar"} ${className}`}>
         {children}
       </main>
       <AppNav

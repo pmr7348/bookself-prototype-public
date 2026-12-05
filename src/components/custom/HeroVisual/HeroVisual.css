@@ -16,11 +16,25 @@
 .hero-art[data-src="onboarding--slide-2"] #scanline { animation: hero-sweep-barcode var(--seed-duration-d6) var(--seed-timing-function-easing) var(--seed-duration-d3) both; }
 .hero-art[data-src="onboarding--slide-2"] #hit { animation: hero-pop-up var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) var(--seed-duration-d6) both; }
 
-/* 소개 3장: 세 무리가 차례로 올라옴 */
-.hero-art[data-src="onboarding--slide-3"] :is(#group-mine, #group-borrowed, #group-wish) { animation: hero-rise-s var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) both; }
-.hero-art[data-src="onboarding--slide-3"] #group-mine { animation-delay: 0s; }
-.hero-art[data-src="onboarding--slide-3"] #group-borrowed { animation-delay: var(--seed-duration-d2); }
-.hero-art[data-src="onboarding--slide-3"] #group-wish { animation-delay: calc(var(--seed-duration-d2) * 2); }
+/* 소개 3장: #book 정지 → #note 책에서 위로 올라옴 → #lines 줄이 차례로 그려짐 → #pencil 쓰는 동작(한 번) → #chip 튀어나옴 (design-rules 0-11a) */
+.hero-art[data-src="onboarding--slide-3"] :is(#note, #lines > *, #pencil, #chip) { transform-box: fill-box; }
+.hero-art[data-src="onboarding--slide-3"] #note { animation: hero-rise-s var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d3) both; }
+.hero-art[data-src="onboarding--slide-3"] #lines > * { transform-origin: left center; animation: hero-draw var(--seed-duration-d5) var(--seed-timing-function-easing) both; }
+.hero-art[data-src="onboarding--slide-3"] #lines > :nth-child(1) { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d4)); }
+.hero-art[data-src="onboarding--slide-3"] #lines > :nth-child(2) { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d4) + var(--seed-duration-d1)); }
+.hero-art[data-src="onboarding--slide-3"] #lines > :nth-child(3) { animation-delay: calc(var(--seed-duration-d3) + var(--seed-duration-d4) + var(--seed-duration-d1) * 2); }
+.hero-art[data-src="onboarding--slide-3"] #pencil { transform-origin: bottom left; animation: hero-tilt var(--seed-duration-d5) var(--seed-timing-function-easing) calc(var(--seed-duration-d3) + var(--seed-duration-d4)) both; }
+.hero-art[data-src="onboarding--slide-3"] #chip { transform-origin: center; animation: hero-pop-up var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) + var(--seed-duration-d5)) both; }
+
+/* 소개 4장: #frame 정지 → #month → #card-1 → #card-2 → #card-3(카드마다 d1 간격) → #lens → #mark (찾은 낱말 노랑 강조가 왼쪽부터 · design-rules 0-11a) */
+.hero-art[data-src="onboarding--slide-4"] :is(#month, #card-1, #card-2, #card-3, #lens, #mark) { transform-box: fill-box; }
+.hero-art[data-src="onboarding--slide-4"] #month { animation: hero-rise-xs var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.hero-art[data-src="onboarding--slide-4"] :is(#card-1, #card-2, #card-3) { animation: hero-rise-xs var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.hero-art[data-src="onboarding--slide-4"] #card-1 { animation-delay: var(--seed-duration-d1); }
+.hero-art[data-src="onboarding--slide-4"] #card-2 { animation-delay: calc(var(--seed-duration-d1) * 2); }
+.hero-art[data-src="onboarding--slide-4"] #card-3 { animation-delay: calc(var(--seed-duration-d1) * 3); }
+.hero-art[data-src="onboarding--slide-4"] #lens { animation: hero-slide-in var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d3) both; }
+.hero-art[data-src="onboarding--slide-4"] #mark { transform-origin: left center; animation: hero-draw var(--seed-duration-d5) var(--seed-timing-function-easing) calc(var(--seed-duration-d3) + var(--seed-duration-d4)) both; }
 
 /* 첫 책 스캔: #scan-frame 이 #slot 위에 모임 → #scanline 훑음 → #sparkles */
 .hero-art[data-src="books--first-scan"] { animation-timing-function: var(--seed-timing-function-enter-expressive); }
@@ -30,6 +44,10 @@
 
 @keyframes hero-rise { from { opacity: 0; transform: translateY(var(--seed-dimension-x4)); } to { opacity: 1; transform: none; } }
 @keyframes hero-rise-s { from { opacity: 0; transform: translateY(var(--seed-dimension-x3)); } to { opacity: 1; transform: none; } }
+@keyframes hero-rise-xs { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } to { opacity: 1; transform: none; } }
+@keyframes hero-slide-in { from { opacity: 0; transform: translateX(var(--seed-dimension-x4)); } to { opacity: 1; transform: none; } }
+@keyframes hero-draw { from { opacity: 0; transform: scaleX(0); } to { opacity: 1; transform: none; } }
+@keyframes hero-tilt { from { transform: rotate(-6deg); } to { transform: none; } }
 @keyframes hero-pop-up { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
 @keyframes hero-gather { from { opacity: 0; transform: scale(1.08); } to { opacity: 1; transform: none; } }
 @keyframes hero-sweep-barcode { 0% { opacity: 0; transform: none; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateY(var(--seed-dimension-x16)); } }

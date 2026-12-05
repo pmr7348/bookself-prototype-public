@@ -18,6 +18,7 @@ import type { Book } from "../../lib/types";
 import { ManagePanel, ManageSheet } from "../_shared/BookManage";
 import { PanelIdleBody, PanelSkeletonBody } from "../_shared/PanelSlots";
 import { HistoryHead } from "./HistoryHead";
+import { cssPx, scrollByApp, startNavHidden } from "../../lib/navScroll";
 import { MemoFeedView } from "./MemoFeed";
 import { useBookManage, type ManageEvent } from "../_shared/useBookManage";
 import "./history.css";
@@ -73,6 +74,8 @@ export default function HistoryScreen() {
   const panelRef = useRef(panelMode);
   panelRef.current = panelMode;
 
+  // 시작 자리(scrolled) — 응답이 알려 준다. 접힌 이전 해 연도 줄이 고정 상단 바 아래에 온전히 보이는 자리까지 내리고 하단 바는 숨긴 채 연다 (design-rules 0-13g)
+  const startAt = useRef<"year-row" | null>(null);
   const fetchHistory = useCallback(() => {
     setLoad({ status: "loading" });
     api
@@ -86,6 +89,7 @@ export default function HistoryScreen() {
             viewRef.current = "memos";
           }
         }
+        startAt.current = data.scroll ?? null;
         const flat = data.years.flatMap((y) => y.dates.flatMap((d) => d.books));
         setBooks(flat);
         const first = data.years[0];
@@ -99,6 +103,36 @@ export default function HistoryScreen() {
       .catch(() => setLoad({ status: "error" }));
   }, []);
   useEffect(fetchHistory, [fetchHistory]);
+
+  useEffect(() => {
+    if (load.status !== "ok" || startAt.current !== "year-row") return;
+    // 연도 선반 · 요약이 자리를 잡은 뒤(연속 세 프레임 같은 자리)에 맞춘다
+    let raf = 0;
+    let last = -1;
+    let same = 0;
+    let frames = 0;
+    const tick = () => {
+      const main = document.querySelector<HTMLElement>(".shell__main");
+      const row = [...document.querySelectorAll<HTMLElement>('[data-testid="year-row"]')].find((r) => r.querySelector('[data-testid="year-shelf-toggle"][aria-expanded="false"]'));
+      if (main && row) {
+        const at = Math.round(row.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop);
+        same = at === last ? same + 1 : 0;
+        last = at;
+        if (same >= 3) {
+          startAt.current = null;
+          const to = at - cssPx("var(--op-history-bar-h)") - cssPx("var(--seed-dimension-x4)");
+          scrollByApp(main, () => {
+            main.scrollTop = Math.max(0, to);
+          });
+          startNavHidden(true);
+          return;
+        }
+      }
+      if (++frames < 120) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [load.status, books]);
 
   const onEvent = useCallback((e: ManageEvent) => {
     if (e.type === "patched") setBooks((l) => l.map((b) => (b.id === e.book.id ? e.book : b)));

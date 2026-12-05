@@ -182,6 +182,19 @@ export const memoSearchContext = (ctx: MemoSearchContext = {}) =>
 export const memoSearchContextNone = memoSearchContext();
 export const memoContext = http.get("/api/memo-context", () => json(db.memoContext));
 const memoEvent = http.post("/api/memo-events", () => noContent());
+const appEvent = http.post("/api/app-events", () => noContent());
+const onboardingEvent = http.post("/api/onboarding-events", () => noContent());
+// 메모 첫 안내 — 모의 계정은 기본으로 이미 본 것(다른 상태의 캡처에 안내가 끼지 않게) · memo-first-hint 상태만 안 본 계정(메모 0개) (design-rules 0-11b)
+let hintSeenMock = true;
+export const memoHintUnseen = http.get("/api/memo-hint", () => json({ seen: hintSeenMock, total: db.memos.filter((m) => visibleMemos(m.bookId).some((x) => x.id === m.id)).length }));
+export const memoHintStart = () => {
+  hintSeenMock = false;
+};
+const memoHintDefault = http.get("/api/memo-hint", () => json({ seen: true, total: 0 }));
+const memoHintSeenPost = http.post("/api/memo-hint/seen", () => {
+  hintSeenMock = true;
+  return noContent();
+});
 
 const defaultStatus = (o: Ownership): Book["status"] => (o === "own" ? "before" : o === "borrowed" ? "renting" : null);
 
@@ -215,7 +228,7 @@ export const shelfError = http.get("/api/books/counts", fail);
 
 const viewPut = http.put("/api/books/view", async ({ request }) => {
   const v = (await request.json()) as { tab: typeof db.view.tab; filter: typeof db.view.filter };
-  db.view = { ...db.view, tab: v.tab, filter: v.filter, scrolled: false };
+  db.view = { ...db.view, tab: v.tab, filter: v.filter, scrolled: false, scrollAt: undefined, navHidden: undefined };
   return noContent();
 });
 
@@ -454,6 +467,7 @@ export const historyOk = http.get("/api/history", () => {
     years: list,
     selectedDate: db.historySelected,
     view: db.historyView,
+    scroll: db.historyScroll,
   });
 });
 export const historyPending = http.get("/api/history", async () => {
@@ -546,6 +560,10 @@ export const handlers: RequestHandler[] = [
   memoRestore,
   memoContext,
   memoEvent,
+  onboardingEvent,
+  appEvent,
+  memoHintDefault,
+  memoHintSeenPost,
   yes24FillNone,
   searchIdle,
   searchLastPut,

@@ -1,5 +1,6 @@
-import { ActionButton, Badge, Chip, ContentDialog, Portal, ResponsiveDialog, Text, VisuallyHidden, useBreakpointValue } from "@seed-design/react";
+import { ActionButton, Badge, Callout, Chip, Icon, ContentDialog, Portal, ResponsiveDialog, Text, VisuallyHidden, useBreakpointValue } from "@seed-design/react";
 import { useEffect, useLayoutEffect, useRef, useState, type ElementType, type ReactNode, type RefObject } from "react";
+import { api } from "../../../lib/api";
 import { numberAround, t } from "../../../lib/content";
 import { memoAccess } from "../../../lib/memo";
 import { draftStore } from "../../../lib/memoDraft";
@@ -8,7 +9,7 @@ import { MEMO_ICON } from "../../../lib/icons";
 import { MemoFlow } from "../../../screens/_shared/memo/MemoFlow";
 import { motionOff, tokenMs, useFlip } from "../../../lib/hooks";
 import { useOverlayBack } from "../../../lib/router";
-import { GlyphClose, GlyphTrash } from "../../../lib/glyphs";
+import { GlyphClose, GlyphInfo, GlyphTrash } from "../../../lib/glyphs";
 import { RATING_ICON } from "../../../lib/icons";
 import { buyLinkOf, normalizeOneLiner, ownershipLabel, pastOneLiner, pastRatingAria, pastRatingLine, priceLabel, ratePhaseOf, ratingLabel, sourceLineOf, statusLabel } from "../../../lib/labels";
 import { stagger } from "../../../lib/stagger";
@@ -299,6 +300,11 @@ function RecordActions({ ctl, rec }: { ctl: BookManageCtl; rec: RecordDraft }) {
  * 메모 줄 — 한 줄 평 칸 아래 · 정보 줄 위의 「가는 곳」 줄 (design-rules 1-15 A). 창 안 값(칩)이 바뀌면 그 자리에서 바뀐다.
  * 메모 n(쓸 수 있는 책 · 메모 있음) / 메모 쓰기(0개) / 쓰던 메모(0개 + 새 메모 쓰던 글) / 지난 메모 n(읽기 전) · 사고 싶은 책 · 메모 없는 읽기 전 책은 줄이 없다
  */
+/** 메모 첫 안내를 보이던 줄이 바로 다시 그려질 때 이어 보이려는 표시 */
+const hintCarry = { book: "", until: 0 };
+/** 패널에서 상태를 읽는 중으로 바꾼 책 — 줄이 다시 그려져도 자격을 잃지 않는다 */
+const hintAllowedBooks = new Set<string>();
+
 function MemoRow({ book, ctl }: { book: Book; ctl: BookManageCtl }) {
   const access = memoAccess(book);
   const count = book.memoCount ?? 0;
@@ -313,13 +319,163 @@ function MemoRow({ book, ctl }: { book: Book; ctl: BookManageCtl }) {
     if (was.current && !open) window.setTimeout(() => ref.current?.focus({ preventScroll: true }), 0);
     was.current = open;
   }, [open]);
+
+  // ── 메모 첫 안내 (design-rules 0-11b) — 읽는 중 · 대여중 + 메모 0개 + 안내를 안 본 계정(메모도 없음)일 때 「메모 쓰기」 줄 아래에 한 번 ──
+  const reading = book.status === "reading" || book.status === "renting";
+  const eligible = kind === "write" && reading;
+  // 패널은 칩을 바꿀 때 줄이 다시 그려질 수 있다 — 바로 이어 다시 그려지면(0.5초 안 · 같은 책 · 닫지 않음) 안내를 그대로 이어 보인다
+  const carried = hintCarry.book === book.id && Date.now() < hintCarry.until;
+  const [hint, setHint] = useState<"none" | "show" | "leaving">(carried ? "show" : "none");
+  const hintOn = useRef(hint === "show");
+  hintOn.current = hint === "show";
+  useEffect(
+    () => () => {
+      if (hintOn.current) {
+        hintCarry.book = book.id;
+        hintCarry.until = Date.now() + 500;
+      }
+    },
+    [book.id],
+  );
+  const hintRoot = useRef<HTMLDivElement>(null);
+  const recorded = useRef(carried);
+  // 태블릿 패널은 처음부터 책 하나가 골라져 있어 「연 것」이 아니다 — 패널에서는 이 창에서 상태를 읽는 중으로 바꾼 순간에만 뜬다 · 모바일 모달은 열 때도 뜬다
+  const isPanel = useBreakpointValue({ base: false, md: true }) ?? false;
+  const prevReading = useRef(reading);
+  const justChanged = reading && !prevReading.current;
+  useEffect(() => {
+    prevReading.current = reading;
+  });
+  const allowed = !isPanel || justChanged || hintAllowedBooks.has(book.id);
+  if (justChanged) hintAllowedBooks.add(book.id);
+  useEffect(() => {
+    if (carried) return;
+    if (!eligible || !allowed) {
+      setHint((h) => (h === "show" ? "none" : h));
+      return;
+    }
+    let dead = false;
+    api
+      .memoHint()
+      .then((h) => !dead && !h.seen && h.total === 0 && !recorded.current && setHint("show"))
+      .catch(() => undefined);
+    return () => {
+      dead = true;
+    };
+  }, [book.id, eligible, allowed]);
+
+  /** 스크롤하는 가장 가까운 조상(창 본문 · 패널 본문) */
+  const scroller = (el: HTMLElement | null): HTMLElement | null => {
+    for (let p = el?.parentElement ?? null; p; p = p.parentElement) {
+      const o = getComputedStyle(p).overflowY;
+      if ((o === "auto" || o === "scroll") && p.scrollHeight > p.clientHeight - 1) return p;
+    }
+    return null;
+  };
+  // 뜰 때 「메모 쓰기」 줄 + 안내가 함께 보이게 창 본문을 스크롤한다(둘이 안 들어가면 줄 우선 · 이미 보이면 움직이지 않음 · 사용자가 직접 스크롤하면 이어서 움직이지 않는다)
+  useLayoutEffect(() => {
+    if (hint !== "show") return;
+    const sc = scroller(hintRoot.current);
+    const row = ref.current;
+    const box = hintRoot.current;
+    if (!sc || !row || !box) return;
+    let touched = false;
+    const stop = () => (touched = true);
+    sc.addEventListener("wheel", stop, { once: true, passive: true });
+    sc.addEventListener("touchmove", stop, { once: true, passive: true });
+    const id = window.setTimeout(() => {
+      if (touched) return;
+      const x4 = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--seed-dimension-x4")) || 16;
+      const s0 = sc.getBoundingClientRect();
+      const pad = parseFloat(getComputedStyle(sc).scrollPaddingBottom) || 0;
+      const bottomLimit = s0.bottom - pad - x4;
+      const rr = row.getBoundingClientRect();
+      const hr = box.getBoundingClientRect();
+      let delta = hr.bottom - bottomLimit;
+      delta = Math.min(delta, rr.top - (s0.top + x4));
+      if (delta > 1) sc.scrollBy({ top: delta, behavior: motionOff() ? "auto" : "smooth" });
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, [hint]);
+
+  // 「보였을 때 기록」 — 안내가 절반 이상 보이고 · 나타남 모션이 끝났고 · 문서가 보이고 · 창이 열려 있을 때 한 번만 본 것으로 기록한다(가려진 채 닫히면 기록 안 함 · 다음에 다시 뜬다)
+  useEffect(() => {
+    if (hint !== "show" || recorded.current) return;
+    const el = hintRoot.current;
+    if (!el) return;
+    let ratio = 0;
+    let ready = false;
+    const rec = () => {
+      if (recorded.current || !ready || ratio < 0.5 || document.visibilityState !== "visible") return;
+      recorded.current = true;
+      void api.memoHintSeen();
+      void api.memoEvent("memo_first_hint_shown");
+    };
+    const io = new IntersectionObserver(
+      ([e]) => {
+        ratio = e.intersectionRatio;
+        rec();
+      },
+      { root: scroller(el), threshold: [0, 0.5, 1] },
+    );
+    io.observe(el);
+    const id = window.setTimeout(() => {
+      ready = true;
+      rec();
+    }, motionOff() ? 0 : tokenMs("--seed-duration-d4", 200));
+    document.addEventListener("visibilitychange", rec);
+    return () => {
+      io.disconnect();
+      window.clearTimeout(id);
+      document.removeEventListener("visibilitychange", rec);
+    };
+  }, [hint]);
+
+  // 안내가 나타나거나 사라질 때 아래 요소가 밀리는 것을 FLIP(밀린 높이 → 0 · d5 · easing)으로 이어 보인다 — 높이는 애니메이션하지 않는다 · 움직임 줄이기 · ?state= 면 즉시 (design-rules 0-11b)
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const shift = useRef(0);
+  const prevHint = useRef<"none" | "show" | "leaving">(hint);
+  useLayoutEffect(() => {
+    const was = prevHint.current;
+    prevHint.current = hint;
+    const wrap = wrapRef.current;
+    if (!wrap) return;
+    const below = (dy: number) => {
+      if (motionOff() || !dy) return;
+      // 줄 아래에 있는 모든 요소(줄의 다음 형제 + 조상들의 다음 형제 · 창 본문 스크롤 영역 안까지)가 같이 밀린다
+      const sc = scroller(wrap);
+      const moved: HTMLElement[] = [];
+      for (let up: HTMLElement | null = wrap; up && up !== sc && up.parentElement; up = up.parentElement)
+        for (let el = up.nextElementSibling as HTMLElement | null; el; el = el.nextElementSibling as HTMLElement | null) moved.push(el);
+      for (const el of moved)
+        el.animate([{ translate: `0 ${-dy}px` }, { translate: "0 0" }], { duration: tokenMs("--seed-duration-d5", 250), easing: getComputedStyle(el).getPropertyValue("--seed-timing-function-easing").trim() || "ease" });
+    };
+    if (was === "none" && hint === "show") {
+      const box = hintRoot.current;
+      if (!box) return;
+      shift.current = box.offsetHeight + (parseFloat(getComputedStyle(box).marginTop) || 0);
+      below(shift.current);
+    } else if (was !== "none" && hint === "none") below(-shift.current);
+  }, [hint]);
+
+  const closeHint = () => {
+    if (hint !== "show") return;
+    hintCarry.until = 0;
+    void api.memoEvent("memo_first_hint_closed");
+    // 닫으면 포커스는 「메모 쓰기」 줄로
+    ref.current?.focus({ preventScroll: true });
+    if (motionOff()) return setHint("none");
+    setHint("leaving");
+    window.setTimeout(() => setHint("none"), tokenMs("--seed-duration-d3", 150));
+  };
+
   if (!kind) return null;
   const testId = kind === "count" ? "memo-row" : kind === "write" ? "memo-row-empty" : kind === "draft" ? "memo-row-draft" : "past-memo-row";
   const key = kind === "count" ? "row-count" : kind === "write" ? "row-write" : kind === "draft" ? "row-draft" : "row-past";
   const { pre, post } = numberAround(`common.memo.${kind === "past" ? "row-past" : "row-count"}`, "count");
   const title = kind === "count" || kind === "past" ? `${pre}${post}`.trim() : t(`common.memo.${key}`);
   return (
-    <div className="manage__memo-wrap" key={kind} data-kind={kind}>
+    <div className="manage__memo-wrap" key={kind} data-kind={kind} ref={wrapRef}>
       <button
         ref={ref}
         type="button"
@@ -349,6 +505,32 @@ function MemoRow({ book, ctl }: { book: Book; ctl: BookManageCtl }) {
           {GlyphChevronRight}
         </span>
       </button>
+      {/* 읽어 주는 영역 — 포커스를 빼앗지 않고 알린다 */}
+      <span className="sr-only" role="status" aria-live="polite">
+        {hint === "show" ? t("screens.books.memo-first-hint.hint-status") : ""}
+      </span>
+      {hint !== "none" && (
+        <Callout.Root tone="informative" className="manage__hint" data-leaving={hint === "leaving" ? "" : undefined} data-testid="memo-first-hint" onClick={closeHint} ref={hintRoot}>
+          <span className="manage__hint-tail" aria-hidden="true" />
+          <span className="manage__hint-ico" aria-hidden="true">
+            {GlyphInfo}
+          </span>
+          <Callout.Content>
+            <Callout.Description className="manage__hint-txt">{t("screens.books.memo-first-hint.hint")}</Callout.Description>
+          </Callout.Content>
+          <Callout.CloseButton
+            className="manage__hint-close"
+            aria-label={t("screens.books.memo-first-hint.hint-close-aria")}
+            onClick={(e) => {
+              e.stopPropagation();
+              closeHint();
+            }}
+            data-testid="memo-first-hint-close"
+          >
+            <Icon svg={GlyphClose} size="x4" />
+          </Callout.CloseButton>
+        </Callout.Root>
+      )}
     </div>
   );
 }

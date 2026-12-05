@@ -1,5 +1,5 @@
 import type { RequestHandler } from "msw";
-import { initialLibrary, resetDb, seedDrafts, withoutIds, findCatalog, QUEUE_IDS, initialMemos, feedMemos, manyYears, searchExtras, LONG_BODY, memoAgo, MEMO_BOOK } from "./data/db";
+import { initialLibrary, resetDb, seedDrafts, withoutIds, findCatalog, QUEUE_IDS, initialMemos, feedMemos, manyYears, searchExtras, LONG_BODY, memoAgo, MEMO_BOOK, FALLBACK_COLORS } from "./data/db";
 import { draftStore } from "../lib/memoDraft";
 import type { Memo } from "../lib/types";
 import type { Book } from "../lib/types";
@@ -12,7 +12,7 @@ import {
   isbnError, isbnOk, isbnPending,
   lastQuery, libraryError, libraryOk, libraryPending,
   meDeleteError, meError, meOk, mePending,
-  memoContext, memoCreateError, memoFeedError, memoFeedExpanded, memoFeedFarError, memoFeedFarPending, memoFeedJumped, memoFeedMoreError, memoFeedMoreLoading, memoFeedOk, memoFeedPending, memoFeedScrolled, memoMonthsError, memoMonthsPending, memoSearchContext, memoSearchError, memoSearchOk, memoSearchPending, memosError, memosOk, memosPending,
+  memoContext, memoCreateError, memoHintStart, memoHintUnseen, memoFeedError, memoFeedExpanded, memoFeedFarError, memoFeedFarPending, memoFeedJumped, memoFeedMoreError, memoFeedMoreLoading, memoFeedOk, memoFeedPending, memoFeedScrolled, memoMonthsError, memoMonthsPending, memoSearchContext, memoSearchError, memoSearchOk, memoSearchPending, memosError, memosOk, memosPending,
   registerSession,
   searchExtError, searchExtNone, searchExtPending, searchExtStore, searchExtStrict,
   searchIdle, searchLibError, searchLibNone, searchLibPending, searchLibStore, searchLibStrict,
@@ -34,7 +34,8 @@ export const scenarios = {
     default: [authSession],
     "slide-2": [authSession],
     "slide-3": [authSession],
-    "replay-slide-3": [authSession],
+    "slide-4": [authSession],
+    "replay-slide-4": [authSession],
   },
   login: {
     default: [authSession],
@@ -44,6 +45,8 @@ export const scenarios = {
   },
   books: {
     default: [libraryOk],
+    // 메모 첫 안내 — 안내를 안 본 모의 계정(메모 0개) · 읽기 전 내 책을 읽는 중으로 바꾸면 「메모 쓰기」 줄 아래에 뜬다 (design-rules 0-11b)
+    "memo-first-hint": [libraryOk, memoHintUnseen],
     loading: [libraryPending],
     "first-scan": [libraryOk],
     empty: [libraryOk],
@@ -54,6 +57,11 @@ export const scenarios = {
     "reading-now-empty": [libraryOk],
     "filter-empty": [libraryOk],
     scrolled: [libraryOk],
+    // 스크롤 내비게이션 — 아래로 훑어 하단 바가 숨은 자리 · 위로 올려 다시 나온 자리 · 빌린 책 · 사고 싶은 책 탭의 숨은 자리 (design-rules 0-13 · 목록은 시나리오 전용 책을 더해 한 화면을 넉넉히 넘는다)
+    "nav-hidden": [libraryOk],
+    "nav-back": [libraryOk],
+    "nav-hidden-borrowed": [libraryOk],
+    "nav-hidden-wish": [libraryOk],
     "wish-tab": [libraryOk],
     grid: [libraryOk],
     "wish-tab-grid": [libraryOk],
@@ -97,6 +105,8 @@ export const scenarios = {
   history: {
     default: [historyOk],
     "date-selected": [historyOk],
+    // 아래로 내려온 모습 — 접힌 이전 해 연도 줄(expand-year)이 고정 상단 바 아래에 온전히 보이고 모바일 하단 바는 숨어 있다 (design-rules 0-13g)
+    scrolled: [historyOk],
     loading: [historyPending],
     empty: [historyOk],
     error: [historyError],
@@ -227,6 +237,69 @@ function recordMany(kind: "borrowed" | "rno") {
   resetDb({ library: books, memos, view: kind === "borrowed" ? { tab: "borrowed", filter: null, scrolled: false, record: true } : { tab: "own", filter: "read_not_owned", scrolled: false, record: true } });
 }
 
+/** 스크롤 내비게이션 상태(nav-*)가 여는 자리 — 머리 · 안내 줄이 지나가고 하단 바 문턱(40)을 넘은 자리 (design-rules 0-13h) */
+const NAV_AT = 400;
+
+/** 시나리오 전용 모의 책 — 서로 다른 책 24권 [제목, 저자, 값]. 기존 표지 그림에는 제목이 박혀 있어 다른 제목에 붙이면 어긋나므로 표지 없음(대표색 자리 이미지)으로 둔다 */
+const PAD_POOL: [string, string, number][] = [
+  ["밤의 서재에서 만난 사람들", "신재하", 15800],
+  ["숲에서 주운 문장", "조은채", 14200],
+  ["마음 사용 설명서", "한서진", 16500],
+  ["월급의 길", "유태민", 17800],
+  ["별이 남긴 편지", "백나윤", 13500],
+  ["조용한 오후의 기술", "권다온", 15000],
+  ["해변의 작은 부엌", "안지후", 14800],
+  ["천천히 걷는 도시", "탁이준", 12800],
+  ["달에 간 아이", "마서연", 11500],
+  ["늦여름의 기억", "어소율", 13200],
+  ["정원사의 질문", "채건우", 19800],
+  ["하루 한 줄 습관", "표하린", 12000],
+  ["새벽 도서관의 고양이", "봉예린", 16200],
+  ["나무가 들려준 이야기", "지민호", 13900],
+  ["감정 지도 그리기", "도아림", 15500],
+  ["작은 돈의 복리", "방시우", 18200],
+  ["은하수 아래에서", "엄채아", 14600],
+  ["고요를 걷는 사람", "구해인", 16800],
+  ["바다 식탁 레시피", "민도겸", 17200],
+  ["산책자의 노트", "황수빈", 13000],
+  ["우주가 궁금한 날", "석하준", 12500],
+  ["여름 끝의 편지", "맹가은", 14400],
+  ["생각을 가꾸는 시간", "제원우", 15900],
+  ["사소한 변화의 힘", "차유나", 16000],
+];
+const PUBLISHERS = ["나루", "여백", "서랍", "오후", "들꽃", "아침상", "골목출판", "새길"];
+const padBook = (tpl: Book, id: string, n: number): Book => {
+  const [title, author, price] = PAD_POOL[n % PAD_POOL.length];
+  return { ...tpl, id, title, author, price, publisher: PUBLISHERS[n % PUBLISHERS.length], pubDate: `${2021 + (n % 5)}.0${(n % 9) + 1}`, coverUrl: null, coverColor: FALLBACK_COLORS[n % FALLBACK_COLORS.length], oneLiner: null, memoCount: 0 };
+};
+
+/** 그 탭의 책이 total 권이 되게 시나리오 전용 책을 더한다 — 360×800 에서도 스크롤 여유가 짧은 내용 문턱(196)을 넘는다 (design-rules 0-13h 확인 상태) */
+function navPad(tab: "own" | "borrowed" | "wish", total: number): Book[] {
+  const lib = initialLibrary();
+  const have = lib.filter((b) => inTab(b, tab));
+  const tpl = have[0] ?? lib[0];
+  const start = tab === "own" ? 0 : tab === "borrowed" ? 8 : 16;
+  const extra = Array.from({ length: Math.max(0, total - have.length) }, (_, i) => padBook(tpl, `nav-pad-${tab}-${i}`, start + i));
+  return [...lib, ...extra];
+}
+
+/** history scrolled 전용 — 이전 해(2013 ~ 2024)를 더해 접힌 연도 줄이 여럿이 되게 한다 (design-rules 0-13g · 시나리오 전용) */
+function historyPad(): Book[] {
+  const lib = initialLibrary();
+  const tpl = lib.find((b) => b.ownership === "own" && b.status === "done") ?? lib[0];
+  // 접힌 이전 해 연도 줄 아래로도 한 화면 넘게 이어져(맨 끝 구간 밖) 하단 바가 숨어 있을 수 있다 — 해마다 책 수가 다른 12개 해 (연도 수 · 첫 해 책은 그대로)
+  const perYear = [1, 2, 1, 3, 1, 2, 1, 2, 3, 1, 2, 1];
+  const extra: Book[] = [];
+  let n = 0;
+  perYear.forEach((count, i) => {
+    for (let k = 0; k < count; k++) {
+      extra.push({ ...padBook(tpl, `hist-pad-${i}-${k}`, n + 3), registeredAt: `${2024 - i}-0${(k * 3) % 9 + 3}-1${(n % 9) + 1}` });
+      n++;
+    }
+  });
+  return [...lib, ...extra];
+}
+
 const WISH_IDS = ["97911942113702", "97911942115074", "97911942116444"];
 const queueOf = (ids: string[]): Book[] => ids.map((id) => findCatalog(id)!);
 
@@ -235,11 +308,19 @@ export const seeds: Record<string, () => void> = {
   // 등록 이력 없음(계정 기준) 0권 = 첫 책 스캔 안내 · 이력 있는 0권(모두 지움) = 서재가 비어 있어요
   "books.first-scan": () => resetDb({ library: [], hadHistory: false }),
   "books.empty": () => resetDb({ library: [], hadHistory: true }),
+  "books.memo-first-hint": () => {
+    memoHintStart();
+    resetDb({ memos: [] });
+  },
   "books.tab-empty": () => resetDb({ library: initialLibrary().filter((b) => b.ownership !== "borrowed"), view: { tab: "borrowed", filter: null, scrolled: false } }),
   // 읽는 중인 내 책 · 대여중인 빌린 책이 0권 — 다른 책은 그대로(내 책 탭 · 사고 싶은 책 탭에는 책이 있다)
   "books.reading-now-empty": () => resetDb({ library: initialLibrary().filter((b) => !inTab(b, "reading")) }),
   "books.filter-empty": () => resetDb({ library: initialLibrary().filter((b) => !(b.ownership === "own" && b.status === "reading")), view: { tab: "own", filter: "reading", scrolled: false } }),
   "books.scrolled": () => resetDb({ view: { tab: "own", filter: null, scrolled: true } }),
+  "books.nav-hidden": () => resetDb({ library: navPad("own", 18), view: { tab: "own", filter: null, scrolled: false, scrollAt: NAV_AT, navHidden: true } }),
+  "books.nav-back": () => resetDb({ library: navPad("own", 18), view: { tab: "own", filter: null, scrolled: false, scrollAt: NAV_AT } }),
+  "books.nav-hidden-borrowed": () => resetDb({ library: navPad("borrowed", 18), view: { tab: "borrowed", filter: null, scrolled: false, scrollAt: NAV_AT, navHidden: true } }),
+  "books.nav-hidden-wish": () => resetDb({ library: navPad("wish", 18), view: { tab: "wish", filter: null, scrolled: false, scrollAt: NAV_AT, navHidden: true } }),
   "books.wish-tab": () => resetDb({ view: { tab: "wish", filter: null, scrolled: false } }),
   "books.grid": () => resetDb({ view: { tab: "own", filter: null, scrolled: false } }),
   "books.wish-tab-grid": () => resetDb({ view: { tab: "wish", filter: null, scrolled: false } }),
@@ -290,6 +371,7 @@ export const seeds: Record<string, () => void> = {
   "history.date-selected": () =>
     resetDb({ historySelected: "2025-10-19", library: initialLibrary().map((b) => (b.id === "97911942109596" || b.id === "97911942112332" ? { ...b, registeredAt: "2025-10-19" } : b)) }),
   "history.empty": () => resetDb({ library: [] }),
+  "history.scrolled": () => resetDb({ library: historyPad(), historyScroll: "year-row" }),
   // 모아 보기 — 「메모」 보기로 시작한다 (응답 view)
   "history.memos": () => resetDb({ historyView: "memos", memos: feedMemos() }),
   "history.memos-one": () => resetDb({ historyView: "memos", memos: feedMemos().filter((m) => m.id === "mf-031-2") }),

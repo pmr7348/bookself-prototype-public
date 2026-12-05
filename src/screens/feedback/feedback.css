@@ -12,3 +12,19 @@
 .feedback[data-kb-short] textarea { min-height: calc(var(--seed-dimension-x16) * 2); max-height: calc(var(--seed-dimension-x16) * 2); }
 /* 포커스 때 scrollIntoView(nearest) 가 칸 블록 전체를 하단 고정 막대(.sticky-action · 스크롤 영역 안 sticky) 위로 올린다 — 막대 높이(77 = 윗선 1 + 안 위아래 x3 · x3 + 버튼 x13) + 아래 안전 영역 + x4 (1-14 A-3 ③) */
 .feedback__field { scroll-margin-bottom: calc(1px + var(--seed-dimension-x3) * 2 + var(--seed-dimension-x13) + var(--seed-safe-area-bottom) + var(--seed-dimension-x4)); }
+/* 설문 안내 ↔ 입구 한 묶음 (design-rules 0-12c) — 입력 블록 뒤 x6 · 안내 ↔ 입구 x2 · 면 · 아이콘 원 없음 */
+.feedback__survey { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); margin-top: calc(var(--seed-dimension-x6) - var(--seed-dimension-x3)); }
+.feedback__survey-hint { margin: 0; text-wrap: pretty; word-break: keep-all; }
+.feedback__survey-list { margin: 0; padding: 0; }
+.feedback__survey-li.seed-list-item__root { display: block; padding: 0; min-height: 0; }
+.feedback__survey-entry { display: flex; align-items: center; gap: var(--seed-dimension-x3); box-sizing: border-box; width: 100%; min-height: var(--seed-dimension-x12); padding: var(--seed-dimension-x2) 0; border-radius: var(--seed-radius-r3); color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.feedback__survey-entry > :first-child { flex: 1; min-width: 0; }
+.feedback__survey-entry .seed-list-item__title { white-space: nowrap; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral); }
+.feedback__survey-suffix { display: inline-flex; align-items: center; flex: none; gap: var(--seed-dimension-x1_5); }
+.feedback__survey-value { flex: none; white-space: nowrap; font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-regular); color: var(--seed-color-fg-neutral-muted); }
+/* 도움말 줄 자리 유지 (0-12c · rv-235) — 도움말이 없는 filled 에서도 default 도움말 줄(Field.Description t4 줄 높이 19)과 같은 높이를 비워 둔다 (규칙의 t3 18 은 실측 1px 어긋나 t4 로 맞춤) */
+.feedback__field .seed-field__footer { min-height: var(--seed-line-height-t4); }
+.feedback__survey-entry:active { background: var(--seed-color-bg-neutral-weak-alpha-pressed); }
+.feedback__survey-entry:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: 0; }
+.feedback__survey-ext { display: inline-flex; flex: none; color: var(--seed-color-fg-neutral-muted); }
+.feedback__survey-ext svg { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }

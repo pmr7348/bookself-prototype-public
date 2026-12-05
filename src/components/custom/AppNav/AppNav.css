@@ -44,3 +44,17 @@
 @media (prefers-reduced-motion: reduce) {
   .app-nav__item:active { transform: none; }
 }
+
+/* 모바일(< 768): 하단 바는 본문 흐름 밖 — 화면 맨 아래에 본문 위로 얹힌다(z: nav · 0-13k). 숨김 = 자기 높이 전부 아래로(안전 영역 포함 · transform 만 · d4 exit) · 나타남 d5 enter.
+   숨은 바도 낭독 · 포커스 트리에 그대로 둔다(aria-hidden · inert · visibility 없음) — 포커스가 들어오면(:focus-within) 바로 나타난다 (0-13c) */
+@media (max-width: 767px) {
+  .app-nav:not([data-sub]) {
+    position: absolute; inset-inline: 0; bottom: 0; z-index: 7; /* z: nav — design-rules 0-13k */
+    transform: translateY(0); transition: transform var(--seed-duration-d5) var(--seed-timing-function-enter);
+  }
+  .app-nav:not([data-sub])[data-nav-hidden="true"]:not(:focus-within) { transform: translateY(100%); transition: transform var(--seed-duration-d4) var(--seed-timing-function-exit); }
+}
+/* 움직임 줄이기: 미끄러짐 없이 바로 (중간 위치 없음 · 투명도 전환도 두지 않음) */
+@media (prefers-reduced-motion: reduce) {
+  .app-nav:not([data-sub]) { transition: none !important; }
+}

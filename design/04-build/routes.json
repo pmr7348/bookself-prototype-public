@@ -39,9 +39,21 @@
     },
     {
       "screen": "onboarding",
-      "state": "replay-slide-3",
-      "url": "/onboarding?state=replay-slide-3",
-      "scenario": "onboarding.replay-slide-3",
+      "state": "slide-4",
+      "url": "/onboarding?state=slide-4",
+      "scenario": "onboarding.slide-4",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "onboarding",
+      "state": "replay-slide-4",
+      "url": "/onboarding?state=replay-slide-4",
+      "scenario": "onboarding.replay-slide-4",
       "viewport": [
         "mobile",
         "mobile-min",
@@ -949,6 +961,54 @@
     },
     {
       "screen": "books",
+      "state": "nav-hidden",
+      "url": "/books?state=nav-hidden",
+      "scenario": "books.nav-hidden",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "nav-back",
+      "url": "/books?state=nav-back",
+      "scenario": "books.nav-back",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-borrowed",
+      "url": "/books?state=nav-hidden-borrowed",
+      "scenario": "books.nav-hidden-borrowed",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-wish",
+      "url": "/books?state=nav-hidden-wish",
+      "scenario": "books.nav-hidden-wish",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
       "state": "reading-now",
       "url": "/books?state=reading-now",
       "scenario": "books.reading-now",
@@ -1155,6 +1215,65 @@
         "mobile-min",
         "tablet",
         "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "url": "/books?state=memo-first-hint",
+      "scenario": "books.memo-first-hint",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-first-hint",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-unread"
+              },
+              {
+                "click": "status-reading"
+              }
+            ],
+            "waitFor": "memo-first-hint"
+          }
+        },
+        {
+          "id": "memo-first-hint-reopen",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-unread"
+              },
+              {
+                "click": "status-reading"
+              },
+              {
+                "click": "memo-first-hint-close"
+              },
+              {
+                "click": "sheet-close"
+              },
+              {
+                "click": "book-card-unread"
+              }
+            ],
+            "waitFor": "memo-row-empty"
+          }
+        }
       ]
     },
     {
@@ -2389,6 +2508,18 @@
             "waitFor": "one-liner-field"
           }
         }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "scrolled",
+      "url": "/history?state=scrolled",
+      "scenario": "history.scrolled",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
       ]
     },
     {

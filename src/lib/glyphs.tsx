@@ -134,6 +134,13 @@ export const GlyphShield = wrap(
     <path d="m9 12 2.2 2.2L15.2 10" />
   </>,
 );
+/** 설문 입구 — 체크 목록(클립보드 윤곽 + 체크 표시 두 줄 · design-rules 0-12f) */
+export const GlyphSurvey = wrap(
+  <>
+    <path d="M9 4.5h6M9.5 3h5a1 1 0 0 1 1 1v1.5h1.5A1.5 1.5 0 0 1 18.5 7v12a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19V7A1.5 1.5 0 0 1 7 5.5h1.5V4a1 1 0 0 1 1-1Z" />
+    <path d="m8.5 11 1.2 1.2L12 9.9M8.5 16l1.2 1.2L12 14.9M14 11.5h2.5M14 16.5h2.5" />
+  </>,
+);
 
 /** 체크 — 정렬 시트의 지금 값 표시 (24 격자) */
 export const GlyphCheck = wrap(<path d="m5.5 12.5 4.2 4.2 8.8-9.4" />);

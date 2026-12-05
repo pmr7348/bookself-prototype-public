@@ -1,5 +1,5 @@
 /* 메모 찾기 고정 머리 — 검색 줄 56 + 개수 칸 34 = --op-search-head-h (design-rules 0-10a · 0-10b) */
-.msb.sticky-head { z-index: 5; /* z: sticky-top — design-rules 0-10k */ /* z: sticky-top — design-rules 0-10k */ padding-bottom: 0; }
+.msb.sticky-head { z-index: 6; /* z: sticky-top — design-rules 0-13k */ padding-bottom: 0; }
 .msb__inner { animation: msb-in var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
 .msb__inner[data-leaving] { animation: msb-out var(--seed-duration-d3) var(--seed-timing-function-exit) both; }
 /* 검색 줄 — 머리 줄과 같은 자리 · 같은 높이(56) · 입력 44 + 위아래 x1_5 */

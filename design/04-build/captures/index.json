@@ -1,6 +1,6 @@
 {
-  "codeHash": "sha256:bb37d5c8dc2791da69634739301c8b7aad739dd8cfd6626f084f0905107a8838",
-  "capturedAt": "2026-11-30T11:57:06.411Z",
+  "codeHash": "sha256:16ce712da2ccd54d3693039e7247294e955693a7f49491543cde9ccc5c1c143e",
+  "capturedAt": "2026-12-05T14:05:42.735Z",
   "viewports": {
     "mobile": {
       "width": 375,
@@ -107,30 +107,58 @@
     },
     {
       "screen": "onboarding",
-      "state": "replay-slide-3",
-      "url": "/onboarding?state=replay-slide-3",
-      "file": "design/04-build/captures/onboarding--replay-slide-3@mobile.png",
+      "state": "slide-4",
+      "url": "/onboarding?state=slide-4",
+      "file": "design/04-build/captures/onboarding--slide-4@mobile.png",
       "viewport": "mobile"
     },
     {
       "screen": "onboarding",
-      "state": "replay-slide-3",
-      "url": "/onboarding?state=replay-slide-3",
-      "file": "design/04-build/captures/onboarding--replay-slide-3@mobile-min.png",
+      "state": "slide-4",
+      "url": "/onboarding?state=slide-4",
+      "file": "design/04-build/captures/onboarding--slide-4@mobile-min.png",
       "viewport": "mobile-min"
     },
     {
       "screen": "onboarding",
-      "state": "replay-slide-3",
-      "url": "/onboarding?state=replay-slide-3",
-      "file": "design/04-build/captures/onboarding--replay-slide-3@tablet.png",
+      "state": "slide-4",
+      "url": "/onboarding?state=slide-4",
+      "file": "design/04-build/captures/onboarding--slide-4@tablet.png",
       "viewport": "tablet"
     },
     {
       "screen": "onboarding",
-      "state": "replay-slide-3",
-      "url": "/onboarding?state=replay-slide-3",
-      "file": "design/04-build/captures/onboarding--replay-slide-3@tablet-landscape.png",
+      "state": "slide-4",
+      "url": "/onboarding?state=slide-4",
+      "file": "design/04-build/captures/onboarding--slide-4@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "onboarding",
+      "state": "replay-slide-4",
+      "url": "/onboarding?state=replay-slide-4",
+      "file": "design/04-build/captures/onboarding--replay-slide-4@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "onboarding",
+      "state": "replay-slide-4",
+      "url": "/onboarding?state=replay-slide-4",
+      "file": "design/04-build/captures/onboarding--replay-slide-4@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "onboarding",
+      "state": "replay-slide-4",
+      "url": "/onboarding?state=replay-slide-4",
+      "file": "design/04-build/captures/onboarding--replay-slide-4@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "onboarding",
+      "state": "replay-slide-4",
+      "url": "/onboarding?state=replay-slide-4",
+      "file": "design/04-build/captures/onboarding--replay-slide-4@tablet-landscape.png",
       "viewport": "tablet-landscape"
     },
     {
@@ -1722,6 +1750,118 @@
     },
     {
       "screen": "books",
+      "state": "nav-hidden",
+      "url": "/books?state=nav-hidden",
+      "file": "design/04-build/captures/books--nav-hidden@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden",
+      "url": "/books?state=nav-hidden",
+      "file": "design/04-build/captures/books--nav-hidden@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden",
+      "url": "/books?state=nav-hidden",
+      "file": "design/04-build/captures/books--nav-hidden@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden",
+      "url": "/books?state=nav-hidden",
+      "file": "design/04-build/captures/books--nav-hidden@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "books",
+      "state": "nav-back",
+      "url": "/books?state=nav-back",
+      "file": "design/04-build/captures/books--nav-back@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "books",
+      "state": "nav-back",
+      "url": "/books?state=nav-back",
+      "file": "design/04-build/captures/books--nav-back@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "books",
+      "state": "nav-back",
+      "url": "/books?state=nav-back",
+      "file": "design/04-build/captures/books--nav-back@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "books",
+      "state": "nav-back",
+      "url": "/books?state=nav-back",
+      "file": "design/04-build/captures/books--nav-back@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-borrowed",
+      "url": "/books?state=nav-hidden-borrowed",
+      "file": "design/04-build/captures/books--nav-hidden-borrowed@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-borrowed",
+      "url": "/books?state=nav-hidden-borrowed",
+      "file": "design/04-build/captures/books--nav-hidden-borrowed@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-borrowed",
+      "url": "/books?state=nav-hidden-borrowed",
+      "file": "design/04-build/captures/books--nav-hidden-borrowed@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-borrowed",
+      "url": "/books?state=nav-hidden-borrowed",
+      "file": "design/04-build/captures/books--nav-hidden-borrowed@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-wish",
+      "url": "/books?state=nav-hidden-wish",
+      "file": "design/04-build/captures/books--nav-hidden-wish@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-wish",
+      "url": "/books?state=nav-hidden-wish",
+      "file": "design/04-build/captures/books--nav-hidden-wish@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-wish",
+      "url": "/books?state=nav-hidden-wish",
+      "file": "design/04-build/captures/books--nav-hidden-wish@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "books",
+      "state": "nav-hidden-wish",
+      "url": "/books?state=nav-hidden-wish",
+      "file": "design/04-build/captures/books--nav-hidden-wish@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "books",
       "state": "reading-now",
       "url": "/books?state=reading-now",
       "file": "design/04-build/captures/books--reading-now@mobile.png",
@@ -2222,6 +2362,106 @@
       "state": "filter-record-empty",
       "url": "/books?state=filter-record-empty",
       "file": "design/04-build/captures/books--filter-record-empty@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "overlay": "memo-first-hint",
+      "kind": "sheet",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint--memo-first-hint@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "overlay": "memo-first-hint-reopen",
+      "kind": "sheet",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint--memo-first-hint-reopen@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "overlay": "memo-first-hint",
+      "kind": "sheet",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint--memo-first-hint@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "overlay": "memo-first-hint-reopen",
+      "kind": "sheet",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint--memo-first-hint-reopen@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "overlay": "memo-first-hint",
+      "kind": "sheet",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint--memo-first-hint@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "overlay": "memo-first-hint-reopen",
+      "kind": "sheet",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint--memo-first-hint-reopen@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "overlay": "memo-first-hint",
+      "kind": "sheet",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint--memo-first-hint@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "books",
+      "state": "memo-first-hint",
+      "overlay": "memo-first-hint-reopen",
+      "kind": "sheet",
+      "url": "/books?state=memo-first-hint",
+      "file": "design/04-build/captures/books--memo-first-hint--memo-first-hint-reopen@tablet-landscape.png",
       "viewport": "tablet-landscape"
     },
     {
@@ -4898,6 +5138,34 @@
       "kind": "sheet",
       "url": "/history?state=date-selected",
       "file": "design/04-build/captures/history--date-selected--book-manage-sheet-one-liner@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "history",
+      "state": "scrolled",
+      "url": "/history?state=scrolled",
+      "file": "design/04-build/captures/history--scrolled@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "history",
+      "state": "scrolled",
+      "url": "/history?state=scrolled",
+      "file": "design/04-build/captures/history--scrolled@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "history",
+      "state": "scrolled",
+      "url": "/history?state=scrolled",
+      "file": "design/04-build/captures/history--scrolled@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "history",
+      "state": "scrolled",
+      "url": "/history?state=scrolled",
+      "file": "design/04-build/captures/history--scrolled@tablet-landscape.png",
       "viewport": "tablet-landscape"
     },
     {

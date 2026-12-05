@@ -379,10 +379,23 @@ export const dataReal = {
     memoCountOf.set(memo.bookId, (memoCountOf.get(memo.bookId) ?? 0) + 1);
     return toMemo(row);
   },
+  /** 지금 볼 수 있는 내 메모 수 — 메모 첫 안내 자격(0개)에 쓴다 (RLS 가 숨김 · 보류를 뺀다) */
+  async memoTotal(): Promise<number> {
+    await uid();
+    const res = await supabase().from("book_notes").select("id", { count: "exact", head: true }).eq("kind", "memo");
+    must(res as { data: unknown; error: { message: string } | null; status?: number });
+    return res.count ?? 0;
+  },
   /** 측정 이벤트 — 글 내용 없음 */
   async memoEvent(kind: MemoEventKind): Promise<void> {
     const userId = await uid();
     must(await supabase().from("memo_events").insert({ user_id: userId, kind }));
+  },
+
+  /** 일반 이벤트 — 종류 · 누른 화면만(글 내용 · 외부 주소 없음 · app_events) */
+  async appEvent(kind: "survey_entry_tap", screen: "my" | "feedback"): Promise<void> {
+    const userId = await uid();
+    must(await supabase().from("app_events").insert({ user_id: userId, kind, screen }));
   },
 
   // ── 서재 · 책 관리 ──

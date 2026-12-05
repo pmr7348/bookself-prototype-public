@@ -378,6 +378,40 @@
             "iconToLabel": {
               "value": "--seed-dimension-x0_5",
               "source": "llm-inferred"
+            },
+            "scrollNav": {
+              "hideTransform": {
+                "value": "translateY(0 → 100%) · --seed-duration-d4 · --seed-timing-function-exit (transform 만 · 안전 영역까지 화면 밖)",
+                "source": "llm-inferred"
+              },
+              "showTransform": {
+                "value": "translateY(100% → 0) · --seed-duration-d5 · --seed-timing-function-enter (움직임 줄이기는 바로)",
+                "source": "llm-inferred"
+              },
+              "hideDistance": {
+                "value": "--seed-dimension-x10 (아래로 누적)",
+                "source": "llm-inferred"
+              },
+              "showDistance": {
+                "value": "--seed-dimension-x6 (위로 누적)",
+                "source": "llm-inferred"
+              },
+              "topZone": {
+                "value": "--seed-dimension-x10 (scrollTop 이하면 늘 보임)",
+                "source": "llm-inferred"
+              },
+              "bottomReserve": {
+                "value": "padding-bottom calc(--op-nav-h + --seed-dimension-x6) · scroll-padding-bottom calc(--op-nav-h + --seed-dimension-x4) (숨은 채에도 같음)",
+                "source": "llm-inferred"
+              },
+              "shortContent": {
+                "value": "스크롤 여유 < calc(--op-nav-h + --seed-dimension-x10 × 3) 이면 늘 보임",
+                "source": "llm-inferred"
+              },
+              "scope": {
+                "value": "모바일(폭 < 768)만 · 768 · 1024 는 늘 보임",
+                "source": "custom-spec"
+              }
             }
           }
         },
@@ -417,6 +451,14 @@
             "chipInlinePadding": {
               "value": "모바일(~767) --seed-dimension-x3_5 · 768 이상 --seed-dimension-x3",
               "source": "ui-detail:B"
+            },
+            "stickyHeight": {
+              "value": "--op-filter-bar-h: 내 책 = calc(--seed-dimension-x10 + --seed-dimension-x1) + --seed-dimension-x2 + --seed-dimension-x9 + --seed-dimension-x2 (96) · 빌린 책 · 사고 싶은 책 = 탭 줄만 calc(--seed-dimension-x10 + --seed-dimension-x1) (44)",
+              "source": "custom-spec"
+            },
+            "scrollMarginTop": {
+              "value": "calc(--op-filter-bar-h + --seed-dimension-x4)",
+              "source": "custom-spec"
             }
           }
         },
@@ -837,6 +879,10 @@
             "linkVsInfo": {
               "value": "누를 수 있는 줄에만 › 와 눌림 면 · 글자만 있는 줄은 눌림 없음",
               "source": "ui-detail:H"
+            },
+            "scrollBehavior": {
+              "value": "막대(BookFilterBar) 밖 흐름 줄 · 목록과 지나가고 안 내려옴 · 슬롯 --seed-dimension-x9 · 위 · 아래 --seed-dimension-x2",
+              "source": "custom-spec"
             }
           }
         },
@@ -1119,6 +1165,12 @@
             "source": "ds-spec",
             "note": "filter-record-sticky-off 만 · small · 면 · 글자 색을 neutral-inverted(진한 중립 · 토글 켜짐과 같은 값)로 덮음(uncataloged)"
           }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
         }
       },
       "uncataloged": [
@@ -1373,6 +1425,18 @@
         {
           "decision": "[md2-01 · 02 · 05 · 2026-11-28] --op-container-inset-x 앱 변수 도입 · 컨테이너 좌우 padding 0 · 창 · 시트 안 열 래퍼(x16 × 7.5) 안쪽 열 래퍼 max-width calc(x16 × 7.5) + margin-inline auto · 내용 폭 448",
           "reason": "SEED 토큰이 아닌 앱 변수(값은 SEED 토큰). 구조 판단은 llm-inferred(예외 선택자를 없애 이중 여백을 막음) — 사용자 확인"
+        },
+        {
+          "decision": "메모 첫 안내 = 줄 안 SEED Callout(꼬리 없음 · HelpBubble 불채택)",
+          "reason": "HelpBubble 은 떠 있는 팝오버라 형식 칩 · 정보 줄을 덮고 스크롤을 따라 움직인다 · 줄 바로 아래 인라인이면 덮는 일이 없다 · llm-inferred"
+        },
+        {
+          "decision": "메모 첫 안내 = Callout informative + GlyphInfo + t3 + 안 여백 x3 + r2 + 윗변 왼쪽 꼬리(줄과 구별 · 꼬리 없음 결정 대체)",
+          "reason": "rv-230 · 줄(bg-neutral-weak r3 › )과 면 · 모서리 · 높이가 비슷해 두 번째 줄로 읽힘 · 색조(informative) · 아이콘 · 글자 크기 · 꼬리로 구별 · llm-inferred"
+        },
+        {
+          "decision": "스크롤 내비게이션 값: 하단 바 숨김 누적 --seed-dimension-x10(40) · 보임 --seed-dimension-x6(24) · 맨 위 근처 --seed-dimension-x10 · 짧은 내용 문턱 calc(--op-nav-h + --seed-dimension-x10 × 3)(≈ 196) · 전환 d4 exit · d5 enter · 안 숨는 폭 768 이상",
+          "reason": "사용자가 세부 기준을 위임했다(2026-12-05). 카탈로그에 거리 문턱 · 하단 바 숨김 값이 없어 llm-inferred — 실기기에서 느낌 확인 필요(design-rules 0-13b · 0-13k)"
         }
       ],
       "gridLayout": {
@@ -1625,7 +1689,43 @@
           }
         },
         "AppNav": {
-          "kind": "custom"
+          "kind": "custom",
+          "spacing": {
+            "scrollNav": {
+              "hideTransform": {
+                "value": "translateY(0 → 100%) · --seed-duration-d4 · --seed-timing-function-exit (transform 만 · 안전 영역까지 화면 밖)",
+                "source": "llm-inferred"
+              },
+              "showTransform": {
+                "value": "translateY(100% → 0) · --seed-duration-d5 · --seed-timing-function-enter (움직임 줄이기는 바로)",
+                "source": "llm-inferred"
+              },
+              "hideDistance": {
+                "value": "--seed-dimension-x10 (아래로 누적)",
+                "source": "llm-inferred"
+              },
+              "showDistance": {
+                "value": "--seed-dimension-x6 (위로 누적)",
+                "source": "llm-inferred"
+              },
+              "topZone": {
+                "value": "--seed-dimension-x10 (scrollTop 이하면 늘 보임)",
+                "source": "llm-inferred"
+              },
+              "bottomReserve": {
+                "value": "padding-bottom calc(--op-nav-h + --seed-dimension-x6) · scroll-padding-bottom calc(--op-nav-h + --seed-dimension-x4) (숨은 채에도 같음)",
+                "source": "llm-inferred"
+              },
+              "shortContent": {
+                "value": "스크롤 여유 < calc(--op-nav-h + --seed-dimension-x10 × 3) 이면 늘 보임",
+                "source": "llm-inferred"
+              },
+              "scope": {
+                "value": "모바일(폭 < 768)만 · 768 · 1024 는 늘 보임",
+                "source": "custom-spec"
+              }
+            }
+          }
         },
         "StateIllustration": {
           "kind": "custom",
@@ -2048,6 +2148,10 @@
             "retryInPlace": {
               "value": "bulk-error: 「n권 등록」 자리에 「다시 시도」(같은 폭 · 같은 면) — 보조 「상태 바꾸기」 그대로(막대가 움직이지 않음)",
               "source": "ui-detail:F"
+            },
+            "followNav": {
+              "value": "모바일 하단 바 보임 = translateY(-1 × --op-nav-h) · 숨김 = 0 · transform 만 · 하단 바와 같은 시간 · 곡선 · 움직임 줄이기는 바로 (bulk-select · bulk-error 는 하단 바 없음 — 맨 아래 안전 영역 위 고정)",
+              "source": "custom-spec"
             }
           }
         },
@@ -2297,6 +2401,45 @@
               "source": "custom-spec"
             }
           }
+        },
+        "AppNav": {
+          "kind": "custom",
+          "spacing": {
+            "scrollNav": {
+              "hideTransform": {
+                "value": "translateY(0 → 100%) · --seed-duration-d4 · --seed-timing-function-exit (transform 만 · 안전 영역까지 화면 밖)",
+                "source": "llm-inferred"
+              },
+              "showTransform": {
+                "value": "translateY(100% → 0) · --seed-duration-d5 · --seed-timing-function-enter (움직임 줄이기는 바로)",
+                "source": "llm-inferred"
+              },
+              "hideDistance": {
+                "value": "--seed-dimension-x10 (아래로 누적)",
+                "source": "llm-inferred"
+              },
+              "showDistance": {
+                "value": "--seed-dimension-x6 (위로 누적)",
+                "source": "llm-inferred"
+              },
+              "topZone": {
+                "value": "--seed-dimension-x10 (scrollTop 이하면 늘 보임)",
+                "source": "llm-inferred"
+              },
+              "bottomReserve": {
+                "value": "padding-bottom calc(--op-nav-h + --seed-dimension-x6) · scroll-padding-bottom calc(--op-nav-h + --seed-dimension-x4) (숨은 채에도 같음)",
+                "source": "llm-inferred"
+              },
+              "shortContent": {
+                "value": "스크롤 여유 < calc(--op-nav-h + --seed-dimension-x10 × 3) 이면 늘 보임",
+                "source": "llm-inferred"
+              },
+              "scope": {
+                "value": "모바일(폭 < 768)만 · 768 · 1024 는 늘 보임",
+                "source": "custom-spec"
+              }
+            }
+          }
         }
       },
       "uncataloged": [
@@ -2371,6 +2514,10 @@
         {
           "decision": "「이미 서재에 있어요」 창의 한 줄 평 칸 · 지난 한 줄 평 · 반납 기록 단계는 책 관리 창과 같은 규칙(design-rules 1-13F) — 별도 변형 없음",
           "reason": "창이 하나라 규칙이 같다 · 열릴 때 칸에 자동 포커스를 주지 않는다(키보드가 내용을 덮지 않게) — 기록용(사용자 확인 불필요)"
+        },
+        {
+          "decision": "register bulk-select · bulk-error 는 모바일 · 768 에서 하단 바를 그리지 않는다(1024 사이드바 유지)",
+          "reason": "design-rules 306줄 「탭바 없음」 · 6절 하위 화면 규칙과 맞춤(pc-230 의 「768 하단 바 유무는 306줄에 맞춘다」). 지금 빌드는 모든 크기에서 바를 그려 모바일 · 768 이 바뀐다 — 사용자 확인 필요(design-rules 0-13f)"
         }
       ]
     },
@@ -2703,6 +2850,40 @@
             "iconToLabel": {
               "value": "--seed-dimension-x0_5",
               "source": "llm-inferred"
+            },
+            "scrollNav": {
+              "hideTransform": {
+                "value": "translateY(0 → 100%) · --seed-duration-d4 · --seed-timing-function-exit (transform 만 · 안전 영역까지 화면 밖)",
+                "source": "llm-inferred"
+              },
+              "showTransform": {
+                "value": "translateY(100% → 0) · --seed-duration-d5 · --seed-timing-function-enter (움직임 줄이기는 바로)",
+                "source": "llm-inferred"
+              },
+              "hideDistance": {
+                "value": "--seed-dimension-x10 (아래로 누적)",
+                "source": "llm-inferred"
+              },
+              "showDistance": {
+                "value": "--seed-dimension-x6 (위로 누적)",
+                "source": "llm-inferred"
+              },
+              "topZone": {
+                "value": "--seed-dimension-x10 (scrollTop 이하면 늘 보임)",
+                "source": "llm-inferred"
+              },
+              "bottomReserve": {
+                "value": "padding-bottom calc(--op-nav-h + --seed-dimension-x6) · scroll-padding-bottom calc(--op-nav-h + --seed-dimension-x4) (숨은 채에도 같음)",
+                "source": "llm-inferred"
+              },
+              "shortContent": {
+                "value": "스크롤 여유 < calc(--op-nav-h + --seed-dimension-x10 × 3) 이면 늘 보임",
+                "source": "llm-inferred"
+              },
+              "scope": {
+                "value": "모바일(폭 < 768)만 · 768 · 1024 는 늘 보임",
+                "source": "custom-spec"
+              }
             }
           }
         },
@@ -2950,6 +3131,14 @@
             "barToNext": {
               "value": "--seed-dimension-x1_5 (제목 줄 아랫선 → 요약 면 윗선 13 + 6 = 19 · 면 윗선 y 62 = 지금과 같다)",
               "source": "ui-detail:B"
+            },
+            "pinned": {
+              "value": "position sticky top 0 · 모든 크기 · 고정 높이 상한 --op-history-bar-h = --seed-dimension-x14 (줄이기 ③ 은 스위치 줄만 고정) · 붙은 순간에만 아래 1px --seed-color-stroke-neutral-muted (--seed-duration-d3 · --seed-timing-function-easing)",
+              "source": "custom-spec"
+            },
+            "pinnedThirdStep": {
+              "value": "글자 크게(줄이기 ③): 제목 줄은 흐름 안에서 지나가고 스위치 줄(--seed-dimension-x10 + 위 · 아래 --seed-dimension-x2)만 sticky",
+              "source": "llm-inferred"
             }
           },
           "motion": {
@@ -3143,6 +3332,10 @@
             },
             "zOrder": {
               "value": "z-index 4(주석 /* z: sticky */) · 목록 머리 줄 1(z: list-head) 위 · 화면 고정 오버레이 10(z: screen-overlay) 아래 (0-10k ②)",
+              "source": "custom-spec"
+            },
+            "monthHeadTop": {
+              "value": "top: --op-history-bar-h (고정 상단 바 아랫선 · 붙음 판정 기준선도 같음) · scroll-padding-top calc(--op-history-bar-h + --op-feed-sticky-h + --seed-dimension-x2)",
               "source": "custom-spec"
             }
           }
@@ -3579,6 +3772,10 @@
         {
           "decision": "경계 묶음 합치기 · 위로 이어 받기 모션 없음(anchor 보정 한 번)",
           "reason": "위에서 들어와 화면 밖이거나 보정과 이동 모션이 겹쳐 흔들림 · llm-inferred"
+        },
+        {
+          "decision": "글자 크게(줄이기 ③)에서 고정 상단 바 높이 상한 56 — 제목 줄은 목록과 지나가고 스위치 줄만 고정 · 메모 찾기가 열린 동안 상단 바 자리를 검색 줄이 대신 쓴다(0-10b 예산 불변)",
+          "reason": "사전 점검 79 pc-235 ① ② — 사용자 결정(히스토리 머리 고정)은 그대로 두고 고정 높이와 검색 중 바 처리를 정함. 대안(바를 따로 둠)은 1024×768 첫 결과 여유 82 → 26 · 150% 에서 첫 결과가 다 안 보임 — 사용자 확인 필요(design-rules 0-13g)"
         }
       ]
     },
@@ -3868,6 +4065,45 @@
               "source": "custom-spec"
             }
           }
+        },
+        "AppNav": {
+          "kind": "custom",
+          "spacing": {
+            "scrollNav": {
+              "hideTransform": {
+                "value": "translateY(0 → 100%) · --seed-duration-d4 · --seed-timing-function-exit (transform 만 · 안전 영역까지 화면 밖)",
+                "source": "llm-inferred"
+              },
+              "showTransform": {
+                "value": "translateY(100% → 0) · --seed-duration-d5 · --seed-timing-function-enter (움직임 줄이기는 바로)",
+                "source": "llm-inferred"
+              },
+              "hideDistance": {
+                "value": "--seed-dimension-x10 (아래로 누적)",
+                "source": "llm-inferred"
+              },
+              "showDistance": {
+                "value": "--seed-dimension-x6 (위로 누적)",
+                "source": "llm-inferred"
+              },
+              "topZone": {
+                "value": "--seed-dimension-x10 (scrollTop 이하면 늘 보임)",
+                "source": "llm-inferred"
+              },
+              "bottomReserve": {
+                "value": "padding-bottom calc(--op-nav-h + --seed-dimension-x6) · scroll-padding-bottom calc(--op-nav-h + --seed-dimension-x4) (숨은 채에도 같음)",
+                "source": "llm-inferred"
+              },
+              "shortContent": {
+                "value": "스크롤 여유 < calc(--op-nav-h + --seed-dimension-x10 × 3) 이면 늘 보임",
+                "source": "llm-inferred"
+              },
+              "scope": {
+                "value": "모바일(폭 < 768)만 · 768 · 1024 는 늘 보임",
+                "source": "custom-spec"
+              }
+            }
+          }
         }
       },
       "menu": {
@@ -3882,6 +4118,32 @@
         "iconCover": {
           "value": "아이콘은 5개 모두 선 아이콘 한 세트(2D · 24 격자 · 같은 굵기) — 설정 GlyphGear · 서비스 소개 GlyphInfo · 의견 남기기 GlyphChat · 이용약관 GlyphDocument · 개인정보 처리방침 GlyphShield. 의미는 라벨 글자가 전하므로 아이콘은 장식(aria-hidden)",
           "source": "ui-detail:A"
+        },
+        "survey": {
+          "row": {
+            "value": "다른 메뉴 줄과 같은 박스 · 같은 최소 높이 --seed-dimension-x14 · 같은 좌우 여백 --seed-dimension-x4 · 위아래 --seed-dimension-x2 · 앞 원형 아이콘(지름 --seed-dimension-x9 · --seed-color-bg-neutral-weak · 안 선 아이콘 --seed-dimension-x5) · 이름 --seed-font-size-t5 · 설명 줄 없음(A안 2026-12-05 · 이름 줄 22 + 위아래 16 = 38 이라 min-height --seed-dimension-x14 로 56 고정 · 다른 줄과 높이 차이 0 · rv-234 의 58 은 설명 줄 + SEED List.Content 줄 간격 2 때문이었다) · 이름 선택자는 SEED 실제 클래스 seed-list-item__title(추측 이름 금지)",
+            "source": "ui-detail:C"
+          },
+          "externalMark": {
+            "value": "오른쪽 › 대신 [값 「약 8분」 + GlyphExternal](값은 표시 바로 앞 · 간격 --seed-dimension-x1_5 · 표시 오른쪽 끝선 = › 끝선) GlyphExternal(--seed-dimension-x4 · --seed-color-fg-neutral-muted · aria-hidden) — 앱 안 이동(›)과 앱 밖으로 열림(↗)을 모양으로 가름 · 링크 색 · 밑줄 없음",
+            "source": "ui-detail:H"
+          },
+          "rightValue": {
+            "value": "common.survey.entry-time 「약 8분」 · --seed-font-size-t3 · --seed-line-height-t3 · --seed-font-weight-regular · --seed-color-fg-neutral-muted(흰 면 6.6:1 · SEED List 오른쪽 값 기본 subtle 은 3.4:1 이라 쓰지 않음) · nowrap · flex none · 이름 칸 flex 1 + 최소 간격 --seed-dimension-x3 · 필요 폭 약 155 / 안 글 폭 360: 234 · 375: 249 · 768: 482 · 1024 오른쪽 열 약 226 — 한 줄 · 겹침 없음 measure 로 확정",
+            "source": "ui-detail:G"
+          },
+          "hierarchy": {
+            "value": "채움색 · 브랜드 초록 · 꼬리표 없음 — 메뉴 줄은 모두 동등한 이동이라 주 행동 none 유지",
+            "source": "ui-detail:F"
+          },
+          "link": {
+            "value": "a 링크 · target=_blank · rel=noopener noreferrer · 누름 기록은 기다리지 않고 따로 보냄 · aria-label = common.survey.entry-aria",
+            "source": "prd"
+          },
+          "loading": {
+            "value": "서비스 · 약관 메뉴 뼈대 높이 calc(--seed-dimension-x14 * 5)(4줄 → 5줄)",
+            "source": "ui-detail:C"
+          }
         }
       },
       "layoutBySize": {
@@ -3918,6 +4180,10 @@
         {
           "decision": "마이 제목이 메인 상단 바 안으로 들어감 — 글자 단 그대로(t8 bold) · 프로필 면 윗선 y 66 → 62 · 1024 두 칸에서는 바가 두 칸 위 한 줄",
           "reason": "design-rules 0-4b · 0-4f · 1-10 (10절 47번)"
+        },
+        {
+          "decision": "마이 설문 입구 줄 앞 아이콘 GlyphSurvey(체크 목록)를 프로젝트 2D 글리프(src/lib/glyphs.tsx 와 같은 24 격자 선 아이콘)로 새로 그린다",
+          "reason": "pc-227 이 아이콘 종류를 P3 · P4 로 위임했고 SEED 아이콘 패키지는 설치돼 있지 않아 기존 메뉴 아이콘 5종과 같은 방식으로 정했다 (llm-inferred) — 사용자 확인 필요 (design-rules 10절 59번)"
         }
       ]
     },
@@ -4050,6 +4316,14 @@
         "noticeTagGap": {
           "value": "--seed-dimension-x1",
           "source": "ui-detail:B"
+        },
+        "fieldToSurvey": {
+          "value": "--seed-dimension-x6",
+          "source": "ui-detail:C"
+        },
+        "hintToEntry": {
+          "value": "--seed-dimension-x2",
+          "source": "ui-detail:B"
         }
       },
       "components": {
@@ -4117,6 +4391,14 @@
         {
           "decision": "상태 일러스트의 선 그리기(register--camera-denied #slash · feedback--sent #trail)는 stroke-dashoffset 로 그린다 — transform · opacity 전용 규칙의 SVG 선 예외(체크 선 그리기와 같은 예외)",
           "reason": "그래픽 라운드 2026-11-11 — 선이 그려지는 모션이 요청 · 레이아웃 속성은 아님. 카탈로그 밖 — 사용자 확인 필요 (design-rules 10절 29번)"
+        },
+        {
+          "decision": "의견 남기기 설문 입구를 앞 아이콘 없는 면 없는 한 줄 링크(왼쪽 이름 t4 Medium · 오른쪽 흐린 값 「약 8분」 t3 + GlyphExternal · 설명 줄 없음 · 눌림 48 · 사용자 결정 2026-12-05 A안)로 정한다",
+          "reason": "요청이 「보조 위계 · 입력과 경쟁하지 않음」이라 가이드 룰(ui-detail:F · H)로 풀어 낸 모양이며 사용자가 모양을 따로 정한 적은 없다 (llm-inferred) — 사용자 확인 필요 (design-rules 10절 59번). 설명 줄을 뺀 한 줄 형식은 사용자 결정 2026-12-05 「설문 입구 A안」"
+        },
+        {
+          "decision": "의견 남기기 입력칸 아래 줄(도움말)을 도움말이 없는 filled 에서도 한 줄 높이(--seed-line-height-t3)로 비워 둔다(자리 유지) — rv-235",
+          "reason": "기존 규칙에 이 화면 아래 줄 높이 고정이 명문으로 없다. 1-14 A-2 계산표가 아래 줄(+8 + 18)을 항상 더해 놓은 것과 메모 · 한 줄 입력 아래 줄의 「상태가 바뀌어도 높이가 변하지 않는다」를 적용 확대했다 (llm-inferred · motion.md 에 해당 조항 없음) — 사용자 확인 필요"
         }
       ],
       "eventNotice": {
@@ -4163,6 +4445,55 @@
           }
         },
         "note": "SEED Text 두 조각(본문 + 꼬리표). SEED 부품 내부는 덮어쓰지 않는다. 새 Custom 없음 — 설명은 design-rules 1-14"
+      },
+      "surveyBlock": {
+        "decisions": {
+          "position": {
+            "value": "입력 블록(입력칸 + 아래 줄) 뒤 · 안내 → 입구 한 묶음 · default · filled 같은 문구 · sent 제외",
+            "source": "prd"
+          },
+          "surface": {
+            "value": "none (면 · 테두리 · 그림자 · 앞 아이콘 없음 — 입력칸이 유일한 면 · 채움색 없음)",
+            "source": "ui-detail:H"
+          },
+          "hint": {
+            "value": "--seed-font-size-t3 · --seed-line-height-t3 · --seed-color-fg-neutral-muted · keep-all · text-wrap pretty · 360 한 줄 예상(약 253 / 328 — measure 로 확정)",
+            "source": "ui-detail:G"
+          },
+          "entryName": {
+            "value": "--seed-font-size-t4 · --seed-font-weight-medium · --seed-color-fg-neutral · 한 줄 · 선택자 .feedback__survey-entry .seed-list-item__title(SEED 실제 클래스 · rv-233 원인 수정) · 계산된 크기 t4 · 굵기 medium 으로 실측",
+            "source": "ui-detail:A"
+          },
+          "entryValue": {
+            "value": "common.survey.entry-time 「약 8분」 · --seed-font-size-t3 · --seed-line-height-t3 · --seed-font-weight-regular · --seed-color-fg-neutral-muted · nowrap · flex none · 외부 링크 표시 바로 앞(간격 --seed-dimension-x1_5) · 이름 오른쪽 · 설명 줄 없음(A안 2026-12-05) · 필요 약 150 / 안 글 폭 328 이상 — 한 줄 · 겹침 없음 measure 로 확정",
+            "source": "ui-detail:G"
+          },
+          "externalMark": {
+            "value": "GlyphExternal --seed-dimension-x4 · --seed-color-fg-neutral-muted · aria-hidden",
+            "source": "ui-detail:H"
+          },
+          "touch": {
+            "value": "높이 --seed-dimension-x12 이상 · 눌림 면 --seed-color-bg-neutral-weak-alpha-pressed · --seed-radius-r3 · --seed-duration-d3",
+            "source": "ui-detail:F"
+          },
+          "hierarchy": {
+            "value": "제목 t8 > 입력 글 t5 > 입구 이름 t4 > 안내 · 설명 t3 · 입구는 보조 링크 — 작성 완료가 유일한 주 행동",
+            "source": "ui-detail:F"
+          },
+          "helperSlot": {
+            "value": "입력칸 아래 줄(Field.Footer)은 도움말이 사라지는 filled 에서도 한 줄 높이 --seed-line-height-t4(19)를 min-height 로 비워 둔다(Field.Description 실제 14px · 줄 높이 19 · 라운드 87 실측) → default ↔ filled 에서 설문 안내 · 입구 y 변화 0 · 전송 실패 문구가 두 줄이면 그만큼 늘어도 됨 · 모션 없음",
+            "source": "llm-inferred"
+          },
+          "link": {
+            "value": "a 링크 · target=_blank · rel=noopener noreferrer · 누름 기록은 기다리지 않고 따로 보냄 · 쓰던 글 · 스크롤 · 작성 완료 활성 불변",
+            "source": "prd"
+          },
+          "firstScreenAt360x800": {
+            "value": "입구 줄 48(min-height --seed-dimension-x12) → 입구 아랫선 약 451 < 하단 막대 윗선 723 (계산 · 실측 대상 · 설명 줄이 빠져 이전 458 보다 7 짧다)",
+            "source": "prd"
+          }
+        },
+        "note": "SEED Text + List 조합 · 새 Custom 없음 · 설명은 design-rules 0-12c"
       }
     },
     "about": {
@@ -4287,6 +4618,22 @@
           },
           "visibility": {
             "value": "파기 완료 2027-01-31 까지 · 날짜 자동 숨김 없음",
+            "source": "prd"
+          }
+        }
+      },
+      "surveySentences": {
+        "decisions": {
+          "shape": {
+            "value": "새 항 · 새 부품 없음 — 1항 · 5항 본문 p 끝에 span 으로 이어 붙음(앞 공백 한 칸) · 글자 · 색 · 줄 높이는 Article 본문과 같음",
+            "source": "ui-detail:C"
+          },
+          "lineBreak": {
+            "value": "word-break keep-all · text-wrap pretty · 「Google 폼」 이름은 쪼개지 않음",
+            "source": "ui-detail:G"
+          },
+          "scope": {
+            "value": "개인정보 처리방침 탭만 · 이용약관 탭에는 더하지 않음",
             "source": "prd"
           }
         }
@@ -4579,6 +4926,10 @@
         {
           "decision": "소개 마지막 장 footer: 점 → x5 → 카카오(48) → x3 → 약관 안내 → 아래 x6 + 안전 영역",
           "reason": "카탈로그에 점 · 버튼 · 안내 간격 기준이 없어 근접 법칙으로 정했다 (llm-inferred) — 사용자 확인 필요"
+        },
+        {
+          "decision": "온보딩 4장 · 3 · 4장 그림 모션(1 · 2장과 같은 순서 · 값)",
+          "reason": "0-11a · 새 그림 2점 이미 ready · 움직임 줄이기 = 완성 모습 + d2 · llm-inferred"
         }
       ],
       "titleBodyGap": {

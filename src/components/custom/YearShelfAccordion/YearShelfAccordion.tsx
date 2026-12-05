@@ -4,6 +4,7 @@ import { formatNumber, t } from "../../../lib/content";
 import { GlyphChevronDown } from "../../../lib/glyphs";
 import { motionOff, tokenMs } from "../../../lib/hooks";
 import { BookSpine, spineHash, spineWidthIndex } from "../BookSpine/BookSpine";
+import { scrollByApp } from "../../../lib/navScroll";
 import "./YearShelfAccordion.css";
 
 export type AccBook = { id: string; coverColor?: string | null };
@@ -195,7 +196,7 @@ export function YearShelfAccordion({ years, recentYear, isOpen, onToggle, onScal
     }
     const btn = e.currentTarget;
     // 열 때 머리가 화면 아래쪽 절반이면 위로 부드럽게 (포커스는 머리 버튼에 남는다)
-    if (opening && btn.getBoundingClientRect().top > window.innerHeight / 2) requestAnimationFrame(() => btn.scrollIntoView({ behavior: motionOff() ? "auto" : "smooth", block: "start" }));
+    if (opening && btn.getBoundingClientRect().top > window.innerHeight / 2) requestAnimationFrame(() => scrollByApp(btn.closest<HTMLElement>(".shell__main"), () => btn.scrollIntoView({ behavior: motionOff() ? "auto" : "smooth", block: "start" }), { smooth: true }));
     onToggle(y);
   };
 

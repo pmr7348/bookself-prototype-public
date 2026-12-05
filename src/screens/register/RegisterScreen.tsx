@@ -329,7 +329,8 @@ export default function RegisterScreen() {
       }
     };
     return (
-      <AppShell current="register">
+      // 일괄 선택 · 일괄 오류는 모바일 · 768 에서 하단 바가 없다(막대 자리 · 일괄 선택을 떠나는 버튼이 미끄러져 들어오지 않게) · 1024 사이드바는 유지 (design-rules 0-13f · pc-230)
+      <AppShell current="register" sub>
         <div className="screen screen--bar reg reg--grow">
           <MainTopBar
             variant="back"
@@ -579,7 +580,7 @@ export default function RegisterScreen() {
             </ul>
           </div>
         </div>
-        <StickyActionBar>
+        <StickyActionBar aboveNav>
           <ActionButton variant="brandSolid" size="large" onClick={() => manage.open(book)} data-testid="open-book-manage">
             {t("screens.register.already-registered.open-book-manage")}
           </ActionButton>
