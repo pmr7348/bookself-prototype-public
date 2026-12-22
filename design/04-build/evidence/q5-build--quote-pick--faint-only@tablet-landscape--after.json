@@ -1,0 +1,291 @@
+{
+  "tool": "measure",
+  "tag": "q5-build",
+  "phase": "after",
+  "screen": "quote-pick",
+  "state": "faint-only",
+  "overlay": null,
+  "url": "/quote-pick?state=faint-only",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:fc4986685b699403ce56186ceedf88a9543d2a55a43eca0841413cc1fc256f74",
+  "measuredAt": "2026-12-22T05:43:19.089Z",
+  "screenshot": "design/04-build/evidence/q5-build--quote-pick--faint-only@tablet-landscape--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-retake]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "다시 찍기",
+      "disabled": false,
+      "rect": {
+        "x": 872.4,
+        "y": 35.5,
+        "width": 79.6,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.qf-bar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 878.4,
+            "y": 59.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 868.4,
+            "y": 59.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-manual]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "직접 입력",
+      "disabled": false,
+      "rect": {
+        "x": 864.4,
+        "y": 172,
+        "width": 79.6,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 870.4,
+            "y": 196
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 860.4,
+            "y": 196
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-faint-only-note]",
+      "index": 0,
+      "tag": "div.qp-guide",
+      "text": "본문 글을 찾지 못했어요. 필요한 조각을 고르거나, 다시 찍거나, [직접",
+      "disabled": false,
+      "rect": {
+        "x": 416,
+        "y": 100,
+        "width": 520,
+        "height": 68
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_neutral",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 422,
+            "y": 134
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 412,
+            "y": 134
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-line-faint-first]",
+      "index": 0,
+      "tag": "label.seed-checkbox__root.seed-checkbox__root--size_medium",
+      "text": "G",
+      "disabled": false,
+      "rect": {
+        "x": 408,
+        "y": 370,
+        "width": 536,
+        "height": 52.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 414,
+            "y": 396.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 404,
+            "y": 396.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-header-toggle]",
+      "index": 0,
+      "tag": "button.qfg__head",
+      "text": "쪽 머리말 · 쪽수 1개",
+      "disabled": false,
+      "rect": {
+        "x": 400,
+        "y": 245,
+        "width": 552,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.qfg__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 406,
+            "y": 269
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 396,
+            "y": 269
+          },
+          "rgb": "rgb(247, 248, 249)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.06
+      }
+    },
+    {
+      "selector": "[data-testid=quote-faint-toggle]",
+      "index": 0,
+      "tag": "button.qfg__head",
+      "text": "흐리게 읽힌 조각 5개",
+      "disabled": false,
+      "rect": {
+        "x": 400,
+        "y": 318,
+        "width": 552,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.qfg__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 406,
+            "y": 342
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 396,
+            "y": 342
+          },
+          "rgb": "rgb(247, 248, 249)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.06
+      }
+    }
+  ]
+}

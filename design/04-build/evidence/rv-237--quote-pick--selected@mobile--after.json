@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "rv-237",
+  "phase": "after",
+  "screen": "quote-pick",
+  "state": "selected",
+  "overlay": null,
+  "url": "/quote-pick?state=selected",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:455004494e6490facaba136af6032271403a10f670c012c5bdd75710ee1b5775",
+  "measuredAt": "2026-12-18T07:19:16.855Z",
+  "screenshot": "design/04-build/evidence/rv-237--quote-pick--selected@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".qp-photo",
+      "index": 0,
+      "tag": "div.qp-photo",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 68,
+        "width": 343,
+        "height": 128
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.qp-photo",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 132
+          },
+          "rgb": "rgb(214, 216, 218)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 132
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.43
+      }
+    },
+    {
+      "selector": ".quote-strip",
+      "index": 0,
+      "tag": "div.quote-strip.qp-photo__strip",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 68,
+        "width": 343,
+        "height": 128
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.quote-strip.qp-photo__strip",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 132
+          },
+          "rgb": "rgb(214, 216, 218)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 132
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.43
+      }
+    },
+    {
+      "selector": ".qp-guide",
+      "index": 0,
+      "tag": "div.qp-guide",
+      "text": "줄을 눌러 골라 주세요. 넣은 뒤에도 고칠 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 208,
+        "width": 343,
+        "height": 50
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_neutral",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 233
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 233
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".qp-listhead",
+      "index": 0,
+      "tag": "div.qp-listhead",
+      "text": "전체 고르기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 258,
+        "width": 375,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 284
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 284
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".qp-lines > li >> nth=0",
+      "index": 0,
+      "tag": "li",
+      "text": "느리게 걷는 사람들",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 310,
+        "width": 359,
+        "height": 52.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 336.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 336.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-239",
+  "phase": "after",
+  "screen": "quote-pick",
+  "state": "selected-existing-long",
+  "overlay": "quote-merge-sheet-long",
+  "url": "/quote-pick?state=selected-existing-long",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:455004494e6490facaba136af6032271403a10f670c012c5bdd75710ee1b5775",
+  "measuredAt": "2026-12-18T07:20:24.951Z",
+  "screenshot": "design/04-build/evidence/rv-239--quote-pick--selected-existing-long--quote-merge-sheet-long@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-merge-append]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "이어 붙이기",
+      "disabled": true,
+      "rect": {
+        "x": 16,
+        "y": 628,
+        "width": 343,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 654
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 654
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-merge-append-disabled-note]",
+      "index": 0,
+      "tag": "p.qms__bad",
+      "text": "이어 붙이면 500자를 넘어요. 줄을 줄이거나 [바꾸기]를 눌러 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 686,
+        "width": 343,
+        "height": 18
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(235, 0, 59)",
+      "textFrom": "p.qms__bad",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 695
+          },
+          "rgb": "rgb(240, 73, 115)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 695
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.57,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.56
+      }
+    },
+    {
+      "selector": "[data-testid=quote-merge-sheet]",
+      "index": 0,
+      "tag": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left",
+      "text": "이미 적은 글이 있어요 고른 줄을 어떻게 넣을까요 이어 붙이기 이어 붙이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 542,
+        "width": 375,
+        "height": 270
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_1_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 677
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 677
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

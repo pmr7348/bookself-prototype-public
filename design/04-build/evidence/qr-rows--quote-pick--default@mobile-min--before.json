@@ -1,0 +1,471 @@
+{
+  "tool": "measure",
+  "tag": "qr-rows",
+  "phase": "before",
+  "screen": "quote-pick",
+  "state": "default",
+  "overlay": null,
+  "url": "/quote-pick?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:db520e91e6785662dd742430471e43d3ab5178ea6b926ebf3c00223ecee62709",
+  "measuredAt": "2026-12-18T07:02:21.348Z",
+  "screenshot": "design/04-build/evidence/qr-rows--quote-pick--default@mobile-min--before.png",
+  "elements": [
+    {
+      "selector": ".qp-lines > li",
+      "index": 0,
+      "tag": "li",
+      "text": "느리게 걷는 사람들",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 310,
+        "width": 344,
+        "height": 52.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 336.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 336.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 1,
+      "tag": "li",
+      "text": "아침마다 같은 길을 걷다 보면 길이 나를 기억하는",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 362.5,
+        "width": 344,
+        "height": 74.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 399.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 399.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 2,
+      "tag": "li",
+      "text": "것 같다는 생각이 든다. 모퉁이의 빵집이 문을 여는",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 437,
+        "width": 344,
+        "height": 74.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 474.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 474.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 3,
+      "tag": "li",
+      "text": "시간, 신호등이 바뀌는 박자, 가로수가 잎을 떨구는",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 511.5,
+        "width": 344,
+        "height": 74.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 548.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 548.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 4,
+      "tag": "li",
+      "text": "순서까지 몸이 먼저 알아차린다.",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 586,
+        "width": 344,
+        "height": 52.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 612.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 612.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 5,
+      "tag": "li",
+      "text": "좋은 문장은 읽는 사람의 시간을 조금 늦춘다. 그래서",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 638.5,
+        "width": 344,
+        "height": 74.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 675.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 675.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 6,
+      "tag": "li",
+      "text": "나는 마음에 드는 문단을 만나면 책장을 덮고 한참",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 713,
+        "width": 344,
+        "height": 74.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 750.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 750.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 7,
+      "tag": "li",
+      "text": "창밖을 본다. 늦춰진 시간 속에서 문장은 비로소",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 787.5,
+        "width": 344,
+        "height": 52.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 813.8
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 813.8
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 8,
+      "tag": "li",
+      "text": "내 것이 된다.",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 840,
+        "width": 344,
+        "height": 52.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 866.3
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 866.3
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".qp-lines > li",
+      "index": 9,
+      "tag": "li",
+      "text": "47",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 892.5,
+        "width": 344,
+        "height": 52.5
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-checkbox__label.seed-checkbox__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 918.8
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 918.8
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

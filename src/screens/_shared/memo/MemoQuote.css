@@ -1,0 +1,65 @@
+/* 문장 입력 — 메모 · 문장 구분 · 문장 칸 · 사진 단추 · 내 생각 · 빠른 담기 책 줄 (design-rules 0-14c) */
+.memo-edit__kind.seed-segmented-control__root { display: flex; width: 100%; height: auto; margin-bottom: var(--seed-dimension-x4); }
+.memo-edit__kind .seed-segmented-control__item { flex: 1; min-height: var(--seed-dimension-x12); font-size: var(--seed-font-size-t4); font-weight: var(--seed-font-weight-medium); }
+.memo-edit__kind .seed-segmented-control__item:is(:checked, [data-checked]) { color: var(--seed-color-fg-neutral); font-weight: var(--seed-font-weight-bold); }
+.memo-edit__kind .seed-segmented-control__indicator { background-color: var(--seed-color-bg-layer-default); box-shadow: none; transition-timing-function: var(--seed-timing-function-easing); }
+.memo-edit__book { flex: none; margin-bottom: var(--seed-dimension-x4); }
+.memo-edit__quote-block { flex: none; display: flex; flex-direction: column; gap: var(--seed-dimension-x3); margin-bottom: var(--seed-dimension-x6); }
+.memo-edit__qfield, .memo-edit__tfield { display: flex; flex-direction: column; }
+.memo-edit__qfield .seed-text-input__root { height: auto; min-height: calc(var(--seed-dimension-x16) * 2.5); flex-direction: column; align-items: stretch; gap: 0; }
+.memo-edit__tfield .seed-text-input__root { height: auto; min-height: calc(var(--seed-dimension-x16) * 1.5); flex-direction: column; align-items: stretch; gap: 0; }
+.memo-edit__qinput:is(textarea), .memo-edit__tinput:is(textarea) { width: 100%; min-height: calc(var(--seed-dimension-x16) * 1.5); padding: var(--seed-dimension-x3_5) var(--seed-dimension-x4) var(--seed-dimension-x1); resize: none; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); word-break: keep-all; overflow-wrap: anywhere; }
+.memo-edit__qinput:is(textarea) { min-height: calc(var(--seed-dimension-x16) * 2); }
+.memo-edit__tinput:is(textarea) { min-height: calc(var(--seed-dimension-x16) * 1); }
+/* 글자 수 줄 — 남은 50자 이하 · 한도에 닿았을 때만 자리를 차지한다 */
+.memo-edit__foot--quote[data-empty] { display: none; }
+.memo-edit__photo-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--seed-dimension-x2) var(--seed-dimension-x3); }
+.memo-edit__photo { flex: none; position: relative; gap: var(--seed-dimension-x1_5); white-space: nowrap; }
+.memo-edit__photo::after { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
+.memo-edit__photo .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.memo-edit__photo-note { display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); animation: memo-quote-note var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+.memo-edit__photo-check { display: inline-flex; color: var(--seed-color-fg-neutral-muted); }
+.memo-edit__photo-check .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+@keyframes memo-quote-note { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+/* 저장 비활성 이유 한 줄 — 아래 고정 「저장」 바로 위 */
+.memo-edit__reason { margin: 0; text-align: center; animation: memo-quote-note var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.memo-edit[data-mode="quote"] .memo-edit__where { margin-top: 0; }
+.memo-edit[data-mode="quote"] .memo-edit__upper { flex: none; }
+
+/* 책 고르기 시트 */
+.qbook-sheet__in { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x4) 0 var(--seed-dimension-x2); }
+.qbook-sheet input[type="search"]::-webkit-search-cancel-button, .qbook-sheet input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appearance: none; display: none; }
+.qbook-sheet__title { margin: 0; font-size: var(--seed-font-size-t7); line-height: var(--seed-line-height-t7); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.qbook-sheet__list { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; max-height: calc(var(--seed-dimension-x16) * 5); overflow-y: auto; overscroll-behavior: contain; }
+.qbook-sheet__empty { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x1); padding: var(--seed-dimension-x8) var(--seed-dimension-x4); text-align: center; }
+.qbook-sheet__empty p { margin: 0; word-break: keep-all; text-wrap: balance; }
+
+@media (prefers-reduced-motion: reduce) {
+  .memo-edit__photo-note, .memo-edit__reason { animation: fade var(--seed-duration-d2) both; }
+}
+
+/* 목록 — 칩별 빈 상태 · 칩을 바꾼 뒤 새 목록이 들어오는 모션 (design-rules 0-14e · 0-14g) */
+.memo-filter-empty { display: flex; flex-direction: column; align-items: flex-start; gap: var(--seed-dimension-x1); padding: var(--seed-dimension-x6) 0; animation: memo-quote-note var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.memo-filter-empty p { margin: 0; word-break: keep-all; text-wrap: balance; }
+.memo-filter-empty > button { margin-top: var(--seed-dimension-x3); }
+.memo-cards[data-swap] { animation: memo-kind-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.kind-chips + .memo-draft-row, .kind-chips + .sr-only + .memo-draft-row { margin-top: var(--seed-dimension-x3); }
+.kind-chips + .memo-head, .kind-chips + .sr-only + .memo-head { margin-top: var(--seed-dimension-x1); }
+@keyframes memo-kind-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .memo-filter-empty, .memo-cards[data-swap] { animation: fade var(--seed-duration-d2) both; }
+}
+
+/* 빠른 담기 — 모바일은 전체 화면(feed 변형) · 768~ 가운데 창 (design-rules 0-14c) */
+.quick-dim { display: none; }
+@media (min-width: 768px) {
+  .quick-dim { display: block; position: fixed; inset: 0; z-index: 10; /* z: screen-overlay — design-rules 0-10k */ background: var(--seed-color-bg-overlay); animation: fade var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+  .memo-flow[data-variant][data-quick][data-stage] { inset: auto; top: 50%; left: 50%; width: calc(var(--seed-dimension-x16) * 8.75); height: min(calc(100dvh - var(--seed-dimension-x12)), calc(var(--seed-dimension-x16) * 12)); translate: -50% -50%; border-radius: var(--seed-radius-r5); box-shadow: var(--seed-shadow-s3); animation: quick-win-in var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+  .memo-flow[data-variant][data-quick][data-stage][data-kb] { max-height: 100%; }
+}
+/* 빠른 입구로 연 찍기 창이 앞에 있는 동안 입력 창은 보이지 않는다 — 열림 모션은 보이게 되는 때 처음부터 (design-rules 0-15a · rv-259) */
+.memo-flow[data-variant][data-quick][data-stage][data-photo-front] { visibility: hidden; animation: none; }
+@keyframes quick-win-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x4)) scale(0.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .quick-dim, .memo-flow[data-variant][data-quick][data-stage] { animation: fade var(--seed-duration-d2) both; }
+}

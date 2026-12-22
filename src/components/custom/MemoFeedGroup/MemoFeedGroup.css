@@ -122,3 +122,10 @@
 .mk-text__ellipsis { white-space: pre; }
 /* 한 줄 말줄임 글(챕터 · 책 제목) 안의 강조 글은 칸 모양을 그대로 따른다 */
 .mfg__title .mk-text, .mfg__chapter .mk-text { display: inline; white-space: nowrap; }
+
+/* 문장 줄 — 큰 인용 부호 + 본문 3줄 말줄임 + 내 생각 한 줄 (design-rules 0-14e) */
+.mfg__row[data-quote] { position: relative; padding-inline-start: calc(var(--seed-dimension-x4) + var(--seed-dimension-x6)); }
+.mfg__qmark { position: absolute; inset-inline-start: var(--seed-dimension-x4); top: var(--seed-dimension-x3); display: inline-flex; color: var(--seed-color-palette-gray-400); }
+.mfg__qmark .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.mfg__row[data-quote] .mfg__body { font-weight: var(--seed-font-weight-medium); }
+.mfg__thought { display: block; margin-top: var(--seed-dimension-x1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

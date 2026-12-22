@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-238",
+  "phase": "audit",
+  "screen": "quote-pick",
+  "state": "selected",
+  "overlay": "quote-pick-leave-dialog",
+  "url": "/quote-pick?state=selected",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:db520e91e6785662dd742430471e43d3ab5178ea6b926ebf3c00223ecee62709",
+  "measuredAt": "2026-12-18T07:07:28.006Z",
+  "screenshot": "design/04-build/evidence/rv-238--quote-pick--selected--quote-pick-leave-dialog@mobile--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-pick-leave-dialog]",
+      "index": 0,
+      "tag": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium",
+      "text": "나갈까요? 고른 줄이 사라져요 계속 고르기 나가기",
+      "disabled": false,
+      "rect": {
+        "x": 18.8,
+        "y": 281,
+        "width": 337.5,
+        "height": 250
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_0_-title.seed-content-dialog__title.seed-content-dialog__title--size_medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 24.8,
+            "y": 406
+          },
+          "rgb": "rgb(247, 248, 249)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 14.8,
+            "y": 406
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.06
+      }
+    },
+    {
+      "selector": ".qf__window",
+      "index": 0,
+      "tag": "div.qf__window",
+      "text": "문장 고르기 다시 찍기 줄을 눌러 골라 주세요. 넣은 뒤에도 고칠 수 있",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 812
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.qf-bar__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 406
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 406
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

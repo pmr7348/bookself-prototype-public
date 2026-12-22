@@ -2,7 +2,7 @@
 .state-art { display: block; width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); margin-inline: auto; animation: pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) var(--seed-duration-d3) both; }
 .state-art > svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .success-stage .state-art { width: 100%; height: 100%; }
-.state-art :is(#tab, #lines-done, #line-now, #pencil, #page, #highlight, #frame, #spark, #cloud, #book, #alert, #question, #lens, #barcode, #bubble, #camera, #slash, #trail, #plane, #heart, #ribbon, #sparkles, #book-1, #book-2, #book-3) { transform-box: fill-box; transform-origin: center; }
+.state-art :is(#calendar, #calendar-page, #rest, #tab, #lines-done, #line-now, #pencil, #page, #highlight, #frame, #spark, #cloud, #book, #alert, #question, #lens, #barcode, #bubble, #camera, #slash, #trail, #plane, #heart, #ribbon, #sparkles, #book-1, #book-2, #book-3) { transform-box: fill-box; transform-origin: center; }
 
 /* state--error: #cloud 내려앉음 → #book 자리잡음 → #alert 톡 */
 .state-art[data-art="state--error"] #cloud { animation: sa-cloud var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) var(--seed-duration-d3) both; }
@@ -53,6 +53,15 @@
 .state-art[data-art="memo-edit--quote-coming"] #camera { animation: sa-pop var(--seed-duration-d5) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d2)) both; }
 .state-art[data-art="memo-edit--quote-coming"] #spark { animation: sa-spark var(--seed-duration-d5) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) * 3 + var(--seed-duration-d2) * 3) both; }
 
+/* quote-capture--limit-reached (한 번 · 총 1.2초 안): #camera 살짝 가라앉음 → #calendar 자리잡음 → #calendar-page 넘김 → #rest 쉬는 Zz 떠오름 (motion.md 연출 · 위치 · 투명도만) */
+.state-art[data-art="quote-capture--limit-reached"] #camera { animation: sa-sink var(--seed-duration-d6) var(--seed-timing-function-enter) var(--seed-duration-d3) both; }
+.state-art[data-art="quote-capture--limit-reached"] #calendar { animation: sa-fade var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) + var(--seed-duration-d2)) both; }
+.state-art[data-art="quote-capture--limit-reached"] #calendar-page { transform-origin: 100% 100%; animation: sa-flip var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d3) * 2 + var(--seed-duration-d2)) both; }
+.state-art[data-art="quote-capture--limit-reached"] #rest { animation: sa-rest var(--seed-duration-d6) var(--seed-timing-function-enter) calc(var(--seed-duration-d3) * 3) both; }
+
+@keyframes sa-sink { from { transform: translateY(calc(var(--seed-dimension-x1) * -1)); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes sa-flip { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
+@keyframes sa-rest { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
 @keyframes sa-tab { from { opacity: 0; transform: translateY(var(--seed-dimension-x1_5)); } to { opacity: 1; transform: none; } }
 @keyframes sa-pencil { from { transform: translateX(calc(var(--seed-dimension-x4) * -1)); } to { transform: none; } }
 @keyframes sa-paint { from { opacity: 1; transform: scaleX(0); } to { opacity: 1; transform: scaleX(1); } }
@@ -77,5 +86,5 @@
 @media (prefers-reduced-motion: reduce) {
   .state-art[data-art] :is(#lines-done path, #line-now) { animation: none; }
   .state-art[data-art] { animation: fade var(--seed-duration-d2) both; animation-delay: 0s; }
-  .state-art[data-art] :is(#tab, #lines-done, #line-now, #pencil, #page, #highlight, #frame, #spark, #cloud, #book, #alert, #question, #lens, #barcode, #bubble, #camera, #trail, #plane, #heart, #ribbon, #sparkles, #book-1, #book-2, #book-3), .state-art[data-art] #slash path { animation: none; }
+  .state-art[data-art] :is(#calendar, #calendar-page, #rest, #tab, #lines-done, #line-now, #pencil, #page, #highlight, #frame, #spark, #cloud, #book, #alert, #question, #lens, #barcode, #bubble, #camera, #trail, #plane, #heart, #ribbon, #sparkles, #book-1, #book-2, #book-3), .state-art[data-art] #slash path { animation: none; }
 }

@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-241",
+  "phase": "after",
+  "screen": "memo-edit",
+  "state": "memo-with-hidden-quote",
+  "overlay": "memo-quote-kept-toast",
+  "url": "/memo-edit?state=memo-with-hidden-quote",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:455004494e6490facaba136af6032271403a10f670c012c5bdd75710ee1b5775",
+  "measuredAt": "2026-12-18T07:21:09.968Z",
+  "screenshot": "design/04-build/evidence/rv-241--memo-edit--memo-with-hidden-quote--memo-quote-kept-toast@mobile--after.png",
+  "elements": [
+    {
+      "selector": ".kind-chips",
+      "index": 0,
+      "tag": "div.kind-chips",
+      "text": "전체 문장 메모",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 72,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 96
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 96
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=memo-draft-row]",
+      "index": 0,
+      "tag": "button.memo-draft-row",
+      "text": "쓰던 글 숨겨 둔 문장 한 줄 2026.12.18에 고침",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 132,
+        "width": 343,
+        "height": 76
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 170
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 170
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

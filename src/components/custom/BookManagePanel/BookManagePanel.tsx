@@ -546,6 +546,7 @@ function MemoStageView({ ctl, variant }: { ctl: BookManageCtl; variant: "window"
       variant={variant}
       start={s.mode === "list" ? { stage: "list" } : { stage: "edit", target: draftStore.NEW }}
       editFirst={s.editFirst}
+      restore={s.restore}
       focusMemoId={s.focus}
       onViewSaved={(memoId) => ctl.viewMemo(s.book.id, memoId)}
       onExit={ctl.closeMemo}

@@ -5,6 +5,7 @@ import { api } from "./lib/api";
 import { useSupabase } from "./lib/dataSource";
 import { hasSeenOnboarding, markOnboardingSeen } from "./lib/onboardingSeen";
 import { draftStore } from "./lib/memoDraft";
+import { QUICK_BOOK } from "./lib/quote";
 import { navigate, useRoute } from "./lib/router";
 import AboutScreen from "./screens/about/AboutScreen";
 import BooksScreen from "./screens/books/BooksScreen";
@@ -15,6 +16,8 @@ import LoginScreen from "./screens/login/LoginScreen";
 import MemoEditScreen from "./screens/memo-edit/MemoEditScreen";
 import MemoListScreen from "./screens/memo-list/MemoListScreen";
 import MyScreen from "./screens/my/MyScreen";
+import QuoteCaptureScreen from "./screens/quote-capture/QuoteCaptureScreen";
+import QuotePickScreen from "./screens/quote-pick/QuotePickScreen";
 import OnboardingScreen from "./screens/onboarding/OnboardingScreen";
 import RegisterScreen from "./screens/register/RegisterScreen";
 import SearchScreen from "./screens/search/SearchScreen";
@@ -26,6 +29,8 @@ const SCREENS: Record<string, () => ReactElement> = {
   books: () => <BooksScreen />,
   "memo-list": () => <MemoListScreen />,
   "memo-edit": () => <MemoEditScreen />,
+  "quote-capture": () => <QuoteCaptureScreen />,
+  "quote-pick": () => <QuotePickScreen />,
   search: () => <SearchScreen />,
   register: () => <RegisterScreen />,
   history: () => <HistoryScreen />,
@@ -65,7 +70,7 @@ async function cleanDrafts() {
       if (!draftStore.ofBook(b.id).some((e) => e.target !== draftStore.NEW)) continue;
       targets.set(b.id, new Set((await api.memos(b.id)).map((m) => m.id)));
     }
-    draftStore.cleanup((bookId, target) => ids.has(bookId) && (target === draftStore.NEW || !!targets.get(bookId)?.has(target)));
+    draftStore.cleanup((bookId, target) => bookId === QUICK_BOOK || (ids.has(bookId) && (target === draftStore.NEW || !!targets.get(bookId)?.has(target))));
   } catch {
     draftStore.cleanup(() => true);
   }

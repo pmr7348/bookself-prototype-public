@@ -33,6 +33,8 @@ export type Book = {
   oneLinerUpdatedAt?: string | null;
   /** 이 책에 남긴 메모 개수 — 지금 보이는 것만(사고 싶은 책으로 숨긴 메모는 세지 않는다 · design-rules 1-15) */
   memoCount?: number;
+  /** memoCount 중 문장 개수 */
+  quoteCount?: number;
 };
 
 export type TabId = "reading" | "own" | "borrowed" | "wish";
@@ -89,12 +91,18 @@ export type Memo = {
   writtenAt: string;
   /** 마지막으로 고친 시각(updated_at) — 다른 기기에서 바뀌었는지 가르는 데만 쓴다. 없으면 writtenAt 과 같다 */
   editedAt?: string;
+  /** 기록 종류 — 없으면 메모. 문장(quote)은 body 가 문장 · thought 가 내 생각이다 (design-rules 0-14) */
+  kind?: "memo" | "quote";
+  /** 문장에 붙인 내 생각(선택 · 최대 1,000자) — 문장 종류만 */
+  thought?: string | null;
 };
 
 /** 주소(?state=)로 연 메모 화면이 어느 책 · 어떤 입력으로 시작하는지 — 응답이 정한다 (모의 모드 전용 · 실제 모드는 책 id 를 주소 ?book= 으로 준다) */
 export type MemoContext = {
   bookId: string;
   sort: "recent" | "position";
+  /** 목록을 연 모습의 기록 종류 칩 (없으면 전체) */
+  kind?: "quote" | "memo";
   /** 수정으로 열 메모 id (없으면 새로 쓰기) */
   edit?: string;
   /** 입력이 채워진 채 시작 (타이핑 중 모습) */
@@ -105,6 +113,10 @@ export type MemoContext = {
   keyboard?: boolean;
   /** 열자마자 저장을 한 번 시도한다 (저장 실패 상태가 응답으로 정해진다) */
   autoSave?: boolean;
+  /** 문장 모드로 시작 — 모의 전용. fromPhoto = 사진에서 가져온 글 · hidden = 메모 모드로 열되 보이지 않는 문장 칸에 글이 있다(memo-with-hidden-quote) */
+  quote?: { text: string; thought?: string; fromPhoto?: boolean; hidden?: boolean };
+  /** 빠른 담기 입력 — bookId 가 정해져 있으면 그 책 · null 이면 책 미정. 보관 글은 빠른 담기 보관 칸(draftStore)에 심는다 */
+  quick?: { bookId: string | null };
 };
 
 /** 메모 모아 보기의 한 장 — 메모 + 그 책(표지 · 제목 · 책 관리를 열 때 쓰는 값). 읽기 전 책의 메모는 지난 메모다 (design-rules 1-16 B) */
@@ -116,7 +128,7 @@ export type MemoFeedPage = {
   /** 「그 달부터 받기」로 받은 구간의 위쪽(더 최근) 이어 받기 커서 — 가장 최근 메모에 닿았으면 null/없음 */
   up?: string | null;
   /** 모의 시나리오만 — 이 상태 주소가 열 때 맞춰 둘 화면 모습(스크롤 위치 · 펼친 묶음). 화면은 이 값만 보고 그린다 (books.view.scrolled 와 같은 방식) */
-  start?: { scroll?: "month2" | "expanded-group"; expand?: "long-group"; /** 먼 달 이동을 마친 모습으로 연다 — 그 달(「2025-03」)까지 이어 불러온 뒤 그 달 머리가 맨 위에 선다 (memos-month-jumped) */ jump?: string };
+  start?: { kind?: "quote" | "memo"; scroll?: "month2" | "expanded-group"; expand?: "long-group"; /** 먼 달 이동을 마친 모습으로 연다 — 그 달(「2025-03」)까지 이어 불러온 뒤 그 달 머리가 맨 위에 선다 (memos-month-jumped) */ jump?: string };
 };
 
 /** 메모 찾기 한 쪽 — 최근 쓴 순 · total = 서버가 센 찾은 메모 수 (design-rules 0-10c · 0-10d) */
@@ -127,3 +139,15 @@ export type MonthRow = { key: string; year: number; month: number; count: number
 export type MemoSearchContext = { open?: boolean; query?: string; keyboard?: boolean; recent?: string[] };
 /** 측정 이벤트 종류 — 검색어 내용은 수집하지 않는다 (screens.json history.purpose (8)) */
 export type MemoEventKind = "quote_coming_tap" | "edit_open" | "search_open" | "search_query" | "search_result_tap" | "month_open" | "month_pick" | "memo_first_hint_shown" | "memo_first_hint_closed" | "memo_first_after_hint";
+
+// ── 문장 수집 (design-rules 0-14) ─────────────────────────────
+
+/** 글자 인식 결과의 한 줄 — top · height 는 사진 높이에 대한 비율(0~1) · confidence 는 서버(quote-ocr)가 준 인식 확신도(0~1 · 소수 둘째 자리 · 없으면 1) */
+export type QuoteLine = { id: string; text: string; top: number; height: number; confidence?: number };
+/**
+ * 사진 글자 읽기 응답 — lines 가 비면 「글자를 못 찾음」. 항목(lines)은 서버가 돌려준 문단 단위 조각이고, 문장 나누기 · 흐림 · 쪽 머리말 판정은 앱이 한다 (lib/quoteJudge.ts).
+ * 아래 모의 전용 값은 주소(?state=)로 연 줄 고르기 화면의 시작 모습만 정한다: preselect = 이미 고른 본문 문장 번호(읽은 순서 · 0부터) · existing = 문장 칸에 이미 있는 글 · held = 빠른 담기 보관 글 첫 줄 · faintOpen = 흐리게 읽힌 조각 묶음을 펼친 채 시작 · headerOpen = 쪽 머리말 묶음을 펼친 채 시작
+ */
+export type QuoteOcrResponse = { lines: QuoteLine[]; preselect?: number[]; existing?: string; held?: string; faintOpen?: boolean; headerOpen?: boolean };
+/** 사진 인식 사용 정보 — limitReached: 이번 달 한도를 다 씀 · firstUse: 이 계정 · 기기에서 아직 사진을 보낸 적 없음 · camera: 모의 전용(권한 거부 모습) */
+export type QuoteUsage = { limitReached: boolean; firstUse: boolean; camera?: "ready" | "denied"; afterSend?: boolean };

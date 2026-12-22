@@ -2,6 +2,7 @@ import { delay, http, HttpResponse, type RequestHandler } from "msw";
 import { countMonths, matchesAll, monthKeyOf, termsOf } from "../lib/memoSearch";
 import type { Book, FeedMemo, HistoryYear, Memo, MemoFeedPage, MemoSearchContext, Ownership } from "../lib/types";
 import { isEbookReadNotOwnedConflict, normalizeOneLiner, shelfCountsOf, shelfPriceOf } from "../lib/labels";
+import { quoteOcrDefault, quoteUsageOk } from "./quoteMocks";
 import { catalog, db, emptyAccount, findCatalog, KAKAO_OWNED, today, yes24Url } from "./data/db";
 
 const json = (data: unknown, init?: ResponseInit) => HttpResponse.json(data as Record<string, unknown>, init);
@@ -17,7 +18,10 @@ const visibleMemos = (bookId: string) => {
   return b && b.ownership !== "wish" ? db.memos.filter((m) => m.bookId === bookId) : [];
 };
 /** 책 응답에 메모 개수를 얹는다 */
-export const withMemo = (b: Book): Book => ({ ...b, memoCount: visibleMemos(b.id).length });
+export const withMemo = (b: Book): Book => {
+  const list = visibleMemos(b.id);
+  return { ...b, memoCount: list.length, quoteCount: list.filter((m) => m.kind === "quote").length };
+};
 const MEMO_MAX_SERVER = 2000;
 /** 서버가 챕터를 받는 모양 — 앞뒤 공백 없음 · 빈 글은 null · 줄바꿈 없음 · 넉넉한 상한 80(화면은 20) · 어긋나면 false (DB 제약 book_notes_chapter_shape 와 같다) */
 const serverChapter = (c: string | null | undefined): string | null | false => {
@@ -35,12 +39,20 @@ export const memosPending = http.get("/api/books/:id/memos", async () => {
 });
 export const memosError = http.get("/api/books/:id/memos", fail);
 const memoCreate = http.post("/api/books/:id/memos", async ({ params, request }) => {
-  const { body, chapter, page } = (await request.json()) as { body: string; chapter?: string | null; page: number | null };
+  const { body, chapter, page, kind, thought } = (await request.json()) as { body: string; chapter?: string | null; page: number | null; kind?: "memo" | "quote"; thought?: string | null };
   const text = body.trim();
   const ch = serverChapter(chapter);
   if (!text || text.length > MEMO_MAX_SERVER || ch === false) return new HttpResponse(null, { status: 422 });
   const bookId = String(params.id);
-  const memo: Memo = { id: `m-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}`, bookId, body: text, chapter: ch, page: page ?? null, writtenAt: memoNow() };
+  const memo: Memo = {
+    id: `${kind === "quote" ? "q" : "m"}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}`,
+    bookId,
+    body: text,
+    chapter: ch,
+    page: page ?? null,
+    writtenAt: memoNow(),
+    ...(kind === "quote" ? { kind: "quote" as const, thought: thought?.trim() || null } : {}),
+  };
   db.memos = [...db.memos, memo];
   return json({ memo });
 });
@@ -48,13 +60,13 @@ const memoCreate = http.post("/api/books/:id/memos", async ({ params, request })
 export const memoCreateError = http.post("/api/books/:id/memos", fail);
 export const memoUpdateError = http.patch("/api/memos/:id", fail);
 const memoUpdate = http.patch("/api/memos/:id", async ({ params, request }) => {
-  const patch = (await request.json()) as { body?: string; chapter?: string | null; page?: number | null };
+  const patch = (await request.json()) as { body?: string; chapter?: string | null; page?: number | null; thought?: string | null };
   const cur = db.memos.find((m) => m.id === String(params.id));
   // 다른 기기에서 지워진 메모 — 화면이 충돌 처리(새 메모로 저장)로 보낸다
   if (!cur) return new HttpResponse(null, { status: 404 });
   const ch = "chapter" in patch ? serverChapter(patch.chapter) : undefined;
   if (ch === false) return new HttpResponse(null, { status: 422 });
-  const next: Memo = { ...cur, ...("body" in patch ? { body: String(patch.body).trim() } : {}), ...(ch !== undefined ? { chapter: ch } : {}), ...("page" in patch ? { page: patch.page ?? null } : {}), editedAt: memoNow() };
+  const next: Memo = { ...cur, ...("body" in patch ? { body: String(patch.body).trim() } : {}), ...(ch !== undefined ? { chapter: ch } : {}), ...("page" in patch ? { page: patch.page ?? null } : {}), ...("thought" in patch ? { thought: patch.thought?.trim() || null } : {}), editedAt: memoNow() };
   db.memos = db.memos.map((m) => (m.id === cur.id ? next : m));
   return json({ memo: next });
 });
@@ -107,6 +119,8 @@ const feedCursor = (request: Request) => new URL(request.url).searchParams.get("
 export const memoFeedOk = http.get(feedUrl, ({ request }) => (db.session ? json(feedPage(feedCursor(request), FEED_PAGE)) : unauthorized()));
 /** 두 번째 월 구간 안으로 스크롤한 모습으로 연다 (memos-scrolled) */
 export const memoFeedScrolled = http.get(feedUrl, ({ request }) => (db.session ? json(feedPage(feedCursor(request), FEED_PAGE, { scroll: "month2" })) : unauthorized()));
+/** 기록 종류 칩을 고른 모습으로 연다 (memos-filter-quote · memos-filter-memo · 칩별 빈 상태) */
+export const memoFeedKind = (kind: "quote" | "memo") => http.get(feedUrl, ({ request }) => (db.session ? json(feedPage(feedCursor(request), FEED_PAGE, { kind })) : unauthorized()));
 /** 5개 이상 묶음을 펼친(「접기」로 바뀐) 모습으로 연다 (memos-group-expanded) */
 export const memoFeedExpanded = http.get(feedUrl, ({ request }) => (db.session ? json(feedPage(feedCursor(request), FEED_PAGE, { expand: "long-group", scroll: "expanded-group" })) : unauthorized()));
 export const memoFeedPending = http.get(feedUrl, async () => {
@@ -147,7 +161,7 @@ const searchUrl = "/api/memos/search";
 const monthsUrl = "/api/memos/months";
 const searchItems = (q: string): FeedMemo[] => {
   const terms = termsOf(q);
-  return feedItems().filter((m) => matchesAll({ body: m.body, chapter: m.chapter, bookTitle: m.book.title }, terms));
+  return feedItems().filter((m) => matchesAll({ body: m.thought ? `${m.body} ${m.thought}` : m.body, chapter: m.chapter, bookTitle: m.book.title }, terms));
 };
 const searchPage = (q: string, cursor: string | null): { items: FeedMemo[]; next: string | null; up: string | null; total: number } => {
   const all = searchItems(q);
@@ -165,7 +179,9 @@ export const memoSearchError = http.get(searchUrl, fail);
 export const memoMonthsOk = http.get(monthsUrl, ({ request }) => {
   if (!db.session) return unauthorized();
   const q = qOf(request);
-  const items = q ? searchItems(q) : feedItems();
+  const kind = new URL(request.url).searchParams.get("kind");
+  const base = q ? searchItems(q) : feedItems();
+  const items = kind ? base.filter((m) => (kind === "quote") === (m.kind === "quote")) : base;
   return json({ months: countMonths(items.map((m) => m.writtenAt)) });
 });
 export const memoMonthsPending = http.get(monthsUrl, async () => {
@@ -541,6 +557,8 @@ export const documentsOk = http.get("/api/documents", () => json({ effective: to
 
 /** 모든 화면이 공통으로 쓰는 기본 응답 (상태별 응답은 scenarios.ts) */
 export const handlers: RequestHandler[] = [
+  quoteUsageOk,
+  quoteOcrDefault,
   libraryOk,
   shelfOk,
   viewPut,

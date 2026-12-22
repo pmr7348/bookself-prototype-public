@@ -94,3 +94,12 @@
   .books__panel { animation-name: fade; }
   .books__panel { animation-name: fade, panel-fade; }
 }
+
+/* 빠른 입구 — 「지금 읽는 중」 묶음 맨 위 한 줄 · 보조 위계의 윤곽 알약 (design-rules 0-14f) */
+.books__quick { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: var(--seed-dimension-x2) var(--seed-dimension-x3); padding: var(--seed-dimension-x3) 0 var(--seed-dimension-x2); animation: fade-up var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.reading-comp + .books__quick { padding-top: 0; }
+.books__quick-btn { flex: none; position: relative; gap: var(--seed-dimension-x1_5); border-radius: var(--seed-radius-full); white-space: nowrap; }
+.books__quick-btn::after { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
+.books__quick-btn .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.books__quick-resume { flex: none; min-width: 0; }
+@media (prefers-reduced-motion: reduce) { .books__quick { animation: fade var(--seed-duration-d2) both; } }

@@ -1,7 +1,7 @@
 import { useEffect, type RefObject } from "react";
 
-/** 토스트 · 스낵바는 연출 위에서도 조작을 막지 않는다 (design-rules 0-10k ② · 1-6) */
-const KEEP = ".toast-ghost, [class*='snackbar']";
+/** 토스트 · 스낵바는 연출 위에서도 조작을 막지 않는다 (design-rules 0-10k ② · 1-6) · 문장 찍기 · 고르기 창 층(.qwl)은 늘 맨 위라 아래 틀이 막지 않는다 — 「자세히」에서 돌아와 한꺼번에 그려질 때도 (0-15a) */
+const KEEP = ".toast-ghost, [class*='snackbar'], .qwl";
 
 /**
  * 화면 전체를 덮는 오버레이(첫 등록 성공 연출 · 일괄 완료 · 메모 전체 화면)가 떠 있는 동안 그 뒤 본문 · 하단 탭바(사이드바)를 inert 로 둔다 —

@@ -5,7 +5,7 @@ import { useSupabase } from "./dataSource";
 import { navigate } from "./router";
 import { recentSearches } from "./searchRecent";
 import { hintStore, HINT_AFTER_MS } from "./memoHint";
-import type { AuthSession, Book, BulkResult, Memo, MemoContext, MemoEventKind, MemoFeedPage, MemoSearchContext, MemoSearchPage, MonthRow, ExternalSearchResponse, FilterId, HistoryResponse, LibraryResponse, Me, Ownership, RegisterSession, ShelfCounts, TabId } from "./types";
+import type { AuthSession, Book, BulkResult, Memo, MemoContext, MemoEventKind, MemoFeedPage, MemoSearchContext, MemoSearchPage, MonthRow, ExternalSearchResponse, FilterId, QuoteOcrResponse, QuoteUsage, HistoryResponse, LibraryResponse, Me, Ownership, RegisterSession, ShelfCounts, TabId } from "./types";
 
 /** 세션이 없으면(로그아웃 · 탈퇴 뒤) 로그인으로 돌려보낸다 — 보호된 화면이 남지 않게 (ft-07) */
 function unauthorized() {
@@ -70,8 +70,8 @@ export const api = {
 
   // ── 메모 (design-rules 1-15) — 저장은 바꾼 메모 · 바뀐 칸만 보낸다(CR-03) ──
   memos: (bookId: string) => (useSupabase ? dataReal.memos(bookId) : call<{ memos: Memo[] }>(`/api/books/${bookId}/memos`).then((r) => r.memos)),
-  createMemo: (bookId: string, text: string, chapter: string | null, page: number | null) =>
-    (useSupabase ? dataReal.createMemo(bookId, text, chapter, page) : call<{ memo: Memo }>(`/api/books/${bookId}/memos`, { method: "POST", ...body({ body: text, chapter, page }) }).then((r) => r.memo)).then((m) => {
+  createMemo: (bookId: string, text: string, chapter: string | null, page: number | null, extra?: { kind?: "memo" | "quote"; thought?: string | null }) =>
+    (useSupabase ? dataReal.createMemo(bookId, text, chapter, page, extra) : call<{ memo: Memo }>(`/api/books/${bookId}/memos`, { method: "POST", ...body({ body: text, chapter, page, ...extra }) }).then((r) => r.memo)).then((m) => {
       // 안내를 본 계정의 첫 메모 저장(본 뒤 7일 안) — 안내 → 첫 메모 전환 측정(내용 없음)
       void api.memoFirstAfterHint();
       return m;
@@ -89,7 +89,7 @@ export const api = {
     void api.memoEvent("memo_first_after_hint");
   },
   /** 바뀐 칸만 보낸다. 원래 메모가 없으면(다른 기기에서 지워짐) ApiError 404 */
-  updateMemo: (id: string, patch: { body?: string; chapter?: string | null; page?: number | null }) =>
+  updateMemo: (id: string, patch: { body?: string; chapter?: string | null; page?: number | null; thought?: string | null }) =>
     useSupabase ? dataReal.updateMemo(id, patch) : call<{ memo: Memo }>(`/api/memos/${id}`, { method: "PATCH", ...body(patch) }).then((r) => r.memo),
   deleteMemo: (id: string) => (useSupabase ? dataReal.deleteMemo(id) : call<void>(`/api/memos/${id}`, { method: "DELETE" })),
   restoreMemo: (memo: Memo) => (useSupabase ? dataReal.restoreMemo(memo) : call<{ memo: Memo }>("/api/memos/restore", { method: "POST", ...body(memo) }).then((r) => r.memo)),
@@ -99,13 +99,19 @@ export const api = {
   memoSearch: (q: string, cursor: string | null, signal?: AbortSignal) =>
     useSupabase ? dataReal.memoSearch(q, cursor) : call<MemoSearchPage>(`/api/memos/search?q=${encodeURIComponent(q)}${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ""}`, { signal }),
   /** 메모가 있는 달 목록(최근 달부터 · 개수) — q 가 있으면 그 검색 결과가 있는 달만 */
-  memoMonths: (q?: string) => (useSupabase ? dataReal.memoMonths(q) : call<{ months: MonthRow[] }>(`/api/memos/months${q ? `?q=${encodeURIComponent(q)}` : ""}`).then((r) => r.months)),
+  memoMonths: (q?: string, kind?: "quote" | "memo") => (useSupabase ? dataReal.memoMonths(q, kind) : call<{ months: MonthRow[] }>(`/api/memos/months${q || kind ? `?${[q ? `q=${encodeURIComponent(q)}` : "", kind ? `kind=${kind}` : ""].filter(Boolean).join("&")}` : ""}`).then((r) => r.months)),
   /** 모의 전용 — 주소 ?state= 로 연 메모 찾기의 시작 모습. 실제 모드는 늘 빈 값 */
   memoSearchContext: (): Promise<MemoSearchContext> => (useSupabase ? Promise.resolve({}) : call<MemoSearchContext>("/api/memo-search-context").catch(() => ({}))),
   /** 주소 ?state= 로 연 메모 화면의 시작 책 · 입력 (모의) */
   memoContext: () => call<MemoContext>("/api/memo-context"),
   /** 측정 — 문장 준비 중 누름 · 메모 입력 화면 열기 (글 내용 없음 · 실패해도 화면은 모른다) */
   memoEvent: (kind: MemoEventKind) => (useSupabase ? dataReal.memoEvent(kind) : call<void>("/api/memo-events", { method: "POST", ...body({ kind }) })).catch(() => undefined),
+
+  // ── 문장 수집 (design-rules 0-14) — 사진은 저장하지 않는다 · 실제 모드는 서버 함수(quote-ocr)가 글자 읽기 · 월 사용량을 맡는다 ──
+  /** 이번 달 사진 인식 몫 · 처음 사진 보내기 여부 — 입력을 열 때 한 번 받아 둔다 */
+  quoteUsage: () => (useSupabase ? dataReal.quoteUsage() : call<QuoteUsage>("/api/quote/usage")),
+  /** 사진 한 장의 글자 읽기 — 다시 시도도 한 장으로 센다. 한도를 다 쓰면 ApiError 429 */
+  quoteOcr: (photo: Blob | null, signal?: AbortSignal) => (useSupabase && photo ? dataReal.quoteOcr(photo, signal) : call<QuoteOcrResponse>("/api/quote/ocr", { method: "POST", signal })),
 
   /** 측정 — 설문 입구 누름(종류 survey_entry_tap · 누른 화면). 기다리지 않고 보내며 실패해도 사용자에게 알리지 않는다 (design-rules 0-12a) */
   surveyEntryTap: (screen: "my" | "feedback") => (useSupabase ? dataReal.appEvent("survey_entry_tap", screen) : call<void>("/api/app-events", { method: "POST", ...body({ kind: "survey_entry_tap", screen }) })).catch(() => undefined),

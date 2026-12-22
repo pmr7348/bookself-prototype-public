@@ -1,0 +1,13 @@
+/* 글자를 읽은 사진 + 고른 줄 띠 (design-rules 0-14b · vis-20) */
+.quote-strip { position: relative; overflow: hidden; box-sizing: border-box; border-radius: var(--seed-radius-r3); background: var(--seed-color-bg-layer-basement); box-shadow: inset 0 0 0 1px var(--seed-color-stroke-neutral-muted); }
+.quote-strip[data-dim] .quote-strip__sheet { opacity: 0.6; }
+.quote-strip__sheet { position: relative; transition: transform var(--seed-duration-d6) var(--seed-timing-function-easing); }
+.quote-strip__img { display: block; width: 100%; height: auto; user-select: none; }
+.quote-strip__band { position: absolute; inset-inline: 0; background: var(--seed-color-bg-neutral-inverted); opacity: 0; transition: opacity var(--seed-duration-d4) var(--seed-timing-function-enter); pointer-events: none; }
+.quote-strip__band[data-level="1"] { opacity: 0.08; }
+.quote-strip__band[data-level="2"] { opacity: 0.16; }
+:root[data-instant] .quote-strip__sheet, :root[data-instant] .quote-strip__band { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .quote-strip__sheet { transition: none; }
+  .quote-strip__band { transition-duration: var(--seed-duration-d2); }
+}

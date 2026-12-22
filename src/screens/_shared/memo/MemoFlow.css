@@ -123,18 +123,9 @@
 .memo-edit__clear::after { content: ""; position: absolute; inset-inline: calc(var(--seed-dimension-x2) * -1); top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
 .memo-edit__clear:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); border-radius: var(--seed-radius-r1); }
 
-/* 글 종류 줄 — 높이 x10 · 왼쪽 「문장」 버튼 · 오른쪽 「메모」 표시 (E2 ⑤) · 키보드 위에서 접히면 사라진다 */
-.memo-edit__kind { flex: none; display: flex; align-items: center; justify-content: flex-start; gap: var(--seed-dimension-x2); height: var(--seed-dimension-x10); margin-bottom: var(--seed-dimension-x6); }
+/* 글 종류 구분(SEED SegmentedControl) — 모양은 MemoQuote.css · 키보드 위에서 접히면 사라진다 */
 .memo-edit[data-fold="3"] .memo-edit__kind { display: none; }
 .memo-edit:is([data-fold="2"], [data-fold="3"]) .memo-edit__note-slot { display: none; }
-.memo-edit__quote { position: relative; flex: none; gap: var(--seed-dimension-x1_5); white-space: nowrap; }
-.memo-edit__quote::after { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
-/* 「메모」 표시 — 옅은 면(진한 면 폐기) · 「문장」 버튼과 같은 단: 높이 x10 · 글 t4 bold · 모서리 r2 · 누르는 요소가 아니다 — 화면의 가장 강한 하나는 저장 (E2 ⑤ · law:폰 레스토르프 효과) */
-.memo-edit__memo-mark {
-  flex: none; display: inline-flex; align-items: center; box-sizing: border-box; height: var(--seed-dimension-x10); padding: 0 var(--seed-dimension-x4); border-radius: var(--seed-radius-r2);
-  background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-bold); white-space: nowrap;
-  pointer-events: none; user-select: none;
-}
 
 /* 챕터 · 쪽수 두 칸 모두 입력 글 왼쪽 정렬 (md-17) */
 /* 위치 줄 — 챕터 칸(남는 폭) + 쪽수 칸(104 고정) 한 줄 · 보조 줄 · 칩 줄이 한 묶음 (E2 ② ③ ④) */
@@ -170,7 +161,7 @@
 .memo-edit__field { flex: 1 1 auto; display: flex; flex-direction: column; margin-top: var(--seed-dimension-x6); min-height: calc(var(--seed-line-height-t5) * 4 + var(--seed-dimension-x3_5) + var(--seed-dimension-x1) + var(--seed-line-height-t3) + var(--seed-dimension-x3)); }
 .memo-edit[data-chips] .memo-edit__field { margin-top: var(--seed-dimension-x5); }
 /* 키보드가 열려 본문 칸이 4줄(136)에 못 미치는 동안만 묶음 사이 24 → 16 (즉시 · design-rules 1-15 E2 ① 높이 예산) */
-.memo-edit[data-tight] .memo-edit__banner, .memo-edit[data-tight] .memo-edit__kind { margin-bottom: var(--seed-dimension-x4); }
+.memo-edit[data-tight] .memo-edit__banner { margin-bottom: var(--seed-dimension-x4); }
 .memo-edit[data-tight] .memo-edit__field { margin-top: var(--seed-dimension-x4); }
 .memo-flow[data-kb] .memo-edit__field { min-height: calc(var(--seed-line-height-t5) * 3 + var(--seed-dimension-x3_5) + var(--seed-dimension-x1) + var(--seed-line-height-t3) + var(--seed-dimension-x3)); }
 .memo-edit__field .seed-text-input__root { flex: 1; height: auto; min-height: 0; flex-direction: column; align-items: stretch; gap: 0; }
@@ -189,13 +180,6 @@
 .memo-edit__delete .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
 .memo-flow__bar > button[data-saving] { pointer-events: none; }
 .memo-flow__bar > button { gap: var(--seed-dimension-x2); }
-
-/* 문장 준비 중 안내 창 */
-.memo-quote { text-align: center; }
-.memo-quote .state-art { margin-bottom: var(--seed-dimension-x4); }
-.memo-quote [class*="content-dialog__description"], .memo-quote p { word-break: keep-all; text-wrap: balance; }
-.memo-quote [class*="content-dialog__footer"] { margin-top: 0; }
-.memo-quote [class*="content-dialog__footer"] > button { width: 100%; }
 
 @media (prefers-reduced-motion: reduce) {
   .memo-flow[data-variant="window"][data-enter], .memo-flow[data-variant="window"][data-leaving], .memo-flow[data-variant="feed"][data-enter], .memo-flow[data-variant="feed"][data-leaving] { animation: fade var(--seed-duration-d2) both; }

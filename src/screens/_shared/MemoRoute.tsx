@@ -4,7 +4,8 @@ import { MemoFlow } from "./memo/MemoFlow";
 import { useBookManage } from "./useBookManage";
 import { api } from "../../lib/api";
 import { useSupabase } from "../../lib/dataSource";
-import { backOr, useRoute } from "../../lib/router";
+import { backOr, navigate, useRoute } from "../../lib/router";
+import { QuickQuote } from "./memo/QuickQuote";
 import { draftStore } from "../../lib/memoDraft";
 import type { Book, MemoContext } from "../../lib/types";
 
@@ -22,7 +23,8 @@ export default function MemoRoute({ stage }: { stage: "list" | "edit" }) {
     void (async () => {
       const ctx: MemoContext = useSupabase ? { bookId: route.search.get("book") ?? "", sort: "recent" } : await api.memoContext();
       const lib = await api.library();
-      const book = lib.books.find((b) => b.id === ctx.bookId);
+      const want = route.search.get("book") ?? ctx.bookId;
+      const book = lib.books.find((b) => b.id === want) ?? lib.books[0];
       if (live && book) setReady({ book, ctx });
     })().catch(() => {});
     return () => {
@@ -31,12 +33,16 @@ export default function MemoRoute({ stage }: { stage: "list" | "edit" }) {
   }, []);
   if (!ready) return null;
   const { book, ctx } = ready;
+  // 빠른 담기 — 책을 거치지 않는 문장 입력 (책은 입력 안에서 고른다)
+  if (stage === "edit" && ctx.quick)
+    return <QuickQuote variant="screen" ctx={ctx} onExit={() => backOr("/books")} onResume={() => navigate("/books?view=reading&quick=1")} onViewSaved={(b, memoId) => navigate(`/memo-list?book=${b.id}&focus=${memoId}`)} />;
   const target = stage === "edit" ? (ctx.edit ?? draftStore.NEW) : draftStore.NEW;
   return (
     <>
       <MemoFlow
         book={book}
         variant="screen"
+        focusMemoId={stage === "list" ? (route.search.get("focus") ?? undefined) : undefined}
         start={stage === "edit" ? { stage: "edit", target } : { stage: "list" }}
         ctx={stage === "edit" ? ctx : { ...ctx, edit: undefined, prefill: undefined, autoSave: undefined }}
         onExit={() => backOr("/books")}

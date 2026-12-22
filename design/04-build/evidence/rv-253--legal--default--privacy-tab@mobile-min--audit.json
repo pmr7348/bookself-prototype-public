@@ -1,0 +1,426 @@
+{
+  "tool": "measure",
+  "tag": "rv-253",
+  "phase": "audit",
+  "screen": "legal",
+  "state": "default",
+  "overlay": "privacy-tab",
+  "url": "/legal?state=default",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0faff9eb9914916439df54604f3af8b5d0475fc92f7fedfbd3c2db2147a0a555",
+  "measuredAt": "2026-12-21T03:54:47.022Z",
+  "screenshot": "design/04-build/evidence/rv-253--legal--default--privacy-tab@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": ".sub-bar",
+      "index": 0,
+      "tag": "div.sticky-head.sub-bar",
+      "text": "이용약관 · 개인정보 처리방침",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 28
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "#privacy-5 h2",
+      "index": 0,
+      "tag": "h2.seed-text.seed-text--textStyle_t5Bold",
+      "text": "5. 외부 제공",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": -288,
+        "width": 328,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": -277
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": -277
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "#privacy-5 > p",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_articleBody",
+      "text": "서비스는 이용자의 동의 없이 개인정보를 외부에 제공하지 않습니다. 책을 ",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": -258,
+        "width": 328,
+        "height": 264
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_articleBody",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": -126
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": -126
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "#privacy-5 > p",
+      "index": 1,
+      "tag": "p.seed-text.seed-text--textStyle_articleBody",
+      "text": "문장 사진에서 글자를 읽을 때는 이용자가 찍거나 고른 사진만 Google",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 14,
+        "width": 328,
+        "height": 288
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_articleBody",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 158
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 158
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=privacy-5-quote-body]",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_articleBody",
+      "text": "문장 사진에서 글자를 읽을 때는 이용자가 찍거나 고른 사진만 Google",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 14,
+        "width": 328,
+        "height": 288
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_articleBody",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 158
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 158
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "#privacy-1 > p",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_articleBody",
+      "text": "서비스는 연동 계정의 종류, 닉네임, 프로필 사진, 약관 동의 기록, 이",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": -1058,
+        "width": 328,
+        "height": 240
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_articleBody",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": -938
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": -938
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "#privacy-1 > p",
+      "index": 1,
+      "tag": "p.seed-text.seed-text--textStyle_articleBody",
+      "text": "문장 담기에서 이용자가 저장한 문장과 [내 생각]은 메모처럼 서재 기록으",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": -810,
+        "width": 328,
+        "height": 72
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_articleBody",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": -774
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": -774
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=privacy-1-quote-body]",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_articleBody",
+      "text": "문장 담기에서 이용자가 저장한 문장과 [내 생각]은 메모처럼 서재 기록으",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": -810,
+        "width": 328,
+        "height": 72
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_articleBody",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": -774
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": -774
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "#privacy-4 > p",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_articleBody",
+      "text": "회원탈퇴 시 수집한 정보와 서재 기록을 지체 없이 삭제합니다. 책의 상태",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": -432,
+        "width": 328,
+        "height": 120
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_articleBody",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": -372
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": -372
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

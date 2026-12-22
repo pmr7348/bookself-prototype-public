@@ -1,0 +1,12 @@
+/* 문장 찍기 · 고르기 창 층 (design-rules 0-15a) — body 바로 아래 포털 루트 하나 */
+.qwl { position: fixed; inset: 0; z-index: 3; /* z: quote-window — design-rules 0-10k · 0-15a */ }
+.qwl:focus { outline: none; }
+.qwl__scrim { position: absolute; inset: 0; background: var(--seed-color-bg-overlay); animation: qwl-dim var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.qwl[data-closing] .qwl__scrim { animation: qwl-dim-out var(--seed-duration-d5) var(--seed-timing-function-exit) both; }
+@keyframes qwl-dim { from { opacity: 0; } to { opacity: 1; } }
+@keyframes qwl-dim-out { from { opacity: 1; } to { opacity: 0; } }
+:root[data-instant] .qwl__scrim { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .qwl__scrim { animation: qwl-dim var(--seed-duration-d2) both; }
+  .qwl[data-closing] .qwl__scrim { animation: qwl-dim-out var(--seed-duration-d2) both; }
+}

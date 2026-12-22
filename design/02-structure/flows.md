@@ -201,13 +201,11 @@
 | 4 | memo-list | default | (분기 · 다른 메모 열기) 새 메모 보관 글이 있는 책에서 다른 메모 카드를 누르면 그 메모만 열린다 — 대상마다 칸이 달라 서로 덮지 않고 알림도 없다. 새 메모 보관 글이 있는 책에서 「메모 쓰기」를 누르면 새 칸을 또 만들지 않고 같은 보관 글이 열린다(비우려면 「지우기」) | memo-edit |
 | 5 | memo-edit | draft-conflict | (분기) 고치던 메모가 그 사이 다른 기기에서 바뀌었거나 지워졌으면 보관 글로 덮어쓰지 않고 인라인 한 줄로 알린 뒤 저장 버튼이 「새 메모로 저장」이 된다. 누르면 새 메모로 저장되고(그 보관 글은 지워짐) 목록으로 돌아간다 | memo-list |
 
-## F5f · 「문장」 준비 중 안내 (prd: 메모 규칙 「문장 수집 준비 중 안내」 · 수요 측정 / 사용자 결정 2026-11-26)
-> 「문장」은 흐리게 막지 않고 누를 수 있다. 누를 때마다 · 입력 화면을 열 때마다 기록한다(화면에는 보이지 않음). 캡처 · 겹침: memo-quote-coming-dialog.
+## F5f · ~~「문장」 준비 중 안내~~ → 제거됨 (prd: 문장 수집 2-2b · 사용자 결정 2026-12-17)
+> 2026-12-17 부터 「문장」은 열린다. 「준비 중」 표시와 안내 창(memo-quote-coming-dialog · memo-quote-dialog-write)은 계약에서 뺐고(memo-edit.default 의 겹침 화면 삭제) 누름 측정도 멈춘다. 이 자리의 길은 아래 F9a · F9b 가 이어받는다.
 | 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
 |---|---|---|---|---|
-| 1 | memo-edit | default | 입력 위쪽 「메모 · 문장」 구분(2026-11-30 부터 「메모」가 앞 · MU-08)에서 뒤쪽 「준비 중」 글자가 붙은 「문장」(memo-kind-quote)을 누른다(읽어 주는 이름 「문장, 준비 중」). 선택은 「메모」에 그대로 있다 | memo-edit |
-| 2 | memo-edit | default | 안내 창(memo-quote-coming-dialog)이 뜬다 — 그림 · 제목 · 설명 · 버튼 하나. 출시 날짜 · 알림 약속은 없다. 「메모 쓰기」(memo-quote-dialog-write)를 누르면 창이 닫히고 본문 칸으로 포커스가 간다(바깥 · Esc · 뒤로로 닫아도 같음) | memo-edit |
-| 3 | memo-edit | typing | 쓰던 글이 그대로 있는 채로 이어 쓰고 저장한다 | memo-list |
+| 1 | memo-edit | default | 입력 위쪽 「메모 · 문장」 구분에서 「문장」(memo-kind-quote)을 누르면 안내 창 없이 같은 화면이 문장 모드로 바뀐다(쓰던 메모 글은 그대로 보관) → F9a · F9b | memo-edit |
 
 ## F5g · 상태가 바뀔 때 메모는 (prd: 메모 규칙 「상태가 바뀔 때」 / 사용자 결정 2026-11-26)
 > 캡처 · 겹침: book-manage-sheet-memo-row · book-manage-sheet-memo-row-empty · book-manage-sheet-past-memos · wish-undo-toast-memos · return-dialog-memos · delete-confirm-memos.
@@ -455,3 +453,150 @@
 | my | 지나감 · 안 내려옴 — main-topbar · 프로필 · 요약 | 없음 | 없음 | 맨 위로(스크롤 있을 때만) | 짧아 스크롤이 없으면 하단 바는 늘 보임 · 별도 상태 없음 |
 
 - 근거: 사용자 결정 2026-12-05(스크롤 내비게이션 가안 + 세부 기준 위임) · law:점진적 공개(훑는 동안 내비와 머리를 덜어 목록 영역을 넓힘) · usability:단축성(위로 한 번 올리면 하단 바로 돌아가고 지금 탭 다시 누르기로 맨 위) · law:피츠의 법칙(맨 위 · 맨 아래 · 위로 올림에서 하단 바가 손 닿는 자리로 돌아옴) · usability:오류회복성(입력 중 · 시트 중 고정으로 의도치 않은 바 이동 방지 · 아래 고정 행동 막대가 사라지지 않음) · usability:단축성(히스토리 머리 고정 — 등록 기록 · 메모 전환 스위치를 스크롤 위치와 상관없이 누름 · 사용자 결정 2026-12-05 정정) · usability:일관성(히스토리 머리 고정을 모바일 · 태블릿 모두 같은 뜻으로 · 안내 줄 고정 해제 · 지금 탭 다시 누르기를 태블릿에도 같이 적용) · llm-inferred(히스토리 머리 고정을 태블릿에도 같이 적용 · 월 머리가 머리 아래에 이어 붙음 · 등록 기록 보기 확인용 새 상태 history.scrolled · 작은 흔들림 무시 · 맨 아래 보임 · 탭 이동 시 보임 · 본문 높이 변화로 방향 오판 금지 · 하단 막대와 토스트가 하단 바 상태를 따름 · 지금 탭 다시 누르기를 새 상태 없이 조작 + 측정으로 확인 · 태블릿에도 안내 줄 고정 해제 · 맨 위로 적용 · 내용이 짧으면 하단 바 늘 보임) · 사전 점검 78 반영 근거: usability:사전방지성 · usability:오류회복성 · law:피츠의 법칙(일괄 선택 하단 바 없음) · usability:예측가능성 · usability:대체성(숨은 바 접근성) · law:선택적 주의(앱이 움직인 스크롤) · llm-inferred(일괄 선택 태블릿 구조 유지 · search 스크롤 시 키보드 내림 · 확인 상태 모의 권수 18권 · history.scrolled 연도 줄 2개 이상)
+
+## F9a · 책에서 시작해 사진으로 문장 담기 (prd: 핵심 과업 5 · 문장 / 사용자 결정 2026-12-17 · 문장 수집 · 진입 A ① / 근거 ux-32 · ux-34 · ux-35 · ux-38 · vis-20 · vis-21 · cmp-30 · cmp-31 · law:피츠의 법칙 · usability:오류회복성 · usability:사전방지성)
+> 책 관리 창 「메모 n」 → 기록 목록 「쓰기」 → 「문장」 → 사진으로 담기 → 줄 고르기 → 고치기 · 내 생각 · 위치 → 저장. 모바일은 전체 화면 · 태블릿은 입력이 오른쪽 책 관리 패널 안이고 찍기 · 고르기는 화면 가운데 창(PRD 3-7). 고르는 방식은 「줄 누르기」(글만 목록 위 줄 한 행씩 · 사진은 위에 작게 두고 고른 줄 띠만 보임)로 정했다 — 사진 위 끌기는 360 폭에서 줄 높이 6 ~ 10px 라 정밀도 · 스크롤 충돌 · 키보드 불가로 쓰지 않는다(quote-pick.purpose 비교 · law:피츠의 법칙 · usability:예측가능성 · usability:대체성). 캡처 · 겹침: quote-pick-leave-dialog · quote-merge-sheet · quote-saved-toast(memo-edit · quote-pick overlays).
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | books | default | 읽는 중인 책 카드를 눌러 책 관리 창을 열고 「메모 n」 줄(memo-row · 수는 문장 포함)을 누른다 | memo-list |
+| 2 | memo-list | with-quotes | 그 책의 기록 목록(칩 「전체」)에서 쓰기 단추(memo-write-button)를 누른다 — 칩이 「문장」이면 바로 문장 모드로 열린다 | memo-edit |
+| 3 | memo-edit | quote-empty | 위쪽 구분에서 「문장」(memo-kind-quote)을 눌러 문장 모드로 바꾼다. 문장 칸(quote-input)이 비어 있어 저장(memo-save)은 비활성이다. 칸 안 아래 「사진으로 담기」(quote-photo-button)를 누른다 | quote-capture |
+| 4 | quote-capture | first-use | (분기 · 처음 쓸 때) 카메라 화면 틀 아래 안내 두 줄 — 「담을 문장이 화면 안에 다 들어오게」 + 「사진이 글자 인식을 위해 외부 서비스로 전송되고 저장되지 않는다」(quote-privacy-note · 「자세히」 quote-privacy-link 는 처리방침으로). 막지 않으므로 바로 찍는다. [quote-r4 ④ · 문구 예정] 틀 아래 첫 안내는 「담고 싶은 문단을 가까이, 화면에 가득 차게」로 바뀔 예정(ux-writer · 구조 · testid 그대로 · 두 줄이 되어도 잘리지 않아야 함) | quote-capture |
+| 5 | quote-capture | default | 셔터(quote-shutter · 태블릿 카메라 없음은 「사진 고르기」 · 공통 testid quote-take)로 사진을 넣는다 — 사진첩(quote-gallery)에서 고르는 길과 「직접 입력」(quote-manual)이 같은 화면에 늘 있다. 앱이 사진을 긴 변 3,000px 안팎 JPEG 로 줄여 보낸다 | quote-pick |
+| 6 | quote-pick | loading | 「문장 고르기」 머리 · 비활성 「넣기」 · 본문 자리에 스피너 + 한 줄 · 「취소」(quote-pick-cancel)로 나갈 수 있다. 사진 · 글은 어디에도 저장되지 않는다 | quote-pick |
+| 7 | quote-pick | default | 사진이 위에 작게 보이고 아래 글 줄 목록이 나온다. 안내 상자(quote-pick-guide)가 「줄을 눌러 고르세요 · 넣은 뒤 고칠 수 있어요」를 알린다. 줄(quote-line-first …)을 눌러 고른다 (quote-r5: 고르는 행은 문장이고 긴 문단은 묶음 — F9j) | quote-pick |
+| 7a | quote-pick | long-result | (분기 · 두 쪽 · 배경 글자 섞임 · 줄 많음) 목록이 스크롤되고 넣기 · 상태 줄(quote-pick-status)은 고정. 「전체 고르기」(quote-line-all)로 한 쪽을 통째로 담은 뒤 빼거나, 필요한 줄만 누른다(Shift + 누르기로 사이 줄 모두 · 넓은 화면) | quote-pick |
+| 8 | quote-pick | selected | 고른 줄이 사진 위 띠 + 목록 강조로 보이고 상태 줄이 「n개 · m자 / 500」을 알린다(quote-r5 부터 단위는 개수 — F9j). 넣기(quote-pick-done)가 켜진다. 누르면 고른 줄이 읽은 순서로 이어 붙어 문장 칸에 들어간다. (뒤로(quote-pick-back · 기기 뒤로 같음)를 누르면 확인 창 quote-pick-leave-dialog — 고른 줄을 버리는지 묻고, 고른 줄이 없으면 바로 찍기 화면으로 간다.) 입력으로 갈 때 quote-pick · quote-capture 는 방문 기록에서 걷혀 입력의 뒤로는 사진 흐름을 열기 전 자리(기록 목록 · 책 관리 창)다 — 사진을 이미 버린 빈 결과 화면이 열리거나 한 장 더 찍게 되지 않는다(pc-252) | memo-edit |
+| 8a | quote-pick | selected-too-long | (분기 · 500자 넘음) 고른 글이 500자를 넘으면 상태 줄이 경고 모양 + 이유 한 줄이고 넣기는 꺼진다 — 자르지 않는다. 줄을 눌러 빼면 다시 켜진다 | quote-pick |
+| 9 | memo-edit | quote-from-photo | 문장 칸에 글이 들어가 있고 칸 위 한 줄(quote-photo-note)이 사진에서 가져온 글임을 알린다. 잘린 글자 · 바뀐 기호를 직접 고친다(고치면 한 줄 안내가 사라진다). 내 생각(선택) · 챕터 · 쪽수(메모와 같은 미리 채움)를 적는다 | memo-edit |
+| 10 | memo-edit | quote-typing | 「저장」(memo-save)을 누른다 — 저장 토스트(quote-saved-toast · 되돌리기)와 함께 오던 곳으로 간다(목록에서 열었으면 기록 목록 · 책 관리 창에서 열었으면 창 + 「보기」) | memo-list |
+| 11 | memo-list | with-quotes | 방금 담은 문장이 맨 위에서 잠깐 강조된다(인용 모양 + 내 생각). 목록 머리 「n개」가 하나 늘었다 | memo-list |
+
+## F9b · 문장 직접 입력 · 고치기 · 지우기 · 쓰던 문장 (prd: 문장 3-2 · 메모 규칙 「쓰던 글 보관」 · 「되돌리기」와 같음 / 사용자 결정 2026-12-17 / 근거 usability:오류회복성 · law:손실 회피 · usability:예측가능성 · law:유사의 법칙 · law:오컴의 면도날)
+> 메모와 같은 규칙(저장 · 쓰던 글 보관(이 기기 · 대상마다 하나 · 14일) · 되돌리기 · Ctrl/Cmd + Enter)이고 다른 점만 적는다 — 문장 칸 500자 · 내 생각 1,000자 · 종류 구분 · 보관 글에 문장 칸 포함. 캡처 · 겹침: quote-saved-toast · quote-draft-kept-toast · quote-delete-undo-toast · quote-draft-clear-toast.
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | memo-edit | quote-empty | (직접 입력) 문장 모드에서 문장 칸에 옮겨 적는다. 칸이 비어 있는 동안 저장은 비활성이고, 내 생각만 적었다면 이유 한 줄(quote-save-hint)이 「문장 칸을 채우거나 메모로 저장」임을 알린다 [가정] | memo-edit |
+| 2 | memo-edit | quote-typing | 문장 · 내 생각을 쓰고 저장한다. 메모 ↔ 문장을 오가도 쓰던 글은 각각 남고 저장 때 보이는 모드로 종류가 정해진다. 뒤로(memo-back-button)를 누르면 쓰던 글을 보관하고 나가며 토스트(quote-draft-kept-toast)가 알린다 | memo-list |
+| 2a | memo-edit | quote-keyboard-open | (분기 · 키보드) 문장 칸을 누르면 키보드가 올라온다. 위쪽 바 · 문장 칸 · 「사진으로 담기」 · 내 생각 · 위치 줄 중 입력 중인 칸이 가려지지 않고 저장이 키보드 윗변에 붙는다(360×800 포함 · 위치 줄 · 칩이 줄어드는 순서는 rules-builder · measure) | memo-edit |
+| 2b | memo-edit | quote-near-limit | (분기 · 500자 가까이) 남은 100자 이하가 되면 남은 글자 수(quote-counter)가 보이고 500자에 닿으면 더 입력되지 않으며 이유 한 줄(quote-limit-note)이 보인다. 사진에서 가져온 글이 길어도 같다 | memo-edit |
+| 3 | memo-edit | quote-save-error | (분기 · 저장 실패) 저장이 실패하면 쓴 글은 그대로 두고 칸 근처 한 줄 + 「다시 시도」(retry-save)가 뜬다 | memo-edit |
+| 4 | memo-list | with-quotes | 기록 목록에서 문장 카드를 누른다 | memo-edit |
+| 4a | memo-edit | quote-editing | 문장을 고친다. 「메모 · 문장」 구분은 보이지 않고 제목은 「문장 수정」이다(종류는 바꾸지 않는다). 「지우기」(memo-delete-button)를 누르면 되돌리기 토스트(quote-delete-undo-toast)가 뜨고 확인 창은 없다 | memo-list |
+| 5 | memo-list | draft-line | (분기 · 쓰던 글) 목록 맨 위 「쓰던 메모」 줄은 쓰던 글 첫 줄 — 문장 모드로 쓰던 글이면 불러올 때 문장 모드로 열린다 | memo-edit |
+| 5a | memo-edit | quote-draft-loaded | 보관된 문장 · 내 생각 · 위치가 채워진 채 열린다. 「지우기」(memo-draft-clear)를 누르면 토스트(quote-draft-clear-toast · 되돌리기)가 뜨고 빈 새 칸이 된다 | memo-list |
+| 6 | memo-edit | memo-with-hidden-quote | (분기 · 문장 칸에 글이 있는 채 「메모」로 저장 · 사전 점검 80 pc-242 · 책에서 시작 갈래 — 저장 뒤 기록 목록 · 빠른 담기 갈래는 F9c 5a) 문장 모드에서 쓰거나 사진으로 담은 글이 있는데 위쪽 구분을 「메모」로 바꾸고 내 생각(같은 칸)을 쓴 뒤 저장한다. 메모가 저장되고 문장 칸 글은 그 입력의 쓰던 글(책에서 시작 = 그 책 새 기록 칸 · 빠른 담기 = 빠른 담기 보관 칸)로 남으며 토스트(memo-quote-kept-toast)가 둘 다 알린다 — 저장을 막지도 글을 말없이 버리지도 않는다. 반대로 문장 모드로 저장하면 내 생각은 같은 칸이라 함께 저장된다 | memo-list |
+
+## F9c · 빠른 담기 — 읽다가 바로 찍고, 책은 찍은 뒤 (prd: 문장 3-6 ② · 핵심 과업 5 / 사용자 결정 2026-12-17 · 진입 A / 근거 law:파레토 법칙 · law:멘탈 모델 · law:작업 기억 · usability:단축성 · usability:사전방지성 · law:폰 레스토르프 효과 · cmp-09 · ux-12 · cmp-32)
+> 빠른 입구 자리 = 「지금 읽는 중」 묶음 화면 맨 위(quote-quick-entry · books.purpose 에 후보 3곳 비교와 이유). 책 홈에서 「지금 읽는 중 N권 ›」 한 번 + 입구 한 번 = 2번 눌러 찍기 화면. 히스토리 「메모」 보기 위 · 등록 단추 메뉴는 쓰지 않는다(등록 단추 메뉴는 스캔이 한 번 더 눌러야 함). 캡처 · 겹침: quote-book-switch-sheet · quote-book-switch-sheet-search · quote-book-switch-sheet-empty · quote-quick-saved-toast · quote-quick-saved-view · quote-book-pick-sheet · quote-book-pick-sheet-empty · quote-quick-draft-kept-toast · memo-quote-kept-toast · memo-quote-kept-toast-quick(quote-quick-from-photo) · quote-merge-sheet-held(quote-pick). 원칙: 쓴 글 · 고른 글은 조용히 사라지지 않는다 — 빠른 담기 입력을 저장 없이 떠나면 어느 책의 쓰던 글도 덮지 않고 계정마다 하나인 「빠른 담기 보관 칸」에 남긴다(사전 점검 80 pc-240 · pc-241).
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | books | reading-now | 머리 「지금 읽는 중 N권 ›」(reading-entry)로 들어와 바 아래 입구(quote-quick-entry · 카메라 아이콘 + 글자)를 누른다. 책을 고르지 않고 바로 찍기 화면이 열린다 | quote-capture |
+| 1a | books | reading-now-empty | (분기 · 읽는 중 0권 · 쓸 수 있는 책은 있음) 같은 입구가 보조 글자 단추로 있다 — 주 행동 「내 책 보기」는 그대로다 | quote-capture |
+| 2 | quote-capture | default | 찍거나 사진첩에서 고른다 → F9a 6 ~ 8 의 줄 고르기와 같다 | quote-pick |
+| 3 | quote-pick | selected | 줄을 고르고 「넣기」를 누른다. 문장 칸은 비어 있었으므로 시트 없이 바로 채워진다 | memo-edit |
+| 4 | memo-edit | quote-quick-from-photo | 문장이 채워진 입력 화면 맨 위에 **책 표시 면**(quote-book-row · 표지 + 제목 + 「바꾸기」 quote-book-change)이 저장 단추만큼 눈에 띄게 있다. 책은 앱이 미리 골랐다 — 읽는 중 · 대여중 한 권이면 그 책, 여럿이면 가장 최근에 기록을 남기거나 상태를 바꾼 책. 틀렸으면 「바꾸기」 | memo-edit |
+| 4a | memo-edit | quote-quick-from-photo | (분기 · 바꾸기) 책 고르기 시트(quote-book-sheet — 쓸 수 있는 책만 · 읽는 중 · 대여중 먼저 · 최근 기록 순 · 지금 책 표시)에서 다른 책을 누르면 시트가 닫히고 책 표시 면만 바뀐다. 제목 검색(quote-book-search)으로 좁힌다 — 결과가 없으면 안내 한 줄(quote-book-empty). 쓰던 글은 그대로 | memo-edit |
+| 4b | memo-edit | quote-quick-no-book | (분기 · 읽는 중 · 대여중 0권 · 책 미리 고르기 없음) 책 표시 면 자리에 「책을 골라 주세요」(quote-book-choose)가 있고 저장은 꺼져 있다 — 누르면 같은 시트(quote-book-pick-sheet)로 책을 고르고 나면 quote-quick-from-photo 와 같아진다. 책이 정해지기 전에는 저장할 수 없다(책 없이 쌓이는 문장은 없음 · usability:사전방지성) | memo-edit |
+| 5 | memo-edit | quote-quick-from-photo | 내 생각 · 위치를 더하고 「저장」을 누른다. 처음 들어온 「지금 읽는 중」 묶음으로 돌아가 토스트(quote-quick-saved-toast — 책 이름이 들어가 어느 책에 붙었는지 한 번 더 알림 · 「보기」 quote-quick-saved-view)가 뜬다 | books |
+| 5a | memo-edit | quote-quick-from-photo | (분기 · 「메모」로 바꿔 저장 · 사전 점검 81 pc-255) 문장 칸에 글(사진에서 담은 글 포함)이 있는 채 위쪽 구분을 「메모」로 바꾸고 내 생각을 써서 저장한다. 순서: 메모 저장 → 빠른 담기 보관 칸 비움 → 문장 칸 글을 보관 칸에 다시 씀(한 번에). 처음 들어온 「지금 읽는 중」 묶음으로 돌아가 토스트(memo-quote-kept-toast — 책 이름이 들어간 저장 알림 + 문장 칸 글을 빠른 담기에 남겼다 + 「쓰던 글 이어 쓰기」 · 문구 ux-writer)가 한 번에 알린다. 문장 칸이 비어 있으면 5 와 같다 | books |
+| 6 | books | reading-now | 토스트 「보기」를 누르면 그 책의 기록 목록이 열려 방금 문장이 맨 위에서 강조된다. 토스트를 놓쳐도 책 → 책 관리 창 → 「메모 n」 줄이 같은 목록으로 가는 길이다. 뒤로(memo-list-back)는 지금 읽는 중 묶음으로 돌아온다 | memo-list |
+| 6a | memo-list | with-quotes | 방금 문장이 인용 모양 카드로 강조되어 있다 | books |
+| 7 | memo-edit | quote-quick-manual | (분기 · 찍지 않고 직접 입력 · 한도 다 씀 · 권한 거부 뒤 이어짐 · **빠른 담기 보관 칸이 비어 있을 때만**) 문장 칸이 비어 있고 책 표시 면은 그대로 미리 골라져 있다. 문장을 직접 입력하고 저장한다. 입력이 열리면 찍기 화면은 방문 기록에서 걷혀 뒤로는 지금 읽는 중 묶음이다 | books |
+| 7a | memo-edit | quote-quick-held-loaded | (분기 · 보관 칸에 글이 있는 채 「직접 입력」 · 사전 점검 81 pc-250) 같은 「직접 입력」(찍기 화면 · 한도 안내 · 권한 거부 · 글자 못 찾음 · 인식 실패 어디서든)이 보관 글을 불러온 입력으로 열린다 — 위에 「불러온 글」 한 줄 + 「지우기」, 책은 보관 때 고른 책. 문장 칸 끝에 이어 쓰거나 「지우기」 뒤 새로 쓴다. 보관 칸은 보관 글이 입력에 들어온 채 저장에 성공했을 때만 비워지므로 앞서 남긴 글(사진에서 담은 글 포함)이 보지도 못한 채 사라지거나 한 칸이 덮어써지지 않는다 | books |
+| 8 | memo-edit | quote-quick-from-photo | (분기 · 저장 없이 떠나기) 글(문장 칸 · 내 생각 중 하나라도 — 위치만 바뀐 것은 쓴 글이 아니라 보관 없이 나감 · pc-255)이 있는 채 뒤로(memo-back-button) · 브라우저 뒤로 · 안드로이드 뒤로 · 태블릿 닫기를 누른다. 확인 창 없이 빠른 담기 보관 칸에 남기고 **들어온 곳(지금 읽는 중 묶음)**으로 돌아가 토스트(quote-quick-draft-kept-toast — 빠른 담기에 보관했다 + 「쓰던 글 이어 쓰기」로 다시 연다 · 책 이름 없음)가 알린다. 뒤로는 quote-capture · quote-pick 으로 가지 않는다(입력이 열릴 때 방문 기록에서 바꿔치기됨 — 사진을 이미 버린 화면이 열리거나 한 장 더 찍지 않음) | books |
+| 8a | memo-edit | quote-quick-no-book | (분기 · 책 미정에서 떠나기) 책을 고르지 않았어도 사진에서 담은 글이 같은 보관 칸에 남아 사라지지 않는다. 토스트는 8 과 같은 문구 | books |
+| 8b | memo-edit | quote-quick-book-has-draft | (분기 · 미리 고른 책에 쓰던 글이 따로 있음) 입력에는 빠른 담기 글만 보이고 그 책의 쓰던 글은 읽지도 덮지도 않는다. 저장하면 새 기록 하나가 더해지고 그 책의 「쓰던 메모」 줄은 그대로 남는다 | books |
+| 9 | books | reading-now-held | 보관 칸에 글이 있으면 빠른 입구 곁에 「쓰던 글 이어 쓰기」(quote-quick-resume)가 있다 — 누르면 보관 글이 채워진 입력이 열린다 | memo-edit |
+| 9a | memo-edit | quote-quick-held-loaded | 위에 「불러온 글」 한 줄(quote-held-note) + 「지우기」(되돌리기 토스트) · 책은 보관 때 고른 책(쓸 수 있으면) 또는 미리 고르기 규칙. 보관 글에 쓸 수 있는 책이 없으면(책 미정 보관 글을 reading-now-empty 에서 불러올 때) 책 표시 면은 「책을 골라 주세요」 · 주 행동 choose-book · 저장 꺼짐에 「불러온 글」 한 줄이 붙은 입력이고 책을 고르면 저장이 켜진다(모의 변형 「보관 글 + 책 없음」으로 캡처 · pc-256). 이어 쓰고 저장하면(보관 글이 입력에 들어온 채 저장에 성공했을 때만) 보관 칸이 비워지고 8 과 같이 떠나면 다시 남는다 | books |
+| 9b | quote-pick | selected-existing-held | (분기 · 보관 글이 있는데 빠른 입구로 새 사진 · 보관 글의 문장 칸에 글이 있을 때 · pc-251) 「넣기」에서 이어 붙이기 / 바꾸기 시트(quote-merge-sheet)를 거친다 — 이 길의 사람은 보관 글을 이번에 본 적이 없으므로 시트가 보관 글 첫 줄 미리보기(quote-merge-held-preview)와 「빠른 담기에 쓰던 글」임을 보여 준다(문구 ux-writer). 보관 글도 새 글도 말없이 사라지지 않음 | memo-edit |
+| 9c | memo-edit | quote-quick-held-loaded | 넣은 뒤 입력은 9a 와 같다 — 「불러온 글」 한 줄 + 보관 글의 내 생각 · 위치 · 책이 그대로이고 문장 칸만 이어 붙거나 바뀐다(「바꾸기」도 내 생각 · 위치 · 책을 지우지 않음 · 되돌리기 quote-replace-undo-toast). 보관 글의 문장 칸이 비어 있었으면 시트 없이 채워지고 나머지는 함께 불러온다 | books |
+| 10 | memo-edit | quote-quick-no-book | (분기 · 태블릿 768 · 1024) 빠른 담기 입력은 책 관리 패널이 아니라 찍기 · 고르기와 같은 가운데 창이다 — 책 미정이면 책 표시 면 자리가 「책을 골라 주세요」이고 책 고르기는 같은 창 안에서 목록으로 바뀌며 뒤로는 입력으로 돌아온다. 떠나기는 8 과 같다 | books |
+
+## F9d · 사진이 막힐 때 — 권한 거부 · 한도 다 씀 · 글자 못 찾음 · 인식 실패 (prd: 문장 3-3 ⑧ · 3-4 / 사용자 결정 2026-12-17 / 근거 ux-36 · ux-37 · ux-35 · usability:대체성 · usability:서비스 주도권 · usability:오류회복성 · usability:사전방지성 · law:피크엔드 법칙 · 한도 안내 · 인식 실패 · 못 찾음은 레퍼런스 없음 — 원칙 근거)
+> 막히는 곳마다 **직접 입력이 늘 열려 있다**. 한도 여부는 지금 읽는 중 묶음 · 문장 입력을 열 때 받아 두고 누를 때 그 값으로 바로 나눈다 — 받지 못했으면 카메라를 열고 보낼 때 서버가 판정한다(사전 점검 80 pc-248). 외부 전송 한 줄(quote-privacy-note)은 첫 사진을 보내기 전까지 모든 보내는 길(틀 있는 화면 · 권한 거부의 사진첩 · 태블릿 파일 영역)에 같은 줄로 있다(pc-246). 다시 시도 · 다시 찍기에는 장수 안내가 없고 세는 규칙은 PRD · 서버에만 둔다(pc-247). 한도(1,000장)는 서비스 전체 몫이라 사용자 탓이 아니므로 사정을 한 줄로 말하고 다음 길을 준다. 한도 안내는 **찍기 전**(카메라를 열기 전)에 보이고 찍은 뒤에 실패시키지 않는다. 권한 거부 · 한도 다 씀은 같은 문법(전체 영역 안내 + 주 행동 「직접 입력」)이다.
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | quote-capture | permission-denied | (분기 · 카메라 · 사진 권한 거부) 카메라 자리에 안내 — 이유 한 줄 + 설정에서 허용하는 방법 한 줄 + 사진첩에서 고르는 길(되는 환경만) + 「직접 입력」(quote-manual · 주 행동). 누르면 문장 입력 화면으로 돌아가 문장 칸에 포커스가 간다 | memo-edit |
+| 1a | quote-capture | permission-denied-first-use | (분기 · 첫 사용 + 권한 거부 · 사진첩 길) 사진첩 단추 바로 위에 외부 전송 한 줄(quote-privacy-note)이 있다 — 틀이 없는 화면에서도 처음 보내기 전에 읽는다. 태블릿 파일 고르기 영역(first-use)은 「사진 고르기」 단추 바로 아래에 같은 줄 | quote-pick |
+| 2 | quote-capture | limit-reached | (분기 · 이번 달 한도 다 씀) 「사진으로 담기」(quote-photo-button) · 빠른 입구(quote-quick-entry)를 누르면 카메라를 열지 않고 이 안내가 먼저 열린다 — 이번 달 몫을 다 썼다 · 다음 달에 다시 열린다 · 문장은 직접 입력할 수 있다. 주 행동 「직접 입력」(quote-manual)은 문장 입력으로(빠른 담기면 보관 칸이 비어 있을 때 미리 고른 책 그대로 · 글이 있으면 2c · 책에서 시작이면 오던 입력 그대로). 누르는 순간 미리 받아 둔 한도 값으로 바로 이 안내가 열려 카메라가 열렸다 바뀌지 않는다 | memo-edit |
+| 2a | memo-edit | quote-empty | 한도 안내에서 돌아온 문장 칸에 포커스가 있고 다른 기능은 그대로다 — 메모 · 직접 입력은 한도와 무관하다 | memo-edit |
+| 2b | memo-edit | quote-quick-manual | (분기 · 빠른 담기에서 한도 안내를 거침 · 빠른 담기 보관 칸이 비어 있을 때) 책 표시 면(미리 고른 책)이 보이는 채 문장 칸이 비어 있다 | memo-edit |
+| 2c | memo-edit | quote-quick-held-loaded | (분기 · 보관 칸에 글이 있는 채 한도 안내 → 「직접 입력」 · 사전 점검 81 pc-250 확인 상태) 문장 칸이 비어 열리지 않고 보관 글이 채워진 입력으로 열린다 — 「불러온 글」 한 줄 + 「지우기」. 권한 거부 · 글자 못 찾음 · 인식 실패의 「직접 입력」도 같다 | memo-edit |
+| 3 | quote-pick | empty | (분기 · 글자를 못 찾음) 사진은 위에 보이고 「글자를 찾지 못했어요」 이유 한 줄 + 주 행동 「다시 찍기」(quote-retake · 틀 안 · 밝기 · 흔들림 한 줄 도움) + 「직접 입력」. 다시 찍기 · 직접 입력 모두 이 사진은 버린다 | quote-capture |
+| 4 | quote-pick | error | (분기 · 인식 실패 — 네트워크 · 서버) 이유 한 줄 + 주 행동 「다시 시도」(quote-retry · 같은 사진을 다시 보낸다) + 「다시 찍기」 · 「직접 입력」. 다시 시도 중이든 업로드 중이든 그 사이 한도가 다 차면 서버가 한도를 돌려주고 quote-capture 의 limit-reached-after-send(「방금 사진은 남지 않았어요」 한 줄 포함)로 간다 — 「인식 실패」로 받지 않는다 | quote-pick |
+| 4a | quote-capture | limit-reached-after-send | (분기 · 한도를 모른 채 보냈거나 시도 중 한도가 참) limit-reached 와 같은 안내에 「방금 사진은 남지 않았어요」 한 줄이 더해진다 — 다시 찍어야 한다는 점을 숨기지 않음. 주 행동 「직접 입력」 | memo-edit |
+
+## F9e · 이미 글이 있는 문장 칸에 다시 담기 (prd: 문장 3-3 ⑤ ⑥ / 사용자 결정 2026-12-17 / 근거 ux-38(레퍼런스 없음 — 원칙 근거) · usability:오류회복성 · law:손실 회피 · law:힉스의 법칙 · usability:예측가능성)
+> 문장 칸에 글이 있는 채로 「사진으로 담기」를 다시 쓰는 경우(두 쪽에 걸친 문장 · 다른 문장을 이어 · 인식이 틀려 다시 찍기). 칸이 비어 있으면 이 시트는 없다(F9a). 한 사진 안에서 고르는 길이 같고 「넣기」 때만 다르다.
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | memo-edit | quote-from-photo | 이미 글이 있는 문장 칸 곁 「사진으로 담기」(quote-photo-button · 채운 뒤에도 남아 있음)를 다시 누른다 | quote-capture |
+| 2 | quote-pick | selected-existing | 줄을 고르고 「넣기」(quote-pick-done)를 누르면 시트(quote-merge-sheet)가 열린다 — 「뒤에 이어 붙이기」(quote-merge-append · 기본 · 권장 모양)와 「바꾸기」(quote-merge-replace) 두 가지. 이어 붙이면 500자를 넘는 경우(selected-existing-long)에는 이어 붙이기가 꺼지고 이유가 보인다 — 자르지 않는다 | memo-edit |
+| 3 | memo-edit | quote-from-photo | 이어 붙이면 문장 칸 끝에 공백 하나로 이어져 있고 커서는 새 글 끝에 있다. 「바꾸기」를 고르면 새 글로 바뀌고 되돌리기 토스트(quote-replace-undo-toast)가 뜬다 — 눌러서 이전 글로 돌아간다(고른 줄이 방금 사라지는 일이 없도록 · law:손실 회피). 입력으로 돌아오면 quote-pick · quote-capture 는 방문 기록에서 걷혀 입력의 뒤로(앱 · 기기 같음)는 이 흐름을 열기 전 자리이고 사진을 버린 빈 결과 화면이 다시 열리지 않는다(pc-252) | memo-edit |
+
+## F9f · 기록 목록 · 모아 보기에서 문장과 메모를 나눠 보기 (prd: 문장 3-5 · 핵심 과업 6 · 북 히스토리 / 사용자 결정 2026-12-17 / 근거 ux-06 · vis-03(앱 안 칩 문법) · vis-22(반대로 — 인용 모양) · usability:사용자 주도권 · usability:학습성 · usability:대체성 · law:힉스의 법칙 · law:유사의 법칙 · 칩 · 빈 상태는 레퍼런스 없음 — 원칙 근거)
+> 「전체 / 문장 / 메모」 칩(record-filter-chips)은 책 기록 목록(memo-list)과 히스토리 「메모」 보기(history)에 같은 컴포넌트 · 같은 testid 로 있다(기본 「전체」 · 건수 없음 · 떠나면 「전체」). 문장 카드는 인용 모양 + 아래 내 생각이고 메모 카드는 지금 그대로다. 검색은 문장 · 내 생각도 찾는다 [가정]. 읽기 전으로 돌아가면 문장도 「지난 기록」으로 읽기만 된다 · 안 읽고 반납 · 삭제 · 사고 싶은 책 확인 창의 「메모 n개」는 문장을 포함해 센다(F5g 와 같음).
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | memo-list | with-quotes | 한 책의 기록 목록에 문장 카드(인용 모양 + 내 생각)와 메모 카드가 최근 쓴 순으로 섞여 보인다. 칩 줄은 「전체」 선택이다 | memo-list |
+| 2 | memo-list | filter-quote | 「문장」 칩(record-filter-quote)을 누르면 문장 카드만 남고 머리 「n개」가 문장 수로 바뀐다. 쓰기 단추는 문장 모드로 열린다 | memo-edit |
+| 3 | memo-list | filter-memo | 「메모」 칩(record-filter-memo)은 메모 카드만. 쓰기는 메모 모드 | memo-edit |
+| 4 | memo-list | filter-quote-empty | (분기 · 문장이 0개) 칩 줄은 그대로 · 본문에 이유 한 줄 + 「문장 담기」(record-filter-empty-cta)가 있다 — 문장을 아직 안 담은 사람이 여기서 시작한다 | memo-edit |
+| 4a | memo-list | filter-memo-empty | (분기 · 메모가 0개 · 문장만 있음) 이유 한 줄 + 「메모 쓰기」(record-filter-empty-cta) | memo-edit |
+| 5 | memo-list | long-quote | (분기 · 긴 문장) 500자에 가까운 문장 + 긴 내 생각은 5줄에서 접히고 「더보기」(memo-expand)로 펼친다. 접힘 · 펼침은 메모와 같은 규칙 | memo-list |
+| 5a | memo-list | past-records | (분기 · 읽기 전으로 돌아간 책) 문장도 읽기만 할 수 있다 — 칩으로 거르는 것은 된다 | history |
+| 6 | history | memos-with-quotes | 히스토리 「메모」 보기 맨 위 「메모 찾기」 칸 아래에 같은 칩 줄이 있다(칩 줄은 지나가고 고정하지 않음 [가정]). 달마다 묶인 책 묶음 안에 문장(인용 모양)과 메모가 함께 보인다. 줄을 누르면 그 책 기록 목록이 그 문장 위치로 열린다 | memo-list |
+| 7 | history | memos-filter-quote | 「문장」 칩 — 문장만 모인다. 책마다 · 달마다 묶는 규칙은 메모와 같다 | memo-list |
+| 7a | history | memos-filter-memo | 「메모」 칩 — 메모만 | memo-list |
+| 7b | history | memos-filter-quote-empty | (분기 · 문장이 하나도 없음) 칩 줄은 그대로 · 이유 한 줄 + 읽는 중인 책으로 가는 길(memo-feed-empty-cta). 이 보기에는 빠른 입구를 두지 않는다(입구는 「지금 읽는 중」 묶음) | books |
+| 7c | history | memos-filter-memo-empty | (분기 · 메모가 하나도 없음 · 문장만 있음) 같은 안내 | books |
+| 8 | history | memo-search-results-quote | 「메모 찾기」로 단어를 찾으면 문장 · 내 생각 · 메모에서 찾은 줄이 한 목록에 나오고 일치한 글에 표시(memo-search-mark)가 붙는다. 검색 중에는 칩 줄이 숨는다. 누르면 그 책 기록 목록으로 | memo-list |
+
+## F9g · 태블릿에서 책 관리 패널 · 히스토리 메모 패널 안 입력에서 사진 찍기 창 (prd: 핵심 과업 5 · 문장 · 3-7 / quote-r4 2026-12-21 사용자 시험 · 근거 law:몰입 · law:선택적 주의 · law:제이콥의 법칙 · usability:일관성 · ux-32)
+> 768 이상에서 입력은 오른쪽 패널 안이지만 **찍기 · 고르기 창은 패널 밖 화면 전체 위 가운데**다(뒤 전체 어둡게 · 닫기 · 안내 줄 안 잘림 — quote-capture.purpose [quote-r4 ① 태블릿 창 자리]). 시험에서 창이 패널 안에 갇혀 닫기가 없고 뒤 화면이 비치며 안내가 잘렸다 — 단독 화면(quote-capture)만 캡처해 이 경로가 잡히지 않았으므로 아래 겹침 단계로 캡처한다. 겹침: books.default → panel-quote-capture · panel-quote-pick / history.memos → history-panel-quote-capture / books.reading-now → quote-quick-capture-window (모두 768 이상).
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | books | default | (태블릿 · 책에서 시작) 내 책 카드 → 책 관리 패널 「메모 n」 → 기록 목록 → 쓰기 → 문장 모드(memo-kind-quote)로 바꾼 입력 칸 안 「사진으로 담기」(quote-photo-button)를 누른다. 입력은 패널 안에 남아 있다 | quote-capture |
+| 1a | history | memos | (분기 · 태블릿 · 히스토리 메모 보기) 메모 카드를 눌러 오른쪽 패널에 그 책 기록 목록을 열고 쓰기 → 문장 모드 → 「사진으로 담기」. 같은 창이 같은 자리에 뜬다 | quote-capture |
+| 1b | books | reading-now | (분기 · 태블릿 · 빠른 담기) 지금 읽는 중 묶음의 빠른 입구(quote-quick-entry)를 누른다 — 패널이 없어도 같은 창 자리 · 같은 모양 | quote-capture |
+| 2 | quote-capture | default | 창(quote-capture-window)이 화면 가운데에 뜨고 뒤 전체(패널 · 목록 · 내비 포함)가 어두워진다(quote-capture-scrim). 창 안 닫기(quote-capture-back)가 보이고 뒤 화면 글이 비치지 않는다. 카메라가 없으면 「사진 고르기」(quote-take)가 주 행동이며, 잘리지 않아야 할 줄은 파일 영역 안내(file-area-hint)와 「사진 고르기」 아래 외부 전송 줄(quote-privacy-note)이다(틀 · quote-capture-guide 는 이 창에 없음 · 모바일은 quote-capture-guide + quote-privacy-note). 겹침 4개는 모두 처음 쓸 때(first-use) 모양으로 연다 | quote-pick |
+| 3 | quote-pick | default | 줄 고르기 창도 같은 가운데 자리(왼쪽 사진 · 오른쪽 줄 목록 · 창 본체 quote-pick-window · 어둡게 층은 찍기 창과 같은 quote-capture-scrim · 닫기 quote-pick-back). 넣으면 창이 닫히고 패널 안 문장 칸에 글이 들어간다 | memo-edit |
+| 4 | quote-capture | default | 닫기(quote-capture-back)로 창을 닫으면 창 · 어둡게 층이 걷히고 패널 안 입력이 그대로(쓰던 글 보존) — 창은 패널 밖 화면 전체 위 포털이라 입력과 겹치지 않았다 | memo-edit |
+
+## F9h · 흐리게 읽힌 조각은 맨 아래에 접어 두고 필요하면 펼쳐 고른다 (prd: 문장 3-3 · 핵심 과업 5 / quote-r4 2026-12-21 사용자 결정 ② / 근거 law:선택적 주의 · law:점진적 공개 · usability:사용자 주도권 · usability:오류회복성 · ux-34 · ux-38)
+> 서버가 줄마다 돌려주는 확신도(0~1)가 낮거나 글자 수가 아주 짧은 줄(「AN」 · 「$」 · 「vas is se pa」)은 보통 줄 목록 아래 접힌 묶음으로 내린다. 숨기지 않고 펼쳐 고를 수 있다. 확신도 · 글자 수 기준은 rules 가 정한다(구조는 수치를 정하지 않음).
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | quote-pick | faint-collapsed | 읽은 줄 목록이 위에, 맨 아래 접힌 묶음(quote-faint-group · 「흐리게 읽힌 조각 n개」)이 있다. 보통 줄만 눌러 고르면 흐린 조각은 문장 칸에 들어가지 않는다. 「전체 고르기」(quote-line-all)는 보통 줄 목록 머리에 있고 보통 줄만 대상이다(이름에 「읽은 줄」 범위 · 보통 줄 0개면 단추 없음) | quote-pick |
+| 2 | quote-pick | faint-expanded | 묶음을 펼치면(quote-faint-toggle) 흐린 줄이 같은 행으로 이어진다. 진짜 문장이 흐리다고 분류됐으면 눌러(quote-line-faint-first) 고른다 — 상태 줄 「n개 · m자 / 500」(quote-r5 부터 단위는 개수 — F9j)에 같이 센다. 고른 뒤 묶음을 다시 접어도 고른 줄은 그대로이고 머리에 고른 개수(quote-faint-count)가 남는다(겹침 faint-folded-with-selection) | quote-pick |
+| 2a | quote-pick | faint-only | (분기) 보통 줄이 하나도 없고 흐린 줄만 있으면 묶음을 펼친 채 열린다. 보통 줄 목록 · 「전체 고르기」는 없고, 「잘 읽히지 않은 줄만 찾았어요」 성격 한 줄(quote-faint-only-note) 아래에서 줄을 눌러 고르거나, 첫 화면 안의 「다시 찍기」(quote-retake) · 「직접 입력」(quote-manual)으로 돌아간다 | quote-pick |
+| 2b | quote-pick | faint-only | (분기) 「다시 찍기」(quote-retake)를 누르면 찍기 화면으로 간다 | quote-capture |
+| 2c | quote-pick | faint-only | (분기) 「직접 입력」(quote-manual)을 누르면 문장 입력으로 돌아가 문장 칸에 포커스가 간다 | memo-edit |
+| 3 | quote-pick | selected | 고른 줄(보통 + 흐린 줄)이 읽은 순서로 이어 붙어 문장 칸에 들어간다. 접힌 채 고른 흐린 줄이 있으면 묶음 머리에 고른 개수가 남는다 | memo-edit |
+
+## F9i · 처음 쓸 때 안내의 「자세히」로 처리방침 5항에 도착 (prd: 문장 3-3 · 5 · 마이·설정 / quote-r4 2026-12-21 rv-255 · rv-253 / 근거 usability:학습성 · usability:연결성 · usability:정확성)
+> 외부 전송 안내(quote-privacy-note)의 「자세히」(quote-privacy-link)는 처리방침 5항(외부 제공)으로 바로 간다. 도착 상태를 legal.privacy-anchor 로 캡처 · 측정한다(제목 가림 없음 · 포커스 · 스크롤 여백).
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | quote-capture | first-use | 틀 아래 둘째 줄(문단 전체 quote-privacy-row · 글 quote-privacy-note) 곁 「자세히」(quote-privacy-link)를 누른다. 한 문장처럼 이어져 보이고 문단은 두 줄 이내 · 링크 눌림 48 이상(rv-257). (겹침 단계 privacy-5-arrival) | legal |
+| 2 | legal | privacy-anchor | 처리방침 탭이 열리고 5항 제목(privacy-5)이 머리에 가리지 않는 자리로 스크롤되며 포커스가 5항에 간다. 읽은 뒤 뒤로 가면 찍기 화면(안내 줄 그대로)으로 돌아온다 | quote-capture |
+| 3 | quote-capture | first-use | (태블릿 · 768 이상) 뒤로 오면 출발한 화면(books 패널 · history 메모 패널 · 빠른 입구면 books.reading-now)이 같은 모양으로 다시 열리고 패널 안 입력(쓰던 문장 · 내 생각 · 위치)이 쓰던 글 보관에서 그대로 되살아나며 찍기 창이 다시 뜬다. 목록만 보이는 일이 없다 | quote-capture |
+| 4 | quote-capture | first-use | (분기 · 복원하지 않는 입구 — rv-261 · quote-r5 결정) history 「등록 기록」 패널의 책 관리 → 메모 입력 → 찍기 창에서 「자세히」로 갔다 뒤로 오면 **출발 화면만**(등록 기록 목록) 열린다. 쓰던 글은 책 쓰던 메모 보관(쓰던 글 보관)에 남는다. 복원하는 입구는 3행의 4가지뿐이다. 돌아온 순간 **보관할 글이 있을 때만**(문장 칸 · 내 생각 중 하나라도 글이 있을 때 · memo-edit (2) 조건) 기존 「쓰던 글 보관」 토스트(F5h 4 · 같은 자리 · 같은 문구 키)가 한 번 뜬다 — 글이 없으면 토스트 없음(겹침으로 캡처하지 않음) | history |
+| 4a | quote-capture | first-use | (분기 · 복원하지 않는 입구 — 빠른 담기) 빠른 담기 저장 뒤 「보기」 목록(QuickSavedList) 위 입력 → 찍기 창에서 「자세히」로 갔다 뒤로 오면 **출발 화면만**(지금 읽는 중 목록) 열린다. 쓰던 글은 빠른 담기 보관 칸에 남고, 돌아온 순간 **보관할 글이 있을 때만**(문장 칸 · 내 생각 중 하나라도 글이 있을 때 · memo-edit (2) 조건) 그 칸의 기존 토스트 quote-quick-draft-kept-toast(F9c 8 · 「쓰던 글 이어 쓰기」 포함)가 한 번 뜬다 — 글이 없으면 토스트 없음(겹침으로 캡처하지 않음) | books |
+
+## F9j · 긴 문단에서 문장 하나만 고르고, 쪽 머리말 · 쪽수는 따로 접어 둔다 (prd: 문장 3-3 · 핵심 과업 5 / quote-r5 2026-12-22 사용자 요청 · 실사진 5장 측정 / 근거 law:청킹 · law:테슬러의 법칙 · law:선택적 주의 · law:점진적 공개 · law:근접의 법칙 · usability:사용자 주도권 · usability:오류회복성 · ux-34 · ux-38)
+> 서버가 돌려주는 「줄」은 문단 단위라 긴 문단이 한 항목이었다. 이제 앱이 문장 끝(다. 요. ? ! 닫는 따옴표 · 괄호 포함)에서 나눠 **문단 묶음 안 문장 행**으로 보이고, 문장 하나만 눌러 담는다. 쪽 머리말 · 쪽수는 흐린 조각과 **별도 접힌 묶음**이다(흐린 조각 = 잘 안 읽힌 것 · 머리말 = 잘 읽혔지만 본문이 아닌 것). 아래 예시는 모두 지어낸 글이다. 나누는 세부 기준 · 머리말 판별 수치는 rules 가 정한다.
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | quote-pick | default | 사진이 위에 작게, 아래에 본문이 읽은 순서로 나온다. 문장이 여럿인 긴 문단(예: 「새벽 시장은 아직 졸고 있었다. 노인은 말없이 귤 상자를 옮겼다. …」 약 350자)은 **문단 묶음**(quote-para-first) 안 문장 행(quote-line-first …)으로 보이고, 문장 하나뿐인 문단은 묶음 머리 없이 문장 행 하나다. 문단 사이 간격이 문장 행 사이보다 넓다 | quote-pick |
+| 2 | quote-pick | selected | 담고 싶은 문장 하나(quote-line-first)만 눌러 고른다 — 사진 띠는 그 문장이 속한 **문단**에 칠해지고 상태 줄이 「n개 · m자 / 500」을 알린다. 문단 전체를 담고 싶으면 묶음 머리의 「이 문단 전체 고르기」(quote-para-toggle-first) 한 번(그 문단에 안 고른 문장이 하나라도 있으면 「고르기」 — 나머지를 모두 고름 · 모두 골랐을 때만 「해제」 · 「이어지는 글」 문장도 포함), 본문 전체는 「읽은 글 전체 고르기」(quote-line-all) 한 번이다 | quote-pick |
+| 2a | quote-pick | selected | (분기 · 떨어진 문장 이어 붙이기) 서로 다른 문단의 문장을 골라도 읽은 순서로 공백 하나로 이어 붙어 문장 칸에 들어간다. 넣은 뒤 문장 칸에서 고친다 | memo-edit |
+| 3 | quote-pick | default | (분기 · 끊긴 문장) 끝 부호 없이 끝난 문단 마지막 문장(쪽 끝에서 잘린 조각 · 앞 쪽에서 이어진 「…하고,」만 남은 문단)과 500자 넘는 한 문장을 쉼표 · 띄어쓰기 자리에서 나눈 앞 조각(나눈 뒤쪽 조각은 표시하지 않음 — 문단 첫 조각 쪽과 같은 처리)은 같은 문장 행이며 「이어지는 글」 성격 표시(quote-cut-mark-first)가 붙는다. 눌러 고를 수 있고, 이어지는 앞뒤 조각도 같이 고르면 읽은 순서로 이어진다 | quote-pick |
+| 4 | quote-pick | header-collapsed | 사진 위아래 끝 근처의 짧은 줄 + 숫자(예: 「38 가상의 책 제목」 · 「1부_ 마을의 아침 49」)는 본문 맨 아래 접힌 묶음 「쪽 머리말 · 쪽수 n개」(quote-header-group)에 있다. 본문 문장만 눌러 고르면 머리말은 문장 칸에 들어가지 않는다. 「읽은 글 전체 고르기」는 본문 문장 행만 대상이다 | quote-pick |
+| 5 | quote-pick | header-expanded | 펼치면(quote-header-toggle) 머리말 조각이 같은 행으로 이어진다. 눌러(quote-line-header-first) 고를 수 있고 접어도 고른 조각은 풀리지 않으며 묶음 머리에 고른 개수(quote-header-count)가 남는다(겹침 header-folded-with-selection) | quote-pick |
+| 5a | quote-pick | groups-both | (분기) 머리말 묶음과 흐린 조각 묶음이 함께 있으면 둘 다 접힌 채 본문 아래에 순서대로(머리말 → 흐린 조각) 나란히 있다. 본문이 하나도 없으면 faint-only 로 열되 순서는 같고(머리말 접힘 → 흐린 조각 펼침) 안내 줄은 「본문 글을 찾지 못했어요」 성격이다. 이름 · 간격이 달라 같은 묶음으로 오해되지 않는다 | quote-pick |
+| 5b | quote-pick | header-only | (분기 · 본문 글 없음) 머리말 · 쪽수만 찾았으면 묶음을 펼친 채 열리고 「쪽 머리말 · 쪽수만 찾았어요」 성격 한 줄(quote-header-only-note) 아래에서 조각을 고르거나, 첫 화면 안의 「다시 찍기」(quote-retake) · 「직접 입력」(quote-manual)으로 돌아간다 | quote-pick |
+| 5c | quote-pick | header-only | (분기) 「다시 찍기」(quote-retake)는 찍기 화면으로, 「직접 입력」(quote-manual)은 문장 입력(문장 칸 포커스)으로 간다 | quote-capture |
+| 6 | quote-pick | selected-too-long | (분기 · 500자 넘음) 문장 단위라 드물지만 고른 합이 넘으면 상태 줄이 경고 모양 + 이유 한 줄이고 넣기는 꺼진다 — 자르지 않는다. 문장을 눌러 빼면 다시 켜진다. 문장 하나가 500자를 넘으면 앱이 쉼표 · 띄어쓰기 자리에서 더 나눠 앞 조각에 「이어지는 글」(quote-cut-mark-first) 표시를 달아 조각 일부만 고를 수 있다. 그래도 어렵다면 위쪽 바 「다시 찍기」(quote-retake · 가까이 일부만 찍기)로 돌아간다 | quote-pick |
+| 7 | quote-pick | selected | 「넣기」(quote-pick-done)를 누르면 고른 것이 읽은 순서로 이어 붙어 문장 칸에 들어간다(문장 칸에 글이 있으면 F9e 의 이어 붙이기 / 바꾸기 시트) | memo-edit |

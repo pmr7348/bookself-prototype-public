@@ -1,0 +1,38 @@
+/* 흐리게 읽힌 조각 묶음 (design-rules 0-15b ② ③) — 머리 단추 + 행 영역 */
+.qfg { position: relative; margin-top: var(--seed-dimension-x6); border-top: 1px solid var(--seed-color-stroke-neutral-muted); }
+.qfg__head { display: flex; align-items: center; gap: var(--seed-dimension-x2); width: 100%; min-height: var(--seed-dimension-x12); box-sizing: border-box; padding: 0 var(--seed-dimension-x4); border: 0; border-radius: 0; background: none; color: var(--seed-color-fg-neutral-muted); text-align: left; cursor: pointer; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale), background var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.qfg__head:active { transform: scale(0.98); background: var(--seed-color-bg-transparent-pressed); transition-duration: var(--seed-duration-d1); }
+.qfg__head:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
+.qfg__title { flex: 1; min-width: 0; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral-muted); }
+.qfg__count { flex: none; animation: qfg-pop var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.qfg__chev { position: relative; flex: none; display: grid; place-items: center; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); color: var(--seed-color-fg-neutral-muted); }
+.qfg__chev .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.qfg__chev-down { display: grid; transition: transform var(--seed-duration-d4) var(--seed-timing-function-easing); }
+.qfg[data-expanded] .qfg__chev-down { transform: rotate(180deg); }
+.qfg__chev-up { display: none; }
+.qfg__hint { margin: var(--seed-dimension-x1) 0 0; padding: 0 var(--seed-dimension-x4); font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); color: var(--seed-color-fg-neutral-muted); word-break: keep-all; text-wrap: pretty; animation: qfg-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.qfg__rows { padding: var(--seed-dimension-x1) var(--seed-dimension-x2) 0; }
+.qfg__rows[hidden] { display: none; }
+/* 행 계단 — 높이는 즉시 정해지고 투명도 · 올라옴만 · 6번째 행까지 d1 씩 늦게 */
+.qfg__rows > * { animation: qfg-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.qfg__rows > :nth-child(2) { animation-delay: var(--seed-duration-d1); }
+.qfg__rows > :nth-child(3) { animation-delay: calc(var(--seed-duration-d1) * 2); }
+.qfg__rows > :nth-child(4) { animation-delay: calc(var(--seed-duration-d1) * 3); }
+.qfg__rows > :nth-child(5) { animation-delay: calc(var(--seed-duration-d1) * 4); }
+.qfg__rows > :nth-child(n + 6) { animation-delay: calc(var(--seed-duration-d1) * 5); }
+.qfg__rows[data-closing] > * { animation: qfg-out var(--seed-duration-d4) var(--seed-timing-function-exit) both; animation-delay: 0s; }
+@keyframes qfg-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+@keyframes qfg-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes qfg-pop { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: none; } }
+:root[data-instant] .qfg__rows > *, :root[data-instant] .qfg__hint, :root[data-instant] .qfg__count { animation: none; }
+/* 움직임 줄이기 — 이동 · 계단 · 회전을 끄고 투명도만 */
+@media (prefers-reduced-motion: reduce) {
+  .qfg__rows > *, .qfg__hint, .qfg__count { animation: qfg-fade var(--seed-duration-d2) both; animation-delay: 0s; }
+  .qfg__rows[data-closing] > * { animation: qfg-fade-out var(--seed-duration-d2) both; }
+  .qfg__head:active { transform: none; }
+  .qfg[data-expanded] .qfg__chev-down { transform: none; }
+  .qfg[data-expanded] .qfg__chev-down { display: none; }
+  .qfg[data-expanded] .qfg__chev-up { display: grid; }
+}
+@keyframes qfg-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes qfg-fade-out { from { opacity: 1; } to { opacity: 0; } }

@@ -1,5 +1,6 @@
 .legal { padding-top: var(--seed-dimension-x4); padding-bottom: var(--seed-dimension-x12); }
 .legal__tabs { margin-bottom: var(--seed-dimension-x6); }
 .legal__article { display: flex; flex-direction: column; gap: var(--seed-dimension-x6); text-wrap: pretty; animation: fade var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
-.legal__section { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.legal__section { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); scroll-margin-top: calc(var(--seed-dimension-x14) + var(--seed-dimension-x4)); } /* 고정 머리(56) + x4 — 앵커로 열 때 제목이 머리 밑에 가려지지 않게 */
+.legal__heading:focus, .legal__heading:focus-visible { outline: none; } /* 항 제목은 누르는 면이 아니다 — 프로그램으로 준 초점에는 고리를 그리지 않는다 (design-rules 0-15c · rv-258) */
 @media (prefers-reduced-motion: reduce) { .legal__article { animation-duration: var(--seed-duration-d2); } }

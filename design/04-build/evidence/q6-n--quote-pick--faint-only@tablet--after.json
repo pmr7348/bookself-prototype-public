@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "q6-n",
+  "phase": "after",
+  "screen": "quote-pick",
+  "state": "faint-only",
+  "overlay": null,
+  "url": "/quote-pick?state=faint-only",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:fcfea8bcc0b8cfd4624276e2228332cb9099b9c2bcb7abdd3b667280cc56394b",
+  "measuredAt": "2026-12-22T12:07:01.185Z",
+  "screenshot": "design/04-build/evidence/q6-n--quote-pick--faint-only@tablet--after.png",
+  "elements": [
+    {
+      "selector": ".ui-name",
+      "index": 0,
+      "tag": "span.ui-name",
+      "text": "[직접 입력]",
+      "disabled": false,
+      "rect": {
+        "x": 433.4,
+        "y": 264,
+        "width": 61.5,
+        "height": 16
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.ui-name",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_neutral"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 439.4,
+            "y": 272
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 429.4,
+            "y": 272
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 15.49
+      }
+    },
+    {
+      "selector": "[data-testid=quote-header-only-note], [data-testid=quote-faint-only-note]",
+      "index": 0,
+      "tag": "div.qp-guide",
+      "text": "본문 글을 찾지 못했어요. 필요한 조각을 고르거나, 다시 찍거나, [직접",
+      "disabled": false,
+      "rect": {
+        "x": 376,
+        "y": 228,
+        "width": 344,
+        "height": 68
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_neutral",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 382,
+            "y": 262
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 372,
+            "y": 262
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

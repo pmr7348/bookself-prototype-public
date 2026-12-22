@@ -15,6 +15,8 @@ type Props = {
   onClose: () => void;
   /** feed = 「메모가 있는 달」 · 「메모 n개」 / search = 「찾은 메모가 있는 달」 · 「찾은 메모 n개」 */
   mode: "feed" | "search";
+  /** 기록 종류 칩 — 문장 · 메모를 골랐으면 건수 글이 그 종류로 바뀐다 (design-rules 0-14e) */
+  kind?: "all" | "quote" | "memo";
   status: "loading" | "ready" | "error";
   rows: MonthSheetRow[];
   /** 지금 보는 달(맨 위에 보이는 월 머리) */
@@ -36,7 +38,7 @@ type Props = {
  * 달 목록 시트 — SEED ResponsiveDialog(모바일 아래에서 올라오는 시트 · 768 이상 가운데 창) 안의 달 줄 목록 (design-rules 0-10f · 0-10g).
  * 메모가 있는 달만 최근 달부터 · 지금 보는 달은 면 + 「지금」 글자 + 체크 · 12줄을 넘으면 연도 머리 · 열릴 때 지금 줄이 보이도록 즉시 스크롤하고 포커스.
  */
-export function MemoMonthSheet({ open, onClose, mode, status, rows, currentKey, loadingKey, slow, jump, jumpYM = { year: 0, month: 0 }, onPick, onRetryList, onRetryJump }: Props) {
+export function MemoMonthSheet({ open, onClose, mode, kind = "all", status, rows, currentKey, loadingKey, slow, jump, jumpYM = { year: 0, month: 0 }, onPick, onRetryList, onRetryJump }: Props) {
   const search = mode === "search";
   const bodyRef = useRef<HTMLDivElement>(null);
   const groups = groupYears(rows);
@@ -200,7 +202,7 @@ export function MemoMonthSheet({ open, onClose, mode, status, rows, currentKey, 
                             const loading = r.key === loadingKey;
                             // 연도 머리 아래 줄은 연도를 되풀이하지 않는 「11월」(row-month-short) · 12줄 이하는 「2026년 11월」
                             const name = g.year === null ? t("common.memo-month.row-month", { year: r.year, month: r.month }) : t("common.memo-month.row-month-short", { month: r.month });
-                            const aria = t(search ? "common.memo-month.row-aria-search" : "common.memo-month.row-aria", { year: r.year, month: r.month, count: r.count });
+                            const aria = t(search ? "common.memo-month.row-aria-search" : kind !== "all" ? `common.memo-month.row-aria-${kind}` : "common.memo-month.row-aria", { year: r.year, month: r.month, count: r.count });
                             return (
                               <li key={r.key} className="mms__item" data-testid="memo-month-row">
                                 <button
@@ -243,7 +245,7 @@ export function MemoMonthSheet({ open, onClose, mode, status, rows, currentKey, 
                                         </span>
                                       ) : (
                                         <Text as="span" className="mms__count" textStyle="t3Regular" color="fg.neutralMuted">
-                                          {t(search ? "common.memo-month.row-count-search" : "common.memo-month.row-count", { count: r.count })}
+                                          {t(search ? "common.memo-month.row-count-search" : kind !== "all" ? `common.memo-month.row-count-${kind}` : "common.memo-month.row-count", { count: r.count })}
                                         </Text>
                                       )}
                                     </span>

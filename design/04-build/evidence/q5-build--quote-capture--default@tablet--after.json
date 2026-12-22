@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "q5-build",
+  "phase": "after",
+  "screen": "quote-capture",
+  "state": "default",
+  "overlay": null,
+  "url": "/quote-capture?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:fc4986685b699403ce56186ceedf88a9543d2a55a43eca0841413cc1fc256f74",
+  "measuredAt": "2026-12-22T05:43:44.427Z",
+  "screenshot": "design/04-build/evidence/q5-build--quote-capture--default@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-take]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "사진 고르기",
+      "disabled": false,
+      "rect": {
+        "x": 288,
+        "y": 519.5,
+        "width": 192,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 294,
+            "y": 545.5
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 284,
+            "y": 545.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 6.74,
+        "pixelSurfaceOnBackdrop": 6.74
+      }
+    }
+  ]
+}

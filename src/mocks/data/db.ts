@@ -20,6 +20,8 @@ const EXTRA: RawBook[] = [
   { isbn13: "9788901000032", coverUrl: null, sourceLink: "#", title: "아직 펼치지 않은 계절", author: "고민재", publisher: "서랍", pubDate: "2025.03", price: 14500 },
   { isbn13: "9788901000033", coverUrl: null, sourceLink: "#", title: "책갈피가 끼워진 자리", author: "윤세아", publisher: "오후", pubDate: "2023.10", price: 16000 },
   { isbn13: "9788901000034", coverUrl: null, sourceLink: "#", title: "읽다가 멈춘 문장들", author: "임도윤", publisher: "나지막", pubDate: "2024.12", price: 13800 },
+  // 문장 모의 책(읽는 중 · 문장 2개 + 메모 1개) — 책 관리 창 기록 줄이 문장이 섞인 모습을 보이는 책 (book-card-quotes)
+  { isbn13: "9788901000035", coverUrl: null, sourceLink: "#", title: "모모의 시간 도서관", author: "서해린", publisher: "느린 걸음", pubDate: "2025.05", price: 14200 },
 ];
 
 const hashId = (id: string) => [...id].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
@@ -121,10 +123,11 @@ export const MEMO_BOOK = {
   /** 읽는 중 · 메모 0개 (book-card-reading-no-memo) */ none: "9788901000032",
   /** 읽는 중 · 메모 0개 + 새 메모 쓰던 글 (book-card-reading-draft-only) */ draftOnly: "9788901000033",
   /** 읽는 중 · 메모 2개 + 쓰던 글 (book-card-memos-draft) */ memosDraft: "9788901000034",
+  /** 읽는 중 · 문장 2개 + 메모 1개 (book-card-quotes) */ quotes: "9788901000035",
   /** 읽기 전 · 지난 메모 2개 (book-card-past-memos) */ past: "97911942108223",
   /** 빌린 책 · 대여중 · 메모 2개 (book-card-borrowed-memos) */ borrowed: "97911942105484",
 };
-const MEMO_BOOK_IDS = [MEMO_BOOK.memos, MEMO_BOOK.none, MEMO_BOOK.draftOnly, MEMO_BOOK.memosDraft];
+const MEMO_BOOK_IDS = [MEMO_BOOK.memos, MEMO_BOOK.none, MEMO_BOOK.draftOnly, MEMO_BOOK.memosDraft, MEMO_BOOK.quotes];
 
 const withOneLiners = (b: Book): Book => {
   const o = ONE_LINERS[b.id];
@@ -177,6 +180,8 @@ type Db = {
   historyView: "records" | "memos";
   /** history scrolled — 응답이 알려 주는 시작 자리 */
   historyScroll?: "year-row";
+  /** 문장 사진 인식 — 한도 · 처음 쓸 때 · 카메라 권한 · 보낸 뒤 한도 (모의 · 시나리오가 정한다) */
+  quote: { limit: boolean; firstUse: boolean; camera: "ready" | "denied"; afterSend: boolean };
 };
 
 const fresh = (): Db => ({
@@ -199,6 +204,7 @@ const fresh = (): Db => ({
   removedMemos: [],
   memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" },
   historyView: "records",
+  quote: { limit: false, firstUse: false, camera: "ready", afterSend: false },
 });
 
 
@@ -271,6 +277,10 @@ export const initialMemos = (): Memo[] => [
   mk(MEMO_BOOK.past, 2, "추천받은 이유를 다 읽고 나서 다시 적어 보기", 7, 30),
   mk(MEMO_BOOK.borrowed, 1, "빌린 책이라 접지 않고 포스트잇으로 표시했다", 64, 4, "5장"),
   mk(MEMO_BOOK.borrowed, 2, "반납 전에 이 문단은 옮겨 적어 둘 것", 98, 8, "4장"),
+  // 문장 모의 책 — 문장 2개(하나는 내 생각이 붙음) + 메모 1개
+  { id: "q-035-1", bookId: MEMO_BOOK.quotes, kind: "quote", body: "시간은 쓰는 사람의 손에서만 길이를 갖는다.", thought: "하루를 어떻게 쓸지부터 적어 보기", chapter: "1장", page: 31, writtenAt: ago(1, 20) },
+  { id: "q-035-2", bookId: MEMO_BOOK.quotes, kind: "quote", body: "빌려 온 시간이 아니라 남겨 둔 시간이 우리를 만든다.", thought: null, chapter: null, page: 58, writtenAt: ago(3, 20) },
+  mk(MEMO_BOOK.quotes, 1, "도서관 장면이 나오는 장은 소리 내어 읽어 봐도 좋겠다", 64, 6, "2장"),
   // 한 줄 평 + 메모를 함께 가진 없지만 읽음 책(「기록 있음」 필터의 「둘 다」 · 히스토리 date-selected 의 첫 책은 아니어야 wish-undo-toast 표지가 그대로다) · 사고 싶은 책으로 숨겨 보관 중인 메모(필터 · 모아 보기에 나오지 않는다)
   mk("97911942112332", 1, "읽고 나서 한참 뒤에야 마지막 장면의 뜻이 와 닿았다", 301, 3),
   mk("97911942113702", 1, "사고 싶은 책으로 바꾸기 전에 적어 둔 메모", 18, 40),
@@ -409,3 +419,34 @@ export const withoutIds = (ids: string[]) => initialLibrary().filter((b) => !ids
 export const QUEUE_IDS = ["97911942113702", "97911942115074", "97911942116444"];
 
 export const db: Db = fresh();
+
+// ── 문장 모의 데이터 — 책 속 문장처럼 보이게 쓴 짧은 글(저작물을 옮기지 않았다) ──
+const qk = (bookId: string, n: number, text: string, thought: string | null, page: number | null, days: number, chapter: string | null = null): Memo => ({
+  id: `q-${bookId.slice(-3)}-${n}`,
+  bookId,
+  kind: "quote",
+  body: text,
+  thought,
+  chapter,
+  page,
+  writtenAt: days === 0 ? new Date(Date.now() - (n + 1) * 60_000 - 30_000).toISOString() : ago(days, 11 + n),
+});
+/** 문장 5.5개 — 한 줄 · 내 생각 붙은 것 · 5줄을 넘는 긴 것 · 지난 기록 · 숨은 문장(문장 칸에 글이 있는 메모) */
+export const LONG_QUOTE =
+  "걷는다는 것은 앞으로 나아가는 일이기 전에 지금 서 있는 자리를 알아 가는 일이다. 같은 길도 아침과 저녁의 얼굴이 다르고, 어제 지나친 가게가 오늘은 문득 눈에 들어온다. 그러니 서두를 까닭이 없다. 느리게 걷는 사람은 길 위에서 더 많은 것을 읽고, 읽은 것을 오래 기억한다. 책을 읽는 일도 그와 크게 다르지 않아서, 한 줄을 두 번 읽는 사람이 한 쪽을 훑는 사람보다 멀리 간다.";
+export const quoteMemos = (): Memo[] => [
+  qk(MEMO_BOOK.memos, 1, "좋은 문장은 읽는 사람의 시간을 조금 늦춘다.", "늦춰 읽으라는 말로 들렸다", 45, 0, "3장"),
+  qk(MEMO_BOOK.memos, 2, "아무리 먼 길도 한 걸음부터 시작한다는 말은 너무 흔해서, 오히려 아무도 믿지 않는다.", null, 52, 2, "3장"),
+  qk(MEMO_BOOK.memos, 3, "책장을 덮고 나서야 처음 읽은 줄의 뜻이 보였다.", "마지막 장을 읽고 다시 처음으로", null, 5),
+  qk(MEMO_BOOK.memos, 4, LONG_QUOTE, "이 단락은 소리 내어 읽어 보기", 88, 8, "7장"),
+  qk(MEMO_BOOK.past, 1, "읽기 전에 서점 한구석에서 펼친 쪽의 첫 문장이 오래 남았다.", null, 11, 14),
+];
+/** 문장이 섞인 목록의 시드 — 책 M 의 메모 사이에 문장을 끼운다 */
+export const withQuotes = (): Memo[] => [...initialMemos(), ...quoteMemos()];
+/** 히스토리 모아 보기 — 문장 몇 개를 최근 묶음 안에 섞는다 (한 묶음에 메모와 문장이 함께) */
+export const feedQuotes = (): Memo[] => [
+  { ...qk(MEMO_BOOK.memos, 21, "좋은 문장은 읽는 사람의 시간을 조금 늦춘다.", "늦춰 읽으라는 말로 들렸다", 45, 0, "3장"), id: "qf-031-1", writtenAt: ago_min(2) },
+  { ...qk(MEMO_BOOK.memos, 22, "아무리 먼 길도 한 걸음부터 시작한다는 말은 너무 흔해서, 오히려 아무도 믿지 않는다.", null, 52, 0, "3장"), id: "qf-031-2", writtenAt: ago_min(4) },
+  { ...qk(MEMO_BOOK.memosDraft, 23, "결말을 아는 사람만이 처음 장면을 두 번 읽는다.", null, 201, 3, "프롤로그"), id: "qf-034-1", writtenAt: at(2026, 12, 15, 20, 30) },
+  { ...qk(MEMO_BOOK.borrowed, 24, "반납하기 전에 옮겨 적은 문단은 내 것이 된다.", "빌린 책이라 더 천천히 읽었다", 98, 9, "4장"), id: "qf-105-1", writtenAt: at(2026, 11, 10, 22, 5) },
+];

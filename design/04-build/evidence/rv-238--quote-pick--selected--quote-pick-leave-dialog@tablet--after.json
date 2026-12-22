@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-238",
+  "phase": "after",
+  "screen": "quote-pick",
+  "state": "selected",
+  "overlay": "quote-pick-leave-dialog",
+  "url": "/quote-pick?state=selected",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:455004494e6490facaba136af6032271403a10f670c012c5bdd75710ee1b5775",
+  "measuredAt": "2026-12-18T07:20:00.578Z",
+  "screenshot": "design/04-build/evidence/rv-238--quote-pick--selected--quote-pick-leave-dialog@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-pick-leave-dialog]",
+      "index": 0,
+      "tag": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium",
+      "text": "나갈까요? 고른 줄이 사라져요 계속 고르기 나가기",
+      "disabled": false,
+      "rect": {
+        "x": 144,
+        "y": 387,
+        "width": 480,
+        "height": 250
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_0_-title.seed-content-dialog__title.seed-content-dialog__title--size_medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.455)",
+        "from": "div.qf"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 150,
+            "y": 512
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 140,
+            "y": 512
+          },
+          "rgb": "rgb(135, 135, 136)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 3.41,
+        "pixelSurfaceOnBackdrop": 3.59
+      }
+    }
+  ]
+}

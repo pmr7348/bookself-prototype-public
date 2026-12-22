@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "q5-build",
+  "phase": "after",
+  "screen": "quote-capture",
+  "state": "default",
+  "overlay": null,
+  "url": "/quote-capture?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:fc4986685b699403ce56186ceedf88a9543d2a55a43eca0841413cc1fc256f74",
+  "measuredAt": "2026-12-22T05:42:01.250Z",
+  "screenshot": "design/04-build/evidence/q5-build--quote-capture--default@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-shutter]",
+      "index": 0,
+      "tag": "button.qframe__shutter",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 155.5,
+        "y": 724,
+        "width": 64,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.qframe__shutter",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(0, 0, 0)",
+        "from": "div.qframe.qframe--camera"
+      },
+      "surface": "rgb(0, 0, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 161.5,
+            "y": 756
+          },
+          "rgb": "rgb(0, 0, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 151.5,
+            "y": 756
+          },
+          "rgb": "rgb(0, 0, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 21,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-take]",
+      "index": 0,
+      "tag": "span.qframe__take",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 155.5,
+        "y": 724,
+        "width": 64,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.qframe__take",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(0, 0, 0)",
+        "from": "div.qframe.qframe--camera"
+      },
+      "surface": "rgb(0, 0, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 161.5,
+            "y": 756
+          },
+          "rgb": "rgb(0, 0, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 151.5,
+            "y": 756
+          },
+          "rgb": "rgb(0, 0, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 21,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -588,6 +588,20 @@
       "output": "public/assets/2d-claude/icons/record-mark-filled.svg",
       "status": "ready",
       "review": "2026-11-27 코디네이터 제작(rules-builder 요청 · 기록 토글 라운드) · 렌더 확인(꺼짐 선 / 켜짐 초록 옅은 면 / 켜짐 진한 중립 비교)"
+    },
+    {
+      "id": "quote-capture--limit-reached",
+      "owner": "claude-2d",
+      "tool": "claude",
+      "screens": [
+        "quote-capture.limit-reached"
+      ],
+      "purpose": "이번 달 사진 인식 한도 다 씀 — 쉬고 있는 카메라 + 달력 넘김(다음 달) 2D 상태 일러스트 · 탓하지 않는 조용한 톤",
+      "spec": "120×120 · 투명 배경 · SVG · 모션용 그룹 id(#camera · #calendar) · register--camera-denied 와 같은 선 · 색 문법",
+      "source": "design/assets/2d-claude/src/quote-capture--limit-reached.svg",
+      "output": "public/assets/2d-claude/quote-capture--limit-reached.svg",
+      "status": "ready",
+      "review": "2026-12-18 rules-builder 요청(quote-r1 · design-rules 0-14) · 코디네이터 제작 대기 — 그 전에는 자리표시 · 2026-12-18 코디네이터 원본 제작(쉬는 카메라 Zz + 달력 · 빨강 없음) · 렌더 확인 · 2026-12-18 ready (G3 승인 뒤 public 반영 — P4 구현이 바로 쓰도록)"
     }
   ]
 }

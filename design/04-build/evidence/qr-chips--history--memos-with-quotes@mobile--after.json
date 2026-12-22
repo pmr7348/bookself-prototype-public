@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "qr-chips",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos-with-quotes",
+  "overlay": null,
+  "url": "/history?state=memos-with-quotes",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:db520e91e6785662dd742430471e43d3ab5178ea6b926ebf3c00223ecee62709",
+  "measuredAt": "2026-12-18T07:02:01.982Z",
+  "screenshot": "design/04-build/evidence/qr-chips--history--memos-with-quotes@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"memo-feed-chips\"]",
+      "index": 0,
+      "tag": "div.memo-feed__chips",
+      "text": "전체 문장 메모 기록 24개가 보여요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 118,
+        "width": 343,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_solid",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 142
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 142
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

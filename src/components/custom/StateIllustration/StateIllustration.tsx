@@ -6,6 +6,7 @@ import cameraDenied from "../../../../public/assets/2d-claude/register--camera-d
 import bulkDone from "../../../../public/assets/2d-claude/register--bulk-done.svg?raw";
 import bookListEmpty from "../../../../public/assets/2d-claude/book-list--empty.svg?raw";
 import memoListEmpty from "../../../../public/assets/2d-claude/memo-list--empty.svg?raw";
+import quoteLimit from "../../../../public/assets/2d-claude/quote-capture--limit-reached.svg?raw";
 import quoteComing from "../../../../public/assets/2d-claude/memo-edit--quote-coming.svg?raw";
 import sent from "../../../../public/assets/2d-claude/feedback--sent.svg?raw";
 import "./StateIllustration.css";
@@ -23,6 +24,7 @@ const ART = {
   "book-list--empty": bookListEmpty,
   "memo-list--empty": drawable(memoListEmpty),
   "memo-edit--quote-coming": quoteComing,
+  "quote-capture--limit-reached": quoteLimit,
 };
 
 export type StateArt = keyof typeof ART;

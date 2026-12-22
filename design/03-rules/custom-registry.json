@@ -503,7 +503,9 @@
         "memo-edit.chapter-chips",
         "memo-edit.chapter-chips-match",
         "memo-edit.chapter-limit",
-        "memo-edit.keyboard-open"
+        "memo-edit.keyboard-open",
+        "quote-pick.default",
+        "quote-capture.permission-denied"
       ]
     },
     {
@@ -2204,7 +2206,10 @@
         "memo-edit.chapter-chips",
         "memo-edit.chapter-chips-match",
         "memo-edit.chapter-limit",
-        "memo-edit.keyboard-open"
+        "memo-edit.keyboard-open",
+        "quote-pick.default",
+        "quote-pick.loading",
+        "quote-capture.default"
       ]
     },
     {
@@ -2303,7 +2308,8 @@
           "펼칠 때 새 줄은 들어오는 동안 눌리지 않음(pointer-events none · d4 + 6 × d1)",
           "범위 머리(여러 날 묶음 · data-multiday)",
           "더 보기 줄 힌트(접힘) → 힌트 없음(펼침)",
-          "선택됨 = 옅은 선택 면 + 왼쪽 띠"
+          "선택됨 = 옅은 선택 면 + 왼쪽 띠",
+          "문장 줄 (인용 모양 · 큰 인용 부호 + 본문 3줄 말줄임 + 내 생각 한 줄 · 펼치기 없음 · design-rules 0-14e)"
         ]
       },
       "tokens": [
@@ -2364,7 +2370,10 @@
         "history.memo-search-typing",
         "history.memo-search-results",
         "history.memo-search-results-long",
-        "history.memo-search-results-past"
+        "history.memo-search-results-past",
+        "history.memos-with-quotes",
+        "history.memos-filter-quote",
+        "history.memo-search-results-quote"
       ]
     },
     {
@@ -2791,6 +2800,467 @@
       ],
       "usedIn": [
         "history.memos-many-years"
+      ]
+    },
+    {
+      "name": "QuoteCard",
+      "reason": "문장 한 개를 「인용 모양」(큰 인용 부호 + 굵기 medium 본문) + 내 생각(구분선 뒤 작은 글) + 메타 한 줄로 그리는 SEED 부품이 없다. SEED List 는 한 줄 이동 행 · Article 은 읽기 본문이라 5줄 접힘 · 눌림(수정) · 더보기가 갈라지는 카드로 쓸 수 없고, MemoCard 에 모양 분기를 넣으면 줄 수 · 메타 · 읽기 전용 규칙이 서로 막는다. 메모 카드와 같은 면 · 같은 모서리라 한 목록 안에서 종류만 모양으로 갈린다 (design-rules 0-14e · vis-22).",
+      "spec": {
+        "structure": "카드 button(면 `--seed-color-bg-neutral-weak` · 테두리 없음 · `--seed-radius-r3` · 안 여백 x4 · 그림자 없음 · MemoCard 와 같음) > 큰 인용 부호 글리프(x8 · `--seed-color-palette-gray-400` · aria-hidden) → x2 → 문장 Text t5Medium fg-neutral · pre-wrap · keep-all · line-clamp 5(문장 + 내 생각 합쳐 5줄 기준) → [내 생각이 있으면] x3 + 1px `--seed-color-stroke-neutral-muted` 선 + x3 + 내 생각 Text t3Regular fg-neutral-muted → x2 → 메타 줄(MemoCard 와 같은 두 span 규칙 · 챕터만 말줄임) → 「더보기 · 접기」(ActionButton ghost xsmall)",
+        "props": {
+          "quote": "{ id, text, thought?, chapter?, page?, writtenAt, hasDraft }",
+          "readOnly": "boolean (지난 기록 — 눌림 · 포인터 없음 · 더보기만)",
+          "highlighted": "boolean (저장 뒤 면 강조 · MemoCard 와 같은 값)",
+          "expanded": "boolean",
+          "onPress": "() => void (문장 수정 입력 열기)"
+        },
+        "states": [
+          "기본 (5줄 접힘)",
+          "펼침 (문장 + 내 생각 전문 · 「접기」)",
+          "눌림 (scale 0.98 + 면 bg-neutral-weak-pressed d1 → d3)",
+          "키보드 포커스 (SEED 링)",
+          "강조 (저장 뒤 1.4초 한 번)",
+          "읽기 전용 (지난 기록)",
+          "새 카드 등장 (투명도 + scale 0.96 → 1 d4 enter-expressive)",
+          "움직임 줄이기 (투명도만 d2)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-bg-neutral-weak-pressed",
+        "--seed-radius-r3",
+        "--seed-dimension-x2",
+        "--seed-dimension-x3",
+        "--seed-dimension-x4",
+        "--seed-dimension-x8",
+        "--seed-font-size-t5",
+        "--seed-line-height-t5",
+        "--seed-font-weight-medium",
+        "--seed-font-size-t3",
+        "--seed-line-height-t3",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-palette-gray-400",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-color-stroke-focus-ring",
+        "--seed-duration-d1",
+        "--seed-duration-d3",
+        "--seed-duration-d4",
+        "--seed-timing-function-pressed-scale",
+        "--seed-timing-function-enter-expressive"
+      ],
+      "usedIn": [
+        "memo-list.with-quotes",
+        "memo-list.filter-quote",
+        "memo-list.long-quote",
+        "memo-list.past-records"
+      ]
+    },
+    {
+      "name": "QuotePhotoStrip",
+      "reason": "글자를 읽은 사진 위에 고른 줄 자리를 반투명 띠로 같이 보여 주는 부품 — SEED 에 이미지 + 영역 강조 부품이 없다. AspectRatio 는 비율 틀일 뿐 띠 · 이동 · 두 칸 배치를 모른다. 눌러서 고르는 면이 아니라 「사진의 어느 줄이 이 글인가」를 알아보게 하는 참고 면이다 (design-rules 0-14b · vis-20).",
+      "spec": {
+        "structure": "role=img(aria-label photo-alt) 상자(`--seed-radius-r3` · overflow hidden · 안쪽 1px `--seed-color-stroke-neutral-muted` · 모바일 높이 calc(x16 × 2) 좌우 x4 · 태블릿 왼쪽 칸 폭 calc(x16 × 5) 높이 칸 채움) > 사진(저장하지 않는 메모리 이미지 · object-fit cover · 모바일은 고른 첫 줄 근처가 보이게 위치 transform d6 easing) + 고른 줄마다 가로 전폭 띠(`--seed-color-bg-neutral-inverted` · opacity 0 → 0.16 · d4 enter)",
+        "props": {
+          "photo": "Blob URL (화면을 떠나면 해제)",
+          "lines": "{ top, height }[] (인식 결과 좌표)",
+          "selected": "number[]",
+          "focusLine": "number (모바일 위치 맞춤)"
+        },
+        "states": [
+          "기본 (띠 없음)",
+          "고른 줄 띠 (opacity 0.16 d4)",
+          "문단 단위 띠(고른 문장 1개 이상 · 일부 opacity 0.08 · 전체 0.16 · d4 easing)",
+          "고른 첫 줄로 이동 (transform d6 easing)",
+          "글자를 못 찾음 · 인식 실패 (사진만 · opacity 0.6)",
+          "움직임 줄이기 (이동 끔 · 투명도 d2)"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r3",
+        "--seed-dimension-x4",
+        "--seed-dimension-x16",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-color-bg-neutral-inverted",
+        "--seed-color-bg-layer-basement",
+        "--seed-duration-d2",
+        "--seed-duration-d4",
+        "--seed-duration-d6",
+        "--seed-timing-function-enter",
+        "--seed-timing-function-easing"
+      ],
+      "usedIn": [
+        "quote-pick.default",
+        "quote-pick.selected",
+        "quote-pick.selected-too-long",
+        "quote-pick.selected-existing",
+        "quote-pick.selected-existing-held",
+        "quote-pick.selected-existing-long",
+        "quote-pick.long-result",
+        "quote-pick.empty",
+        "quote-pick.error",
+        "quote-pick.faint-collapsed",
+        "quote-pick.faint-expanded",
+        "quote-pick.faint-only",
+        "quote-pick.header-collapsed",
+        "quote-pick.header-expanded",
+        "quote-pick.groups-both",
+        "quote-pick.header-only"
+      ]
+    },
+    {
+      "name": "QuoteCaptureFrame",
+      "reason": "카메라 영상 위에 둥근 사각 틀 · 틀 밖 어둡게 · 아래 셔터를 얹는 촬영 화면 부품 — SEED 에 카메라 뷰파인더가 없다 (BarcodeScanner 는 바코드 인식 전용 스캔 프레임 + 인식 펄스라 문장 촬영의 틀 · 셔터 · 사진첩과 다르다). 태블릿(카메라 없음)은 같은 부품이 「사진 고르기」 파일 영역으로 바뀐다 (design-rules 0-14a · vis-21).",
+      "spec": {
+        "structure": "모바일: 전체 화면 어두운 면(`--seed-color-palette-static-black`) > 영상 + 틀 밖 `--seed-color-bg-overlay` 덮개 + 둥근 사각 틀(2px `--seed-color-palette-static-white` · `--seed-radius-r5`) + 틀 아래 안내(흰 글씨) · 맨 아래 가운데 셔터(지름 x16 · 바깥 흰 링 + 안쪽 `--seed-color-bg-brand-solid` 원) · 왼쪽 사진첩 · 오른쪽 직접 입력 / 태블릿: 가운데 창 안 점선 영역 + 「사진 고르기」 단추(주 행동) + 아래 한 줄(첫 사용 안내)",
+        "props": {
+          "mode": "camera | file-area",
+          "onShutter": "() => void",
+          "onPickFile": "(file: File) => void",
+          "guideSlot": "ReactNode (안내 + 첫 사용 한 줄)"
+        },
+        "states": [
+          "기본 (영상 + 틀)",
+          "셔터 눌림 (scale 0.94 · 안쪽 원 줄었다 돌아옴 d1 → d3)",
+          "키보드 포커스 (SEED 링 · 어두운 면 위 흰 링)",
+          "파일 영역 기본 · 끌어다 놓기 (중립 면 → contrast 선)",
+          "움직임 줄이기 (scale 끔 · 투명도 d2)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-static-black",
+        "--seed-color-palette-static-white",
+        "--seed-color-bg-overlay",
+        "--seed-color-bg-brand-solid",
+        "--seed-radius-r5",
+        "--seed-dimension-x4",
+        "--seed-dimension-x6",
+        "--seed-dimension-x16",
+        "--seed-duration-d1",
+        "--seed-duration-d3",
+        "--seed-duration-d6",
+        "--seed-timing-function-pressed-scale",
+        "--seed-timing-function-enter",
+        "--seed-color-stroke-focus-ring"
+      ],
+      "usedIn": [
+        "quote-capture.default",
+        "quote-capture.first-use"
+      ]
+    },
+    {
+      "name": "RecordKindChipRow",
+      "reason": "「전체 · 문장 · 메모」 3칩을 한 줄 · 한 번에 하나 선택 · 머리 줄 바로 위에 놓는 줄 — SEED Chip 은 낱개이고 ChipTabs 는 탭 내용 전환용이라 같은 목록 안 거름 칩 줄(선택 필수 · 건수 없음 · 종류가 0개여도 그대로)로 쓰면 의미가 다르다. BookFilterBar 는 책 목록 전용 StickyHead 구조라 메모 목록 · 히스토리 안에서 못 쓴다. 두 화면(memo-list · history)이 같은 줄을 써 모양 · 높이가 갈리지 않게 한다 (design-rules 0-14e).",
+      "spec": {
+        "structure": "role=group + 이름 > 가로 flex 한 줄(칩 사이 x2 · 높이 x12 = 48 눌림 영역 · 좌우 본문 기준선) > SEED Chip(variant solid · size medium · selectedFill neutral · aria-pressed) 3개 · 고른 칩은 한 번 더 눌러도 해제되지 않고 「전체」로 돌아감 [가정 · 선택 필수]",
+        "props": {
+          "value": "'all' | 'quote' | 'memo'",
+          "onChange": "(v) => void",
+          "disabled": "boolean (검색 중에는 숨김 — 한 번에 하나의 거름 기준)"
+        },
+        "states": [
+          "기본 (전체 선택)",
+          "선택됨 (진한 중립 채움)",
+          "눌림 (scale 0.96 d1 → d3)",
+          "키보드 포커스 (SEED 링)",
+          "칩 바뀜 → 목록 교체 (이전 목록 투명도 d4 exit → 새 목록 d5 enter)",
+          "움직임 줄이기"
+        ]
+      },
+      "tokens": [
+        "--seed-dimension-x2",
+        "--seed-dimension-x4",
+        "--seed-dimension-x12",
+        "--seed-color-bg-neutral-inverted",
+        "--seed-color-fg-neutral-inverted",
+        "--seed-color-bg-neutral-weak",
+        "--seed-duration-d1",
+        "--seed-duration-d3",
+        "--seed-duration-d4",
+        "--seed-duration-d5",
+        "--seed-timing-function-pressed-scale",
+        "--seed-timing-function-exit",
+        "--seed-timing-function-enter"
+      ],
+      "usedIn": [
+        "memo-list.default",
+        "memo-list.one",
+        "memo-list.sort-position",
+        "memo-list.long-memo",
+        "memo-list.past-memos",
+        "memo-list.draft-line",
+        "memo-list.with-quotes",
+        "memo-list.filter-quote",
+        "memo-list.filter-memo",
+        "memo-list.filter-quote-empty",
+        "memo-list.filter-memo-empty",
+        "memo-list.long-quote",
+        "memo-list.past-records",
+        "history.memos",
+        "history.memos-one",
+        "history.memos-long",
+        "history.memos-scrolled",
+        "history.memos-group-expanded",
+        "history.memos-many-years",
+        "history.memos-month-jumped",
+        "history.memos-with-quotes",
+        "history.memos-filter-quote",
+        "history.memos-filter-memo",
+        "history.memos-filter-quote-empty",
+        "history.memos-filter-memo-empty"
+      ]
+    },
+    {
+      "name": "QuoteBookRow",
+      "reason": "빠른 담기에서 「담을 책」 한 줄(라벨 + 책 제목 + 바꾸기)과 책 고르기 시트의 목록 행(작은 표지 + 제목 + 고른 책 표시)을 그리는 부품 — SEED List 는 이동 행(제목 · 상세 · 화살표)이고 선택 표시 · 표지 · 말줄임을 가진 한 줄이 없다. 시트의 행과 입력 위의 줄이 같은 책 모양을 써야 책 이름 줄이 갈리지 않는다 (design-rules 0-14c).",
+      "spec": {
+        "structure": "row: 면(`--seed-color-bg-neutral-weak` · `--seed-radius-r3` · 높이 ≥ x12) > 라벨 t3Medium muted → 제목 t5Bold 1줄 말줄임 → 오른쪽 ActionButton ghost small 「바꾸기」 / option: 높이 ≥ 56 · 왼쪽 표지(폭 x10 · 400:580 · `--seed-radius-r1`) + 제목 t5Regular 1줄 + 오른쪽 고른 책 표시(체크 + 「고른 책」)",
+        "props": {
+          "part": "'row' | 'option'",
+          "book": "{ id, title, coverUrl? } | null",
+          "current": "boolean",
+          "onPress": "() => void"
+        },
+        "states": [
+          "기본",
+          "책 미정 (「책을 골라 주세요」 한 칸 · 저장 비활성 이유 연결)",
+          "눌림 (scale 0.98 d1 → d3)",
+          "키보드 포커스 (SEED 링)",
+          "고른 책 (option · 체크)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-neutral-weak",
+        "--seed-radius-r3",
+        "--seed-radius-r1",
+        "--seed-dimension-x3",
+        "--seed-dimension-x4",
+        "--seed-dimension-x10",
+        "--seed-dimension-x12",
+        "--seed-font-size-t3",
+        "--seed-font-size-t5",
+        "--seed-font-weight-medium",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-stroke-focus-ring",
+        "--seed-duration-d1",
+        "--seed-duration-d3",
+        "--seed-timing-function-pressed-scale"
+      ],
+      "usedIn": [
+        "memo-edit.quote-quick-from-photo",
+        "memo-edit.quote-quick-manual",
+        "memo-edit.quote-quick-no-book",
+        "memo-edit.quote-quick-book-has-draft",
+        "memo-edit.quote-quick-held-loaded"
+      ]
+    },
+    {
+      "name": "QuoteFaintGroup",
+      "reason": "SEED Accordion 은 머리가 제목 + 화살표로 고정이라 접힌 때만 보이는 고른 개수 배지 · 접어도 행을 지우지 않고 선택을 유지하는 hidden 처리 · 행 계단 모션 · 위쪽 선 + 간격 규칙을 담지 못한다. 접힌 묶음 안 선택이 숨지 않게 하는 것이 목적(pc-263)이라 머리 단추 + 행 영역만 가진 얇은 부품으로 두고 행은 SEED Checkbox 를 그대로 쓴다. (design-rules 0-15b)",
+      "spec": {
+        "structure": "div[data-testid=quote-faint-group] > button[data-testid=quote-faint-toggle](aria-expanded · aria-controls · 높이 ≥ x12 · 전폭 · 왼쪽 faint-title t4 medium muted · 오른쪽 Badge quote-faint-count(접힌 때만 · 고른 조각 ≥ 1) + 화살표 svg x5) + [펼친 때만 faint-hint t3 muted] + div[role=group](행 영역 · Checkbox 행 quote-line-faint-* · 접힘 = hidden)",
+        "props": {
+          "count": "number",
+          "selectedCount": "number",
+          "expanded": "boolean (기본 false · faint-only 만 true)",
+          "onToggle": "() => void",
+          "children": "흐린 줄 Checkbox 행 (읽은 순서)"
+        },
+        "states": [
+          "접힘",
+          "접힘 + 고른 조각 개수",
+          "펼침",
+          "펼침 + 행 계단 등장",
+          "눌림",
+          "키보드 포커스",
+          "움직임 줄이기(이동 끔 · 투명도 d2)"
+        ]
+      },
+      "tokens": [
+        "--seed-dimension-x1",
+        "--seed-dimension-x4",
+        "--seed-dimension-x5",
+        "--seed-dimension-x6",
+        "--seed-dimension-x12",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-color-stroke-focus-ring",
+        "--seed-font-size-t3",
+        "--seed-font-size-t4",
+        "--seed-font-weight-medium",
+        "--seed-color-fg-neutral-muted",
+        "--seed-duration-d1",
+        "--seed-duration-d2",
+        "--seed-duration-d3",
+        "--seed-duration-d4",
+        "--seed-duration-d6",
+        "--seed-timing-function-easing",
+        "--seed-timing-function-exit",
+        "--seed-timing-function-pressed-scale"
+      ],
+      "usedIn": [
+        "quote-pick.faint-collapsed",
+        "quote-pick.faint-expanded",
+        "quote-pick.faint-only",
+        "quote-pick.groups-both"
+      ]
+    },
+    {
+      "name": "QuoteWindowLayer",
+      "reason": "SEED ResponsiveDialog 는 모바일 시트 · 태블릿 가운데 창이지만 찍기 창 → 고르기 창 갈아끼움 동안 어둡게 층을 한 장으로 유지하고, 창이 어느 패널 안에서 열리든 document.body 포털 루트(z 3 · 셸 inert · SEED 대화 상자 아래)에 놓는 층 규칙을 담지 못한다. 패널(transform) 안 position:fixed 갇힘으로 닫기 가림 · 뒤 비침 · 안내 잘림이 난 시험 결과 때문에 만든다. (design-rules 0-15a)",
+      "spec": {
+        "structure": "SEED Portal → div.quote-window-root(position fixed · inset 0 · grid place-items center · z: quote-window 3) > div[data-testid=quote-capture-scrim](absolute inset 0 · bg-overlay · 두 창 공유) + div[role=dialog aria-modal](quote-capture-window 폭 min(x16×7.5, 100% − x12) 또는 quote-pick-window 폭 min(x16×14, 100% − x12) · 불투명 bg-layer-default · r5 · s3 · 안 스크롤)",
+        "props": {
+          "window": "capture | pick",
+          "onRequestClose": "() => void (닫기 · Esc · 어둡게 층 누름 공통 · 고른 줄 있으면 확인 창)",
+          "returnFocusTo": "여는 단추 ref (사라지면 가까운 보이는 조상)",
+          "skipEnterMotion": "boolean (?state= · 자세히 복원)"
+        },
+        "states": [
+          "열림(어둡게 d5 · 창 d6)",
+          "찍기 ↔ 고르기 갈아끼움(어둡게 층 그대로)",
+          "닫힘(d5 exit)",
+          "복원으로 열림(모션 없음)",
+          "움직임 줄이기(투명도 d2)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-overlay",
+        "--seed-color-bg-layer-default",
+        "--seed-radius-r5",
+        "--seed-shadow-s3",
+        "--seed-dimension-x4",
+        "--seed-dimension-x12",
+        "--seed-dimension-x16",
+        "--seed-duration-d2",
+        "--seed-duration-d4",
+        "--seed-duration-d5",
+        "--seed-duration-d6",
+        "--seed-timing-function-enter",
+        "--seed-timing-function-exit"
+      ],
+      "usedIn": [
+        "quote-capture.default",
+        "quote-capture.first-use",
+        "quote-pick.default",
+        "quote-pick.loading",
+        "quote-pick.faint-collapsed",
+        "quote-pick.faint-expanded",
+        "quote-pick.faint-only"
+      ]
+    },
+    {
+      "name": "QuoteParaGroup",
+      "reason": "SEED 에는 문단 단위 묶음 부품이 없다. CheckboxGroup 은 값 묶음만 맡고 「이 문단 전체 고르기 / 해제」 머리 단추 · 같은 문단 안에서만 이어지는 고른 면 · 문단 사이 간격 · 사진 띠 연동 · 머리 글이 일부 고름에서도 「고르기」로 남는 규칙을 담지 못한다. 문장 행은 SEED Checkbox 를 그대로 쓰고 이 부품은 머리 + 행 영역 + 면 이어짐 경계만 맡는다. (design-rules 0-16c)",
+      "spec": {
+        "structure": "li[data-testid=quote-para-N](role=group · aria-label para-group-aria) > button[data-testid=quote-para-toggle-N](ActionButton ghost small · 오른쪽 정렬 · 높이 ≥ x12 · 글 t3 medium fg-neutral-muted(목록 머리보다 약하게) · 글을 줄 아래쪽에 붙임(align-items flex-end · 아래 안 여백 x1 · 눌림 48 그대로) · 첫 문단이면 위 margin x2 · 글 para-all / para-none) + ul(문장 행 Checkbox quote-line-N … · 행 사이 틈 0 · 고른 면은 이 ul 안에서만 이어짐 · 첫 행 위 · 끝 행 아래만 모서리 r3). 문장이 하나뿐인 문단은 이 부품 없이 문장 행만. 문단 사이 위 margin x4(첫 문단 제외). 들여쓰기 없음",
+        "props": {
+          "index": "number (문단 번호)",
+          "sentenceCount": "number",
+          "selectedCount": "number",
+          "onToggleAll": "() => void (안 고른 것이 있으면 모두 고름 · 모두 골랐을 때만 모두 해제)",
+          "children": "문장 행 Checkbox (읽은 순서)"
+        },
+        "states": [
+          "기본",
+          "일부 고름(머리 글 「고르기」 유지 · aria 「n개 중 m개」)",
+          "전체 고름(머리 글 「해제」)",
+          "눌림",
+          "키보드 포커스",
+          "전체 고르기 계단 모션(4번째 행까지 d1 씩)",
+          "움직임 줄이기(계단 없음 · 투명도 d2)"
+        ]
+      },
+      "tokens": [
+        "--seed-dimension-x3",
+        "--seed-dimension-x4",
+        "--seed-dimension-x12",
+        "--seed-radius-r3",
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-fg-neutral",
+        "--seed-font-size-t3",
+        "--seed-font-weight-bold",
+        "--seed-duration-d1",
+        "--seed-duration-d2",
+        "--seed-duration-d3",
+        "--seed-duration-d4",
+        "--seed-timing-function-enter",
+        "--seed-timing-function-enter-expressive",
+        "--seed-timing-function-exit",
+        "--seed-timing-function-easing",
+        "--seed-timing-function-pressed-scale",
+        "--seed-color-stroke-focus-ring",
+        "--seed-font-weight-medium",
+        "--seed-color-fg-neutral-muted",
+        "--seed-dimension-x1",
+        "--seed-dimension-x2"
+      ],
+      "usedIn": [
+        "quote-pick.default",
+        "quote-pick.selected",
+        "quote-pick.selected-too-long",
+        "quote-pick.selected-existing",
+        "quote-pick.selected-existing-held",
+        "quote-pick.selected-existing-long",
+        "quote-pick.long-result",
+        "quote-pick.faint-collapsed",
+        "quote-pick.faint-expanded",
+        "quote-pick.header-collapsed",
+        "quote-pick.header-expanded",
+        "quote-pick.groups-both"
+      ]
+    },
+    {
+      "name": "QuoteHeaderGroup",
+      "reason": "쪽 머리말 · 쪽수 조각을 담는 접힌 묶음 — QuoteFaintGroup 과 같은 이유(SEED Accordion 은 접힌 때만 보이는 고른 개수 배지 · 접어도 행을 지우지 않는 선택 유지 · 행 계단 모션 · 위 선 + 간격을 담지 못한다)로 Custom 이다. 구조 · 모양 · 동작은 QuoteFaintGroup 과 같고(구현은 한 부품이 종류만 받아도 된다) 이름 · testid · 문구 · 고른 개수 이름만 다르다 — 「잘 읽혔지만 본문이 아닌 것」과 「잘 안 읽힌 것」을 같은 묶음 · 같은 이름으로 합치지 않기 위해 등록을 따로 둔다(law:멘탈 모델). (design-rules 0-16e)",
+      "spec": {
+        "structure": "div[data-testid=quote-header-group] > button[data-testid=quote-header-toggle](aria-expanded · aria-controls · 높이 ≥ x12 · 전폭 · 왼쪽 header-title t4 medium muted · 오른쪽 Badge quote-header-count(접힌 때만 · 고른 조각 ≥ 1) + 화살표 svg x5) + div[role=group](행 영역 · Checkbox 행 quote-line-header-* · 접힘 = hidden). 펼친 때의 안내 한 줄은 없다. 본문 → 머리말 → 흐린 조각 순서 · 각 묶음 위 x6 + 1px 선",
+        "props": {
+          "count": "number",
+          "selectedCount": "number",
+          "expanded": "boolean (기본 false · faint-only 만 true)",
+          "onToggle": "() => void",
+          "children": "흐린 줄 Checkbox 행 (읽은 순서)"
+        },
+        "states": [
+          "접힘",
+          "접힘 + 고른 조각 개수",
+          "펼침",
+          "펼침 + 행 계단 등장",
+          "눌림",
+          "키보드 포커스",
+          "두 묶음이 함께 있을 때(위 간격 · 선 각각)",
+          "움직임 줄이기(이동 끔 · 투명도 d2)"
+        ]
+      },
+      "tokens": [
+        "--seed-dimension-x1",
+        "--seed-dimension-x4",
+        "--seed-dimension-x5",
+        "--seed-dimension-x6",
+        "--seed-dimension-x12",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-color-stroke-focus-ring",
+        "--seed-font-size-t3",
+        "--seed-font-size-t4",
+        "--seed-font-weight-medium",
+        "--seed-color-fg-neutral-muted",
+        "--seed-duration-d1",
+        "--seed-duration-d2",
+        "--seed-duration-d3",
+        "--seed-duration-d4",
+        "--seed-duration-d6",
+        "--seed-timing-function-easing",
+        "--seed-timing-function-exit",
+        "--seed-timing-function-pressed-scale"
+      ],
+      "usedIn": [
+        "quote-pick.header-collapsed",
+        "quote-pick.header-expanded",
+        "quote-pick.groups-both",
+        "quote-pick.header-only",
+        "quote-pick.faint-only"
       ]
     }
   ]

@@ -4,6 +4,7 @@ import { api } from "../../../lib/api";
 import { t } from "../../../lib/content";
 import { motionOff, tokenMs } from "../../../lib/hooks";
 import { memoAccess, type MemoSort } from "../../../lib/memo";
+import { usePhotoReturnLayer, type FlowRestore } from "../../../lib/photoReturn";
 import { draftStore } from "../../../lib/memoDraft";
 import { useOverlayBack } from "../../../lib/router";
 import { isCaptureBrowser } from "../../../lib/captureSignal";
@@ -13,6 +14,7 @@ import type { Book, Memo, MemoContext } from "../../../lib/types";
 import { KeyboardStandIn, standInHeight } from "../../../components/custom/KeyboardStandIn/KeyboardStandIn";
 import { MemoScreenBar } from "../../../components/custom/MemoScreenBar/MemoScreenBar";
 import { MemoEdit } from "./MemoEdit";
+import type { RecordKind } from "../../../components/custom/RecordKindChipRow/RecordKindChipRow";
 import { MemoListBody } from "./MemoList";
 import "./MemoFlow.css";
 
@@ -47,6 +49,8 @@ type Props = {
   searchTerms?: string[];
   /** 브라우저 뒤로 한 칸을 쌓는가 — 태블릿 모아 보기 패널은 자기 규칙으로 돌아가 쌓지 않는다 */
   history?: boolean;
+  /** 「자세히」에서 돌아와 되살리는 입력 — 이 입력 단계가 문장 모드 · 찍기 창이 열린 채로 처음부터 그려진다(열림 모션 없이 · design-rules 0-15a) */
+  restore?: FlowRestore;
 };
 
 const L = "screens.memo-list";
@@ -55,10 +59,10 @@ const L = "screens.memo-list";
  * 메모 화면 틀 — 책 관리 → 메모 목록 → 메모 입력이 한 틀 안에서 바뀐다 (design-rules 1-15 B · G).
  * 모바일은 책 관리 창 위의 전체 화면(가로 이동) · 태블릿은 패널 안(교체 페이드) · 주소로 열면 이동 없이 처음부터 열린 모습.
  */
-export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit, onCount, onOpenManage, onViewSaved, focusMemoId, startSort, history = true, onChange, searchTerms }: Props) {
+export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit, onCount, onOpenManage, onViewSaved, focusMemoId, startSort, history = true, onChange, searchTerms, restore }: Props) {
   const toast = useToast();
-  const [stage, setStage] = useState<"list" | "edit">(start.stage);
-  const [target, setTarget] = useState(start.stage === "edit" ? start.target : draftStore.NEW);
+  const [stage, setStage] = useState<"list" | "edit">(restore ? "edit" : start.stage);
+  const [target, setTarget] = useState(restore ? restore.target : start.stage === "edit" ? start.target : draftStore.NEW);
   const [status, setStatus] = useState<"loading" | "ok" | "error">("loading");
   const [memos, setMemos] = useState<Memo[]>([]);
   const [sort, setSort] = useState<MemoSort>(startSort ?? ctx?.sort ?? "recent");
@@ -66,8 +70,14 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
   const [highlightId, setHighlightId] = useState<string | null>(null);
   const [enteringId, setEnteringId] = useState<string | null>(null);
   const [leaving, setLeaving] = useState(false);
+  const [kind, setKind] = useState<RecordKind>(ctx?.kind ?? "all");
+  /** 입력을 문장 모드로 열기 · 사진 흐름까지 같이 열기 */
+  const [startQuote, setStartQuote] = useState(!!restore?.quote);
+  const [startPhoto, setStartPhoto] = useState(!!restore);
   const [listScrolled, setListScrolled] = useState(false);
-  const [editFromList, setEditFromList] = useState(!editFirst);
+  const [editFromList, setEditFromList] = useState(restore ? restore.editFromList : !editFirst);
+  // 「자세히」 왕복 복원 — 지금 입력 단계의 대상 · 어디서 들어왔는지 (lib/photoReturn.ts)
+  usePhotoReturnLayer("flow", () => (stage === "edit" ? { flow: { target, editFromList } } : null));
   const writeRef = useRef<HTMLButtonElement>(null);
   const rootRef = useRef<HTMLDivElement>(null);
   // 전체 덮는 변형(창 · 피드)이 떠 있는 동안 뒤 본문 · 탭바는 inert (design-rules 0-10k ②)
@@ -125,13 +135,17 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
     // 창이 단계를 바꾸면 새 단계의 머리 제목으로 포커스
     window.setTimeout(() => titleRef.current?.focus({ preventScroll: true }), 0);
   }
-  function openEdit(id: string) {
+  function openEdit(id: string, opts?: { quote?: boolean; photo?: boolean }) {
+    setStartQuote(!!opts?.quote);
+    setStartPhoto(!!opts?.photo);
     setTarget(id);
     setEditFromList(true);
     setStage("edit");
   }
   /** 「메모 쓰기」 — 새 메모 보관 글이 있으면 그 글이 채워진 입력이 열린다(새 칸을 또 만들지 않는다) */
   const write = () => openEdit(draftStore.NEW);
+  const writeQuote = () => openEdit(draftStore.NEW, { quote: true });
+  const writePhoto = () => openEdit(draftStore.NEW, { quote: true, photo: true });
 
   const settle = (id: string, isNew: boolean) => {
     setHighlightId(id);
@@ -144,7 +158,7 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
     window.setTimeout(() => rootRef.current?.querySelector<HTMLElement>(`[data-testid="memo-card-${id}"]`)?.scrollIntoView({ block: "nearest", behavior: motionOff() ? "auto" : "smooth" }), tokenMs("--seed-duration-d5", 250));
   };
 
-  const onSaved = (memo: Memo, created: boolean) => {
+  const onSaved = (memo: Memo, created: boolean, extra?: { quoteKept?: boolean }) => {
     const next = created ? [...memos, memo] : memos.map((m) => (m.id === memo.id ? memo : m));
     setMemos(next);
     onCount?.(next.length);
@@ -155,12 +169,19 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
     setStatus("ok");
     // 첫 메모(책 관리에서 곧장 입력을 열었던 경우)는 책 관리로 돌아오므로 토스트에 「보기」가 붙는다 — 누르면 방금 쓴 메모가 강조된 목록이 열린다
     const viewable = !editFromList && !!onViewSaved;
+    const isQuote = memo.kind === "quote";
     later(() =>
-      toast.show({
-        message: t("screens.memo-edit.typing.saved-toast"),
-        testId: "memo-saved-toast",
-        ...(viewable ? { action: t("common.toast.memo-saved-action"), actionAria: t("common.toast.memo-saved-action-aria"), actionTestId: "memo-saved-view", onAction: () => onViewSaved?.(memo.id) } : null),
-      }),
+      extra?.quoteKept
+        ? toast.show({ message: t("screens.memo-edit.quote-from-photo.memo-quote-kept-toast"), testId: "memo-quote-kept-toast" })
+        : toast.show({
+            message: t(isQuote ? "screens.memo-edit.quote-typing.saved-toast" : "screens.memo-edit.typing.saved-toast"),
+            testId: isQuote ? "quote-saved-toast" : "memo-saved-toast",
+            ...(viewable
+              ? isQuote
+                ? { action: t("common.toast.quote-saved-action"), actionAria: t("common.toast.quote-saved-action-aria"), actionTestId: "quote-saved-view", onAction: () => onViewSaved?.(memo.id) }
+                : { action: t("common.toast.memo-saved-action"), actionAria: t("common.toast.memo-saved-action-aria"), actionTestId: "memo-saved-view", onAction: () => onViewSaved?.(memo.id) }
+              : null),
+          }),
     );
     later(() => {
       settle(memo.id, created);
@@ -183,10 +204,10 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
     }, wait);
     later(() =>
       toast.show({
-        message: t("screens.memo-edit.editing.delete-undo-toast"),
-        action: t("screens.memo-edit.editing.delete-undo-action"),
-        actionTestId: "memo-delete-undo",
-        testId: "memo-delete-undo-toast",
+        message: t(memo.kind === "quote" ? "screens.memo-edit.quote-editing.delete-undo-toast" : "screens.memo-edit.editing.delete-undo-toast"),
+        action: t(memo.kind === "quote" ? "screens.memo-edit.quote-editing.delete-undo-action" : "screens.memo-edit.editing.delete-undo-action"),
+        actionTestId: memo.kind === "quote" ? "quote-delete-undo" : "memo-delete-undo",
+        testId: memo.kind === "quote" ? "quote-delete-undo-toast" : "memo-delete-undo-toast",
         onAction: () => {
           undone.current.add(memo.id);
           api
@@ -331,6 +352,10 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
               sticky={variant === "panel"}
               markTerms={searchTerms}
               markId={focusMemoId}
+              kind={kind}
+              onKind={setKind}
+              onWriteQuote={writeQuote}
+              onPhoto={writePhoto}
             />
         </div>
       ) : (
@@ -344,6 +369,8 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
               memos={memos}
               ready={status === "ok"}
               kb={kb !== null}
+              startQuote={startQuote}
+              startPhoto={startPhoto}
               ctx={ctx && (ctx.edit ? ctx.edit === target : target === draftStore.NEW) ? ctx : undefined}
               onBack={() => (editFromList ? backToList() : exit())}
               onSaved={onSaved}

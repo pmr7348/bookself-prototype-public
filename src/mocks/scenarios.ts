@@ -1,6 +1,8 @@
 import type { RequestHandler } from "msw";
-import { initialLibrary, resetDb, seedDrafts, withoutIds, findCatalog, QUEUE_IDS, initialMemos, feedMemos, manyYears, searchExtras, LONG_BODY, memoAgo, MEMO_BOOK, FALLBACK_COLORS } from "./data/db";
+import { initialLibrary, resetDb, seedDrafts, withoutIds, findCatalog, QUEUE_IDS, initialMemos, feedMemos, manyYears, searchExtras, LONG_BODY, memoAgo, MEMO_BOOK, FALLBACK_COLORS, feedQuotes, LONG_QUOTE, withQuotes } from "./data/db";
+import { EXISTING, EXISTING_LONG, HELD, faintOnlyLines, faintPageLines, groupsBothLines, headerOnlyLines, headerPageLines, longLines, quoteOcr, quoteOcrDefault, quoteOcrEmpty, quoteOcrError, quoteOcrPending, quoteUsageOk } from "./quoteMocks";
 import { draftStore } from "../lib/memoDraft";
+import { QUICK_BOOK } from "../lib/quote";
 import type { Memo } from "../lib/types";
 import type { Book } from "../lib/types";
 import { inTab } from "../lib/labels";
@@ -12,7 +14,7 @@ import {
   isbnError, isbnOk, isbnPending,
   lastQuery, libraryError, libraryOk, libraryPending,
   meDeleteError, meError, meOk, mePending,
-  memoContext, memoCreateError, memoHintStart, memoHintUnseen, memoFeedError, memoFeedExpanded, memoFeedFarError, memoFeedFarPending, memoFeedJumped, memoFeedMoreError, memoFeedMoreLoading, memoFeedOk, memoFeedPending, memoFeedScrolled, memoMonthsError, memoMonthsPending, memoSearchContext, memoSearchError, memoSearchOk, memoSearchPending, memosError, memosOk, memosPending,
+  memoContext, memoCreateError, memoHintStart, memoHintUnseen, memoFeedError, memoFeedExpanded, memoFeedFarError, memoFeedFarPending, memoFeedJumped, memoFeedKind, memoFeedMoreError, memoFeedMoreLoading, memoFeedOk, memoFeedPending, memoFeedScrolled, memoMonthsError, memoMonthsPending, memoSearchContext, memoSearchError, memoSearchOk, memoSearchPending, memosError, memosOk, memosPending,
   registerSession,
   searchExtError, searchExtNone, searchExtPending, searchExtStore, searchExtStrict,
   searchIdle, searchLibError, searchLibNone, searchLibPending, searchLibStore, searchLibStrict,
@@ -55,6 +57,8 @@ export const scenarios = {
     // 지금 읽는 중 목록(내 책 · 읽는 중 먼저 → 빌린 책 · 대여중) · 0권 안내
     "reading-now": [libraryOk],
     "reading-now-empty": [libraryOk],
+    // 빠른 담기에 쓰던 글이 있는 「지금 읽는 중」 — 입구 곁에 「쓰던 글 이어 쓰기」 (seeds: books.reading-now-held)
+    "reading-now-held": [libraryOk],
     "filter-empty": [libraryOk],
     scrolled: [libraryOk],
     // 스크롤 내비게이션 — 아래로 훑어 하단 바가 숨은 자리 · 위로 올려 다시 나온 자리 · 빌린 책 · 사고 싶은 책 탭의 숨은 자리 (design-rules 0-13 · 목록은 시나리오 전용 책을 더해 한 화면을 넉넉히 넘는다)
@@ -142,6 +146,13 @@ export const scenarios = {
     "memo-search-error": [historyOk, memoFeedOk, memoSearchContext({ open: true, keyboard: true, query: "문장" }), memoSearchError],
     "memo-search-loading-more": [historyOk, memoFeedOk, memoSearchContext({ open: true, query: "문장" }), memoSearchOk],
     "memo-search-more-error": [historyOk, memoFeedOk, memoSearchContext({ open: true, query: "문장" }), memoSearchOk],
+    // 문장이 섞인 「문장 · 메모」 보기 — 칩 · 문장 줄 · 칩별 빈 상태 · 찾기 결과 (design-rules 0-14e)
+    "memos-with-quotes": [historyOk, memoFeedOk],
+    "memos-filter-quote": [historyOk, memoFeedKind("quote")],
+    "memos-filter-memo": [historyOk, memoFeedKind("memo")],
+    "memos-filter-quote-empty": [historyOk, memoFeedKind("quote")],
+    "memos-filter-memo-empty": [historyOk, memoFeedKind("memo")],
+    "memo-search-results-quote": [historyOk, memoFeedOk, memoSearchContext({ open: true, query: "문장" }), memoSearchOk],
   },
   my: {
     default: [meOk, shelfOk],
@@ -164,6 +175,14 @@ export const scenarios = {
     "long-memo": [memoContext, memosOk],
     "past-memos": [memoContext, memosOk],
     "draft-line": [memoContext, memosOk],
+    // 문장이 섞인 기록 목록 — 칩 · 문장 카드 · 칩별 빈 상태 · 지난 기록 (design-rules 0-14e)
+    "with-quotes": [memoContext, memosOk],
+    "filter-quote": [memoContext, memosOk],
+    "filter-memo": [memoContext, memosOk],
+    "filter-quote-empty": [memoContext, memosOk],
+    "filter-memo-empty": [memoContext, memosOk],
+    "long-quote": [memoContext, memosOk],
+    "past-records": [memoContext, memosOk],
   },
   "memo-edit": {
     default: [memoContext, memosOk],
@@ -182,6 +201,50 @@ export const scenarios = {
     "draft-loaded": [memoContext, memosOk],
     "draft-conflict": [memoContext, memosOk],
     "save-error": [memoContext, memosOk, memoCreateError],
+    // 문장 입력 — 모드 구분 · 문장 칸 · 사진 · 내 생각 · 빠른 담기 (design-rules 0-14c)
+    "quote-empty": [memoContext, memosOk],
+    "quote-typing": [memoContext, memosOk],
+    "quote-from-photo": [memoContext, memosOk],
+    "quote-near-limit": [memoContext, memosOk],
+    "quote-keyboard-open": [memoContext, memosOk],
+    "quote-editing": [memoContext, memosOk],
+    "quote-draft-loaded": [memoContext, memosOk],
+    "quote-save-error": [memoContext, memosOk, memoCreateError],
+    "quote-quick-from-photo": [memoContext, memosOk],
+    "quote-quick-manual": [memoContext, memosOk],
+    "quote-quick-no-book": [memoContext, memosOk],
+    "quote-quick-book-has-draft": [memoContext, memosOk],
+    "quote-quick-held-loaded": [memoContext, memosOk],
+    "memo-with-hidden-quote": [memoContext, memosOk],
+  },
+  // 사진으로 문장 담기 — 이번 달 몫은 db.quote(seed)가 정하고, 인식 응답은 상태마다 다르다 (실제 호출 없음 · design-rules 0-14)
+  "quote-capture": {
+    default: [quoteUsageOk],
+    "first-use": [quoteUsageOk],
+    "permission-denied": [quoteUsageOk],
+    "limit-reached": [quoteUsageOk],
+    "permission-denied-first-use": [quoteUsageOk],
+    "limit-reached-after-send": [quoteUsageOk],
+  },
+  "quote-pick": {
+    loading: [quoteOcrPending],
+    default: [quoteOcrDefault],
+    selected: [quoteOcr({ preselect: [1, 2, 3] })],
+    "selected-too-long": [quoteOcr({ lines: longLines(), preselect: Array.from({ length: 60 }, (_, i) => i) })],
+    "selected-existing": [quoteOcr({ preselect: [5, 6], existing: EXISTING })],
+    "selected-existing-held": [quoteOcr({ preselect: [5, 6], existing: HELD, held: HELD })],
+    "selected-existing-long": [quoteOcr({ preselect: [5, 6, 7], existing: EXISTING_LONG })],
+    "long-result": [quoteOcr({ lines: longLines() })],
+    // 흐리게 읽힌 조각 — 접힌 채 · 펼친 채 · 보통 줄 없이 흐린 조각만 (design-rules 0-15b)
+    "faint-collapsed": [quoteOcr({ lines: faintPageLines() })],
+    "faint-expanded": [quoteOcr({ lines: faintPageLines(), faintOpen: true })],
+    "faint-only": [quoteOcr({ lines: faintOnlyLines() })],
+    "header-collapsed": [quoteOcr({ lines: headerPageLines() })],
+    "header-expanded": [quoteOcr({ lines: headerPageLines(), headerOpen: true })],
+    "groups-both": [quoteOcr({ lines: groupsBothLines() })],
+    "header-only": [quoteOcr({ lines: headerOnlyLines() })],
+    empty: [quoteOcrEmpty],
+    error: [quoteOcrError],
   },
   settings: {
     default: [meOk],
@@ -198,6 +261,8 @@ export const scenarios = {
   },
   legal: {
     default: [documentsOk],
+    // 처리방침 5항에 바로 도착 — 주소 /legal?state=privacy-anchor&tab=privacy#privacy-5 (design-rules 0-15c)
+    "privacy-anchor": [documentsOk],
   },
 } satisfies Record<string, Record<string, RequestHandler[]>>;
 
@@ -400,6 +465,27 @@ export const seeds: Record<string, () => void> = {
     ["recent", "recent-none", "loading", "typing", "results", "results-long", "results-past", "empty", "error", "loading-more", "more-error"].map((k) => [`history.memo-search-${k}`, () => resetDb({ historyView: "memos", memos: [...feedMemos(), ...searchExtras()] })]),
   ),
 
+  // ── 문장 ──
+  "quote-capture.default": () => resetDb(),
+  "quote-capture.first-use": () => resetDb({ quote: { limit: false, firstUse: true, camera: "ready", afterSend: false } }),
+  "quote-capture.permission-denied": () => resetDb({ quote: { limit: false, firstUse: false, camera: "denied", afterSend: false } }),
+  "quote-capture.limit-reached": () => resetDb({ quote: { limit: true, firstUse: false, camera: "ready", afterSend: false } }),
+  "quote-capture.permission-denied-first-use": () => resetDb({ quote: { limit: false, firstUse: true, camera: "denied", afterSend: false } }),
+  "quote-capture.limit-reached-after-send": () => resetDb({ quote: { limit: true, firstUse: false, camera: "ready", afterSend: true } }),
+
+  "books.reading-now-held": () => {
+    resetDb();
+    seedDrafts(() => draftStore.put(QUICK_BOOK, draftStore.NEW, { body: "", quote: HELD, thought: "", kind: "quote", bookId: MEMO_BOOK.memos, page: "", updatedAt: memoAgo(1, 21) }));
+  },
+
+  // 문장이 섞인 모아 보기 — 문장은 최근 묶음 안에 메모와 섞인다
+  "history.memos-with-quotes": () => resetDb({ historyView: "memos", memos: [...feedMemos(), ...feedQuotes()] }),
+  "history.memos-filter-quote": () => resetDb({ historyView: "memos", memos: [...feedMemos(), ...feedQuotes()] }),
+  "history.memos-filter-memo": () => resetDb({ historyView: "memos", memos: [...feedMemos(), ...feedQuotes()] }),
+  "history.memos-filter-quote-empty": () => resetDb({ historyView: "memos", memos: feedMemos() }),
+  "history.memos-filter-memo-empty": () => resetDb({ historyView: "memos", memos: feedQuotes() }),
+  "history.memo-search-results-quote": () => resetDb({ historyView: "memos", memos: [...feedMemos(), ...searchExtras(), ...feedQuotes()] }),
+
   // ── 메모 ──
   "memo-list.default": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
   "memo-list.loading": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
@@ -429,6 +515,43 @@ export const seeds: Record<string, () => void> = {
       draftStore.put(MEMO_BOOK.memos, "m-031-4", { body: "걷는 속도로 읽으니 문장이 달라 보인다. 같은 문단을 두 번 읽었다", chapter: "3장", page: "45", updatedAt: memoAgo(1, 20), baseWrittenAt: initialMemos().find((m) => m.id === "m-031-4")!.writtenAt });
     });
   },
+  // ── 문장이 섞인 기록 목록 ──
+  "memo-list.with-quotes": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
+  "memo-list.filter-quote": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", kind: "quote" } }),
+  "memo-list.filter-memo": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", kind: "memo" } }),
+  // 메모만 있는 책에서 문장 칩 · 문장만 있는 책에서 메모 칩 — 칩은 그대로 두고 본문에 이유 한 줄
+  "memo-list.filter-quote-empty": () => resetDb({ memoContext: { bookId: MEMO_BOOK.borrowed, sort: "recent", kind: "quote" } }),
+  "memo-list.filter-memo-empty": () => resetDb({ memos: initialMemos().filter((m) => m.bookId !== MEMO_BOOK.quotes || m.kind === "quote"), memoContext: { bookId: MEMO_BOOK.quotes, sort: "recent", kind: "memo" } }),
+  "memo-list.long-quote": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "position", kind: "quote" } }),
+  "memo-list.past-records": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.past, sort: "recent" } }),
+
+  // ── 문장 입력 ──
+  "memo-edit.quote-empty": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent", quote: { text: "" } } }),
+  "memo-edit.quote-typing": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent", quote: { text: "책을 덮고 나서야 처음 읽은 줄의 뜻이 보였다." } } }),
+  "memo-edit.quote-from-photo": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent", quote: { text: EXISTING, fromPhoto: true } } }),
+  "memo-edit.quote-near-limit": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent", quote: { text: `${LONG_QUOTE} ${LONG_QUOTE}`.slice(0, 462) } } }),
+  "memo-edit.quote-keyboard-open": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent", quote: { text: "좋은 문장은 읽는 사람의 시간을 조금 늦춘다." }, focus: "body", keyboard: true } }),
+  "memo-edit.quote-editing": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", edit: "q-031-1" } }),
+  "memo-edit.quote-draft-loaded": () => {
+    resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } });
+    seedDrafts(() => draftStore.put(MEMO_BOOK.memos, draftStore.NEW, { body: "", quote: "결말을 아는 사람만이 처음 장면을 두 번 읽는다.", thought: "다시 읽을 때 달라 보이는 장면", kind: "quote", chapter: "10장", page: "148", updatedAt: memoAgo(2, 21) }));
+  },
+  "memo-edit.quote-save-error": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent", quote: { text: "책을 덮고 나서야 처음 읽은 줄의 뜻이 보였다." }, autoSave: true } }),
+  // 빠른 담기 — 책 화면에서 책을 거치지 않고 곧장 · 책 줄이 입력 위에 있다
+  "memo-edit.quote-quick-from-photo": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", quick: { bookId: MEMO_BOOK.memos }, quote: { text: HELD, fromPhoto: true } } }),
+  "memo-edit.quote-quick-manual": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", quick: { bookId: MEMO_BOOK.memos } } }),
+  "memo-edit.quote-quick-no-book": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", quick: { bookId: null }, quote: { text: HELD, fromPhoto: true } } }),
+  // 미리 고른 책에 쓰던 글이 따로 있다 — 입력에는 빠른 담기 글만 보이고 그 책의 쓰던 글은 그대로
+  "memo-edit.quote-quick-book-has-draft": () => {
+    resetDb({ memoContext: { bookId: MEMO_BOOK.memosDraft, sort: "recent", quick: { bookId: MEMO_BOOK.memosDraft }, quote: { text: HELD, fromPhoto: true } } });
+  },
+  "memo-edit.quote-quick-held-loaded": () => {
+    resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", quick: { bookId: MEMO_BOOK.memos } } });
+    seedDrafts(() => draftStore.put(QUICK_BOOK, draftStore.NEW, { body: "", quote: HELD, thought: "", kind: "quote", bookId: MEMO_BOOK.memos, page: "", updatedAt: memoAgo(1, 21) }));
+  },
+  // 메모 모드로 열렸지만 보이지 않는 문장 칸에 글이 있다 — 저장하면 메모만 저장되고 문장은 쓰던 글로 남는다
+  "memo-edit.memo-with-hidden-quote": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent", prefill: { body: "표지가 마음에 들어서 샀는데", chapter: "3장", page: "12" }, quote: { text: "숨겨 둔 문장 한 줄", hidden: true } } }),
+
   // 챕터가 하나도 없는 책(메모 0개) — 위치 줄 · 본문만 있고 보조 줄 · 칩 줄이 없다
   "memo-edit.default": () => resetDb({ memoContext: { bookId: MEMO_BOOK.none, sort: "recent" } }),
   "memo-edit.typing": () => resetDb({ memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", prefill: { body: "표지가 마음에 들어서 샀는데", chapter: "3장", page: "12" } } }),

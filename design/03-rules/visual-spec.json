@@ -1437,6 +1437,10 @@
         {
           "decision": "스크롤 내비게이션 값: 하단 바 숨김 누적 --seed-dimension-x10(40) · 보임 --seed-dimension-x6(24) · 맨 위 근처 --seed-dimension-x10 · 짧은 내용 문턱 calc(--op-nav-h + --seed-dimension-x10 × 3)(≈ 196) · 전환 d4 exit · d5 enter · 안 숨는 폭 768 이상",
           "reason": "사용자가 세부 기준을 위임했다(2026-12-05). 카탈로그에 거리 문턱 · 하단 바 숨김 값이 없어 llm-inferred — 실기기에서 느낌 확인 필요(design-rules 0-13b · 0-13k)"
+        },
+        {
+          "decision": "빠른 입구(「사진으로 문장 담기」) = 지금 읽는 중 묶음 맨 위 · 윤곽 알약(neutralOutline medium) · 책 카드보다 낮은 위계",
+          "reason": "계약 결정(books.purpose 2026-12-17) — 보조 위계라 책 카드 목록이 주인공(law:폰 레스토르프 효과) · 눌림 영역 44 이상 (prd)"
         }
       ],
       "gridLayout": {
@@ -3554,6 +3558,19 @@
               "source": "ui-detail:C"
             }
           }
+        },
+        "RecordKindChipRow": {
+          "kind": "custom",
+          "spacing": {
+            "row": {
+              "value": "칩 사이 --seed-dimension-x2 · 줄 높이 --seed-dimension-x12",
+              "source": "ui-detail:C"
+            },
+            "position": {
+              "value": "검색 칸과 첫 월 머리 사이 · 고정하지 않고 스크롤로 지나감 · 첫 칩 왼쪽 = 기준선",
+              "source": "ui-detail:D"
+            }
+          }
         }
       },
       "uncataloged": [
@@ -3776,6 +3793,10 @@
         {
           "decision": "글자 크게(줄이기 ③)에서 고정 상단 바 높이 상한 56 — 제목 줄은 목록과 지나가고 스위치 줄만 고정 · 메모 찾기가 열린 동안 상단 바 자리를 검색 줄이 대신 쓴다(0-10b 예산 불변)",
           "reason": "사전 점검 79 pc-235 ① ② — 사용자 결정(히스토리 머리 고정)은 그대로 두고 고정 높이와 검색 중 바 처리를 정함. 대안(바를 따로 둠)은 1024×768 첫 결과 여유 82 → 26 · 150% 에서 첫 결과가 다 안 보임 — 사용자 확인 필요(design-rules 0-13g)"
+        },
+        {
+          "decision": "「전체 · 문장 · 메모」 칩 줄을 고정하지 않고 검색 칸과 함께 스크롤로 지나가게 한다",
+          "reason": "머리 줄 스위치 + 붙는 월 머리가 이미 두 겹 고정이라 세 번째 고정 줄을 더하지 않음(law:선택적 주의 · 계약 [가정]) — P4 에서 measure 로 첫 화면 가림을 확인 (llm-inferred · 사용자 확인)"
         }
       ]
     },
@@ -4637,6 +4658,22 @@
             "source": "prd"
           }
         }
+      },
+      "privacyAnchor": {
+        "decisions": {
+          "scrollMargin": {
+            "value": "calc(--seed-dimension-x14 + --seed-dimension-x4)",
+            "source": "ui-detail:C"
+          },
+          "focus": {
+            "value": "5항 제목 tabindex=-1 · preventScroll · 포커스 링 없음(프로그램 포커스)",
+            "source": "llm-inferred"
+          },
+          "arrival": {
+            "value": "모션 없는 도착 스크롤 · 탭 처음부터 처리방침",
+            "source": "llm-inferred"
+          }
+        }
       }
     },
     "onboarding": {
@@ -5169,6 +5206,57 @@
             "value": "정렬 시트 768 이상 가운데 창 · 폭 calc(--seed-dimension-x16 * 5) · --seed-radius-r4 · 항목 높이 --seed-dimension-x12 · 좌우 안 여백 --seed-dimension-x5",
             "source": "ui-detail:D"
           }
+        },
+        "QuoteCard": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "문장 본문",
+              "value": "--seed-font-size-t5 + --seed-font-weight-medium + --seed-color-fg-neutral",
+              "source": "ui-detail:A"
+            },
+            "2": {
+              "slot": "내 생각",
+              "value": "--seed-font-size-t3 + --seed-color-fg-neutral-muted",
+              "source": "ui-detail:A"
+            },
+            "3": {
+              "slot": "meta(위치 · 날짜)",
+              "value": "--seed-font-size-t3 + --seed-color-fg-neutral-muted",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "padding": {
+              "value": "--seed-dimension-x4",
+              "source": "ui-detail:B"
+            },
+            "quoteMarkToText": {
+              "value": "--seed-dimension-x2",
+              "source": "ui-detail:B"
+            },
+            "thoughtDivider": {
+              "value": "위 --seed-dimension-x3 · 아래 --seed-dimension-x3",
+              "source": "ui-detail:B"
+            },
+            "between": {
+              "value": "--seed-dimension-x3 (메모 카드 사이와 같음)",
+              "source": "ui-detail:C"
+            }
+          }
+        },
+        "RecordKindChipRow": {
+          "kind": "custom",
+          "spacing": {
+            "row": {
+              "value": "칩 사이 --seed-dimension-x2 · 줄 높이 --seed-dimension-x12 · 줄 ↔ 머리 줄 --seed-dimension-x2",
+              "source": "ui-detail:C"
+            },
+            "position": {
+              "value": "머리 줄(건수 · 정렬) 바로 위 · 첫 칩 왼쪽 = 기준선 --seed-dimension-x4",
+              "source": "ui-detail:D"
+            }
+          }
         }
       },
       "uncataloged": [
@@ -5212,6 +5300,10 @@
         {
           "decision": "768 이상 패널 목록의 머리 줄(메모 n개 + 정렬 글자)을 스크롤 영역 맨 위에 고정(높이 --seed-dimension-x12 · 면 --seed-color-bg-layer-default · 붙은 선 --seed-color-stroke-neutral-muted) — 모바일은 고정 안 함",
           "reason": "위치 순으로 열려 스크롤돼도 정렬 표시가 늘 보이게(rv-214 · usability:변화제시성). 1-15 의 「고정하지 않음」을 패널에서만 개정 · 높이 예산 1024×768 약 579 · 사용자 확인 후보 · llm-inferred"
+        },
+        {
+          "decision": "문장 카드 = 메모 카드와 같은 면(--seed-color-bg-neutral-weak · --seed-radius-r3) + 큰 인용 부호(--seed-dimension-x8) + 본문 굵기 medium · 왼쪽 선은 쓰지 않음",
+          "reason": "같은 종류는 같은 틀 · 다른 종류는 모양으로(law:유사의 법칙 · vis-22) — 왼쪽 선은 눌림 면(--seed-color-bg-neutral-weak-pressed)과 겹쳐 흐려지고 카드 안 기준선을 밀어서 인용 부호로 정함 (llm-inferred · 사용자 확인)"
         }
       ]
     },
@@ -5427,6 +5519,27 @@
           "internal": {
             "source": "ds-spec"
           }
+        },
+        "QuoteBookRow": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "책 제목",
+              "value": "--seed-font-size-t5 + --seed-font-weight-bold + --seed-color-fg-neutral",
+              "source": "ui-detail:A"
+            },
+            "3": {
+              "slot": "「담을 책」 라벨",
+              "value": "--seed-font-size-t3 + --seed-font-weight-medium + --seed-color-fg-neutral-muted",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "height": {
+              "value": "≥ --seed-dimension-x12 · 안 좌우 --seed-dimension-x4 · 라벨 ↔ 제목 --seed-dimension-x3",
+              "source": "custom-spec"
+            }
+          }
         }
       },
       "uncataloged": [
@@ -5497,8 +5610,436 @@
         {
           "decision": "「보기」 토스트 — SEED Snackbar 한 줄 행동 · 8초 · pauseOnInteraction 기본(true) 유지를 앱 모든 토스트의 공통 규칙으로 올림",
           "reason": "시간 제한이 막다른 길이 되지 않게(usability:사용자 주도권). SEED 기본이라 코드 변경 없음 · 사용자 확인 후보 · usability:대체성"
+        },
+        {
+          "decision": "문장 모드 칸 순서: 구분(메모 · 문장) → [빠른 담기: 담을 책] → 문장 칸 → 사진으로 담기 → 내 생각 → 위치 → 아래 저장",
+          "reason": "가장 중요한 입력(문장)을 위로, 사진은 문장 칸 곁의 보조 행동(law:힉스의 법칙 · law:목표 구배 효과) · 위치는 선택이라 아래 (design-rules 0-14c · llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "문장 칸 최소 높이 calc(--seed-dimension-x16 × 2.5) · 내 생각 칸 calc(--seed-dimension-x16 × 1.5)",
+          "reason": "문장 두세 줄이 첫 화면에 다 보이고 저장 단추가 키보드 위에 남는 높이(키보드 열림 360×800 에서 measure 확인) (llm-inferred)"
         }
       ]
+    },
+    "quote-pick": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "L",
+        "M"
+      ],
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "ui-detail:D"
+        },
+        "exceptions": [
+          {
+            "item": "고른 행의 옅은 면은 기준선 밖으로 --seed-dimension-x2 번짐(체크 칸 왼쪽 가장자리는 기준선 x4 에 섬)",
+            "reason": "행 안 여백이 기준선을 밀지 않게 · 눌림 면이 손가락보다 크게 (ui-detail:D · law:피츠의 법칙)"
+          },
+          {
+            "item": "태블릿 창 안 좌우 = 왼쪽 사진 칸(폭 calc(--seed-dimension-x16 × 5))과 오른쪽 목록 칸이 같은 위 기준선(--seed-dimension-x4)에서 시작",
+            "reason": "두 칸의 위가 어긋나 보이지 않게 (ui-detail:D · law:공통 영역의 법칙)"
+          }
+        ]
+      },
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3 (사진 ↔ 안내 상자 ↔ 목록)",
+          "source": "ui-detail:C"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x1 (목록 위 「전체 고르기」 줄 ↔ 첫 행)",
+          "source": "ui-detail:C"
+        },
+        "actionBar": {
+          "value": "위 --seed-dimension-x3 · 좌우 --seed-dimension-x4 · 아래 --seed-dimension-x4 + --seed-safe-area-bottom · 상태 글자 ↔ 넣기 --seed-dimension-x2",
+          "source": "ui-detail:B"
+        }
+      },
+      "components": {
+        "MemoScreenBar": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "제목 「문장 고르기」",
+              "value": "--seed-font-size-t6 + --seed-font-weight-bold + --seed-color-fg-neutral",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "height": {
+              "value": "--seed-dimension-x14 (+ --seed-safe-area-top) · 좌 뒤로 · 우 다시 찍기 grid 3칸",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "QuotePhotoStrip": {
+          "kind": "custom",
+          "spacing": {
+            "height": {
+              "value": "모바일 calc(--seed-dimension-x16 × 2) · 안 모서리 --seed-radius-r3 · 바깥 위 --seed-dimension-x3",
+              "source": "custom-spec"
+            },
+            "band": {
+              "value": "문단 단위 띠 --seed-color-bg-neutral-inverted · 일부 고름 opacity 0.08 · 문단 전체 0.16(d4 easing) · 흐린 · 머리말 조각은 항목 하나 단위 0.16",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "StickyActionBar": {
+          "kind": "custom",
+          "spacing": {
+            "padding": {
+              "value": "위 --seed-dimension-x3 · 좌우 --seed-dimension-x4 · 아래 --seed-dimension-x3 + --seed-safe-area-bottom",
+              "source": "ui-detail:B"
+            }
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Checkbox": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ResponsiveDialog": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ContentDialog": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ProgressCircle": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "QuoteFaintGroup": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "머리 「흐리게 읽힌 조각 n개」",
+              "value": "--seed-font-size-t4 + --seed-font-weight-medium + --seed-color-fg-neutral-muted",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "above": {
+              "value": "--seed-dimension-x6 + 위 1px --seed-color-stroke-neutral-muted",
+              "source": "ui-detail:C"
+            },
+            "head": {
+              "value": "높이 ≥ --seed-dimension-x12 · 좌우 --seed-dimension-x4",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "QuoteWindowLayer": {
+          "kind": "custom",
+          "spacing": {
+            "window": {
+              "value": "찍기 폭 min(x16×7.5, 100% − x12) · 고르기 폭 min(x16×14, 100% − x12) · 모서리 --seed-radius-r5 · 그림자 --seed-shadow-s3 · 어둡게 --seed-color-bg-overlay",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "QuoteParaGroup": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "머리 단추 「이 문단 전체 고르기」",
+              "value": "--seed-font-size-t3 + --seed-font-weight-medium + --seed-color-fg-neutral-muted (목록 머리 「읽은 글 전체 고르기」 = bold + fg-neutral 보다 한 단계 약하게 · 대비 4.5 못 지키면 fg-neutral + medium)",
+              "source": "ui-detail:A"
+            },
+            "2": {
+              "slot": "문장 행 글",
+              "value": "--seed-font-size-t5 + --seed-font-weight-regular(고르면 medium) + --seed-color-fg-neutral",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "between": {
+              "value": "문단 사이 위 --seed-dimension-x4(첫 문단 제외) · 문장 행 사이 틈 0",
+              "source": "ui-detail:C"
+            },
+            "head": {
+              "value": "머리 줄 높이 ≥ --seed-dimension-x12 · 오른쪽 정렬 · 글 오른쪽 끝 = 「읽은 글 전체 고르기」와 같은 세로선 · 글을 줄 아래쪽에 붙임(아래 안 여백 --seed-dimension-x1 · 자기 문단 쪽) · 첫 문단이 묶음이면 위 --seed-dimension-x2 (rv-264)",
+              "source": "custom-spec"
+            },
+            "indent": {
+              "value": "들여쓰기 없음 — 같은 왼쪽 기준선(--seed-dimension-x4)",
+              "source": "ui-detail:D"
+            }
+          }
+        },
+        "QuoteHeaderGroup": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "머리 「쪽 머리말 · 쪽수 n개」",
+              "value": "--seed-font-size-t4 + --seed-font-weight-medium + --seed-color-fg-neutral-muted",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "above": {
+              "value": "--seed-dimension-x6 + 위 1px --seed-color-stroke-neutral-muted(두 묶음이 함께 있어도 각각 · 순서 본문 → 머리말 → 흐린 조각)",
+              "source": "ui-detail:C"
+            },
+            "head": {
+              "value": "높이 ≥ --seed-dimension-x12 · 좌우 --seed-dimension-x4",
+              "source": "custom-spec"
+            }
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "2안 중 A(줄 목록 + SEED 체크 행)를 사용자가 골랐다(2026-12-18) — B(밑줄 긋기)의 Custom 은 등록하지 않는다",
+          "reason": "사용자 결정 — 확인 항목 아님, 기록용 (user)"
+        },
+        {
+          "decision": "고른 줄 행 = 옅은 중립 면 + 글자 굵기 medium(고르지 않은 줄은 regular)",
+          "reason": "색만으로 구분하지 않게(ui-detail:L) — 굵기 변화로 줄바꿈이 바뀌지 않는지 P4 measure 로 확인 (llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "사진 그림 · 사진 띠 색에 팔레트 토큰(--seed-color-palette-gray-*)을 쓴다",
+          "reason": "사진은 사용자 사진이라 의미 토큰이 없다 — 시안 자리표시 한정, 구현은 실제 사진 + 띠(--seed-color-bg-neutral-inverted) (llm-inferred)"
+        },
+        {
+          "decision": "쪽 머리(장 제목) · 쪽수 줄도 목록의 한 행으로 보여 주고 사용자가 거른다",
+          "reason": "앱이 글자 종류를 맞히려 하면 틀린 값을 조용히 저장 — 사용자 판단에 맡김 (law:포스텔의 법칙 · llm-inferred)"
+        },
+        {
+          "decision": "흐린 줄 판정 임계값(확신도 0.60 · 0.90 · 0.75 · 0.60 · 숫자 줄 길이 3 · 짧음 경계 2 · 6)",
+          "reason": "실제 확신도 값 없는 예측 — P4 실사진 기록으로 확정 (llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "faint-only 에서 안내 상자 대신 노트(Callout) 한 개 · 「직접 입력」을 전체 고르기 자리에 둠",
+          "reason": "계약의 「또는 대신」 중 첫 화면 높이를 아끼는 쪽 (llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "안 고른 흐린 줄 글은 fg-neutral-muted, 고르면 fg-neutral medium (opacity 로 흐리게 하지 않음)",
+          "reason": "대비 4.5:1 우선 · 못 지키면 fg-neutral 로 올림 (ui-detail:L · llm-inferred)"
+        },
+        {
+          "decision": "고르기 창 어둡게 층 누름 = 뒤로(고른 줄이 있으면 확인 창)",
+          "reason": "바깥 누름 한 번으로 고른 줄을 잃지 않게 (law:손실 회피 · llm-inferred)"
+        },
+        {
+          "decision": "QuoteFaintGroup 을 SEED Accordion 대신 Custom 으로",
+          "reason": "접힌 때 개수 배지 · 선택 유지 hidden · 행 계단 (custom-spec · 사용자 확인)"
+        },
+        {
+          "decision": "쪽 머리말 판별 수치 — 위아래 끝 각 10%(세로 중심) · 24자 이하 · 숫자 포함 · 끝 부호 없음",
+          "reason": "실측값 없는 예측 — P4 실사진 기록으로 확정 (llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "문장 나누기 세부(말줄임표 뒤 나눔 · 번호 낱말 1 ~ 3자리 · 영문 약어 2자 이하 · 너무 짧은 조각 3자 미만은 앞에 붙임)",
+          "reason": "나눠도 모두 고르면 원문과 같다(무손실)라 틀려도 잃는 것이 없다 (llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "묶음 안 문장 행을 들여쓰지 않음(기준선 하나) — 문단 소속은 머리 · 문단 간격 · 이어지는 고른 면",
+          "reason": "들여쓰면 360 에서 줄바꿈이 늘고 기준선이 둘이 된다 (ui-detail:D · ui-detail:G · llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "사진 띠는 문단 단위 — 일부 고름 opacity 0.08 · 전체 고름 0.16",
+          "reason": "서버가 문단 위치만 준다(문장별 띠 약속 안 함) · 띠는 보조 신호이고 사실은 목록이 말한다 (custom-spec · llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "「이어지는 글」 표시 = SEED Badge outline neutral · 행 글 아래 새 줄",
+          "reason": "weak 는 고른 행 면(bg-neutral-weak)과 같아져 사라진다 · 글 끝에 붙이면 줄바꿈과 겹친다 (ui-detail:L · ui-detail:G · llm-inferred)"
+        },
+        {
+          "decision": "500자 넘는 한 문장은 조각이 고르게(목표 길이) 나뉘게 쉼표 → 띄어쓰기 순으로 자름",
+          "reason": "계약은 「쉼표 · 띄어쓰기 자리」만 정함 — 500 + 20 같은 치우친 나눔을 피하려는 해석 (law:테슬러의 법칙 · llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "문단 전체 고르기 모션은 4번째 행까지만 계단 · 해제는 동시",
+          "reason": "총 0.3초(d6) 안 — motion.md 화면 안 UI 모션 상한 (motion.md · llm-inferred)"
+        }
+      ]
+    },
+    "quote-capture": {
+      "rulesApplied": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "L",
+        "M"
+      ],
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "ui-detail:D"
+        },
+        "exceptions": [
+          {
+            "item": "카메라 화면(모바일)은 어두운 전체 면이라 안내 · 셔터 · 사진첩 · 직접 입력이 가운데 정렬",
+            "reason": "촬영 화면 관례 — 셔터가 화면 가운데 축(law:제이콥의 법칙 · vis-21)"
+          }
+        ]
+      },
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3 (틀 ↔ 안내 ↔ 첫 사용 한 줄)",
+          "source": "ui-detail:C"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x6 (막힘 안내: 일러스트 ↔ 이유)",
+          "source": "ui-detail:C"
+        },
+        "actionRow": {
+          "value": "셔터 아래 가운데 · 바닥 --seed-dimension-x4 + --seed-safe-area-bottom · 사진첩 ↔ 셔터 ↔ 직접 입력 균등",
+          "source": "ui-detail:D"
+        }
+      },
+      "components": {
+        "QuoteCaptureFrame": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "셔터 (주 행동)",
+              "value": "지름 --seed-dimension-x16 · 바깥 --seed-color-palette-static-white 링 + 안쪽 --seed-color-bg-brand-solid",
+              "source": "custom-spec"
+            },
+            "2": {
+              "slot": "안내 (틀 아래)",
+              "value": "--seed-font-size-t4 + --seed-font-weight-medium + --seed-color-palette-static-white",
+              "source": "ui-detail:A"
+            },
+            "3": {
+              "slot": "사진첩 · 직접 입력 · 첫 사용 한 줄",
+              "value": "--seed-font-size-t3 + --seed-color-palette-static-white",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "frame": {
+              "value": "틀 좌우 --seed-dimension-x6 · 모서리 --seed-radius-r5 · 2px 흰 선",
+              "source": "custom-spec"
+            },
+            "privacyRow": {
+              "value": "외부 전송 줄 = 문단 quote-privacy-row 하나 · 최대 2줄 · 링크 앞 간격 = 낱말 사이(글 끝 ↔ 링크 글 ≤ --seed-dimension-x2) · 링크 안 좌우 여백 0 · 눌림은 ::after 로 위쪽으로만 --seed-dimension-x12 까지 · 좌우 --seed-dimension-x2 확장 · 768 이상 「사진 고르기」 아래 간격 --seed-dimension-x4 (이웃 눌림과 틈 ≥ --seed-dimension-x1 · rv-262)",
+              "source": "ui-detail:G"
+            }
+          }
+        },
+        "MemoScreenBar": {
+          "kind": "custom",
+          "spacing": {
+            "height": {
+              "value": "--seed-dimension-x14 (+ --seed-safe-area-top)",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "StateIllustration": {
+          "kind": "custom",
+          "spacing": {
+            "size": {
+              "value": "120 · 이유 제목과 --seed-dimension-x2",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "StickyActionBar": {
+          "kind": "custom",
+          "spacing": {
+            "padding": {
+              "value": "위 --seed-dimension-x3 · 좌우 --seed-dimension-x4 · 아래 --seed-dimension-x3 + --seed-safe-area-bottom",
+              "source": "ui-detail:B"
+            }
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "촬영 화면(모바일)만 어두운 면(--seed-color-palette-static-black) 위 흰 글씨 — 앱의 나머지는 밝은 면",
+          "reason": "카메라 영상 위 글자 대비 확보 · 틀 밖 어둡게(vis-21) — 브랜드 규칙의 예외가 아니라 촬영 화면 관례 (llm-inferred · 사용자 확인)"
+        },
+        {
+          "decision": "셔터 안쪽 원 = 브랜드 초록(주 행동 하나) · 바깥 링 = 흰색",
+          "reason": "브랜드 색은 주 행동에만(quality-bar) — 셔터가 이 화면의 주 행동 (law:폰 레스토르프 효과)"
+        },
+        {
+          "decision": "막힘 안내 2종(권한 거부 · 한도 다 씀)이 같은 문법: 일러스트 + 이유 한 줄 + 사정 + 주 행동 「직접 입력」",
+          "reason": "한 곳에서 배운 규칙이 다른 곳에도 맞게 (law:제이콥의 법칙 · usability:일반화 가능성)"
+        },
+        {
+          "decision": "신규 2D 소스 필요 — quote-capture--limit-reached (한도 다 씀 일러스트 · 권한 거부는 기존 register--camera-denied 재사용)",
+          "reason": "asset-pipeline.md 2D 전용 — 코디네이터가 asset-registry 에 requested 로 올려 만든다. 만들기 전 구현은 StateIllustration 자리표시 (사용자 확인)"
+        },
+        {
+          "decision": "외부 전송 줄 링크의 눌림 영역을 보이는 글보다 넓게(::before 확장) 두고 안 여백은 0 으로 한다",
+          "reason": "링크가 떨어진 단추처럼 보이지 않게 · 눌림 44 이상 유지 (rv-257 · ui-detail:G · law:근접의 법칙 · llm-inferred)"
+        }
+      ],
+      "quote_r4": {
+        "guideLines": {
+          "value": "guide · file-area-hint 최대 2줄 · --seed-font-size-t4 · --seed-line-height-t4 · 줄 사이 추가 간격 없음 · text-wrap balance · 잘림 없음",
+          "source": "ui-detail:G"
+        },
+        "reserve": {
+          "value": "안내 블록 높이 예약 = 2 × --seed-line-height-t4 + --seed-dimension-x2 + 2 × --seed-line-height-t3 (줄 수가 바뀌어도 틀 · 셔터 위치 고정)",
+          "source": "ui-detail:H"
+        },
+        "gap": {
+          "value": "틀 ↔ 안내 · 안내 ↔ 셔터 ≥ --seed-dimension-x3",
+          "source": "ui-detail:C"
+        },
+        "window": {
+          "value": "768 이상 창은 body 포털 · z 3 · 불투명 · 어둡게 층 화면 전체 (design-rules 0-15a)",
+          "source": "custom-spec"
+        }
+      }
     }
   }
 }

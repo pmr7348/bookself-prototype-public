@@ -1,0 +1,43 @@
+/* 촬영 틀 — 어두운 면 · 틀 밖 어둡게 · 셔터는 안쪽 브랜드 원 (design-rules 0-14a · vis-21) */
+.qframe { flex: 1; min-height: 0; display: flex; flex-direction: column; box-sizing: border-box; }
+.qframe__file { position: absolute; width: 0; height: 0; opacity: 0; pointer-events: none; }
+.qframe--camera { background: var(--seed-color-palette-static-black); color: var(--seed-color-palette-static-white); }
+.qframe__stage { position: relative; flex: 1; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.qframe__stage[data-standin] { background: linear-gradient(var(--seed-color-palette-gray-800), var(--seed-color-palette-gray-900)); }
+.qframe__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* 틀 — 2px 흰 선 · 밖은 오버레이 색으로 어둡게(큰 그림자 번짐) */
+.qframe__box { position: relative; width: calc(100% - var(--seed-dimension-x6) * 2); height: calc(100% - var(--seed-dimension-x12)); max-height: calc(var(--seed-dimension-x16) * 6); box-sizing: border-box; border: var(--seed-dimension-x0_5) solid var(--seed-color-palette-static-white); border-radius: var(--seed-radius-r5); box-shadow: 0 0 0 calc(var(--seed-dimension-x16) * 20) var(--seed-color-bg-overlay); animation: qframe-in var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+/* 안내 블록(안내 최대 2줄 + 처음 쓸 때 외부 전송 줄 최대 2줄)은 최악 줄 수의 높이를 예약한다 — 줄 수가 바뀌어도 틀 · 셔터 위치가 흔들리지 않는다 (design-rules 0-15d) */
+.qframe__guide { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: var(--seed-dimension-x2); box-sizing: content-box; min-height: calc(var(--seed-line-height-t4) * 2 + var(--seed-dimension-x2) + var(--seed-line-height-t3) * 2); padding: var(--seed-dimension-x3) var(--seed-dimension-x6) var(--seed-dimension-x3); text-align: center; color: var(--seed-color-palette-static-white); position: relative; }
+.qframe__controls { flex: none; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: var(--seed-dimension-x2) var(--seed-dimension-x4) calc(var(--seed-dimension-x6) + var(--seed-safe-area-bottom)); }
+.qframe__side { min-height: var(--seed-dimension-x12); color: var(--seed-color-palette-static-white); }
+.qframe__side--l { justify-self: start; }
+.qframe__side--r { justify-self: end; }
+.qframe__side.seed-action-button { color: var(--seed-color-palette-static-white); }
+.qframe__side:focus-visible, .qframe__shutter:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-palette-static-white); outline-offset: var(--seed-dimension-x0_5); }
+/* 셔터 — 지름 64 · 바깥 흰 링 + 안쪽 브랜드 원 · 눌림 scale(0.94) + 안쪽 원이 줄었다 돌아옴 */
+.qframe__take { display: grid; place-items: center; }
+.qframe__shutter { position: relative; display: grid; place-items: center; width: var(--seed-dimension-x16); height: var(--seed-dimension-x16); box-sizing: border-box; padding: 0; border: var(--seed-dimension-x1) solid var(--seed-color-palette-static-white); border-radius: var(--seed-radius-full); background: none; cursor: pointer; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.qframe__shutter::after { content: ""; position: absolute; inset: calc(var(--seed-dimension-x1) * -1); }
+.qframe__shutter-dot { width: calc(var(--seed-dimension-x16) - var(--seed-dimension-x6)); height: calc(var(--seed-dimension-x16) - var(--seed-dimension-x6)); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-brand-solid); transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.qframe__shutter:active { transform: scale(0.94); transition-duration: var(--seed-duration-d1); }
+.qframe__shutter:active .qframe__shutter-dot { transform: scale(0.82); transition-duration: var(--seed-duration-d1); }
+/* 태블릿 파일 영역 */
+.qframe--area { padding: var(--seed-dimension-x4); gap: var(--seed-dimension-x3); }
+.qframe__drop { flex: 1; min-height: calc(var(--seed-dimension-x16) * 4); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x6) var(--seed-dimension-x4); border-radius: var(--seed-radius-r4); border: 1px dashed var(--seed-color-stroke-neutral-contrast); background: var(--seed-color-bg-neutral-weak); text-align: center; }
+.qframe__drop-ico { display: inline-flex; color: var(--seed-color-fg-neutral-muted); }
+.qframe__drop-ico .glyph { width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); }
+/* 파일 영역 안내 — 최대 2줄 · 잘림 없음 · 두 줄이 비슷한 길이로 나뉜다 (design-rules 0-15d) */
+.qframe__hint { margin: 0; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral); word-break: keep-all; text-wrap: balance; }
+.qframe__pick { min-width: calc(var(--seed-dimension-x16) * 3); }
+.qframe__area-guide { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x2); }
+/* 「사진 고르기」 아래 ↔ 외부 전송 줄 위 = x4(x3 줄 틈 + x1) — 「자세히」 눌림 면(위로 넓힌 ::after)과 「사진 고르기」 눌림 면 사이에 틈 x1 이상이 남는다 (design-rules 0-15d · quote-r6 rv-262) */
+.qframe__area-guide:not(:empty) { margin-block-start: var(--seed-dimension-x1); }
+.qframe__manual--area { align-self: center; }
+@keyframes qframe-in { from { opacity: 0; transform: scale(0.98); } to { opacity: 1; transform: none; } }
+:root[data-instant] .qframe__box { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .qframe__box { animation: qframe-fade var(--seed-duration-d2) both; }
+  .qframe__shutter:active, .qframe__shutter:active .qframe__shutter-dot { transform: none; }
+}
+@keyframes qframe-fade { from { opacity: 0; } to { opacity: 1; } }

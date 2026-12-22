@@ -169,3 +169,10 @@
 .hist__bar[data-stuck] .hist__head[data-stack]:not([data-search]) .hist__head-right::after { opacity: 1; }
 /* 메모 보기 월 머리 — 고정 상단 바 바로 아래에 이어 붙는다(서로 가리지 않음 · 앞 월 머리는 밀려 올라가며 바 밑으로 들어간다 · 검색 중은 아래 규칙이 검색 머리 아래로) */
 .memo-feed__month-head.sticky-head { top: var(--op-history-bar-h); }
+
+/* 기록 종류 칩 줄 — 메모 찾기 칸과 첫 월 머리 사이 · 고정하지 않고 스크롤로 지나간다 (design-rules 0-14e) */
+.memo-feed__chips { flex: none; margin-bottom: var(--seed-dimension-x1); }
+.memo-feed__filter-empty { display: flex; flex-direction: column; align-items: flex-start; gap: var(--seed-dimension-x1); padding: var(--seed-dimension-x6) 0; animation: fade-up var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.memo-feed__filter-empty p { margin: 0; word-break: keep-all; text-wrap: balance; }
+.memo-feed__filter-empty > button { margin-top: var(--seed-dimension-x3); }
+@media (prefers-reduced-motion: reduce) { .memo-feed__filter-empty { animation: fade var(--seed-duration-d2) both; } }

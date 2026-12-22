@@ -19,10 +19,15 @@ import { readingMemory } from "../../lib/readingMemory";
 import { motionOff, toMs, tokenMs, useFlip } from "../../lib/hooks";
 import { canRate, currentOneLiner, hasPastRating, inTab, matchesFilter, matchesView, orderReading, pastOneLiner, ownershipLabel, statusLabel, tabLabel } from "../../lib/labels";
 import { hasAppBack, navigate, useRoute } from "../../lib/router";
+import { peekReturn, restoreScroll, useKeptReturnToast, usePhotoReturnLayer } from "../../lib/photoReturn";
 import { onBookRestored, returnViewUrl, setReturnViewHandler } from "../../lib/returnView";
 import type { Book, FilterId, TabId } from "../../lib/types";
 import { ManagePanel, ManageSheet } from "../_shared/BookManage";
 import { draftStore } from "../../lib/memoDraft";
+import { memoAccess } from "../../lib/memo";
+import { QUICK_BOOK, quoteEnabled } from "../../lib/quote";
+import { GlyphCamera } from "../../lib/glyphs";
+import { QuickQuote, QuickSavedList } from "../_shared/memo/QuickQuote";
 import { useToast } from "../../app/ToastProvider";
 import { PanelIdleBody, PanelSkeletonBody } from "../_shared/PanelSlots";
 import { useBookManage, type GoTarget, type ManageEvent } from "../_shared/useBookManage";
@@ -88,7 +93,7 @@ export default function BooksScreen() {
   // 상태 주소(?state=)는 저장된 보기보다 우선한다 — 격자 상태는 늘 격자, 나머지는 늘 목록. 주소로 연 보기는 저장된 보기를 바꾸지 않는다
   const urlState = route.search.get("state");
   // 지금 읽는 중 목록 = 이 화면 안의 한 상태(?view=reading · 옛 ?tab=reading · ?state=reading-now / reading-now-empty) — 탭바는 그대로 「책」 · 목록형 고정 (design-rules 0-1e)
-  const readingMode = route.search.get("view") === "reading" || route.search.get("tab") === "reading" || urlState === "reading-now" || urlState === "reading-now-empty";
+  const readingMode = route.search.get("view") === "reading" || route.search.get("tab") === "reading" || urlState === "reading-now" || urlState === "reading-now-empty" || urlState === "reading-now-held";
   const [leaving, setLeaving] = useState(false);
   const [backTab, setBackTab] = useState<OwnTab>(() => ownTabOf(readingMemory.peek()?.tab ?? "own"));
   const [view, setView] = useState<View>(() => (urlState ? (urlState === "grid" || urlState === "wish-tab-grid" ? "grid" : "list") : storedView()));
@@ -112,12 +117,23 @@ export default function BooksScreen() {
   const mainRef = useRef<HTMLElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
   const toast = useToast();
+  /** 빠른 담기 — 「지금 읽는 중」 묶음 위 입구에서 여는 문장 입력 (design-rules 0-14f) */
+  // 「자세히」에서 뒤로 돌아왔다 — 열려 있던 패널 · 시트 · 빠른 담기 창을 되살린다 (design-rules 0-15a)
+  const returnSnap = useRef(peekReturn()).current;
+  // 복원하지 않는 입구에서 돌아왔고 보관할 글이 있으면 「쓰던 글 보관」 토스트를 한 번 (design-rules 0-15a)
+  useKeptReturnToast("quick");
+  const fromPrivacy = !!returnSnap && returnSnap.origin !== "history";
+  const [quickRestore, setQuickRestore] = useState(() => (fromPrivacy && returnSnap?.quick ? returnSnap.quick : undefined));
+  const [quickOpen, setQuickOpen] = useState(() => route.search.get("quick") === "1" || !!quickRestore);
+  // 빠른 입구로 열면 바로 찍기 창 · 「쓰던 글 이어 쓰기」로 열면 보관 글이 채워진 입력
+  const [quickPhoto, setQuickPhoto] = useState(false);
+  const [quickView, setQuickView] = useState<{ book: Book; memoId: string } | null>(null);
   // 목록에서 빠지는 카드 — 접히는 동안 자리를 지킨다(투명도 + scale · d4) · 방금 옮겨 간 책 강조
   const [ghosts, setGhosts] = useState<{ book: Book; index: number }[]>([]);
   // 방금 옮겨 온 책 강조 — hl: 강조해 달라는 요청(스크롤이 먼저) · lit: 지금 강조 중인 책(book-card-highlight · 1.4초 한 번 · 상태 주소 캡처는 유지 구간에 고정)
   const [hl, setHl] = useState<{ id: string; via: "same" | "entry" } | null>(null);
   const [lit, setLit] = useState<{ id: string; hold: boolean } | null>(null);
-  const focusRef = useRef<string | null>(null);
+  const focusRef = useRef<string | null>(fromPrivacy ? (returnSnap?.books?.selectedId ?? null) : null);
   // 이벤트 안에서 최신 값을 읽는다
   const booksRef = useRef<Book[]>([]);
   const tabRef = useRef(tab);
@@ -273,6 +289,9 @@ export default function BooksScreen() {
     [applyBooks, gotoTarget, toast],
   );
   const manage = useBookManage({ onEvent, immediate: panelMode, goto: gotoTarget });
+  // 「자세히」 왕복 복원 — 지금 패널 · 시트의 책과 열려 있던 입력 단계를 알려 준다
+  usePhotoReturnLayer("books", () => ({ books: { selectedId: panelModeRef.current ? selectedId : null, memoBookId: manage.memoStage?.book.id ?? null, editFirst: !!manage.memoStage?.editFirst } }));
+  const memoRestore = useRef(fromPrivacy && !returnSnap?.quick && returnSnap?.flow && returnSnap.books?.memoBookId ? returnSnap : null);
   // 다른 화면에서 띄운 반납 토스트의 되돌리기도 이 화면이 받는다
   useEffect(() => onBookRestored((book) => onEvent({ type: "restored", book })), [onEvent]);
   // 창을 줄여 패널이 없어지면 패널에서 고르던 책이 시트로 저절로 열리지 않게 비운다 — 패널은 누른 즉시 저장해 잃는 값이 없다 (Q-23)
@@ -281,6 +300,26 @@ export default function BooksScreen() {
   }, [panelMode]);
 
   const ok = load.status === "ok";
+  // 「자세히」 왕복 복원 ② ③ — 패널(모바일은 시트)에 그 책을 다시 열고 입력 단계(찍기 창이 열린 채)를 되살린다. 책이 없어졌거나 열리지 않으면 출발 화면만 연다
+  useEffect(() => {
+    const r = memoRestore.current;
+    if (!r || !ok) return;
+    const b = books.find((x) => x.id === r.books!.memoBookId);
+    if (!b) {
+      memoRestore.current = null;
+      return;
+    }
+    if (manage.book?.id !== b.id) {
+      if (!panelMode) manage.open(b); // 패널은 선택한 책을 따라 열린다
+      return;
+    }
+    memoRestore.current = null;
+    manage.restoreMemo(b, r.flow!, r.books!.editFirst);
+  }, [ok, books, panelMode, manage.book]);
+  // ① 떠난 자리의 스크롤
+  useEffect(() => {
+    if (ok && fromPrivacy && returnSnap) restoreScroll(returnSnap);
+  }, [ok]);
   // 스크롤 위치 복원(books.scrolled) — 막대는 숨지 않고 붙은 채 보인다
   const restoreAt = ok && returned.current ? returned.current.scroll : ok && load.scrollAt !== undefined ? load.scrollAt : ok && load.scrolled ? SCROLLED_AT : null;
   useEffect(() => {
@@ -359,6 +398,7 @@ export default function BooksScreen() {
       const u = [...memoCards].find(([, v]) => v === "book-card-unread")?.[0];
       if (u) unreadId.current = u;
     }
+    pick("book-card-quotes", (b) => writable(b) && (b.quoteCount ?? 0) > 0 && !drafts(b));
     pick("book-card-memos", (b) => writable(b) && (b.memoCount ?? 0) > 0 && !drafts(b));
     pick("book-card-memos-draft", (b) => writable(b) && (b.memoCount ?? 0) > 0 && drafts(b));
     pick("book-card-reading-no-memo", (b) => writable(b) && !b.memoCount && !drafts(b));
@@ -385,7 +425,7 @@ export default function BooksScreen() {
   useFlip(listRef, shownList.map((b) => b.id).join(), `${tab}|${view}`);
 
   // 태블릿(768~): 오른쪽 패널은 늘 목록 선택과 짝이다 — 탭 · 필터 · 보기를 바꾸면 새 목록의 첫 책 · 패널 책이 빠지면 다음 책 → 이전 책 → 안내 (design-rules 1-6)
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [selectedId, setSelectedId] = useState<string | null>(fromPrivacy ? (returnSnap?.books?.selectedId ?? null) : null);
   const prevIds = useRef<string[]>([]);
   const viewKey = `${tab}|${filter}|${recordActive}|${view}`;
   const lastViewKey = useRef(viewKey);
@@ -633,6 +673,28 @@ export default function BooksScreen() {
       </EmptyState>
     );
   } else if (readingMode) {
+    const canQuick = quoteEnabled && books.some((b) => memoAccess(b) === "write");
+    const held = draftStore.get(QUICK_BOOK, draftStore.NEW);
+    const heldPreview = held ? ((held.quote?.trim() ? held.quote : held.body.trim() ? held.body : (held.thought ?? "")).replace(/\s+/g, " ").trim().slice(0, 24)) : "";
+    const quickEntry = canQuick ? (
+      <div className="books__quick" data-testid="quote-quick-row">
+        <ActionButton variant="neutralOutline" size="medium" className="books__quick-btn" onClick={() => {
+          setQuickPhoto(true);
+          setQuickOpen(true);
+        }} data-testid="quote-quick-entry">
+          {GlyphCamera}
+          {t("screens.books.reading-now.quote-quick-entry")}
+        </ActionButton>
+        {held && (
+          <ActionButton variant="ghost" size="small" className="books__quick-resume" aria-label={t("screens.books.reading-now-held.quote-quick-resume-aria", { preview: heldPreview })} onClick={() => {
+            setQuickPhoto(false);
+            setQuickOpen(true);
+          }} data-testid="quote-quick-resume">
+            {t("screens.books.reading-now-held.quote-quick-resume")}
+          </ActionButton>
+        )}
+      </div>
+    ) : null;
     // 지금 읽는 중 목록 — 0권이면(마이 줄로 들어와도 · 마지막 책이 빠져도) 같은 화면이 안내로 바뀐다 (reading-now-empty)
     const emptyNow = list.length === 0 && ghosts.length === 0;
     const openBook = (b: Book) => {
@@ -644,6 +706,7 @@ export default function BooksScreen() {
     head = <ReadingNowBar title={t("screens.books.reading-now.title", { count: shownList.length })} backLabel={t("screens.books.reading-now.reading-back", { tab: tabLabel(backTab) })} onBack={leaveReading} />;
     content = emptyNow ? (
       <div ref={listRef} className="books__listwrap">
+        {quickEntry}
         <EmptyState
           className={hadItems.current ? "reading-empty reading-empty--swap" : "reading-empty"}
           testId="reading-now-empty-state"
@@ -660,6 +723,7 @@ export default function BooksScreen() {
     ) : (
       <div ref={listRef} className="books__listwrap">
         <ReadingComposition owned={shownList.filter((b) => b.ownership === "own").length} borrowed={shownList.filter((b) => b.ownership === "borrowed").length} />
+        {quickEntry}
         <ul className="books__list" aria-label={t("common.ownership.reading-tab")}>
           {shownList.map((b, i) => (
             <BookCard key={b.id} book={b} index={i} flip readingList testId={cardTestId(b, i)} selected={panelMode && selectedId === b.id} leaving={ghostIds.has(b.id)} lit={lit?.id === b.id ? (lit.hold ? "hold" : "run") : undefined} onOpen={() => openBook(b)} />
@@ -802,6 +866,8 @@ export default function BooksScreen() {
         )}
       </div>
       {!panelMode && <ManageSheet ctl={manage} />}
+      {quickOpen && <QuickQuote variant="window" startPhoto={quickPhoto} restore={quickRestore} onExit={() => { setQuickRestore(undefined); setQuickOpen(false); }} onResume={() => { setQuickPhoto(false); setQuickOpen(true); }} onViewSaved={(b, memoId) => setQuickView({ book: b, memoId })} />}
+      {quickView && <QuickSavedList book={quickView.book} memoId={quickView.memoId} onExit={() => setQuickView(null)} />}
     </AppShell>
   );
 }

@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "rv-257",
+  "phase": "audit",
+  "screen": "quote-capture",
+  "state": "first-use",
+  "overlay": null,
+  "url": "/quote-capture?state=first-use",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0bd5d478a3dd8fa1b72b6d0509ac4767d0fc68adbd54c6d678ebfdfd79ec3b5c",
+  "measuredAt": "2026-12-21T19:34:44.477Z",
+  "screenshot": "design/04-build/evidence/rv-257--quote-capture--first-use@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": "p.qf-privacy",
+      "index": 0,
+      "tag": "p.qf-privacy",
+      "text": "사진은 글자를 읽으려고 외부 서비스로 보내고, Bookself에는 저장하",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 637,
+        "width": 312,
+        "height": 36.5
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(0, 0, 0)",
+        "from": "div.qframe.qframe--camera"
+      },
+      "surface": "rgb(0, 0, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 655.3
+          },
+          "rgb": "rgb(0, 0, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 655.3
+          },
+          "rgb": "rgb(0, 0, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 21,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-privacy-note]",
+      "index": 0,
+      "tag": "span",
+      "text": "사진은 글자를 읽으려고 외부 서비스로 보내고, Bookself에는 저장하",
+      "disabled": false,
+      "rect": {
+        "x": 63.4,
+        "y": 638,
+        "width": 233.1,
+        "height": 33
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(0, 0, 0)",
+        "from": "div.qframe.qframe--camera"
+      },
+      "surface": "rgb(0, 0, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 69.4,
+            "y": 654.5
+          },
+          "rgb": "rgb(0, 0, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 59.4,
+            "y": 654.5
+          },
+          "rgb": "rgb(0, 0, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 21,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-privacy-link]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "자세히",
+      "disabled": false,
+      "rect": {
+        "x": 230.1,
+        "y": 640.5,
+        "width": 61.7,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(0, 0, 0)",
+        "from": "div.qframe.qframe--camera"
+      },
+      "surface": "rgb(0, 0, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 236.1,
+            "y": 664.5
+          },
+          "rgb": "rgb(0, 0, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 226.1,
+            "y": 664.5
+          },
+          "rgb": "rgb(0, 0, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 21,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-capture-guide]",
+      "index": 0,
+      "tag": "p.qf-guide",
+      "text": "담고 싶은 문단을 가까이, 화면에 가득 차게 찍어 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 31.4,
+        "y": 610,
+        "width": 297.1,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "p.qf-guide",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(0, 0, 0)",
+        "from": "div.qframe.qframe--camera"
+      },
+      "surface": "rgb(0, 0, 0)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 37.4,
+            "y": 619.5
+          },
+          "rgb": "rgb(0, 0, 0)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 27.4,
+            "y": 619.5
+          },
+          "rgb": "rgb(0, 0, 0)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 21,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

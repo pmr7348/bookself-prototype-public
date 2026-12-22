@@ -22,12 +22,16 @@ import { memoAccess } from "../../lib/memo";
 import { buildMonths, foldable, GROUP_FOLD_AT, GROUP_SHOWN, withoutRows, type FeedGroup, type FeedMonth } from "../../lib/memoFeedGroups";
 import { monthKeyOf, termsOf, type MonthCount } from "../../lib/memoSearch";
 import { navigate, useOverlayBack } from "../../lib/router";
+import { peekReturn, restoreScroll as restoreReturnScroll, usePhotoReturnLayer } from "../../lib/photoReturn";
 import type { FeedMemo, MemoSearchContext } from "../../lib/types";
 import { GlyphMemoFind } from "../../lib/glyphs";
+import { RecordKindChipRow, type RecordKind } from "../../components/custom/RecordKindChipRow/RecordKindChipRow";
+import { quoteEnabled } from "../../lib/quote";
 import { MemoFindField } from "../../components/custom/MemoFindField/MemoFindField";
 import { useKeyboardFit } from "../../lib/useKeyboardFit";
 import { ManagePanel, ManageSheet } from "../_shared/BookManage";
 import { MemoFlow, type MemoChange } from "../_shared/memo/MemoFlow";
+import type { FlowRestore } from "../../lib/photoReturn";
 import { PanelIdleBody, PanelIdleSkeleton } from "../_shared/PanelSlots";
 import { useBookManage, type ManageEvent } from "../_shared/useBookManage";
 import { useMemoSearch } from "./useMemoSearch";
@@ -83,6 +87,8 @@ export function MemoFeedView({ head, swapOut }: Props) {
   const panelMode = useBreakpointValue({ base: false, md: true }) ?? false;
   const [phase, setPhase] = useState<Phase>("loading");
   const [items, setItems] = useState<FeedMemo[]>([]);
+  /** 기록 종류 칩 — 이 화면이 쥔다(메모 목록에 갔다 와도 유지) */
+  const [kind, setKind] = useState<RecordKind>("all");
   const [next, setNext] = useState<string | null>(null);
   /** 「그 달부터 받기」로 받은 구간의 위쪽(더 최근) 이어 받기 커서 — null 이면 가장 최근 메모에 이어져 있다 (design-rules 0-10m ④ ⑤) */
   const [feedUp, setFeedUp] = useState<string | null>(null);
@@ -95,6 +101,11 @@ export function MemoFeedView({ head, swapOut }: Props) {
   /** 이 화면에서 펼친 묶음 — 메모 목록에 갔다 와도 유지 (이 화면이 쥐고 있다) */
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
   const [opened, setOpened] = useState<Opened | null>(null);
+  // 「자세히」에서 뒤로 돌아왔다 — 열려 있던 메모 목록(패널 · 모바일은 전체 화면)과 입력 단계를 되살린다. 그 메모가 받은 목록에 없으면 모아 보기만 연다 (design-rules 0-15a)
+  const returnSnap = useRef(peekReturn()).current;
+  const histRestore = useRef(returnSnap?.history && returnSnap.flow ? returnSnap : null);
+  const flowRestore = useRef<FlowRestore | undefined>(undefined);
+  usePhotoReturnLayer("history", () => ({ history: opened ? { kind: opened.kind, itemId: opened.item.id, groupKey: opened.groupKey } : null }));
   const [panelManage, setPanelManage] = useState(false);
   /** 패널에 실제로 보이는 쪽 — 단계 교체 모션 때문에 panelManage 보다 한 박자 늦다 (design-rules 1-16 G · rv-187) */
   const [manageShown, setManageShown] = useState(false);
@@ -174,6 +185,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
         setExpanded(page.start?.expand === "long-group" && first ? new Set([first.key]) : new Set());
         startScroll.current = page.start?.scroll;
         startJump.current = page.start?.jump;
+        if (page.start?.kind) setKind(page.start.kind);
         setGone(new Set());
         setRemoved(new Set());
         setPhase("ok");
@@ -306,7 +318,8 @@ export function MemoFeedView({ head, swapOut }: Props) {
   useOverlayBack(panelMode && panelManage, backToMemoList);
 
   // 월 구간 · 묶음은 받은 줄로 한 번 정하고, 지운 줄만 빼 — 머리 날짜 · 월 구간은 다시 계산하지 않는다 (design-rules 0-8d · 돌아올 때 · 지울 때)
-  const months = useMemo(() => buildMonths(items), [items]);
+  const kindItems = useMemo(() => (!quoteEnabled || kind === "all" ? items : items.filter((m) => (kind === "quote") === (m.kind === "quote"))), [items, kind]);
+  const months = useMemo(() => buildMonths(kindItems), [kindItems]);
   const shown = useMemo(() => withoutRows(months, removed), [months, removed]);
   const flat = useMemo(() => shown.flatMap((m) => m.groups), [shown]);
   const visible = useMemo(() => flat.flatMap((g) => g.rows), [flat]);
@@ -348,6 +361,9 @@ export function MemoFeedView({ head, swapOut }: Props) {
     if (open) out.set(open.rows[GROUP_SHOWN].id, "memo-feed-card-revealed");
     const land = landedFeed ? shown.find((m) => m.key === landedFeed)?.groups[0]?.rows[0] : null;
     if (land && !out.has(land.id)) out.set(land.id, "memo-feed-card-landed");
+    // 문장 줄 하나 — 겹침 열기가 누르는 곳(이미 다른 표지가 붙은 줄은 건너뛴다)
+    const q = flat.flatMap((g) => g.rows.slice(0, GROUP_SHOWN)).find((x) => x.kind === "quote" && !out.has(x.id));
+    if (q) out.set(q.id, "memo-feed-card-quote");
     return out;
   }, [visible, flat, shown, expanded, landedFeed]);
   const headMarks = useMemo(() => {
@@ -365,6 +381,8 @@ export function MemoFeedView({ head, swapOut }: Props) {
     if (first) out.set(first.id, "memo-search-card-first");
     const past = sFlat.find((g) => g.past)?.rows[0];
     if (past && !out.has(past.id)) out.set(past.id, "memo-search-card-past");
+    const q = sFlat.flatMap((g) => g.rows).find((x) => x.kind === "quote" && !out.has(x.id));
+    if (q) out.set(q.id, "memo-search-card-quote");
     return out;
   }, [sFlat]);
   const sHeadMarks = useMemo(() => new Map(sFlat[0] ? [[sFlat[0].key, "memo-search-group-head"]] : []), [sFlat]);
@@ -412,6 +430,22 @@ export function MemoFeedView({ head, swapOut }: Props) {
     if (o && !panelMode)
       window.setTimeout(() => document.querySelector<HTMLElement>(o.kind === "row" ? `[data-memo-id="${o.key}"]` : `[data-group-head="${o.key}"]`)?.focus({ preventScroll: true }), 0);
   };
+  // 받은 목록이 그려지면 열려 있던 메모 목록을 다시 연다
+  useEffect(() => {
+    const r = histRestore.current;
+    if (!r || phase !== "ok") return;
+    histRestore.current = null;
+    const h = r.history!;
+    const item = items.find((x) => x.id === h.itemId);
+    if (!item) return;
+    flowRestore.current = r.flow;
+    setOpened({ kind: h.kind, item, groupKey: h.groupKey });
+    restoreReturnScroll(r);
+  }, [phase, items]);
+  // 입력 단계는 처음 그릴 때 한 번만 되살린다 — 닫았다 다시 열면 평소처럼 목록부터
+  useEffect(() => {
+    if (opened) flowRestore.current = undefined;
+  }, [opened]);
   const openManage = () => {
     if (!opened) return;
     manage.open(opened.item.book);
@@ -657,7 +691,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
   const loadMonths = (scope: Scope) => {
     setSheet((s) => ({ ...s, status: "loading" }));
     api
-      .memoMonths(scope === "search" ? searchRefs.current.forQuery : undefined)
+      .memoMonths(scope === "search" ? searchRefs.current.forQuery : undefined, scope === "feed" && quoteEnabled && kind !== "all" ? kind : undefined)
       .then((rows) => setSheet((s) => (s.open ? { ...s, status: "ready", rows } : s)))
       .catch(() => setSheet((s) => (s.open ? { ...s, status: "error" } : s)));
   };
@@ -899,11 +933,13 @@ export function MemoFeedView({ head, swapOut }: Props) {
     void goMonthRef.current(k, "feed");
   }, [phase]);
 
-  const twoCol = panelMode && phase !== "error" && !(phase === "ok" && visible.length === 0);
+  const rawEmpty = items.length === 0;
+  const filterEmpty = phase === "ok" && !rawEmpty && visible.length === 0;
+  const twoCol = panelMode && phase !== "error" && !(phase === "ok" && rawEmpty);
   const single = !twoCol;
 
   /** 「메모 찾기」 칸 · 붙은 단추 — 「메모」 보기 · 메모가 1개 이상일 때만 (memos-empty · memos-loading · memos-error 에는 없다) */
-  const searchEnabled = phase === "ok" && visible.length > 0;
+  const searchEnabled = phase === "ok" && !rawEmpty;
   /** 붙은 월 머리 오른쪽 끝 「메모 찾기」 단추 — 칸이 화면에서 완전히 사라진 뒤 붙은 머리 하나에만(칸이 보이는 동안은 숨고 inert · 같은 testid 가 둘 겹치지 않는다) */
   const stickyFind = (
     <ActionButton
@@ -1031,7 +1067,21 @@ export function MemoFeedView({ head, swapOut }: Props) {
         </ActionButton>
       </EmptyState>
     );
-  else if (visible.length === 0)
+  else if (filterEmpty)
+    body = (
+      <div className="memo-feed__filter-empty" data-testid="memo-feed-filter-empty" role="status">
+        <Text as="p" textStyle="t5Medium" color="fg.neutral">
+          {t(`screens.history.memos-filter-${kind}-empty.title`)}
+        </Text>
+        <Text as="p" textStyle="t4Regular" color="fg.neutralMuted">
+          {t(`screens.history.memos-filter-${kind}-empty.description`)}
+        </Text>
+        <ActionButton variant="neutralOutline" size="medium" onClick={() => navigate("/books?view=reading")} data-testid="memo-feed-empty-cta">
+          {t(`screens.history.memos-filter-${kind}-empty.cta`)}
+        </ActionButton>
+      </div>
+    );
+  else if (rawEmpty)
     body = (
       <EmptyState testId="memo-feed-empty" className="hist__feed-empty" art={<StateIllustration art="memo-list--empty" />} title={t("screens.history.memos-empty.title")} description={t("screens.history.memos-empty.description")}>
         <ActionButton variant="brandSolid" size="large" onClick={() => navigate("/books?view=reading")} data-testid="memo-feed-empty-cta">
@@ -1043,7 +1093,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
     body = (
       <>
         {upBlock("feed")}
-        <ul className="memo-feed" ref={listRef} aria-label={t("screens.history.memos.list-aria")} data-testid={searching ? undefined : "memo-feed-list"}>
+        <ul className="memo-feed" ref={listRef} aria-label={t(quoteEnabled && items.some((m) => m.kind === "quote") ? "screens.history.memos-with-quotes.list-aria" : "screens.history.memos.list-aria")} data-testid={searching ? undefined : "memo-feed-list"}>
           {shown.map((m) => renderMonth(m, "feed", feedOpenable))}
         </ul>
         {more === "loading" && (
@@ -1173,6 +1223,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
               focusMemoId={opened.kind === "row" ? opened.item.id : undefined}
               searchTerms={opened.terms}
               history={false}
+              restore={flowRestore.current}
               onExit={closeOpened}
               onOpenManage={openManage}
               onChange={onChange}
@@ -1213,6 +1264,14 @@ export function MemoFeedView({ head, swapOut }: Props) {
           )}
           <div className="hist__content" data-out={swapOut ? "" : undefined} data-hidden={searching ? "" : undefined}>
             {searchEnabled && !feedUp ? <MemoFindField onOpen={() => openSearch()} /> : phase === "loading" ? <MemoFindField slot="empty-slot" onOpen={() => undefined} /> : null}
+            {quoteEnabled && searchEnabled && !feedUp && !searching && (
+              <div className="memo-feed__chips" data-testid="memo-feed-chips">
+                <RecordKindChipRow value={kind} onChange={setKind} />
+                <span className="sr-only" role="status">
+                  {t(`common.record-filter.status-${kind}`, { count: visible.length })}
+                </span>
+              </div>
+            )}
             {body}
           </div>
           {searching && (
@@ -1229,6 +1288,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
         open={sheet.open}
         onClose={closeSheet}
         mode={sheet.scope === "search" ? "search" : "feed"}
+        kind={sheet.scope === "feed" && quoteEnabled ? kind : "all"}
         status={sheet.status}
         rows={sheet.rows.map((r) => ({ ...r, loaded: (sheet.scope === "search" ? search.res.items : items).some((i) => monthKeyOf(i.writtenAt) === r.key) }))}
         currentKey={sheet.currentKey}
@@ -1254,6 +1314,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
             start={{ stage: "list" }}
             focusMemoId={opened.kind === "row" ? opened.item.id : undefined}
             searchTerms={opened.terms}
+            restore={flowRestore.current}
             onExit={closeOpened}
             onOpenManage={openManage}
             onChange={onChange}

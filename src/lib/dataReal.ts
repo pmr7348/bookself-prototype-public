@@ -4,10 +4,11 @@
  * DB 규칙: user_books(내 기록 · RLS) ⨝ books(공유) · 서버 함수는 supabase.functions.invoke 로 호출만 한다.
  */
 import { ApiError } from "./apiError";
+import { photoSent, quoteEnabled } from "./quote";
 import { normalizeOneLiner, shelfCountsOf, shelfPriceOf } from "./labels";
 import { supabase } from "./supabase";
 import { countMonths, monthsFromRpc, termsOf } from "./memoSearch";
-import type { Book, BulkResult, FeedMemo, Memo, MemoEventKind, MemoFeedPage, MemoSearchPage, MonthRow, ExternalSearchResponse, FilterId, Format, HistoryDate, HistoryResponse, HistoryYear, LibraryResponse, Ownership, RegisterSession, ShelfCounts, Status, TabId } from "./types";
+import type { Book, BulkResult, FeedMemo, Memo, MemoEventKind, MemoFeedPage, MemoSearchPage, MonthRow, ExternalSearchResponse, FilterId, Format, QuoteOcrResponse, QuoteUsage, HistoryDate, HistoryResponse, HistoryYear, LibraryResponse, Ownership, RegisterSession, ShelfCounts, Status, TabId } from "./types";
 
 // ───────── 행 ↔ 앱 ─────────
 type BookRow = { isbn13: string; title: string; author: string; publisher: string; pub_date: string; price: number; cover_url: string | null; cover_color: string | null; link: string; source?: string | null; yes24_link?: string | null };
@@ -27,8 +28,30 @@ const localDate = (iso: string) => KST_DATE.format(new Date(iso));
 
 /** 책마다 지금 보이는 메모 개수 — 서재를 불러올 때 · 메모를 바꿀 때 갱신한다(patch · 반납 응답의 책에도 같은 값을 얹는다) */
 const memoCountOf = new Map<string, number>();
-type NoteRow = { id: string; isbn13: string; body: string; chapter: string | null; page: number | null; created_at: string; updated_at: string };
-const toMemo = (r: NoteRow): Memo => ({ id: r.id, bookId: r.isbn13, body: r.body, chapter: r.chapter, page: r.page, writtenAt: r.created_at, editedAt: r.updated_at });
+/** 그중 문장 개수 — 책 카드가 「문장 n」을 구분한다 (모의의 quoteCount 와 같다) */
+const quoteCountOf = new Map<string, number>();
+/**
+ * book_notes 한 줄 — 문장(kind quote)은 quote_text 가 문장 · body 가 「내 생각」(빈 글 가능)이다 (마이그레이션 20261218020000_book_notes_quote.sql).
+ * 앱 모양(Memo)은 모의와 같다: 문장 → body = quote_text · thought = body(빈 글이면 null)
+ */
+type NoteRow = { id: string; isbn13: string; kind?: "memo" | "quote"; body: string; quote_text?: string | null; chapter: string | null; page: number | null; created_at: string; updated_at: string };
+const NOTE_COLS = "id, isbn13, kind, body, quote_text, chapter, page, created_at, updated_at";
+const toMemo = (r: NoteRow): Memo =>
+  r.kind === "quote"
+    ? { id: r.id, bookId: r.isbn13, body: r.quote_text ?? "", chapter: r.chapter, page: r.page, writtenAt: r.created_at, editedAt: r.updated_at, kind: "quote", thought: r.body || null }
+    : { id: r.id, bookId: r.isbn13, body: r.body, chapter: r.chapter, page: r.page, writtenAt: r.created_at, editedAt: r.updated_at };
+/** 보이는 기록 종류 — 문장 기능이 꺼져 있으면(VITE_QUOTE_ENABLED 아님) 메모만 */
+const KINDS = (): string[] => (quoteEnabled ? ["memo", "quote"] : ["memo"]);
+/** 책마다 메모 · 문장 개수를 센다 — 같은 규칙(보이는 기록 전체가 memoCount · 그중 문장이 quoteCount) */
+const countKinds = (rows: { isbn13: string; kind?: string }[]) => {
+  const memo = new Map<string, number>();
+  const quote = new Map<string, number>();
+  rows.forEach((n) => {
+    memo.set(n.isbn13, (memo.get(n.isbn13) ?? 0) + 1);
+    if (n.kind === "quote") quote.set(n.isbn13, (quote.get(n.isbn13) ?? 0) + 1);
+  });
+  return { memo, quote };
+};
 
 function toBook(row: BookRow, rec?: RecordRow | null): Book {
   if (rec) registeredAtOf.set(rec.isbn13, rec.registered_at);
@@ -53,6 +76,7 @@ function toBook(row: BookRow, rec?: RecordRow | null): Book {
     oneLiner: rec?.one_liner ?? null,
     oneLinerUpdatedAt: rec?.one_liner_updated_at ?? null,
     memoCount: memoCountOf.get(row.isbn13) ?? 0,
+    quoteCount: quoteCountOf.get(row.isbn13) ?? 0,
   };
 }
 const fromJoined = (r: JoinedRow): Book => toBook(r.books!, r);
@@ -210,8 +234,12 @@ async function feedPageOf(rows: (NoteRow & { books: BookRow | null })[], _limit:
   const recOf = new Map(recs.map((r) => [r.isbn13, r]));
   // 책 관리를 열 때 「메모 n」 줄이 맞도록 이 묶음 책들의 보이는 메모 개수를 센다
   if (ids.length) {
-    const counted = (await readAll((a, b) => supabase().from("book_notes").select("isbn13").eq("kind", "memo").in("isbn13", ids).order("id").range(a, b))) as unknown as { isbn13: string }[];
-    ids.forEach((id) => memoCountOf.set(id, counted.filter((n) => n.isbn13 === id).length));
+    const counted = (await readAll((a, b) => supabase().from("book_notes").select("isbn13, kind").in("kind", KINDS()).in("isbn13", ids).order("id").range(a, b))) as unknown as { isbn13: string; kind?: string }[];
+    const c = countKinds(counted);
+    ids.forEach((id) => {
+      memoCountOf.set(id, c.memo.get(id) ?? 0);
+      quoteCountOf.set(id, c.quote.get(id) ?? 0);
+    });
   }
   const items: FeedMemo[] = [];
   for (const r of page) {
@@ -237,7 +265,7 @@ function searchFilter<T extends { or: (filters: string) => T }>(q: T, query: str
   let out = q;
   for (const term of termsOf(query)) {
     const ids = titles.filter((b) => b.title.toLowerCase().includes(term)).map((b) => b.id);
-    const parts = [`body.ilike.${likeValue(term)}`, `chapter.ilike.${likeValue(term)}`];
+    const parts = [`body.ilike.${likeValue(term)}`, `quote_text.ilike.${likeValue(term)}`, `chapter.ilike.${likeValue(term)}`];
     if (ids.length) parts.push(`isbn13.in.(${ids.join(",")})`);
     out = out.or(parts.join(","));
   }
@@ -245,6 +273,24 @@ function searchFilter<T extends { or: (filters: string) => T }>(q: T, query: str
 }
 
 export const dataReal = {
+  // ── 문장 사진 읽기 ── 서버 함수 quote-ocr(Google Cloud Vision · 월 사용량 · 사진은 저장하지 않음). 키 · 웹훅은 서버 환경 변수에만 있다
+  async quoteUsage(): Promise<QuoteUsage> {
+    await uid();
+    const r = await invoke<{ limitReached: boolean }>("quote-ocr", { action: "usage" });
+    return { limitReached: !!r.limitReached, firstUse: !photoSent.seen() };
+  },
+  async quoteOcr(photo: Blob, signal?: AbortSignal): Promise<QuoteOcrResponse> {
+    await uid();
+    const { data, error } = await supabase().functions.invoke("quote-ocr", { body: photo, headers: { "Content-Type": "image/jpeg" } });
+    if (signal?.aborted) throw new ApiError(499);
+    if (error) {
+      const status = fnStatus(error);
+      if (status === 401) onUnauthorized();
+      throw new ApiError(status);
+    }
+    photoSent.mark();
+    return data as QuoteOcrResponse;
+  },
   // ── 의견 남기기 ── feedback.insert(body) · user_id 는 서버 기본값(auth.uid()) · 읽기 정책이 없어 앱에서는 못 읽는다
   async feedback(text: string): Promise<void> {
     await uid();
@@ -300,8 +346,9 @@ export const dataReal = {
   // ── 메모 ── book_notes(kind memo · RLS 자기 것만 · 읽기 전 책은 읽기만 · 사고 싶은 책 · 되돌리기 대기는 보이지 않음) — 마이그레이션 20261127000000_book_notes.sql
   async memos(bookId: string): Promise<Memo[]> {
     await uid();
-    const rows = (await readAll((a, b) => supabase().from("book_notes").select("id, isbn13, body, chapter, page, created_at, updated_at").eq("isbn13", bookId).eq("kind", "memo").order("created_at", { ascending: false }).order("id", { ascending: false }).range(a, b))) as unknown as NoteRow[];
+    const rows = (await readAll((a, b) => supabase().from("book_notes").select(NOTE_COLS).eq("isbn13", bookId).in("kind", KINDS()).order("created_at", { ascending: false }).order("id", { ascending: false }).range(a, b))) as unknown as NoteRow[];
     memoCountOf.set(bookId, rows.length);
+    quoteCountOf.set(bookId, rows.filter((r) => r.kind === "quote").length);
     return rows.map(toMemo);
   },
   /**
@@ -311,7 +358,7 @@ export const dataReal = {
    */
   async memoFeed(cursor: string | null): Promise<MemoFeedPage> {
     await uid();
-    const res = await windowed(() => supabase().from("book_notes").select("id, isbn13, body, chapter, page, created_at, updated_at, books(*)").eq("kind", "memo") as unknown as WQ, cursor, 20);
+    const res = await windowed(() => supabase().from("book_notes").select(`${NOTE_COLS}, books(*)`).in("kind", KINDS()) as unknown as WQ, cursor, 20);
     return feedPageOf(res.rows as unknown as (NoteRow & { books: BookRow | null })[], 20, res.dir, res.upFrom, res.more);
   },
   /**
@@ -321,7 +368,7 @@ export const dataReal = {
   async memoSearch(query: string, cursor: string | null): Promise<MemoSearchPage> {
     await uid();
     const titles = await ownTitles();
-    const res = await windowed(() => searchFilter(supabase().from("book_notes").select("id, isbn13, body, chapter, page, created_at, updated_at, books(*)", cursor ? undefined : { count: "exact" }).eq("kind", "memo"), query, titles) as unknown as WQ, cursor, 20);
+    const res = await windowed(() => searchFilter(supabase().from("book_notes").select(`${NOTE_COLS}, books(*)`, cursor ? undefined : { count: "exact" }).in("kind", KINDS()), query, titles) as unknown as WQ, cursor, 20);
     const page = await feedPageOf(res.rows as unknown as (NoteRow & { books: BookRow | null })[], 20, res.dir, res.upFrom, res.more);
     return { ...page, total: cursor ? -1 : (res.count ?? page.items.length) };
   },
@@ -329,60 +376,75 @@ export const dataReal = {
    * 메모가 있는 달 — 서버 함수 memo_month_counts(tz · terms · term_isbns)가 달별 개수를 바로 센다(최근 달부터 · RLS 로 본인 · 숨김/보류 제외).
    * 함수가 없거나 실패하면 예전 방식(쓴 시각을 range 로 나눠 끝까지 받아 앱에서 세기)으로 대신한다. q 가 있으면 그 검색 결과의 달만.
    */
-  async memoMonths(query?: string): Promise<MonthRow[]> {
+  async memoMonths(query?: string, kind?: "quote" | "memo"): Promise<MonthRow[]> {
     await uid();
     const terms = query ? termsOf(query) : [];
     const titles = terms.length ? await ownTitles() : [];
     try {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
       const term_isbns = terms.map((t) => titles.filter((b) => b.title.toLowerCase().includes(t)).map((b) => b.id));
-      const res = await supabase().rpc("memo_month_counts", { tz, terms, term_isbns });
+      const kind_filter = kind ?? (quoteEnabled ? null : "memo");
+      const res = await supabase().rpc("memo_month_counts", { tz, terms, term_isbns, kind_filter });
       if (res.error) throw new Error(res.error.message);
       return monthsFromRpc((res.data ?? []) as { ym: string; n: number | string }[]);
     } catch {
       const rows = (await readAll((a, b) => {
-        let q = supabase().from("book_notes").select("created_at").eq("kind", "memo");
+        let q = supabase().from("book_notes").select("created_at").in("kind", kind ? [kind] : KINDS());
         if (terms.length) q = searchFilter(q, query!, titles);
         return q.order("created_at", { ascending: false }).order("id", { ascending: false }).range(a, b);
       })) as unknown as { created_at: string }[];
       return countMonths(rows.map((r) => r.created_at));
     }
   },
-  async createMemo(bookId: string, body: string, chapter: string | null, page: number | null): Promise<Memo> {
+  /** 메모 · 문장 저장 — 문장(extra.kind quote)은 quote_text = 문장 · body = 내 생각(없으면 빈 글) */
+  async createMemo(bookId: string, body: string, chapter: string | null, page: number | null, extra?: { kind?: "memo" | "quote"; thought?: string | null }): Promise<Memo> {
     const userId = await uid();
-    const row = must(await supabase().from("book_notes").insert({ user_id: userId, isbn13: bookId, kind: "memo", body: body.trim(), chapter, page }).select("id, isbn13, body, chapter, page, created_at, updated_at").single()) as unknown as NoteRow;
+    const isQuote = extra?.kind === "quote";
+    const fields = isQuote ? { kind: "quote", quote_text: body.trim(), body: (extra?.thought ?? "").trim() } : { kind: "memo", body: body.trim() };
+    const row = must(await supabase().from("book_notes").insert({ user_id: userId, isbn13: bookId, ...fields, chapter, page }).select(NOTE_COLS).single()) as unknown as NoteRow;
     memoCountOf.set(bookId, (memoCountOf.get(bookId) ?? 0) + 1);
+    if (isQuote) quoteCountOf.set(bookId, (quoteCountOf.get(bookId) ?? 0) + 1);
     return toMemo(row);
   },
-  /** 바뀐 칸만 보낸다(CR-03). 지워진 메모면 404 — 화면이 충돌 처리로 보낸다 */
-  async updateMemo(id: string, patch: { body?: string; chapter?: string | null; page?: number | null }): Promise<Memo> {
+  /** 바뀐 칸만 보낸다(CR-03). 지워진 메모면 404 — 화면이 충돌 처리로 보낸다. 문장이면 patch.body = 문장 글(quote_text) · patch.thought = 내 생각(body) */
+  async updateMemo(id: string, patch: { body?: string; chapter?: string | null; page?: number | null; thought?: string | null }): Promise<Memo> {
     await uid();
+    const cur = must(await supabase().from("book_notes").select("kind").eq("id", id).maybeSingle()) as unknown as { kind: "memo" | "quote" } | null;
+    if (!cur) throw new ApiError(404);
     const set: Record<string, unknown> = {};
-    if (patch.body !== undefined) set.body = patch.body.trim();
+    if (cur.kind === "quote") {
+      if (patch.body !== undefined) set.quote_text = patch.body.trim();
+      if (patch.thought !== undefined) set.body = (patch.thought ?? "").trim();
+    } else if (patch.body !== undefined) set.body = patch.body.trim();
     if (patch.chapter !== undefined) set.chapter = patch.chapter;
     if (patch.page !== undefined) set.page = patch.page;
-    const row = must(await supabase().from("book_notes").update(set).eq("id", id).select("id, isbn13, body, chapter, page, created_at, updated_at").maybeSingle()) as unknown as NoteRow | null;
+    const row = must(await supabase().from("book_notes").update(set).eq("id", id).select(NOTE_COLS).maybeSingle()) as unknown as NoteRow | null;
     if (!row) throw new ApiError(404);
     return toMemo(row);
   },
   async deleteMemo(id: string): Promise<void> {
     await uid();
-    const row = must(await supabase().from("book_notes").delete().eq("id", id).select("isbn13").maybeSingle()) as unknown as { isbn13: string } | null;
-    if (row) memoCountOf.set(row.isbn13, Math.max(0, (memoCountOf.get(row.isbn13) ?? 1) - 1));
+    const row = must(await supabase().from("book_notes").delete().eq("id", id).select("isbn13, kind").maybeSingle()) as unknown as { isbn13: string; kind?: string } | null;
+    if (!row) return;
+    memoCountOf.set(row.isbn13, Math.max(0, (memoCountOf.get(row.isbn13) ?? 1) - 1));
+    if (row.kind === "quote") quoteCountOf.set(row.isbn13, Math.max(0, (quoteCountOf.get(row.isbn13) ?? 1) - 1));
   },
-  /** 삭제 되돌리기 — 같은 id · 같은 시각으로 다시 넣는다 */
+  /** 삭제 되돌리기 — 같은 id · 같은 시각으로 다시 넣는다 (문장은 문장 칸 · 내 생각 칸까지) */
   async restoreMemo(memo: Memo): Promise<Memo> {
     const userId = await uid();
+    const isQuote = memo.kind === "quote";
+    const fields = isQuote ? { kind: "quote", quote_text: memo.body, body: memo.thought ?? "" } : { kind: "memo", quote_text: null, body: memo.body };
     const row = must(
-      await supabase().from("book_notes").upsert({ id: memo.id, user_id: userId, isbn13: memo.bookId, kind: "memo", body: memo.body, chapter: memo.chapter, page: memo.page, created_at: memo.writtenAt, updated_at: memo.editedAt ?? memo.writtenAt }).select("id, isbn13, body, chapter, page, created_at, updated_at").single(),
+      await supabase().from("book_notes").upsert({ id: memo.id, user_id: userId, isbn13: memo.bookId, ...fields, chapter: memo.chapter, page: memo.page, created_at: memo.writtenAt, updated_at: memo.editedAt ?? memo.writtenAt }).select(NOTE_COLS).single(),
     ) as unknown as NoteRow;
     memoCountOf.set(memo.bookId, (memoCountOf.get(memo.bookId) ?? 0) + 1);
+    if (isQuote) quoteCountOf.set(memo.bookId, (quoteCountOf.get(memo.bookId) ?? 0) + 1);
     return toMemo(row);
   },
-  /** 지금 볼 수 있는 내 메모 수 — 메모 첫 안내 자격(0개)에 쓴다 (RLS 가 숨김 · 보류를 뺀다) */
+  /** 지금 볼 수 있는 내 메모 · 문장 수 — 메모 첫 안내 자격(0개)에 쓴다 (RLS 가 숨김 · 보류를 뺀다) */
   async memoTotal(): Promise<number> {
     await uid();
-    const res = await supabase().from("book_notes").select("id", { count: "exact", head: true }).eq("kind", "memo");
+    const res = await supabase().from("book_notes").select("id", { count: "exact", head: true }).in("kind", KINDS());
     must(res as { data: unknown; error: { message: string } | null; status?: number });
     return res.count ?? 0;
   },
@@ -403,9 +465,12 @@ export const dataReal = {
     await uid();
     const [rows, view] = await Promise.all([readAll((a, b) => supabase().from("user_books").select(SELECT_JOINED).order("registered_at", { ascending: false }).order("isbn13").range(a, b)), readView()]);
     // 메모 개수 — 사고 싶은 책으로 숨긴 것 · 되돌리기 대기 중인 것은 RLS 가 빼 준다
-    const notes = (await readAll((a, b) => supabase().from("book_notes").select("isbn13").eq("kind", "memo").order("id").range(a, b))) as unknown as { isbn13: string }[];
+    const notes = (await readAll((a, b) => supabase().from("book_notes").select("isbn13, kind").in("kind", KINDS()).order("id").range(a, b))) as unknown as { isbn13: string; kind?: string }[];
+    const counts = countKinds(notes);
     memoCountOf.clear();
-    notes.forEach((n) => memoCountOf.set(n.isbn13, (memoCountOf.get(n.isbn13) ?? 0) + 1));
+    quoteCountOf.clear();
+    counts.memo.forEach((n, id) => memoCountOf.set(id, n));
+    counts.quote.forEach((n, id) => quoteCountOf.set(id, n));
     const books = (rows as unknown as JoinedRow[]).filter((r) => r.books).map(fromJoined);
     // 0권이어도 등록 이력이 있으면(모두 지운 서재) 첫 책 스캔 안내가 아니라 「이력 있는 0권」이다 — 책이 있으면 물을 필요가 없다
     const hadHistory = books.length > 0 || (await countHistory()) > 0;
@@ -463,6 +528,7 @@ export const dataReal = {
     // 책 삭제는 되돌릴 수 없다 — 함께 내려간 메모를 바로 지운다
     must(await supabase().rpc("purge_held_notes", { p_isbn: id }));
     memoCountOf.delete(id);
+    quoteCountOf.delete(id);
   },
 
   /** 내 기록 한 권(없으면 null) — 이미 서재에 있는 책인지 가를 때 */

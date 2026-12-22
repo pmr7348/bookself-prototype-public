@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- quote capture limit reached · 2D 일러스트 · 쉬고 있는 카메라 + 다음 달로 넘어가는 달력 · TDS 이모지형 평면 2~3톤 -->
+  <!-- register--camera-denied 와 같은 카메라 · 색 문법. 빨강 빗금 없음 — 막힘이 아니라 "다음 달에 다시" (탓하지 않는 조용한 톤) -->
+  <!-- 모션용 그룹: #camera(살짝 가라앉기) · #calendar · #calendar-page(넘김) -->
+  <ellipse cx="60" cy="106" rx="36" ry="4" fill="#1F2A26" fill-opacity=".07"/>
+
+  <g id="calendar">
+    <rect x="66" y="50" width="36" height="40" rx="6" fill="#F6F1E6"/>
+    <rect x="66" y="50" width="36" height="11" rx="6" fill="#2E5E4E"/>
+    <rect x="66" y="56" width="36" height="5" fill="#2E5E4E"/>
+    <rect x="73" y="46" width="4" height="9" rx="2" fill="#1F4236"/>
+    <rect x="91" y="46" width="4" height="9" rx="2" fill="#1F4236"/>
+    <g fill="#9AA3AC">
+      <rect x="72" y="67" width="5" height="4" rx="1.5"/>
+      <rect x="81.5" y="67" width="5" height="4" rx="1.5"/>
+      <rect x="91" y="67" width="5" height="4" rx="1.5"/>
+      <rect x="72" y="75" width="5" height="4" rx="1.5"/>
+      <rect x="81.5" y="75" width="5" height="4" rx="1.5"/>
+    </g>
+    <rect x="91" y="75" width="5" height="4" rx="1.5" fill="#2E5E4E"/>
+    <g id="calendar-page">
+      <path d="M102 76v8a6 6 0 0 1-6 6h-8l14-14Z" fill="#E3DAC6"/>
+      <path d="M88 90l14-14c-1 7-6 13-14 14Z" fill="#D4C9B0"/>
+    </g>
+  </g>
+
+  <g id="camera">
+    <path d="M30 44l4-7h16l4 7h8a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8V52a8 8 0 0 1 8-8h12Z" fill="#454B50"/>
+    <path d="M10 70h60v8a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8v-8Z" fill="#2F3438"/>
+    <circle cx="40" cy="64" r="13" fill="#E3E6EA"/>
+    <circle cx="40" cy="64" r="8.5" fill="#9AA3AC"/>
+    <path d="M34.5 64.5c1.8 1.6 3.6 2.3 5.5 2.3s3.7-.7 5.5-2.3" stroke="#454B50" stroke-width="2" stroke-linecap="round"/>
+    <rect x="58" y="49" width="6" height="4" rx="2" fill="#C9CDD2"/>
+  </g>
+
+  <g id="rest" fill="#9AA3AC">
+    <path d="M14 26h8l-8 9h8" stroke="#9AA3AC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M26 16h5.5l-5.5 6h5.5" stroke="#C9CDD2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-253",
+  "phase": "audit",
+  "screen": "quote-capture",
+  "state": "first-use",
+  "overlay": "privacy-5-arrival",
+  "url": "/quote-capture?state=first-use",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0bd5d478a3dd8fa1b72b6d0509ac4767d0fc68adbd54c6d678ebfdfd79ec3b5c",
+  "measuredAt": "2026-12-21T19:36:57.144Z",
+  "screenshot": "design/04-build/evidence/rv-253--quote-capture--first-use--privacy-5-arrival@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=privacy-5]",
+      "index": 0,
+      "tag": "h2.seed-text.seed-text--textStyle_t5Bold",
+      "text": "5. 외부 제공",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 72,
+        "width": 328,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 83
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 83
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".sub-bar",
+      "index": 0,
+      "tag": "div.sticky-head.sub-bar",
+      "text": "이용약관 · 개인정보 처리방침",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 28
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

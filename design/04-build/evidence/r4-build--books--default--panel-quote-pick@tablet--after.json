@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "r4-build",
+  "phase": "after",
+  "screen": "books",
+  "state": "default",
+  "overlay": "panel-quote-pick",
+  "url": "/books?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0bd5d478a3dd8fa1b72b6d0509ac4767d0fc68adbd54c6d678ebfdfd79ec3b5c",
+  "measuredAt": "2026-12-21T19:26:53.934Z",
+  "screenshot": "design/04-build/evidence/r4-build--books--default--panel-quote-pick@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-pick-window]",
+      "index": 0,
+      "tag": "div.qf__window",
+      "text": "문장 고르기 다시 찍기 줄을 눌러 골라 주세요. 넣은 뒤에도 고칠 수 있",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 160,
+        "width": 720,
+        "height": 704
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.qf-bar__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 512
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 512
+          },
+          "rgb": "rgb(129, 129, 130)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.89
+      }
+    },
+    {
+      "selector": "[data-testid=quote-capture-scrim]",
+      "index": 0,
+      "tag": "div.qwl__scrim",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.qwl__scrim",
+      "backgroundColor": "rgba(0, 0, 0, 0.455)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(139, 139, 139)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 512
+          },
+          "rgb": "rgb(139, 139, 139)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 772,
+            "y": 512
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.01,
+        "surfaceOnBackdrop": 3.41,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=quote-pick-back]",
+      "index": 0,
+      "tag": "button.qf-bar__back",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 163.5,
+        "width": 48,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.qf-bar__back",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.qf-bar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 187.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 187.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

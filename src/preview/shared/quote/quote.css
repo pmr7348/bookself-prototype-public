@@ -1,0 +1,55 @@
+/* 시안용 공통 — 문장 수집 두 안이 같이 쓰는 뼈대: 모바일 전체 화면 · 768 이상 가운데 창(뒤는 어둡게)/오른쪽 패널. 값은 SEED 토큰만 */
+.q-root { position: relative; display: flex; flex-direction: column; height: 100dvh; background: var(--seed-color-bg-layer-default); overflow: hidden; }
+.q-window { position: relative; display: flex; flex-direction: column; flex: 1; min-height: 0; background: var(--seed-color-bg-layer-default); }
+.q-back { display: none; }
+.q-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.q-scroll::-webkit-scrollbar { display: none; }
+@media (min-width: 768px) {
+  .q-root { align-items: center; justify-content: center; background: var(--seed-color-bg-overlay); }
+  .q-window { flex: none; width: min(calc(var(--seed-dimension-x16) * 14), calc(100% - var(--seed-dimension-x12))); height: min(calc(100dvh - var(--seed-dimension-x12)), calc(var(--seed-dimension-x16) * 11)); border-radius: var(--seed-radius-r5); box-shadow: var(--seed-shadow-s3); overflow: hidden; animation: q-win-in var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+  /* 문장 입력은 책 관리 패널 안 — 오른쪽 패널 */
+  .q-root--panel { align-items: flex-end; justify-content: flex-start; background: var(--seed-color-bg-layer-basement); }
+  .q-back { display: flex; flex-direction: column; gap: var(--seed-dimension-x5); position: absolute; inset: 0 calc(var(--seed-dimension-x16) * 7) 0 0; padding: var(--seed-dimension-x8) var(--seed-dimension-x6); overflow: hidden; pointer-events: none; }
+  .q-back__row { display: flex; align-items: center; gap: var(--seed-dimension-x4); }
+  .q-back__cover { flex: none; width: var(--seed-dimension-x14); aspect-ratio: 400 / 580; border-radius: var(--seed-radius-r1); background: var(--seed-color-palette-gray-300); }
+  .q-back__lines { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); flex: 1; }
+  .q-back__lines i { display: block; height: var(--seed-dimension-x3); border-radius: var(--seed-radius-full); background: var(--seed-color-palette-gray-300); }
+  .q-back__lines i:nth-child(1) { width: 60%; height: var(--seed-dimension-x4); }
+  .q-back__lines i:nth-child(2) { width: 38%; }
+  .q-back__lines i:nth-child(3) { width: 24%; }
+  .q-root--panel .q-window { width: calc(var(--seed-dimension-x16) * 7); height: 100dvh; max-height: none; border-radius: 0; box-shadow: var(--seed-shadow-s2); animation: q-panel-in var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+}
+@keyframes q-fade { from { opacity: 0; } }
+@keyframes q-win-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x4)) scale(0.98); } }
+@keyframes q-panel-in { from { opacity: 0; transform: translateX(var(--seed-dimension-x6)); } }
+
+/* 사진(2D 그림) */
+.pm { position: relative; width: 100%; height: 100%; background: var(--seed-color-palette-gray-700); overflow: hidden; }
+.pm__svg { display: block; width: 100%; height: 100%; }
+.pm__page { fill: var(--seed-color-palette-gray-100); }
+.pm__ink { fill: var(--seed-color-palette-gray-600); }
+.pm__ink--num { fill: var(--seed-color-palette-gray-500); }
+.pm__band { fill: var(--seed-color-bg-neutral-inverted); opacity: 0; transition: opacity var(--seed-duration-d4) var(--seed-timing-function-enter); }
+.pm__band[data-on] { opacity: 0.16; }
+
+/* 글자를 못 찾음 · 인식 실패 · 인식 중 */
+.qn { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x4) var(--seed-dimension-x4) var(--seed-dimension-x6); text-align: center; animation: qn-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.qn--loading { flex: 1; justify-content: center; gap: var(--seed-dimension-x4); min-height: 100%; box-sizing: border-box; }
+.qn__photo { width: min(100%, calc(var(--seed-dimension-x16) * 4)); height: calc(var(--seed-dimension-x16) * 1.5); border-radius: var(--seed-radius-r3); overflow: hidden; margin-bottom: var(--seed-dimension-x2); opacity: 0.6; }
+.qn__art { margin-block: var(--seed-dimension-x2); }
+.qn__desc { text-wrap: balance; max-width: calc(var(--seed-dimension-x16) * 5); }
+.qn__actions { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); width: min(100%, calc(var(--seed-dimension-x16) * 5)); margin-top: var(--seed-dimension-x4); }
+@keyframes qn-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } }
+
+/* 이어 붙이기 / 바꾸기 시트 */
+.qms { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x4) 0; }
+.qms__title { font-size: var(--seed-font-size-t7); line-height: var(--seed-line-height-t7); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.qms__desc { font-size: var(--seed-font-size-t4); color: var(--seed-color-fg-neutral-muted); margin-bottom: var(--seed-dimension-x2); }
+.qms__list { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); margin: 0; padding: 0; list-style: none; }
+.qms__list li { display: flex; flex-direction: column; gap: var(--seed-dimension-x1_5); }
+.qms__list li > button { width: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .q-window, .qn { animation: none; }
+  .pm__band { transition-duration: var(--seed-duration-d2); }
+}

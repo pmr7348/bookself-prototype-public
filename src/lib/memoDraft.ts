@@ -7,7 +7,16 @@ import { DRAFT_KEEP_DAYS } from "./memo";
  * 모의 데이터가 시작 때 심는 글(put · batch)은 탭 저장소(sessionStorage)에 둔다 — 여러 탭이 같은 브라우저 저장소를 나눠 쓰는 검수 · 캡처에서
  * 한 탭의 시작이 다른 탭의 시작 데이터를 지우지 않게 한다. 사용자가 입력해 적는 글(set)은 localStorage 에 남는다. 읽을 때는 둘을 합쳐 본다(탭 저장소가 먼저).
  */
-export type Draft = { body: string; /** 챕터 글 — 옛 보관 글에는 없다(빈 값으로 본다) */ chapter?: string; page: string; updatedAt: string; /** 고치던 메모의 원래 쓴 시각 — 이 기기에서 시작한 시점의 값(다른 기기에서 바뀌었는지 가름) */ baseWrittenAt?: string };
+export type Draft = {
+  body: string;
+  /** 문장 모드 글 — 메모 칸 · 문장 칸은 따로 보관한다 (design-rules 0-14c) */
+  quote?: string;
+  /** 문장에 붙인 내 생각 */
+  thought?: string;
+  /** 보관할 때 열려 있던 모드 */
+  kind?: "memo" | "quote";
+  /** 빠른 담기 보관 칸 — 고른 책(없으면 책 미정) */
+  bookId?: string | null; /** 챕터 글 — 옛 보관 글에는 없다(빈 값으로 본다) */ chapter?: string; page: string; updatedAt: string; /** 고치던 메모의 원래 쓴 시각 — 이 기기에서 시작한 시점의 값(다른 기기에서 바뀌었는지 가름) */ baseWrittenAt?: string };
 
 const PREFIX = "bookself.memo-draft";
 let account = "mock";

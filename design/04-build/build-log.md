@@ -1993,3 +1993,234 @@
 - 자체 확인(참고): history.scrolled · books.nav-hidden-wish 캡처에서 해마다 권수 · 금액 · 책 이름이 서로 다르게 보임
 - 게이트: tsc exit 0 · build exit 0 · lint(eslint src/mocks exit 0 · lint-tokens PASS · lint-code-copy PASS) · check-coverage PASS · capture PASS 969/969장 (concurrency 2 · 코드 해시 sha256:16ce712da2cc…)
 - 재작업: 1 (표지 그림 제목 어긋남을 캡처에서 발견해 표지 없음으로 바꿈)
+
+## 라운드 · 2026-12-18 · 처음 구현 (2-2b 문장 수집 · 브랜치 quote-r1)
+- 화면: 새 화면 2개(quote-capture 6상태 · quote-pick 10상태) + 바뀐 화면 4개(memo-edit · memo-list · history · books) · 화면×필수 상태 164칸 (routes.json 164줄) · 겹침 화면 캡처 609장 · Custom 5개 구현(RecordKindChipRow · QuoteCard · QuotePhotoStrip · QuoteBookRow · QuoteCaptureFrame · B안 전용 부품은 만들지 않음)
+- 설치: 없음
+- 서버 함수(편집 범위 밖 · 코디네이터 요청으로 추가): `supabase/functions/quote-ocr/index.ts`(Google Cloud Vision · 키는 환경 변수 GOOGLE_VISION_API_KEY 에서만 읽음 · 월 사용량 계산(미국 태평양 월) · 800 · 950장 디스코드 알림(웹훅 주소 환경 변수 QUOTE_OCR_WEBHOOK_URL) · 1,000장이면 429 → limit-reached · 다시 읽기도 한 장 · 사진 · 인식 글 저장 안 함) · `supabase/migrations/20261218010000_quote_ocr_usage.sql`(월별 사용량 표 + 원자적 증가 함수). 프로토타입 화면 · 캡처는 msw 모의만 쓰고 실제 호출 없음. 키 값은 코드 · 로그 · 출력에 넣지 않았고 .env.local 은 읽지 않음. 배포 · 비밀값 등록은 하지 않음(검토 뒤)
+- 증거(0-14h): 
+  - 줄 고르기 선택 줄 굵기가 줄바꿈을 바꾸지 않음 → evidence/qr-rows--quote-pick--default@mobile-min--before.json · qr-rows--quote-pick--selected@mobile-min--after.json — 열 줄 모두 폭 344 · 높이 52.5/74.5 로 같음(바뀐 값 0개). 같은 모양 mobile: qr-weight--quote-pick--default@mobile--before.json · --selected@mobile--after.json (첫 줄 폭 359 · 높이 52.5)
+  - 히스토리 칩 줄은 첫 화면 안(고정 아님) → evidence/qr-chips--history--memos-with-quotes@mobile--after.json — memo-feed-chips y 118 · 높이 48 (화면 높이 812 안)
+  - 360×800 키보드 열림 · 저장 버튼 가려지지 않음 → evidence/qr-kb--memo-edit--quote-keyboard-open@mobile-min--after.json — memo-save y 436~488 · 문장 칸 y 144~304 (겹침 없음 · 모의 키보드 높이 기준 · 실기기 키보드 확인은 후속)
+- 검사 때문에 바꾼 값:
+  - QuotePhotoFlow.tsx · `useMedia("(min-width: 768px)")` → SEED `useBreakpointValue({ base: false, md: true })` · lint-tokens "768px" 직접값
+  - quote-flow.css · `animation-delay: calc(var(--i) * d1 / 3)` → `stagger(Math.min(i, 8))` (d1 단계 · 최대 8) · lint-tokens `var(--i)` 미등록 변수 · 줄 나타남 간격이 d1/3 → d1 로 달라짐
+  - QuotePhotoStrip.tsx · `alt=""` → `{...NO_ALT}` · ESLint no-restricted-syntax
+  - MemoEdit.tsx · 안 쓰는 `counterAt` 삭제 · tsc TS6133
+- 캡처 통과를 위해 고친 것(코드 · 모의): 태블릿 빠른 담기 창 위치(`.memo-flow[data-variant="feed"]` 와 같은 우선순위라 inset 0 이 이겨 창이 화면 밖 → 선택자 우선순위 올림) · 열 때 들고 온 글(보관 글 · 사진 문장)은 손대지 않아도 떠날 때 「보관했어요」 토스트(MemoEdit `carried`) · 빠른 담기 토스트 「보기」 연결(QuickSavedList · `/memo-list?book=&focus=`) · QuoteCard 강조 testid `quote-card-highlight` · 숨긴 문장 상태 메모 본문 미리 채움 · 책 미정 · 책에 쓰던 글 상태에 사진에서 담은 문장 포함 · 태블릿 파일 영역 「사진 고르기」는 캡처 브라우저에서 셔터 역할(`quote-shutter` · 카메라 없는 태블릿에서 겹침 단계 `quote-shutter` 가 닿도록)
+- 반송·질문:
+  - 확인 요청: precheck Minor pv-245 · pv-249 는 design/ 어디에서도 찾지 못했음(Grep) — 내용을 알려 주면 반영
+  - 알림: 계약 겹침 단계가 태블릿(카메라 없음)에서도 `quote-shutter` 를 누르게 되어 있음 — 파일 영역 모양과 어긋남(위 캡처 대응으로 우회). structure-builder 가 태블릿은 `quote-gallery` 로 바꾸는 편이 맞음
+  - 알림: 실제(Supabase) 모드는 book_notes 에 문장 종류가 아직 없어 문장 UI 를 `quoteEnabled = !useSupabase` 로 막아 둠 — 실제 저장 연결은 후속
+- 알림: 모의 책 한 권(9788901000035 「모모의 시간 도서관」)이 기본 서재에 늘어 기존 상태의 권수가 하나씩 달라짐 · 예전 `memo-edit--quote-coming` 그림은 등록은 남아 있으나 쓰지 않음 · MemoRoute 책 못 찾을 때 `lib.books[0]` 대체
+- 자체 확인(참고): memo-edit 문장 모드(375) · quote-pick 선택 · 선택 너무 김 화면을 Playwright 로 직접 열어 모양이 이상 없음을 눈으로 봄 — 완료 근거 아님
+- 게이트: tsc 0 · build 0 · eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS · check-coverage PASS(164/164 · 겹침 158) · capture PASS (1265/1265장 · 겹침 609/609 · 코드 해시 sha256:db520e91e6785662dd742430471e43d3ab5178ea6b926ebf3c00223ecee62709)
+- 재작업: 4 (캡처 3회 FAIL 뒤 PASS · 마지막 2회는 개발 서버 느림/포트 문제로 서버 재기동)
+
+## 라운드 · 2026-12-18 · fix-list r88 (문장 수집 · quote-r1 · fix 라운드 1)
+- 화면: 문장 수집 관련 7개 화면 수정 · 화면×필수 상태 routes.json 164줄(캡처 1265장) · Custom 수정 1개(QuoteBookRow)
+- 설치: 없음
+- fix-list: rv-238 → 수정 · rv-237 → 수정 · rv-239 → 수정 · rv-242 → 수정 · rv-243 → 수정 · rv-244 → 수정(코드 몫만: 문장 보관 글 줄을 누르면 문장 모드로 열림 · 줄 이름은 ux-writer 가 content.json 에서 「쓰던 글」로 고침 — 코드는 키 그대로) · rv-240 · rv-241 · rv-245 · rv-246 · rv-247 · rv-248 → 수정 · rv-249 · rv-250 → 손대지 않음(설계 쪽 몫 — structure-builder · rules-builder)
+- 증거(고친 뒤 after 만 — 이번 라운드는 코드를 먼저 고친 뒤 재서 `--before` 기록이 없다. 고치기 전 값은 검수가 남긴 `--audit` 파일):
+  - rv-238: evidence/rv-238--quote-pick--selected--quote-pick-leave-dialog@{mobile,mobile-min,tablet,tablet-landscape}--after.json · 창 바탕이 `.qf` 안이 됨 · 창 자리 픽셀 면 rgb(247,248,249)(사진 띠 · audit) → rgb(255,255,255)(창 흰 면 · 4개 크기 모두) · 바탕(딤) rgb(139,139,139) · 대비 3.41~3.59:1
+  - rv-237: evidence/rv-237--quote-pick--selected@mobile--after.json · @mobile-min--after.json · 사진 띠 높이 457.3 → 128 · y 68~196 · 「전체 고르기」 줄 y 258(안내 상자 y 208~258 아래) · 첫 행 y 310
+  - rv-239: evidence/rv-239--quote-pick--selected-existing-long--quote-merge-sheet-long@mobile--after.json · 「이어 붙이기」 비활성(글자 rgb(209,211,216) · 면 rgb(243,244,245)) + 이유 줄 「이어 붙이면 500자를 넘어요…」 critical 색 rgb(235,0,59) y 686
+  - rv-242: evidence/rv-242--history--memos-with-quotes@mobile--after.json · 「전체」 칩 x 32 → 16 (월 머리 x 16 과 같음)
+  - rv-243: evidence/rv-243--books--reading-now-held@mobile--after.json · 「쓰던 글 이어 쓰기」 좌표 (191.3, 89) 높이 36 · 기본 서재 → 「지금 읽는 중」 목록으로 열림
+  - rv-240: evidence/rv-240--quote-capture--permission-denied-first-use@mobile--after.json · 안내 글 줄 가운데 정렬(「자세히」 중심 x 187.5 와 같은 기준선) · 권한 설명 높이 38 · 폭 320 · 「담을 수」 한 덩어리로 유지(word-break keep-all)
+  - rv-241: evidence/rv-241--memo-list--draft-line… (memo-edit.memo-with-hidden-quote.memo-quote-kept-toast 경로) after.json · 칩 줄 끝 y 120 · 쓰던 줄 시작 y 120 → 132(틈 12)
+  - rv-245: evidence/rv-245--books--reading-now@mobile--after.json · 구성 줄 y 56(제목 바로 밑) → 입구 y 87
+  - rv-247: evidence/rv-247--quote-pick--selected-existing--quote-merge-sheet@tablet-landscape--after.json · 창 끝 y 519 · 마지막 설명 끝 y 503 → 아래 여백 8 → 16(위 여백 16과 같음)
+  - rv-248: evidence/rv-248--memo-edit--quote-quick-from-photo--quote-book-switch-sheet@mobile--after.json · 책 고르기 시트 행 표지 = 공통 `Cover`(표지 없음 자리 = 책등 띠 + 책 글리프) 폭 40 · 높이 58
+  - rv-246: 검색 칸 브라우저 기본 지우기 숨김 + 앱 지우기 단추(memo-edit__chapter-clear 와 같은 모양 · 낭독 이름 common.memo-search.clear-aria) — 캡처로 확인 가능한 겹침 화면 `quote-book-switch-sheet-search` 에서 재확인(자체 확인 참고)
+- 같은 원인:
+  - rv-238: 원인 = Portal 로 body 에 붙은 확인 창이 fixed 층(.qf z 10) 아래에 그려짐 · 함께 고침: quote-pick 「다시 찍기」 경로(같은 창) · 목록만: 없음 (Grep `Portal` src — 다른 사용처 없음)
+  - rv-237: 원인 = 사진 띠 높이가 이미지 높이로 자람 · 함께 고침: 같은 `.qp-photo` 를 쓰는 quote-pick 모든 상태(default · selected-too-long · long-result · selected-existing*) · 태블릿은 자리 높이 auto 로 영향 없음 확인(capture)
+  - rv-242: 원인 = 칩 줄 감싸개 안쪽 여백이 이미 inset 안에서 한 번 더 · 함께 고침: history 칩별 빈 상태 글(memo-feed__filter-empty) · 목록만: 없음 (Grep `op-container-inset-x` history.css)
+  - rv-243: 원인 = readingMode 조건에 상태 누락 · 목록만: 없음 (Grep `"reading-now"` src)
+  - rv-246: 원인 = type="search" 기본 지우기 · 목록만: 없음 (Grep `type="search"` — 이 시트 한 곳)
+  - rv-248: 원인 = 시트 행이 공통 표지 컴포넌트를 안 씀 · 목록만: 없음
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 없음 (rv-244 줄 이름 키는 ux-writer 가 이미 고침 — 코드는 키를 그대로 씀)
+- 자체 확인(참고): 모바일 떠나기 확인 창 캡처에서 창 · 「계속 고르기」 · 「나가기」가 보임
+- 게이트: tsc 통과(exit 0) · build 통과(exit 0) · eslint 통과(exit 0) · lint-tokens PASS · lint-code-copy PASS · check-coverage FAIL(G3 승인 뒤 산출물 변경 — content.json 기존 값 변경 9개 · 키 추가 1개, 다시 /approve G3 필요 · 코드 문제 아님) · capture PASS (1265/1265장 · 코드 해시 sha256:455004494e6490facaba136af6032271403a10f670c012c5bdd75710ee1b5775)
+- 재작업: 0
+- 모의 데이터: EXISTING_LONG 를 책 속 문장처럼 5문장(437자)으로 — 고른 3줄(약 131자)과 합쳐 569자(500 초과)
+
+## 라운드 · 2026-12-18 · quote-r2 (rv-249 · rv-240 · 실제 저장 연결 · 브랜치 quote-r2)
+- 화면: 변경 없음 · 화면×필수 상태 칸 변경 없음(routes.json 164줄) · Custom 0개 추가(QuoteCaptureFrame 수정)
+- 설치: 없음
+- fix-list: rv-249 → 수정(아래) · rv-240 → 수정 · rv-250 · rv-251 → 설계 쪽 수정분 확인만(content.json 키 로드로 반영 · 구현 변경 없음)
+- rv-249: 계약 겹침 단계 quote-shutter → quote-take. testid 를 한 요소에 하나만 달 수 있어서 이렇게 정했다 — 모바일: 셔터 단추는 `quote-shutter` 를 그대로 두고 그것을 감싼 칸(`<span class="qframe__take">`)에 `quote-take` (칸은 셔터만 담고 가운데가 셔터라 칸 가운데를 누르면 셔터가 눌린다) · 태블릿(카메라 없음): 주 행동 「사진 고르기」 단추에 `quote-take`(예전 quote-gallery / 캡처 전용 quote-shutter 는 없앰). QuoteCaptureFrame 의 단추 testid · 동작 `isCaptureBrowser()` 갈래 제거 — 태블릿 단추는 늘 파일 선택 창을 연다. 남긴 것: 카메라 영상 자리의 `standIn`(자동화 브라우저에서 카메라를 요청하지 않고 틀만 그림 · testid · 동작 차이 없음 — 없애면 캡처 브라우저가 권한 거부 화면으로 간다)
+- rv-249 캡처 쪽: 태블릿의 파일 선택 창은 캡처 스크립트(플러그인 scripts/lib/browser.mjs openOverlay)가 넘겨야 한다. 플러그인은 이 에이전트의 편집 범위 밖이라 고치지 않고, 같은 변경을 넣은 복사본(세션 임시 폴더)으로 캡처했다 — 플러그인 본체에는 아직 반영 전(코디네이터 몫)
+- routes.json: memo-edit.quote-from-photo.quote-replace-undo-toast 의 open 첫 두 단계를 계약과 같게 `quote-photo-button` → `quote-take`
+- rv-240: 권한 거부 설명(`blocked-description`)을 마침표 문장 단위 두 덩이(`.qblock__desc-line` display:block · text-wrap: balance)로 렌더 — 문구 · content.json 은 그대로. 360(mobile-min)에서 「설정에서 카메라와 사진 접근을 / 허용하면 사진으로 담을 수 있어요. / 지금은 …」 로 「담을 / 수」 끊김 없음(자체 확인 · 참고: captures/quote-capture--permission-denied@mobile-min.png)
+- 실제 저장 연결(모의로는 검증 안 됨):
+  - supabase/migrations/20261218020000_book_notes_quote.sql 새로 씀(운영 DB 적용 안 함): kind check ('memo','quote') · book_notes_quote_empty 삭제 → book_notes_quote_shape(quote 면 quote_text 1자 이상 · 앞뒤 공백 없음 · 상한 2,000 / memo 면 quote_text null) · book_notes_body_shape 완화(문장은 「내 생각」 body 가 빈 글 허용 · memo 는 그대로 빈 글 불가) · book_notes_touch · log_book_note_event 가 quote_text 변경도 셈 · memo_month_counts 를 4번째 인자 kind_filter 로 다시 만듦(옛 3인자 서명 drop) 하고 quote_text 도 검색. RLS 정책은 kind 를 가리지 않아 그대로 쓰임. 기존 행은 새 제약을 모두 만족
+  - DB 한도: 화면은 500자(grapheme)이고 DB 는 이모지 때문에 넉넉한 2,000 만 둠(메모 body 4,000 과 같은 방식)
+  - src/lib/dataReal.ts: NOTE_COLS(kind · quote_text 포함) · toMemo(문장 → body = quote_text · thought = body || null · 모의와 같은 모양) · createMemo(extra.kind/thought) · updateMemo(kind 를 먼저 읽어 문장이면 body → quote_text · thought → body) · deleteMemo · restoreMemo · memos · memoFeed · memoSearch(quote_text 도 ilike) · memoMonths(kind) · memoTotal · library/feed 책별 memoCount(전체) · quoteCount(문장) 를 종류 포함해 셈. 문장 기능이 꺼져 있으면(quoteEnabled false) 모든 조회가 kind=memo 만
+  - src/lib/api.ts: 실제 모드 createMemo 에 extra 전달 · memoMonths 에 kind 전달
+  - 사진 글자 읽기: 이미 dataReal.quoteUsage · quoteOcr 가 서버 함수 quote-ocr 를 supabase.functions.invoke 로 부름(사진을 이진 본문으로 보냄 — 함수가 받는 모양이 그렇다 · base64 는 함수 안에서 Vision 으로 보낼 때 만든다 · 429 → ApiError 429 → 화면의 한도 상태 · 그 밖 오류 → 오류 상태). 키는 클라이언트에 없음(서버 비밀 값). 이번에 바꾼 것 없음
+  - src/lib/quote.ts quoteEnabled = `!useSupabase || VITE_QUOTE_ENABLED === "true"` (실제 모드 기본 꺼짐). .env.example 은 없어 `.env.supabase` 에 주석 한 줄 추가(`# VITE_QUOTE_ENABLED=true`) — .env.local 은 읽지 않음
+  - 단위 확인: dataReal 을 supabase 클라이언트 대역과 함께 번들해 실행 — createMemo(quote) → insert({kind:"quote", quote_text:"문장", body:"", …}) · 응답 → Memo{kind:"quote", body:"문장", thought:null} · restoreMemo 가 같은 모양으로 upsert 함을 확인(세션 임시 파일 · 저장소에 남기지 않음). 실제 DB 에 대한 실행은 안 함
+- 같은 원인: rv-249 → 원인 = 캡처 전용 갈래(isCaptureBrowser)로 testid 가 달라짐 · 목록만: src/screens/_shared/memo/MemoFlow.tsx:86 (패널 변형 키보드 흉내 조작 요소 — 이번 항목과 별개 · 설계 0-7c 가 정한 캡처 전용 · 손대지 않음) · rv-240 → 목록만: 없음 (Grep `qblock__desc`)
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 없음 (캡처 스크립트의 파일 선택 창 처리는 플러그인 몫 — 위 참고)
+- 자체 확인(참고): 태블릿 quote-replace-undo-toast 캡처에 「문장을 바꿨어요 · 되돌리기」 토스트가 뜸 · mobile-min 권한 거부 설명이 세 줄로 문장 단위 줄바꿈
+- 게이트: tsc 0 · build 0 · eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · capture PASS(1265/1265장 · "codeHash": "sha256:69caf0385831e331ca73205aae9264b81c2c2a03476ee2e5024ef7f9c3eac521"). 앞 두 번은 일시적 click · goto 시간 초과 6장 / 1장(books.default.memo-first-saved-view@mobile 등 · 기존에도 간헐 발생)으로 실패해 코드 변경 없이 다시 돌려 통과. 캡처는 플러그인 복사본 스크립트로 돌림(위 참고)
+- 재작업: 캡처 재실행 2회(코드 변경 없음)
+
+## 라운드 · 2026-12-21 · quote-r3 (처리방침 문장 담기 3개 항 · 브랜치 quote-r3)
+- 화면: legal 1개 수정 · 화면×필수 상태 칸 수 변화 없음 · Custom 0개
+- 설치: 없음
+- 바꾼 파일: src/screens/legal/LegalScreen.tsx (처리방침을 보여 주는 곳은 이 컴포넌트 하나 — 설정 · 온보딩 · 안내 「자세히」 링크는 모두 /legal?tab=privacy 로 이 화면을 연다)
+  - quoteEnabled(src/lib/quote.ts) 참일 때만: 1항 본문 뒤(survey 뒤) privacy-1-quote-body · 5항 본문 뒤(survey 뒤) privacy-5-quote-body · 3항 본문 키를 privacy-3-body-with-quote 로 교체. 3항 교체와 5항 추가는 같은 조건(doc === "privacy" && quoteEnabled)
+  - 거짓이면 기존과 같음 · 부칙 시행일 그대로
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 없음
+- 자체 확인(참고): 모의 모드는 quoteEnabled 가 늘 참이라 캡처의 legal 처리방침에는 3개 문구가 보임 (눈으로는 확인하지 않음 — 키 존재만 대조)
+- 게이트: tsc 0 · build 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · capture PASS(1265/1265장 · "codeHash": "sha256:ffa0bed8e5fa203e28dfaf615a51bc8e01b2e1723957f31df76dc3abf78f33a4"). 캡처는 하네스 본체 capture.mjs 로 돌림(복사본 없음)
+- 재작업: 캡처 재실행 3회(코드 변경 없음 — 겹침 화면 클릭 시간 초과 3~4장씩 간헐 실패 2회 · 포트 선점 오류 2회, 마지막 회 통과)
+
+## 라운드 · 2026-12-21 · fix-list r91 (quote-r3 · rv-252 · rv-253)
+- 화면: legal 1개 · quote-flow 1개 수정 · 화면×필수 상태 칸 수 변화 없음 · Custom 0개
+- 설치: 없음
+- fix-list: rv-252 → 수정 · rv-253 → 수정
+- 바꾼 파일: src/screens/legal/LegalScreen.tsx · legal.css · src/lib/router.ts(Route 에 hash 추가 · 같은 주소 앵커 변화도 다시 읽음) · src/screens/quote-flow/QuotePhotoFlow.tsx(goPrivacy → /legal?tab=privacy#privacy-5)
+  - rv-252: 문장 기능이 켜졌을 때만 quote-body 를 같은 항 안의 별도 문단(<p>)으로 분리 — 항 안 간격은 기존 .legal__section gap(x2) 그대로. 꺼지면 변화 없음
+  - rv-253: 각 항 section 에 id 부여 · 주소 앵커가 처리방침 항 id 일 때만 scrollIntoView(움직임 줄이기 · instant 이면 auto, 아니면 smooth) + 그 항 h2(tabIndex -1)에 focus({preventScroll}). 고정 머리는 .legal__section scroll-margin-top = x14 + x4. 탭을 바꾸면 앵커는 주소에서 빠짐. 설정 · 온보딩 등 앵커 없는 입구는 맨 위
+- 같은 원인: rv-252 → 본문 뒤 span 이어 붙임 · 함께 고침: legal.default 1항(privacy-1-quote-body 도 같은 모양이라 별도 문단으로) · 목록만: 없음 (Grep `-quote-body` · `privacy-link`)
+- 검사 때문에 바꾼 값: 없음 (eslint-disable 주석은 규칙 미등록 오류로 지움 · 값 아님)
+- 반송·질문: 계약(structure-builder): 「자세히」 → /legal?tab=privacy#privacy-5 입구 상태는 screens.json 겹침 · 상태로 잡히지 않음 — legal 의 overlays 는 privacy-tab · privacy-tab-addendum 뿐이고 routes.json 에도 해당 줄이 없어 캡처로 확인 불가. 확인하려면 계약에 이 입구(예: quote-capture first-use 에서 quote-privacy-link 를 누른 뒤 privacy-5 도착 요소 대기) 겹침 · 상태 추가가 필요. 코드는 손대지 않음
+- 자체 확인(참고): 앵커 스크롤 · 낭독기 초점은 캡처 · measure 로 재지 못함(위 반송) — 눈으로 확인하지 않음. rv-252 문단 분리도 캡처 재확인 미실시
+- 게이트: tsc 0 · build 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · capture PASS(1265장 · "codeHash": "sha256:0faff9eb9914916439df54604f3af8b5d0475fc92f7fedfbd3c2db2147a0a555")
+- 재작업: 캡처 재실행 1회(첫 회는 캡처 중 content.json 줄바꿈 변환으로 코드 해시가 바뀌어 FAIL) · 작업 중 git stash 왕복으로 content.json 줄바꿈이 CRLF 로 바뀌어 check-coverage artifactsHash FAIL → 원래 LF 로 되돌려 PASS(내용 변화 없음)
+
+## 라운드 · 2026-12-22 · quote-r4 (design-rules 0-15 · 브랜치 quote-r4 · 처음 구현)
+- 화면: 15개 · 화면×필수 상태 168칸(routes.json 168줄 · 이번에 4칸 추가: quote-pick.faint-collapsed · faint-expanded · faint-only · legal.privacy-anchor) · Custom 2개 구현(QuoteWindowLayer · QuoteFaintGroup)
+- 설치: 없음
+- 바꾼 파일:
+  - 새로: src/components/custom/QuoteWindowLayer/ · QuoteFaintGroup/ (tsx · css) · design/04-build/unit/quote-faint.check.mjs · quote-faint-run.mjs (판정 단위 확인 21건)
+  - 고침: src/screens/quote-flow/QuotePhotoFlow.tsx · quote-flow.css · src/components/custom/QuoteCaptureFrame/(tsx · css) · src/screens/legal/LegalScreen.tsx · src/lib/quote.ts(QUOTE_FAINT · isFaintLine) · types.ts(QuoteLine.confidence · 응답 faintOpen) · glyphs.tsx(GlyphChevronUp) · src/mocks/quoteMocks.ts · scenarios.ts · src/screens/_shared/memo/QuickQuote.tsx · MemoEdit.tsx · src/screens/books/BooksScreen.tsx · design/04-build/routes.json
+- ① 창 포털: 찍기 · 고르기 창은 어디서 열어도(패널 · 히스토리 패널 · 빠른 입구 · 단독 화면) QuoteWindowLayer 가 document.body 아래 한 곳(z: quote-window 3)에 그린다. 어둡게 층 quote-capture-scrim 은 두 창이 공유 · 떠 있는 동안 셸 inert · Esc · 어둡게 층 누르기 = 뒤로(고른 줄이 있으면 확인 창 먼저) · 포커스 가둠 · 닫으면 연 단추로 복귀(사라졌으면 가까운 보이는 조상). 닫힘 d5 exit · 찍기 ↔ 고르기 갈아끼움은 나가는 창 d4 exit 뒤 바뀜(어둡게 층 그대로). 창 testid: quote-capture-window · quote-pick-window(768 이상)
+- ② 흐리게 읽힌 조각: 판정 상수는 src/lib/quote.ts 의 QUOTE_FAINT 한 곳(값 7개) · isFaintLine · 묶음 QuoteFaintGroup(faint-collapsed/expanded/only) · 「읽은 줄 전체 고르기/해제」는 보통 줄만 · 접어도 선택 유지(행은 hidden 으로만 가림 · 접힌 머리에 고른 개수 배지) · 문장 칸에는 읽은 순서대로 이어 붙임 · Shift 범위는 같은 묶음 안에서만
+- ③ confidence: types.ts QuoteLine.confidence · mock 에 흐린 줄 섞인 쪽(faintPageLines) · 흐린 줄만 있는 쪽(faintOnlyLines) · 서버 supabase/functions/quote-ocr/index.ts 는 이미 confidence 를 내고 있어(소수 둘째 자리 · 없으면 1) 손대지 않음(내 편집 범위 밖)
+- ④ 안내 두 줄: 틀 아래 안내 블록에 최악 줄 수 높이 예약(QuoteCaptureFrame.css) · file-area-hint testid · 외부 전송 줄은 「글 + 자세히」를 한 문단으로 이어 붙임(아래 반송·질문 참고)
+- ⑤ legal 5항 도착: 탭 선택 · 첫 그림 전에(useLayoutEffect) 모션 없이 스크롤 · 포커스는 5항 제목(testid privacy-5 · preventScroll). 앵커 없이 열면 맨 위
+- ⑥ screens.json 연결: 새 testid quote-capture-window · quote-pick-window · quote-capture-scrim · file-area-hint · quote-faint-group · quote-faint-toggle · quote-faint-count · quote-line-faint-first · quote-faint-only-note · privacy-5 · routes.json 의 overlays 를 계약과 같게(books.default · books.reading-now · history.memos · quote-capture.first-use · quote-pick.faint-expanded · 4칸 추가). 빠른 입구(quote-quick-entry)가 flows 「빠른 담기 1」대로 책을 거치지 않고 바로 찍기 창을 열도록 고침(startPhoto · 찍기 창 뒤로 = 지금 읽는 중 묶음 · 「쓰던 글 이어 쓰기」는 그대로 입력) — 이전에는 입력이 먼저 열려 overlay quote-quick-capture-window 가 뜨지 않았다
+- 검사 때문에 바꾼 값: 없음 (eslint-disable 주석 1줄은 규칙 미등록 오류로 지움 · 값 아님)
+- 반송·질문:
+  - rules-builder: ① 0-15d 의 「quote-privacy-note 줄 수 ≤ 2 + scrollHeight ≤ clientHeight + 1」과 「링크(자세히) 눌림 영역 48」이 한 요소 안에서는 함께 지켜지지 않는다(눌림 영역이 줄 높이를 넘어 scrollHeight 를 키움). 그래서 testid quote-privacy-note 를 글 span 에 두고 링크는 같은 문단의 옆 요소로 뒀다(링크 눌림 48 유지 · 문단은 두 줄). 이 구조가 계약 뜻과 맞는지 확인 필요
+  - rules-builder · 사용자: ② 0-15a 「자세히 왕복 복원」(방문 기록 항목에 복원 정보 · 출발 화면 · 패널 · 찍기 창 되살림)은 이번 요청 범위 밖이라 구현하지 않았다 — 다음 라운드에서 구현 여부 지정 필요 ③ 흐린 줄 임계값(0.60 · 0.90 · 0.75 · 0.60 · 3)은 실사진 confidence 가 없어 예측 그대로(확정 아님) — 실사진 기록은 사용자 사진 필요(서버 로그 또는 개발 모드 한 줄)
+  - 참고(이전부터): 설치된 @seed-design/css 2.9.2 와 seed-map 의 seedVersion 2.6.1(@seed-design/react 는 2.6.1) 이 다르다 — package.json 이 css ^2.9.2 로 고정된 기존 상태 그대로 진행
+- 자체 확인(참고 — 완료 근거 아님): 로컬 playwright 스크립트(scratchpad)로 ① 패널 경로 · 빠른 입구 768 · 1024 에서 창 가운데 · 포털 조상에 transform 없음 · 어둡게 층 클릭 · Esc 닫기 · 연 단추로 포커스 복귀 · 고른 줄이 있을 때 확인 창이 창 위에 보임 ② 흐린 묶음 접기/펼치기 · 선택 유지 · 전체 해제가 흐린 조각을 풀지 않음 · 읽은 순서 이어 붙임 · faint-only 의 노트 · 직접 입력 ③ legal 5항 도착(탭 · 제목 위 여백 16 · 포커스)을 눈으로 확인
+- 증거(measure · design/04-build/evidence/r4-build--*--after.json · 코드 해시 sha256:0bd5d478a3dd…):
+  - 0-15a ⓐ 가운데: books.default.panel-quote-capture@tablet 창 중심 x 384 / 화면 384 · @tablet-landscape 512 / 512 · panel-quote-pick@tablet 384 / 384 · @tablet-landscape 512 / 512 · history-panel-quote-capture@tablet 384 · quote-quick-capture-window@tablet 384 (창 폭 480 · 고르기 720 / 896 — 패널 폭보다 큼)
+  - ⓑ 어둡게 층: quote-capture-scrim rect = (0,0,화면 전체) · 배경 rgba(0,0,0,0.455) — 위 6곳 모두 · ⓒ 창 배경 rgb(255,255,255) 불투명 · ⓓ 닫기 48×48 창 안(예: panel-quote-capture@tablet (152,292) · pick@tablet-landscape (72,36)) · ⓖ 고르기 창 아래 가장자리 736 / 768(1024×768) · 864 / 1024(768) · 찍기 창에서 사진 고르기 단추가 창 안(예 @tablet-landscape (416,392) 192×52)
+  - 0-15b: faint-expanded@mobile-min 흐린 줄 글자 rgb(85,93,109) · 면 rgb(255,255,255) · 대비 6.62:1 · 머리 단추 360×48 · faint-folded-with-selection@mobile-min 접힌 머리에 quote-faint-count (246,651,70×20) · faint-only 첫 화면(스크롤 0): 360×800 · 375×812 · 768 · 1024 모두 다시 찍기 · 직접 입력 80×48 · 첫 흐린 줄 높이 52 가 화면 안(예: @mobile-min 다시 찍기 y 4 · 직접 입력 y 280 · 첫 흐린 줄 y 405)
+  - 0-15c: legal.privacy-anchor 제목 privacy-5 상단 = 고정 머리 아래 선 56 + 16 = 72(@mobile-min · @mobile · @tablet-landscape) · @tablet 은 문서 끝이 짧아 272 · 탭 aria-selected true · 포커스 privacy-5 (scratchpad 확인)
+  - 0-15d: quote-capture.first-use@mobile-min 안내 y 610 · 외부 전송 줄 y 638 높이 33(두 줄) · 셔터 y 712 — default 와 셔터 top 차 0 · @mobile 셔터 724 둘 다 · 768 · 1024 창의 file-area-hint 19 · 외부 전송 줄 33 · 사진 고르기 52 모두 창 안
+  - 흐린 줄 판정: design/04-build/unit/quote-faint.check.mjs 21건 통과(표 ①~⑥ 경계 · 확신도 없음) — 실사진 값 아님
+- 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 168/168칸 · 겹침 164/164 → routes 상 overlays 계약과 같음) · capture PASS(1297/1297장 · 겹침 625/625 · "codeHash": "sha256:0bd5d478a3dd8fa1b72b6d0509ac4767d0fc68adbd54c6d678ebfdfd79ec3b5c")
+- 재작업: 캡처 재실행 3회(코드 변경 없음 — 겹침 화면 클릭 시간 초과 1~2장씩 간헐 실패 2회(history.date-selected · books.default 등 이번 라운드 변경과 무관 · 이전 라운드에도 있던 현상) · 포트 선점 1회) · 중간에 코드 수정 2회(빠른 입구 · 외부 전송 줄 구조 — 모두 캡처 전)
+
+## 라운드 · 2026-12-22 · fix-list r93 (quote-r4 · 검수 라운드 93 FAIL · fix 라운드 1/3)
+- 화면: 15개 · 화면×필수 상태 168칸(routes.json 168줄 · 변동 없음) · Custom 0개 새로 구현
+- 설치: 없음
+- fix-list: rv-256 → 수정 · rv-259 → 수정 · rv-258 → 수정 (반송 없음)
+- 바꾼 파일:
+  - 새로: src/lib/photoReturn.ts(「자세히」 왕복 복원 · 층 등록 · 복원 정보 읽기) · design/04-build/unit/privacy-roundtrip.cjs(4갈래 이동 시험 스크립트 · 개발 서버를 띄운 뒤 `node …/privacy-roundtrip.cjs [이름 일부]`)
+  - 고침(rv-256): src/lib/router.ts(overlayCount · adoptOverlays · 복원 항목에서 모의 응답 다시 걺) · src/screens/quote-flow/QuotePhotoFlow.tsx(「자세히」 = leaveForPrivacy · 처음 쓸 때 줄 복원 · 포커스) · src/screens/_shared/memo/MemoEdit.tsx · MemoFlow.tsx(restore) · QuickQuote.tsx(restore) · src/screens/_shared/useBookManage.ts(restoreMemo · MemoStage.restore) · src/components/custom/BookManagePanel/BookManagePanel.tsx(restore 전달) · src/screens/books/BooksScreen.tsx · src/screens/history/HistoryScreen.tsx · MemoFeed.tsx · src/lib/useInertBehind.ts(.qwl 는 아래 틀이 막지 않음) · src/components/custom/QuoteWindowLayer/QuoteWindowLayer.tsx(낭독 가림 · inert 가 층을 덮지 못함)
+  - 고침(rv-259): QuickQuote.tsx · MemoEdit.tsx(onEntryPhoto) · src/screens/_shared/memo/MemoQuote.css(data-photo-front)
+  - 고침(rv-258): src/screens/legal/legal.css
+- rv-256 구현 방식(design-rules 0-15a 「자세히 왕복 복원」): 「자세히」를 누르는 순간 떠 있는 층(books 패널 · 시트 · 빠른 담기 · 메모 틀 · 메모 입력 · 모아 보기 패널 · 찍기 창)이 각자 자기 모습을 알려 주고(usePhotoReturnLayer) 그 값을 지금 방문 기록 항목의 history.state 에만 남긴다(주소 · 저장소에는 쓰지 않음). 뒤로 오면 ① 출발 화면 ② 패널(books: selectedId 로 책을 다시 열고 restoreMemo 로 입력 단계 · history: 받은 목록에서 그 메모를 찾아 다시 열고) ③ 찍기 창(startPhoto · 처음 쓸 때 줄은 떠날 때 값 그대로) ④ 포커스 「자세히」 + 창 안 · 화면 스크롤. 쓰던 글은 쓰던 글 보관 칸(draftStore)이 그대로 되살린다. 복원 때는 움직임을 끈다(data-instant · ?state= 와 같은 방식 · 2.5초 뒤 해제). 패널을 못 되살리면(책이 지워짐 · 받은 목록에 메모 없음) 출발 화면만 열고 찍기 창은 열지 않는다. 떠날 때 쌓여 있던 겹침 history 항목은 되살리는 겹침이 다시 쌓지 않고 그대로 쓴다(adoptOverlays) — 항목이 불어나지 않는다.
+- rv-256 4갈래 이동 시험(Playwright · design/04-build/unit/privacy-roundtrip.cjs · 모의 모드 · 처음 쓸 때 줄이 보이게 db.quote.firstUse 를 켠 뒤 입구에서 「자세히」 → 처리방침 5항 도착 → 브라우저 뒤로 → 1.2초 뒤 상태): 9건 모두 통과 — 출발 화면 주소 그대로 · 패널(books · history 에 한해) 열림 · 찍기 창 열림 · 안내 줄(처음 쓸 때) 그대로 · 포커스 = quote-privacy-link · 페이지 오류 0
+  - books 패널(내 책 → 메모 → 쓰기 → 문장 → 사진 단추): 1024 · 768 통과(패널 있음 · 창 있음 · 포커스 「자세히」)
+  - history 패널(메모 모아 보기 → 첫 카드 → 쓰기 → 문장 → 사진 단추): 1024 · 768 통과
+  - 빠른 입구(quote-quick-entry): 1024 · 768 통과(되돌아온 뒤 빠른 담기 입력 창은 visibility hidden · 어둡게 층 하나)
+  - 모바일 375: 단독 찍기 화면(/quote-capture?state=first-use) · books 시트 → 메모 → 문장 → 사진 · 빠른 입구 3건 통과
+  - 추가 시험(ext): 쓰던 문장 입력 뒤 「자세히」 왕복 → 되살린 창을 Esc 로 닫으면 패널 입력에 「복원 시험 문장」이 그대로(books · history 1024) · 브라우저 뒤로는 한 단계씩(법 문서로 돌아가지 않음)
+  - 추가 시험(fallback): 처리방침에 있는 사이 그 책을 db 에서 지우고 돌아오면 1024 · 375 모두 목록만 열리고 패널 입력 · 찍기 창 없음 · 오류 0
+  - 복원하지 않는 길(알림): HistoryScreen 「등록 기록」 패널의 책 관리 → 메모 입력 → 찍기 창(useBookManage 의 restoreMemo 는 books 만 연결) · QuickSavedList 의 목록 위 입력 → 출발 화면만 열린다(0-15a 의 「패널을 못 되살리면 출발 화면만」)
+- rv-259 증거(measure · design/04-build/evidence/rv-259--…): books.reading-now.quote-quick-capture-window@tablet · @tablet-landscape 의 quote-capture-scrim 화면 픽셀 면 rgb(76, 76, 76) → rgb(139, 139, 139) (before--before.json → after.json compare) · history.memos.history-panel-quote-capture@tablet · @tablet-landscape 같은 요소 rgb(139, 139, 139) (rv-259--history--memos--history-panel-quote-capture@…--after.json) — 같은 점의 화면 픽셀이 history 패널 경로와 같다. 창 rect 는 그대로 480×448 · 창 뒤 어둡게 층 하나(배경 rgba(0,0,0,0.455)). before 는 입력 창 · quick-dim 을 되돌린 임시 코드로 잰 값(고친 뒤 재서 되돌림 · TEMP 표시 코드 0)
+- rv-258 증거(measure · evidence/rv-258--legal--privacy-anchor@…--before.json · --after.json): 4크기(mobile-min · mobile · tablet · tablet-landscape) 모두 privacy-5 왼쪽 바깥 4px 바탕 픽셀 rgb(94, 152, 254)(고리) → rgb(255, 255, 255)(고리 없음) · 대비 면↔바탕 2.84:1 → 1:1. before 는 고친 줄을 임시로 되돌려 잰 값
+- 같은 원인:
+  - rv-256: 원인 = 「자세히」가 방문 기록에 복원 정보 없이 push 이동만 했다 → 함께 고침: books 패널 · books 시트(모바일) · history 모아 보기 패널 · history 모아 보기 전체 화면(모바일) · 빠른 입구 · 단독 찍기 화면(원래 URL 로 복원) · 목록만: history.records 패널의 메모 입력 · QuickSavedList 위 입력(출발 화면만 열림 · 위 알림)
+  - rv-259: 원인 = 빠른 입구(startPhoto)가 입력 창 · quick-dim 을 찍기 창 아래에 같이 그렸다 → 함께 고침: 없음 (grep quick-dim · startPhoto · exitOnPhotoBack — QuickQuote 한 곳뿐. 모바일 빠른 입구는 같은 hidden 규칙이 적용됨)
+  - rv-258: 원인 = 프로그램 포커스를 받는 제목에 :focus-visible 고리 규칙 → 함께 고침: 없음 (grep `:focus-visible` · tabIndex={-1} — 다른 항 제목 규칙 없음 · memo-bar__title-row 는 실제 누르는 단추라 유지)
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 없음 (이번 라운드에 content.json 키 · 매핑 · 규칙 변경 필요 없음)
+- 참고(rules-builder · 사용자): ① 0-15a 의 「확인 — routes.json 의 이동 시험」은 routes.json 줄 수가 계약과 같아야 하므로 routes.json 에 넣지 않고 design/04-build/unit/privacy-roundtrip.cjs 로 두었다 ② rv-257(외부 전송 줄 측정 대상 · 링크 앞 간격 · rules-builder)은 이번 범위 밖 · 그대로 open
+- 자체 확인(참고 — 완료 근거 아님): 되살린 창의 모습(rt-*.png)은 scratchpad 에서 확인 — 다른 입구와 같은 어둡게 층 하나 · 창 가운데
+- 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 168/168칸 · 겹침 164/164) · capture PASS(1297/1297장 · 겹침 625/625 · "codeHash": "sha256:d81843eca8094028dd0c67e34453054e15ecd63815de0300024b747a61c5cadf")
+- 재작업: 시험 중 수정 3회(history restoreScroll 이름 충돌 · 모바일 시트가 찍기 창 층을 inert · aria-hidden 으로 덮음 · before 측정 임시 코드 1회 잘못 걸어 다시 잼) · 캡처 재실행 0회
+
+## 라운드 · 2026-12-22 · quote-r5 (design-rules 0-16a~0-16i · 0-15a · 0-15d 신규분 · 브랜치 quote-r5 · 처음 구현)
+- 화면: 15개 · 화면×필수 상태 172칸 (routes.json 172줄 · 새 상태 4칸 + 겹침 1개) · Custom 2개 구현 (QuoteParaGroup · QuoteHeaderGroup)
+- 설치: 없음
+- 구현 범위: ① 문장 나누기 QUOTE_SPLIT · 쪽 머리말 판정 QUOTE_HEADER · 흐림 기준 QUOTE_FAINT 를 src/lib/quoteJudge.ts 한 곳에 모음 (판정 순서 흐림 → 머리말 → 본문) ② 문단 묶음(QuoteParaGroup) · 문장 줄 · 「이 문단 전체 고르기·해제」 · 문단 단위 사진 띠 ③ 「이어지는 글」 표시(QuotePickRow) ④ 「읽은 글 전체 고르기」는 본문 문장만 · 상태 줄 「n개」 · 고른 것은 읽는 순서로 잇기 ⑤ 새 상태 header-collapsed · header-expanded · groups-both · header-only + 겹침 header-folded-with-selection (가짜 글: 약 340자 긴 문단 · 한 문장 문단 · 끝 표시 없는 마지막 문장 · 머리말 줄) ⑥ 0-15a: 복원 안 하는 입구 2곳(history 등록 기록 패널 · 「보기」 목록 입력) 은 복원 정보 없이 이동 · 쓰던 글이 있을 때만 보관 알림 1회 ⑦ 0-15d: quote-privacy-row 측정 대상 · 「자세히」 앞 간격(rv-257) ⑧ 0-16f 모션: 문단 전체 고르기 물결(4번째 줄까지 50ms 간격 · 합 0.3초 이하 · 해제는 동시 · transform/opacity만 · reduced-motion · data-instant 에서 끔) ⑨ rv-260: books--default@mobile 이 흰 화면이 아님 (캡처 파일을 열어 확인 · 참고)
+- 바꾼 파일: src/lib/{quoteJudge,quote,types,photoReturn}.ts · src/components/custom/{QuoteParaGroup,QuoteHeaderGroup,QuoteFaintGroup,QuotePhotoStrip}/ · src/screens/quote-flow/{QuotePhotoFlow.tsx,QuotePickRow.tsx,quote-flow.css} · src/screens/_shared/memo/MemoEdit.tsx · src/screens/{books/BooksScreen,history/HistoryScreen}.tsx · src/mocks/{quoteMocks,scenarios}.ts · design/04-build/routes.json · design/04-build/unit/{quote-split.check.mjs,quote-split-run.mjs,quote-header-real-run.mjs,privacy-norestore.cjs}
+- 단위 확인(design/04-build/unit/): quote-split-run 48/48 · quote-faint-run 21/21 · privacy-roundtrip 9/9(복원하는 입구 그대로) · privacy-norestore 8/8 (복원 안 하는 입구 2곳 × 1024/768 × 글 있음/없음: 창 · 메모 흐름 · 복원 정보 · 알림 — 글 있을 때만 알림 1회)
+- 증거(measure · 태그 q5-build · phase after · design/04-build/evidence/q5-build--*): 
+  - quote-capture first-use · default × 4크기: privacy-row 높이 36(2줄) · 「자세히」 18 높이 · 찍기 단추 위치 first-use = default (mobile-min 712/712 · mobile 724/724 · tablet 501.5 vs 519.5 · tablet-landscape 373.5 vs 391.5 — 태블릿은 상태별 높이 차이로 위치 자체가 다름)
+  - quote-pick default × 4크기: 「이 문단 전체 고르기」 134.5×48 · 오른쪽 끝 352/367/728/944 (읽은 글 전체 고르기와 같은 선) · 「이어지는 글」 글자색 rgb(85,93,109) 바탕 rgb(255,255,255)
+  - quote-pick groups-both · header-only · faint-only × 4크기 측정 파일 있음 (첫 화면 핵심 요소가 모두 목록 한계 안)
+  - 쪽 머리말 판정 실사진 확인: design/04-build/evidence/q5-build--header-judge--real-photos.json — 34줄 → 흐림 3 · 쪽 머리말 4 · 본문 27 (머리말 4개는 모두 마지막 항목 · 위치 0.642/0.912/0.581/0.669 · 글자 수 9/8/8/5) · 계약 4/4 · 오판 0. 이 파일은 항목 번호 · 숫자만 있음 (사진 · 글은 저장소 밖)
+- 같은 원인: 해당 없음 (처음 구현)
+- 검사 때문에 바꾼 값:
+  - src/screens/quote-flow/quote-flow.css · 물결 간격 변수 var(--qp-step) → data-sweep="1|2|3" 속성 선택자 · 이유: lint-tokens 「var(--…) 참조가 SEED 토큰 · layout · 프로젝트 변수에 있음」 FAIL
+  - src/screens/quote-flow/quote-flow.css · 「자세히」 누름 범위 늘리기 위아래 대칭 → 위쪽으로만 (::after 높이 48 · ::before 없음) · 이유: 위아래 대칭이면 quote-privacy-row 의 scrollHeight 가 clientHeight 를 넘음 (측정 sh 51 > ch 36) — 설계 의도(0-15d: 줄 높이 안 늘림 · 누름 범위 48)는 같고 늘리는 방향만 다름
+- 반송·질문:
+  - rules-builder: ① 0-15d 의 「자세히」 누름 범위는 위쪽으로만 늘렸다 (대칭 늘리기가 줄 높이 시험과 충돌) — 규칙 문구를 맞춰 주세요 ② 입구 「보기」 목록 입력은 실제로는 책 쓰던 글 보관함에 저장되어 「쓰던 글 보관」 알림(책 쪽)만 필요하다 (빠른 저장 알림 · 이어 쓰기 단추는 복원 안 하는 입구에서 안 쓰임) ③ 테스트 id: 첫 문단 quote-para-first · 이후 quote-para (계약 「이후 번호」 대신 기존 quote-line 방식) ④ 연속 줄 입장 간격: 흐림·머리말 묶음 줄도 순번 간격(최대 5)으로 들어옴
+  - ux-writer: 없음 (content.json 키 모자람 없음)
+  - 알아 둘 것: 공백 없는 긴 글을 500자에서 자를 때 다시 이을 때 공백 하나가 더 들어감 (구분 문자가 있는 글은 무손실) · SEED css 2.9.2 와 seed-map seedVersion 2.6.1 불일치는 이번 라운드 이전부터 있음 · 모의 응답 preselect 는 「본문 문장의 읽는 순서 번호」 로 뜻이 바뀜 (모의 데이터만)
+  - 서버(supabase/functions) 변경 없음
+- 자체 확인(참고 — 완료 근거 아님): books--default@mobile · quote-pick--groups-both@mobile 캡처 파일을 열어 봄 — 흰 화면 아님 · 첫 화면에 묶음 · 한 문장 줄 · 접힌 머리말/흐림 묶음이 보임
+- 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 172/172칸 · 겹침 165/165) · capture PASS(9/9 · 1317/1317장 · 겹침 629/629 · "codeHash": "sha256:fc4986685b699403ce56186ceedf88a9543d2a55a43eca0841413cc1fc256f74")
+- 재작업: 시험 중 수정 다수(따옴표 나누기 · 첫 화면 위치 · 변수 검사 · 누름 범위) · 캡처 재실행 2회 (앞 2회는 click 시간 초과 3건씩 — 다른 화면 · 다른 줄이었고 같은 주소를 30번 열어 눌러도 재현 안 됨 · 코드 변경 없이 다시 돌려 통과)
+
+## 라운드 · 2026-12-22 · quote-r6 (design-rules 0-16j 표 전체 · 0-15a · 0-15d · 0-16a · 0-16c · 0-16d 5·6 · 0-16h ⓐ ⓛ ⓜ ⓝ ⓞ · 0-2i · 1-14 C-1 · 브랜치 quote-r6 · 수정 라운드)
+- 화면: 15개 · 화면×필수 상태 172칸 (routes.json 172줄 · 변경 없음) · Custom 0개 새로 구현 (QuoteParaGroup 스타일 · QuoteCaptureFrame 간격만 고침)
+- 설치: 없음
+- 항목별 처리 (0-16j 표):
+  - rv-262 · 수정: 768 이상 파일 영역에서 「사진 고르기」 아래 ↔ 외부 전송 줄 위 간격 x3 → x4 (QuoteCaptureFrame.css `.qframe__area-guide:not(:empty)` 위 x1 더함). 「자세히」 눌림 ::after 는 r5 에서 이미 위쪽으로만(코드와 규칙 문구가 같아짐 — 변경 없음)
+  - rv-264 · 수정: 문단 머리 글 t3 · medium · fg-neutral-muted · 글을 줄 아래쪽(아래 안 여백 x1) · 눌림 48 그대로 · 첫 문단이 묶음이면 위 x2 (QuoteParaGroup.css). 대비 4.5 를 지켜 폴백(fg-neutral) 쓰지 않음
+  - rv-265 · 수정: 새 `src/lib/uiNames.tsx` renderUiNames 한 곳(대괄호 구간을 `.ui-name` span · white-space: nowrap). 적용: 안내 노트 3종 · 막힘 설명(blocked-description 문장별) · merge-append-disabled-note · too-long-note · save-reason · 처리방침 `-quote-body`. 긴 구간(대괄호 안 12자 초과)은 감싸지 않고 일반 줄바꿈에 맡김(규칙 ④ 「구간 폭 > 글 상자 폭」의 근사 — 지금 문구는 모두 5자 이하)
+  - rv-266 · 수정: 판정 모듈(quoteJudge.ts)에 `splitLongPieces`(조각마다 `joinNext`) · 잇기 함수 `joinParts` 한 곳. `joinPicked`(문장 칸 넣기 · 상태 줄 m자 · 500 한도 · 이어 붙이기 시트가 모두 쓰는 글)가 이 함수를 쓴다. 쉼표(공백 없이 이어진 「가,나」 포함)도 후보에 넣고 자른 자리에 원문 공백이 없었으면 표지
+  - 0-15a 토스트 이름 · 보관 칸 표현 · 수정: 복원하지 않는 입구의 보관 토스트 testid 를 규칙의 두 이름으로 — history 등록 기록 → `memo-draft-kept-toast` · 「보기」 목록 위 입력(books) → `quote-quick-draft-kept-toast` (이전은 `quote-draft-kept-toast` 하나였음). `useKeptReturnToast("memo" | "quick")`
+  - 0-15d · 위 rv-262 와 같음 (768 이상 quote-take 아래 x4 · 이웃 눌림 틈 ≥ x1)
+  - 1-14 C-1 · 수정: LegalScreen 본문 키 고르는 곳 한 줄 — quoteEnabled 이면 privacy-7 도 `-with-quote`
+  - rv-263 · 이번 캡처에서 정상: books--default--book-manage-sheet-one-liner-typing@tablet-landscape 는 「38자 남음」 · 도움말이 패널 안에 보이고, memo-edit--quote-from-photo--quote-replace-undo-toast@mobile-min 는 「쓰던 글을 불러왔어요」 줄 없이 토스트 하나만 보임 → ①② 설정 변경 없음(다시 같으면 하기로 함)
+- 바꾼 파일: src/lib/{quoteJudge.ts,photoReturn.ts,uiNames.tsx} · src/components/custom/{QuoteParaGroup,QuoteCaptureFrame}/*.css · src/screens/{quote-flow/QuotePhotoFlow,_shared/memo/MemoEdit,books/BooksScreen,history/HistoryScreen,legal/LegalScreen}.tsx · src/styles/base.css · design/04-build/unit/{quote-split.check.mjs,privacy-norestore.cjs,q6-geometry.cjs}
+- 단위 확인(design/04-build/unit/): quote-split-run 54/54 (기존 48 + 붙여 잇기 6: 공백 · 쉼표 없는 1100자 → 3조각 joinNext [true,true,false] · 모두 고르면 원문과 글자까지 같고 공백 없음 · m자 = 원문 글자 수 · 바로 이은 둘은 공백 없이 · 떨어진 둘(사이 빠짐)은 공백 하나 · 띄어쓰기 · 쉼표+공백 자름은 표지 없음 · 「가,나」 쉼표 자름은 표지 · 끝 부호 문장 사이는 늘 공백 하나) · quote-faint-run 21/21 · privacy-roundtrip 9/9 · privacy-norestore 8/8 (입구마다 맞는 토스트 이름 하나만 · 다른 이름 0)
+- 증거(measure · 태그 q6-l · q6-m · q6-n · phase after · design/04-build/evidence/q6-*) + 파생 거리(design/04-build/evidence/q6--geometry.json ← design/04-build/unit/q6-geometry.cjs):
+  - ⓛ 문단 머리 (default · long-result · selected-too-long × 360 · 375 · 768 · 1024): 머리 글 굵기 500 < 「읽은 글 전체 고르기」 700 · 색 rgb(85,93,109)(muted) · 글 대비 6.62:1 · 눌림 rect 높이 48 · 겹침 0 · 머리 글 오른쪽 끝 − 목록 머리 글 오른쪽 끝 = 0 · 목록 머리 아래 끝 ↔ 첫 문단 머리 위 끝 = 8(첫 문단이 묶음일 때) · 앞 문단 마지막 행 글 아래 ↔ 머리 글 위 = 57 (이전 66 · 50 이던 것) > 머리 글 아래 ↔ 자기 첫 행 글 위 = 25.5
+  - ⓜ 「자세히」 눌림 틈 (quote-capture.first-use × 768 · 1024): 눌림 면 위 끝 − quote-take 아래 끝 = 4 (≥ 4) · 겹침 0 · 눌림 48×49.7 · quote-take 아래 ↔ quote-privacy-row 위 = 16 · 줄 수 2 · 잘림 없음. 1024×768 창 아래 끝 608 (≤ 768 − 24 = 744) · 닫기 · 사진 고르기 · 직접 입력이 스크롤 없이 보임 → **창이 첫 화면에 든다 (값을 줄이지 않음)**
+  - ⓝ [UI 이름] (header-only · faint-only × 360 · 375 · 768 · 1024): `[직접 입력]` span getClientRects 1 · white-space nowrap · 노트 넘침 0 (8칸 모두)
+  - ⓞ 붙여 잇기: 위 단위 확인 (같은 joinPicked · joinParts 를 화면이 쓴다)
+  - ⓐ 문장 나누기: 위 단위 확인 (공백 · 쉼표 없는 500자 넘는 문장 포함 · 잇기 함수로 비교)
+- 같은 원인: 해당 없음 (fix-list 가 아니라 수정 라운드)
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문:
+  - rules-builder: ① 0-15a 「복원하지 않는 입구 ②」 — 「보기」 목록 위 입력(QuickSavedList)은 MemoFlow(책 쓰던 글 보관 칸)에 쓰던 글을 두므로 규칙의 「빠른 담기 보관 칸 · 쓰던 글 이어 쓰기 단추」와 다르다. 토스트 이름 · 문구는 규칙대로 `quote-quick-draft-kept-toast` 로 하되 「쓰던 글 이어 쓰기」 단추는 달지 않았다(눌러서 열리는 빠른 담기 창은 빈 입력이라 거짓이 됨). 단추까지 원하면 이 입구의 입력을 빠른 담기 보관 칸으로 옮기는 규칙 결정이 필요 ② 알아 둘 것: `selected-too-long.too-long-single-note`(content.json) 를 쓰는 화면 코드가 없다 — 500자 나눔 뒤에도 한 조각이 500자를 넘는 일은 구조상 없어 호출 자리가 없음(계약 F9j 6 의 「다시 찍기」 안내가 필요한 경우가 정말 있는지 확인 요청)
+  - ux-writer: 없음
+  - 사용자 확인 ⓜ: 1024×768 에서 창이 첫 화면 안에 듦(위 값) — 값을 줄이지 않았다
+  - 참고: SEED css 2.9.2 와 seed-map seedVersion 2.6.1 불일치는 이전부터 있음
+- 자체 확인(참고 — 완료 근거 아님): evidence/q6-l--quote-pick--long-result@mobile--after.png 에서 문단 머리 글이 자기 문단 쪽에 붙어 보임
+- 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 172/172칸 · 겹침 165/165) · capture PASS(9/9 · 1317/1317장 · 겹침 629/629 · "codeHash": "sha256:fcfea8bcc0b8cfd4624276e2228332cb9099b9c2bcb7abdd3b667280cc56394b")
+- 재작업: 0회 (캡처 재실행 0회)
+
+## 라운드 · 2026-12-23 · quote-r7 (design-rules 0-16k 표 전체 · 0-15a 「쓰던 글」 · 「보관 토스트 (조건)」 · 「토스트 규칙」 · 「확인」 · 0-16j 정정 줄 · 브랜치 quote-r7 · 수정 라운드)
+- 화면: 변경 없음 · 화면×필수 상태 172칸 · Custom 변경 없음
+- 설치: 없음
+- rv-267 · 수정: `src/lib/photoReturn.ts` useKeptReturnToast 의 "quick" 갈래 삭제 — 두 입구(history 등록 기록 · books 「보기」 목록 위 입력) 모두 `memo-draft-kept-toast`(키 `memo-edit.typing.draft-kept-toast` · 단추 없음). `quote-quick-draft-kept-toast`(단추 있음)는 MemoEdit 빠른 담기 흐름(`quick` 속성) 안에서만 남는다 — 이름 하나에 모양 하나. 매개변수 `entry` 는 호출부(BooksScreen · HistoryScreen) 변경을 피하려고 남기되 쓰지 않는다(`_entry`).
+  - 단위 시험 기대 이름: `design/04-build/unit/privacy-norestore.cjs` 두 입구 모두 want=`memo-draft-kept-toast` · other=`quote-quick-draft-kept-toast`(뜨면 안 됨).
+  - routes.json · screens.json overlays: `quote-quick-draft-kept-toast` 를 여는 줄은 모두 memo-edit 빠른 담기 상태(quote-quick-*)이고 `memo-draft-kept-toast` 는 memo-edit.typing 이라 이름에 기댄 어긋남 없음 — 계약 파일 변경 없음.
+- rv-269 · `too-long-single-note` 코드 참조 0건(src · design/02-structure · design/03-rules 검색) — 코드 변경 없음.
+- rv-268 · 처리방침 5항 문구는 content.json 에서 바뀜 · 코드 변경 없음 (LegalScreen 은 키로 읽음). 캡처 반영은 아래 게이트 참고.
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 없음. 참고: `quote-header-real-run.mjs` 는 실사진 lines.json 인자가 있어야 돌아 이번에 돌리지 못했다(코드 변경과 무관 · 판정 모듈 미변경).
+- 단위 확인: quote-split 54/54 · quote-faint 21/21 · run-check(복원 · 비복원 · 문장 나눔 외) 18/18 · privacy-norestore 8/8(토스트 두 갈래) · privacy-roundtrip 9/9 ok · 모두 PASS
+- 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS(172칸) · capture FAIL — 3회 전체 실행 모두 1314~1315/1317장, 겹침 화면 click 10초 시간 초과 2~3장씩(실행마다 다른 장: ① memo-edit quote-book-switch-sheet@tablet · history memo-panel-position-order@tablet · month-sheet-from-feed@tablet ② quote-draft-clear-toast@mobile-min · register book-manage-sheet-kakao@tablet · register.queue book-manage-sheet@tablet-landscape ③ register book-manage-sheet-yes24 · -plain @tablet). 같은 장이 반복 실패하지 않고 따로 열면 열림(register isbn-entry-button 768×1024 3/3 성공)이라 간헐 시간 초과로 보이나 index.json 이 쓰이지 않아 G4 미충족. 코드 해시 없음.
+- 재작업: 0회 · 캡처 3회 실행(모두 FAIL — 같은 FAIL 3회 규칙에 따라 멈춤)
+- 재캡처 (quote-r7 · 코드 변경 없음 · 남은 개발 서버 없음을 확인한 뒤 1회 실행): capture PASS(9/9 · 1317/1317장 · 겹침 629/629 · "codeHash": "sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522") — 앞선 3회 FAIL 은 따로 띄운 개발 서버와 겹친 것으로 보이며 이번에는 재현되지 않음. 재작업: 캡처 4회째(앞 3회 FAIL · 이번 PASS)

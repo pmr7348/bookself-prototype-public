@@ -1,0 +1,24 @@
+/* 빠른 담기 책 줄 · 책 고르기 행 (design-rules 0-14c) */
+.qbook-row { display: flex; align-items: center; gap: var(--seed-dimension-x3); box-sizing: border-box; min-height: var(--seed-dimension-x12); padding: var(--seed-dimension-x2) var(--seed-dimension-x2) var(--seed-dimension-x2) var(--seed-dimension-x4); border-radius: var(--seed-radius-r3); background: var(--seed-color-bg-neutral-weak); animation: qbook-in var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
+.qbook-row__text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.qbook-row__title { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qbook-row__choose { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: var(--seed-dimension-x2); min-height: var(--seed-dimension-x12); padding: 0 var(--seed-dimension-x2) 0 0; border: 0; background: none; text-align: left; cursor: pointer; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.qbook-row__choose:active { transform: scale(0.98); transition-duration: var(--seed-duration-d1); }
+.qbook-row__choose:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); border-radius: var(--seed-radius-r3); }
+.qbook-row__chev { display: inline-flex; color: var(--seed-color-fg-neutral-muted); }
+.qbook-row__chev .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.qbook-opt { display: flex; align-items: center; gap: var(--seed-dimension-x3); width: 100%; box-sizing: border-box; min-height: var(--seed-dimension-x14); padding: var(--seed-dimension-x2) var(--seed-dimension-x1); border: 0; background: none; text-align: left; cursor: pointer; border-radius: var(--seed-radius-r3); transition: background var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.qbook-opt:active { transform: scale(0.98); background: var(--seed-color-bg-neutral-weak); transition-duration: var(--seed-duration-d1); }
+.qbook-opt:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: calc(var(--seed-dimension-x0_5) * -1); }
+.qbook-opt__cover { width: var(--seed-dimension-x10); }
+.qbook-opt__cover .cover__none svg { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+.qbook-opt__title { flex: 1; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; word-break: keep-all; }
+.qbook-opt__mark { flex: none; display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); }
+.qbook-opt__mark .glyph { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); }
+@keyframes qbook-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+:root[data-instant] .qbook-row { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .qbook-row { animation: qbook-fade var(--seed-duration-d2) both; }
+  .qbook-row__choose:active, .qbook-opt:active { transform: none; }
+}
+@keyframes qbook-fade { from { opacity: 0; } to { opacity: 1; } }

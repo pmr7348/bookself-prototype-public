@@ -11,6 +11,10 @@ import type { Memo } from "../../../lib/types";
 import { ListSourceNote } from "../../../components/custom/ListSourceNote/ListSourceNote";
 import { EmptyState } from "../../../components/custom/EmptyState/EmptyState";
 import { MemoCard } from "../../../components/custom/MemoCard/MemoCard";
+import { QuoteCard } from "../../../components/custom/QuoteCard/QuoteCard";
+import { RecordKindChipRow, type RecordKind } from "../../../components/custom/RecordKindChipRow/RecordKindChipRow";
+import { memoAriaKey } from "../../../lib/memoMeta";
+import { quoteEnabled } from "../../../lib/quote";
 import { StateIllustration } from "../../../components/custom/StateIllustration/StateIllustration";
 import { StickyHead } from "../../../components/custom/StickyHead/StickyHead";
 import { StickyActionBar } from "../../../components/custom/StickyActionBar/StickyActionBar";
@@ -44,6 +48,13 @@ type Props = {
   /** 메모 찾기에서 열었다 — 그 메모(markId)의 찾은 낱말에 강조를 칠한다 */
   markTerms?: string[];
   markId?: string;
+  /** 기록 종류 칩 — 전체 · 문장 · 메모 (design-rules 0-14e) */
+  kind?: RecordKind;
+  onKind?: (k: RecordKind) => void;
+  /** 「문장 담기」 — 문장 모드로 입력을 연다 */
+  onWriteQuote?: () => void;
+  /** 「사진으로 문장 담기」 — 문장 모드 입력을 사진 흐름과 함께 연다 */
+  onPhoto?: () => void;
 };
 
 /** 쓰던 메모 줄 — 새 메모 쓰던 글이 있을 때만 · 목록 맨 위 · 정렬과 무관 (design-rules 1-15 C) */
@@ -51,7 +62,7 @@ function DraftRow({ draft, onOpen }: { draft: Draft; onOpen: () => void }) {
   const days = draftStore.daysLeft(draft);
   const date = dottedDate(draft.updatedAt);
   const metaKey = days === 0 ? "draft-row-meta-today" : days <= 3 ? "draft-row-meta-expiring" : "draft-row-meta";
-  const first = draft.body.split(/\r?\n/).find((l) => l.trim()) ?? "";
+  const first = (draft.body.trim() ? draft.body : draft.quote?.trim() ? draft.quote : (draft.thought ?? "")).split(/\r?\n/).find((l) => l.trim()) ?? "";
   return (
     <button type="button" className="memo-draft-row" onClick={onOpen} aria-label={t(`${L}.draft-line.draft-row-aria`)} data-testid="memo-draft-row">
       <span className="memo-draft-row__top">
@@ -159,11 +170,19 @@ function SortMenu({ sort, onPick }: { sort: MemoSort; onPick: (s: MemoSort) => v
 }
 
 /** 메모 목록 본문 + 아래 고정 「메모 쓰기」 (design-rules 1-15 C · D) */
-export function MemoListBody({ bookId, status, memos, past, sort, onSort, expanded, onToggle, highlightId, enteringId, newDraft, editDrafts, onWrite, onOpen, onRetry, writeRef, onScrolled, sticky = false, markTerms, markId }: Props) {
+export function MemoListBody({ bookId, status, memos, past, sort, onSort, expanded, onToggle, highlightId, enteringId, newDraft, editDrafts, onWrite, onOpen, onRetry, writeRef, onScrolled, sticky = false, markTerms, markId, kind = "all", onKind, onWriteQuote, onPhoto }: Props) {
   const listRef = useRef<HTMLUListElement>(null);
-  const shown = sortMemos(memos, sort);
-  useFlip(listRef, `${shown.map((m) => m.id).join()}|${[...expanded].join()}|${sort}`, bookId, true, ".memo-card");
+  const filter: RecordKind = quoteEnabled ? kind : "all";
+  const hasQuotes = quoteEnabled && memos.some((m) => m.kind === "quote");
+  const visible = filter === "all" ? memos : memos.filter((m) => (filter === "quote") === (m.kind === "quote"));
+  const shown = sortMemos(visible, sort);
+  useFlip(listRef, `${shown.map((m) => m.id).join()}|${[...expanded].join()}|${sort}|${filter}`, bookId, true, ".memo-card, .quote-card");
   const hasList = status === "ok" && memos.length > 0;
+  const filterEmpty = hasList && visible.length === 0;
+  const chips = quoteEnabled && hasList && !!onKind;
+  const countKey = past
+    ? filter === "quote" ? "past-records.count-quote" : filter === "all" && hasQuotes ? "past-records.count-all" : hasQuotes ? "past-records.count" : "past-memos.count"
+    : filter === "quote" ? "with-quotes.count-quote" : filter === "all" && hasQuotes ? "with-quotes.count-all" : "default.count";
   const emptyDraft = status === "ok" && memos.length === 0 && !!newDraft && !past;
 
   let body;
@@ -179,14 +198,20 @@ export function MemoListBody({ bookId, status, memos, past, sort, onSort, expand
   else if (!hasList)
     body = (
       <>
-        {emptyDraft && newDraft && <DraftRow draft={newDraft} onOpen={onWrite} />}
+        {emptyDraft && newDraft && <DraftRow draft={newDraft} onOpen={newDraft.kind === "quote" && onWriteQuote ? onWriteQuote : onWrite} />}
         <EmptyState
           testId={emptyDraft ? "memo-list-empty-draft" : "memo-list-empty"}
           className="memo-empty"
           art={<StateIllustration art="memo-list--empty" />}
           title={t(`${L}.${emptyDraft ? "empty-draft" : "empty"}.title`)}
           description={t(`${L}.${emptyDraft ? "empty-draft" : "empty"}.description`)}
-        />
+        >
+          {quoteEnabled && !past && onPhoto && (
+            <ActionButton variant="ghost" size="medium" onClick={onPhoto} data-testid="record-empty-quote-cta">
+              {t(`${L}.${emptyDraft ? "empty-draft" : "empty"}.empty-quote-cta`)}
+            </ActionButton>
+          )}
+        </EmptyState>
       </>
     );
   else
@@ -197,14 +222,35 @@ export function MemoListBody({ bookId, status, memos, past, sort, onSort, expand
             {t(`${L}.past-memos.past-note`)}
           </Text>
         )}
-        {!past && newDraft && <DraftRow draft={newDraft} onOpen={onWrite} />}
-        {(() => {
+        {chips && <RecordKindChipRow value={filter} onChange={onKind!} />}
+        {chips && (
+          <span className="sr-only" role="status" data-testid="record-filter-status">
+            {t(`common.record-filter.status-${filter}`, { count: visible.length })}
+          </span>
+        )}
+        {!past && newDraft && <DraftRow draft={newDraft} onOpen={newDraft.kind === "quote" && onWriteQuote ? onWriteQuote : onWrite} />}
+        {filterEmpty && (
+          <div className="memo-filter-empty" data-testid="record-filter-empty" role="status">
+            <Text as="p" textStyle="t5Medium" color="fg.neutral">
+              {t(`${L}.filter-${filter}-empty.title`)}
+            </Text>
+            <Text as="p" textStyle="t4Regular" color="fg.neutralMuted">
+              {t(`${L}.filter-${filter}-empty.description`)}
+            </Text>
+            {!past && (
+              <ActionButton variant="neutralOutline" size="medium" onClick={filter === "quote" ? onWriteQuote : onWrite} data-testid="record-filter-empty-cta">
+                {t(`${L}.filter-${filter}-empty.empty-cta`)}
+              </ActionButton>
+            )}
+          </div>
+        )}
+        {!filterEmpty && (() => {
           const headBody = (
             <>
               <Text as="span" textStyle="t4Medium" color="fg.neutral" data-testid="memo-count">
-                {t(`${L}.${past ? "past-memos" : "default"}.count`, { count: memos.length })}
+                {t(`${L}.${countKey}`, { count: visible.length })}
               </Text>
-              {memos.length >= 2 && !past && <SortMenu sort={sort} onPick={onSort} />}
+              {visible.length >= 2 && !past && <SortMenu sort={sort} onPick={onSort} />}
             </>
           );
           return sticky ? (
@@ -215,8 +261,26 @@ export function MemoListBody({ bookId, status, memos, past, sort, onSort, expand
             <div className="memo-head">{headBody}</div>
           );
         })()}
-        <ul className="memo-cards" ref={listRef} data-testid="memo-cards">
-          {shown.map((m, i) => (
+        {!filterEmpty && (
+        <ul className="memo-cards" ref={listRef} key={filter} data-swap={chips && filter !== "all" ? "" : undefined} data-testid="memo-cards">
+          {shown.map((m, i) =>
+            m.kind === "quote" ? (
+              <QuoteCard
+                key={m.id}
+                quote={m}
+                index={i}
+                readOnly={past}
+                hasDraft={!past && editDrafts.has(m.id)}
+                highlighted={highlightId === m.id}
+                markTerms={markTerms && markId === m.id ? markTerms : undefined}
+                entering={enteringId === m.id}
+                expanded={expanded.has(m.id)}
+                onToggle={() => onToggle(m.id)}
+                onPress={() => onOpen(m.id)}
+                scope={`${L}.${past ? "past-records" : "with-quotes"}`}
+                ariaKey={`card-aria-${past ? "past-quote" : "quote"}${memoAriaKey(m).slice("card-aria".length)}`}
+              />
+            ) : (
             <MemoCard
               key={m.id}
               memo={m}
@@ -230,8 +294,10 @@ export function MemoListBody({ bookId, status, memos, past, sort, onSort, expand
               onToggle={() => onToggle(m.id)}
               onPress={() => onOpen(m.id)}
             />
-          ))}
+            ),
+          )}
         </ul>
+        )}
         {/* 카드가 1개 이상인 모든 목록의 맨 아래 출처 글자 줄 — 스크롤 끝에 붙는다 (design-rules 1-16 H) */}
         <ListSourceNote />
       </>
@@ -245,8 +311,8 @@ export function MemoListBody({ bookId, status, memos, past, sort, onSort, expand
       </div>
       {showBar && (
         <StickyActionBar testId="memo-action-bar" className="memo-flow__bar">
-          <ActionButton ref={writeRef} variant="brandSolid" size="large" onClick={onWrite} data-testid="memo-write-button">
-            {t(`${L}.default.write-button`)}
+          <ActionButton ref={writeRef} variant="brandSolid" size="large" onClick={filter === "quote" ? onWriteQuote : onWrite} data-testid="memo-write-button">
+            {t(`${L}.${filter === "quote" ? "filter-quote" : "default"}.write-button`)}
           </ActionButton>
         </StickyActionBar>
       )}

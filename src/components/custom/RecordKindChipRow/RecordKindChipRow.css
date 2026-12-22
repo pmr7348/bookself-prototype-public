@@ -1,0 +1,6 @@
+/* 「전체 · 문장 · 메모」 칩 줄 — 줄 높이 48 · 칩 사이 x2 · 첫 칩 왼쪽이 본문 기준선 (design-rules 0-14e) */
+.kind-chips { display: flex; align-items: center; gap: var(--seed-dimension-x2); height: var(--seed-dimension-x12); flex: none; overflow-x: auto; scrollbar-width: none; }
+.kind-chips::-webkit-scrollbar { display: none; }
+.kind-chips > button { flex: none; position: relative; transition: transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.kind-chips > button:active { transform: scale(0.96); transition-duration: var(--seed-duration-d1); }
+@media (prefers-reduced-motion: reduce) { .kind-chips > button:active { transform: none; } }

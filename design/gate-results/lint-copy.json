@@ -9,5 +9,16 @@
   "waiting": [],
   "held": [],
   "unverified": 0,
-  "at": "2026-12-05T21:46:18+09:00"
+  "warnings": [
+    {
+      "label": "문체 점검 (§3 원칙 2 · 3 · 5 · §4.4 · §4.5 · §5.1)",
+      "lines": [
+        "screens.legal.default.tos-5-body: \"하시기 바랍니다\" — 과한 높임 — '-시-' 는 끝에 한 번, '-해서/-하니' 처럼 (§3 원칙 2 · §5.1 A)",
+        "screens.legal.default.privacy-5-body: \"하시기 바랍니다\" — 과한 높임 — '-시-' 는 끝에 한 번, '-해서/-하니' 처럼 (§3 원칙 2 · §5.1 A)",
+        "screens.legal.privacy-anchor.tos-5-body: \"하시기 바랍니다\" — 과한 높임 — '-시-' 는 끝에 한 번, '-해서/-하니' 처럼 (§3 원칙 2 · §5.1 A)",
+        "screens.legal.privacy-anchor.privacy-5-body: \"하시기 바랍니다\" — 과한 높임 — '-시-' 는 끝에 한 번, '-해서/-하니' 처럼 (§3 원칙 2 · §5.1 A)"
+      ]
+    }
+  ],
+  "at": "2026-12-22T22:58:20+09:00"
 }

@@ -1,0 +1,38 @@
+/* 문장 카드 — 메모 카드와 같은 면 · 같은 모서리 · 다른 모양(큰 인용 부호 · 굵기 medium · 구분선 뒤 내 생각) (design-rules 0-14e) */
+.quote-card { list-style: none; margin: 0; padding: 0; animation: quote-card-in var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+.quote-card[data-entering] { animation: quote-card-new var(--seed-duration-d4) var(--seed-timing-function-enter-expressive) both; }
+.quote-card__face { position: relative; box-sizing: border-box; display: flex; flex-direction: column; padding: var(--seed-dimension-x4); background: var(--seed-color-bg-neutral-weak); border: 0; border-radius: var(--seed-radius-r3); transition: background var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale); }
+.quote-card[data-highlight] .quote-card__face { animation: quote-card-lit calc(var(--seed-duration-d4) + var(--seed-duration-d6) * 4) var(--seed-timing-function-easing) both; }
+.quote-card__face[data-press] { cursor: pointer; }
+.quote-card__face[data-press]:active { transform: scale(0.98); background: var(--seed-color-bg-neutral-weak-pressed); transition-duration: var(--seed-duration-d1), var(--seed-duration-d1); }
+.quote-card__face[data-press]:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+.quote-card__mark { display: block; width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); margin-bottom: var(--seed-dimension-x2); color: var(--seed-color-palette-gray-400); }
+.quote-card__mark svg { display: block; width: 100%; height: 100%; }
+/* 문장 + 내 생각 합쳐 5줄 접힘 */
+.quote-card__text { display: block; margin: 0; overflow: hidden; max-height: calc(var(--seed-line-height-t5) * 5); }
+.quote-card__text[data-expanded] { max-height: none; overflow: visible; animation: quote-more var(--seed-duration-d4) var(--seed-timing-function-enter) both; }
+.quote-card__quote, .quote-card__thought { margin: 0; white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; }
+.quote-card__rule { height: 0; margin: var(--seed-dimension-x3) 0; border: 0; border-top: 1px solid var(--seed-color-stroke-neutral-muted); }
+.quote-card__meta { display: flex; align-items: center; gap: var(--seed-dimension-x2); min-height: var(--seed-dimension-x6); min-width: 0; margin-top: var(--seed-dimension-x2); }
+.quote-card__draft { flex: none; box-sizing: border-box; padding: 0 var(--seed-dimension-x2); height: var(--seed-dimension-x5); display: inline-flex; align-items: center; border-radius: var(--seed-radius-full); border: 1px solid var(--seed-color-stroke-neutral-muted); font-size: var(--seed-font-size-t2); line-height: var(--seed-line-height-t2); color: var(--seed-color-fg-neutral-muted); white-space: nowrap; }
+.quote-card__date { display: flex; flex: 0 1 auto; min-width: 0; align-items: baseline; column-gap: var(--seed-dimension-x1); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.quote-card__chapter { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.quote-card__rest { flex: none; display: inline-flex; gap: var(--seed-dimension-x1); }
+.quote-card__dot { flex: none; }
+.quote-card__expand-slot { position: relative; align-self: flex-start; flex: none; display: inline-flex; margin: var(--seed-dimension-x1) 0 0 calc(var(--seed-dimension-x3_5) * -1); }
+.quote-card__expand-slot::before { content: ""; position: absolute; inset-inline: 0; top: 50%; height: var(--seed-dimension-x12); transform: translateY(-50%); }
+.quote-card__expand.seed-action-button { color: var(--seed-color-fg-neutral-muted); font-size: var(--seed-font-size-t3); line-height: var(--seed-line-height-t3); font-weight: var(--seed-font-weight-regular); }
+.quote-card__face:not([data-press]) { cursor: default; }
+@keyframes quote-card-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+@keyframes quote-card-new { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes quote-card-lit { 0% { background: var(--seed-color-bg-neutral-weak); } 14% { background: var(--seed-color-bg-neutral-weak-pressed); } 80% { background: var(--seed-color-bg-neutral-weak-pressed); } 100% { background: var(--seed-color-bg-neutral-weak); } }
+@keyframes quote-more { from { opacity: 0.4; } to { opacity: 1; } }
+:root[data-instant] .quote-card, :root[data-instant] .quote-card__text { animation: none; }
+:root[data-instant] .quote-card[data-highlight] .quote-card__face { animation: none; background: var(--seed-color-bg-neutral-weak-pressed); }
+@media (prefers-reduced-motion: reduce) {
+  .quote-card, .quote-card[data-entering] { animation: quote-fade var(--seed-duration-d2) both; }
+  .quote-card__face[data-press]:active { transform: none; }
+  .quote-card__text[data-expanded] { animation: quote-fade var(--seed-duration-d2) both; }
+  .quote-card[data-highlight] .quote-card__face { animation: quote-fade var(--seed-duration-d2) both; background: var(--seed-color-bg-neutral-weak-pressed); }
+}
+@keyframes quote-fade { from { opacity: 0; } to { opacity: 1; } }

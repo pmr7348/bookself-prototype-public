@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "r4-build",
+  "phase": "after",
+  "screen": "legal",
+  "state": "privacy-anchor",
+  "overlay": null,
+  "url": "/legal?state=privacy-anchor&tab=privacy#privacy-5",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0bd5d478a3dd8fa1b72b6d0509ac4767d0fc68adbd54c6d678ebfdfd79ec3b5c",
+  "measuredAt": "2026-12-21T19:28:34.732Z",
+  "screenshot": "design/04-build/evidence/r4-build--legal--privacy-anchor@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=privacy-5]",
+      "index": 0,
+      "tag": "h2.seed-text.seed-text--textStyle_t5Bold",
+      "text": "5. 외부 제공",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 72,
+        "width": 343,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 83
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 83
+          },
+          "rgb": "rgb(94, 152, 254)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.84
+      }
+    },
+    {
+      "selector": "[data-testid=legal-tab-privacy]",
+      "index": 0,
+      "tag": "button#tabs:privacy:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "text": "개인정보 처리방침",
+      "disabled": false,
+      "rect": {
+        "x": 187.5,
+        "y": -748,
+        "width": 171.5,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button#tabs:privacy:_r_0_:trigger-root.seed-tabs__trigger.seed-tabs__trigger--triggerLayout_fill",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 193.5,
+            "y": -726
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 183.5,
+            "y": -726
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

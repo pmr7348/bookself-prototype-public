@@ -6,6 +6,7 @@ import { setFlash } from "../../lib/flash";
 import { motionOff, tokenMs } from "../../lib/hooks";
 import { isEbookReadNotOwnedConflict, normalizeOneLiner, ownershipLabel } from "../../lib/labels";
 import { memoAccess } from "../../lib/memo";
+import type { FlowRestore } from "../../lib/photoReturn";
 import { draftStore } from "../../lib/memoDraft";
 import { emitBookRestored, viewReturned } from "../../lib/returnView";
 import { navigate } from "../../lib/router";
@@ -61,7 +62,7 @@ export type RecordDraft = { before: Book; book: Book; rating: Rating; oneLiner: 
 export type RecordMode = "submit" | "skip" | "close";
 
 /** 메모 화면 단계 — 책 관리 → 메모 목록 → 메모 입력이 창 안에서 바뀐다 (design-rules 1-15 B · G) */
-export type MemoStage = { book: Book; mode: "list" | "edit"; /** 책 관리 줄에서 곧장 입력으로 열었다(목록을 거치지 않음) */ editFirst: boolean; /** 「보기」 토스트로 열었다 — 이 메모가 맨 위에서 강조된 채 열린다 (design-rules 0-9h) */ focus?: string };
+export type MemoStage = { book: Book; mode: "list" | "edit"; /** 책 관리 줄에서 곧장 입력으로 열었다(목록을 거치지 않음) */ editFirst: boolean; /** 「보기」 토스트로 열었다 — 이 메모가 맨 위에서 강조된 채 열린다 (design-rules 0-9h) */ focus?: string; /** 「자세히」에서 돌아와 되살리는 입력 단계 (design-rules 0-15a) */ restore?: FlowRestore };
 
 /** 책 관리 창의 동작 — 시트는 초안을 두었다가 닫을 때 확정 · 패널은 즉시 확정 · 등록 · 삭제 · 반납 · 결과 토스트 */
 export function useBookManage({ onEvent, immediate = false, goto, onViewQueue }: Options) {
@@ -254,6 +255,13 @@ export function useBookManage({ onEvent, immediate = false, goto, onViewQueue }:
     setMemoStage({ book: sv, mode: list ? "list" : "edit", editFirst: !list });
   }, [immediate, commit]);
   const closeMemo = useCallback(() => setMemoStage(null), []);
+  /** 「자세히」에서 돌아왔다 — 책 관리가 열린 그 책 위에 문장 입력 단계(찍기 창이 열린 채)를 다시 연다 */
+  const restoreMemo = useCallback((b: Book, restore: FlowRestore, editFirst: boolean) => {
+    const sv = saved.current.get(b.id) ?? b;
+    if (memoAccess(sv) === "none") return false;
+    setMemoStage({ book: sv, mode: "edit", editFirst, restore });
+    return true;
+  }, []);
   /** 첫 메모 저장 뒤 토스트의 「보기」 — 방금 쓴 메모가 맨 위에서 강조된 목록을 연다(창 · 패널이 다른 책으로 바뀌었으면 열지 않는다) */
   const viewMemo = useCallback((bookId: string, memoId: string) => {
     const sv = saved.current.get(bookId) ?? (base.current?.id === bookId ? base.current : undefined);
@@ -579,7 +587,7 @@ export function useBookManage({ onEvent, immediate = false, goto, onViewQueue }:
     [later, toast, failed, immediate, reset, showReturnToast],
   );
 
-  return { book, memoStage, openMemo, closeMemo, viewMemo, memoChanged, record, setRecordDraft, finishRecord, commitOneLiner, open, close, reset, lock, patch, setOwnership, register, remove, returnBook, undoTo };
+  return { book, memoStage, openMemo, closeMemo, restoreMemo, viewMemo, memoChanged, record, setRecordDraft, finishRecord, commitOneLiner, open, close, reset, lock, patch, setOwnership, register, remove, returnBook, undoTo };
 }
 
 export type BookManageCtl = ReturnType<typeof useBookManage>;

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-237",
+  "phase": "after",
+  "screen": "quote-pick",
+  "state": "selected",
+  "overlay": null,
+  "url": "/quote-pick?state=selected",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:455004494e6490facaba136af6032271403a10f670c012c5bdd75710ee1b5775",
+  "measuredAt": "2026-12-18T07:19:29.828Z",
+  "screenshot": "design/04-build/evidence/rv-237--quote-pick--selected@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": ".quote-strip",
+      "index": 0,
+      "tag": "div.quote-strip.qp-photo__strip",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 68,
+        "width": 328,
+        "height": 128
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.quote-strip.qp-photo__strip",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 132
+          },
+          "rgb": "rgb(214, 216, 218)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 132
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.43
+      }
+    }
+  ]
+}

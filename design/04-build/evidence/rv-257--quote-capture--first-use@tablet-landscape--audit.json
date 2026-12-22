@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-257",
+  "phase": "audit",
+  "screen": "quote-capture",
+  "state": "first-use",
+  "overlay": null,
+  "url": "/quote-capture?state=first-use",
+  "viewport": {
+    "name": "tablet-landscape",
+    "width": 1024,
+    "height": 768,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0bd5d478a3dd8fa1b72b6d0509ac4767d0fc68adbd54c6d678ebfdfd79ec3b5c",
+  "measuredAt": "2026-12-21T19:35:14.215Z",
+  "screenshot": "design/04-build/evidence/rv-257--quote-capture--first-use@tablet-landscape--audit.png",
+  "elements": [
+    {
+      "selector": "p.qf-privacy",
+      "index": 0,
+      "tag": "p.qf-privacy.qf-privacy--light",
+      "text": "사진은 글자를 읽으려고 외부 서비스로 보내고, Bookself에는 저장하",
+      "disabled": false,
+      "rect": {
+        "x": 305,
+        "y": 437.2,
+        "width": 414,
+        "height": 36.5
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 311,
+            "y": 455.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 301,
+            "y": 455.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-privacy-note]",
+      "index": 0,
+      "tag": "span",
+      "text": "사진은 글자를 읽으려고 외부 서비스로 보내고, Bookself에는 저장하",
+      "disabled": false,
+      "rect": {
+        "x": 395.4,
+        "y": 438.2,
+        "width": 233.1,
+        "height": 33
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 401.4,
+            "y": 454.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 391.4,
+            "y": 454.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-privacy-link]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "자세히",
+      "disabled": false,
+      "rect": {
+        "x": 562.1,
+        "y": 440.8,
+        "width": 61.7,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 568.1,
+            "y": 464.8
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 558.1,
+            "y": 464.8
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

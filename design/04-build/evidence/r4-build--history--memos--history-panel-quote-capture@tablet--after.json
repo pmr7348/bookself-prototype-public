@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "r4-build",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos",
+  "overlay": "history-panel-quote-capture",
+  "url": "/history?state=memos",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0bd5d478a3dd8fa1b72b6d0509ac4767d0fc68adbd54c6d678ebfdfd79ec3b5c",
+  "measuredAt": "2026-12-21T19:27:36.949Z",
+  "screenshot": "design/04-build/evidence/r4-build--history--memos--history-panel-quote-capture@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-capture-window]",
+      "index": 0,
+      "tag": "div.qf__window",
+      "text": "문장 찍기 담고 싶은 문단이 크고 또렷하게 보이는 사진을 골라 주세요 사",
+      "disabled": false,
+      "rect": {
+        "x": 144,
+        "y": 288,
+        "width": 480,
+        "height": 448
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.qf-bar__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 150,
+            "y": 512
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 140,
+            "y": 512
+          },
+          "rgb": "rgb(129, 129, 130)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.89
+      }
+    },
+    {
+      "selector": "[data-testid=quote-capture-scrim]",
+      "index": 0,
+      "tag": "div.qwl__scrim",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.qwl__scrim",
+      "backgroundColor": "rgba(0, 0, 0, 0.455)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(139, 139, 139)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 512
+          },
+          "rgb": "rgb(139, 139, 139)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 772,
+            "y": 512
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.01,
+        "surfaceOnBackdrop": 3.41,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=quote-capture-back]",
+      "index": 0,
+      "tag": "button.qf-bar__back",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 152,
+        "y": 291.5,
+        "width": 48,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.qf-bar__back",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.qf-bar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 158,
+            "y": 315.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 148,
+            "y": 315.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=file-area-hint]",
+      "index": 0,
+      "tag": "p.qframe__hint",
+      "text": "담고 싶은 문단이 크고 또렷하게 보이는 사진을 골라 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 225.1,
+        "y": 488.5,
+        "width": 317.7,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.qframe__hint",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 231.1,
+            "y": 498
+          },
+          "rgb": "rgb(232, 233, 234)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 221.1,
+            "y": 498
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-take]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "사진 고르기",
+      "disabled": false,
+      "rect": {
+        "x": 288,
+        "y": 519.5,
+        "width": 192,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 294,
+            "y": 545.5
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 284,
+            "y": 545.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 6.74,
+        "pixelSurfaceOnBackdrop": 6.74
+      }
+    }
+  ]
+}

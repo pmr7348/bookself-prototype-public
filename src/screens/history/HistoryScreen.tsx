@@ -8,12 +8,14 @@ import { StatSummary } from "../../components/custom/StatSummary/StatSummary";
 import { YearInsightCard, type InsightVariant } from "../../components/custom/YearInsightCard/YearInsightCard";
 import { YearShelfAccordion, YearShelfAccordionSkeleton, type AccYear } from "../../components/custom/YearShelfAccordion/YearShelfAccordion";
 import { api } from "../../lib/api";
+import { quoteEnabled } from "../../lib/quote";
 import { motionOff, tokenMs } from "../../lib/hooks";
 import { PeakArt } from "../../lib/PeakArt";
 import { formatNumber, numberAround, t } from "../../lib/content";
 import { countsInShelfPrice, shelfPriceOf } from "../../lib/labels";
 import { MEMO_ICON, NAV_ICON } from "../../lib/icons";
 import { navigate } from "../../lib/router";
+import { peekReturn, useKeptReturnToast } from "../../lib/photoReturn";
 import type { Book } from "../../lib/types";
 import { ManagePanel, ManageSheet } from "../_shared/BookManage";
 import { PanelIdleBody, PanelSkeletonBody } from "../_shared/PanelSlots";
@@ -55,10 +57,14 @@ function groupByYear(books: Book[]): Year[] {
 export default function HistoryScreen() {
   const [load, setLoad] = useState<Load>({ status: "loading" });
   // 보기 전환 — 기본은 늘 「등록 기록」(처음 열 보기는 응답이 정한다 · 모의 시나리오만) · 바꾸면 옛 내용이 나간 뒤 새 내용이 올라온다 (design-rules 1-16 A)
-  const [view, setView] = useState<View>("records");
-  const [shown, setShown] = useState<View>("records");
+  // 「자세히」에서 뒤로 돌아왔고 메모 모아 보기의 패널을 열어 두었었다면 처음부터 「메모」 보기로 연다 (design-rules 0-15a)
+  const toMemos = useRef(peekReturn()?.history !== undefined).current;
+  // 복원하지 않는 입구에서 돌아왔고 보관할 글이 있으면 「쓰던 글 보관」 토스트를 한 번 (design-rules 0-15a)
+  useKeptReturnToast("memo");
+  const [view, setView] = useState<View>(toMemos ? "memos" : "records");
+  const [shown, setShown] = useState<View>(toMemos ? "memos" : "records");
   const [swapOut, setSwapOut] = useState(false);
-  const viewApplied = useRef(false);
+  const viewApplied = useRef(toMemos);
   const [books, setBooks] = useState<Book[]>([]);
   const [openYears, setOpenYears] = useState<number[]>([]);
   const [closing, setClosing] = useState<number[]>([]);
@@ -245,7 +251,7 @@ export default function HistoryScreen() {
     document.querySelector<HTMLInputElement>(".hist__toggle input:checked")?.focus({ preventScroll: true });
   }, [shown]);
   // 빠른 연속 전환(rv-202 3/3) — 예약은 하나만 두고 마지막 값만 반영한다 · 화면을 떠나면 지운다 · 포커스는 교체 시점에 실제로 바뀌는 순간에 정한다
-  const viewRef = useRef<View>("records");
+  const viewRef = useRef<View>(toMemos ? "memos" : "records");
   const shownRef = useRef<View>("records");
   shownRef.current = shown;
   const swapTimer = useRef<number | null>(null);
@@ -286,7 +292,7 @@ export default function HistoryScreen() {
       {(["records", "memos"] as const).map((id) => (
         <SegmentedControl.Item key={id} value={id} data-testid={`history-view-${id}`}>
           <span className="hist__toggle-ico" aria-hidden="true" dangerouslySetInnerHTML={{ __html: id === "records" ? NAV_ICON.history.line : MEMO_ICON.line }} />
-          <span className="hist__toggle-lbl">{t(`common.history-view.${id}`)}</span>
+          <span className="hist__toggle-lbl">{t(id === "memos" && quoteEnabled ? "common.history-view.quotes-memos" : `common.history-view.${id}`)}</span>
           <SegmentedControl.ItemHiddenInput />
         </SegmentedControl.Item>
       ))}

@@ -2,7 +2,7 @@ import { Badge, Skeleton, Text } from "@seed-design/react";
 import { useEffect, useId, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import { t } from "../../../lib/content";
 import { dateLabel } from "../../../lib/dateLabel";
-import { GlyphChevronDown } from "../../../lib/glyphs";
+import { GlyphChevronDown, GlyphQuoteMark } from "../../../lib/glyphs";
 import { motionOff, tokenMs } from "../../../lib/hooks";
 import { GROUP_FOLD_AT, GROUP_SHOWN, pad2, type FeedGroup } from "../../../lib/memoFeedGroups";
 import { memoAriaKey, rowMeta } from "../../../lib/memoMeta";
@@ -240,7 +240,9 @@ export function MemoFeedGroup({ group, expanded, onExpandedChange, selected, ent
           const day = multiday ? dateLabel(m.writtenAt, { withYear: false }) : null;
           const meta = rowMeta(m, day?.text);
           const preview = m.body.replace(/\s+/g, " ").slice(0, 24);
-          const aria = t(`common.memo-feed.${memoAriaKey(m, { row: true, past, day: multiday })}`, { preview, page: m.page ?? "", chapter: meta?.chapter ?? "", date: day?.aria ?? "" });
+          const isQuote = m.kind === "quote";
+          const ariaKey = memoAriaKey(m, { row: true, past, day: multiday });
+          const aria = t(`common.memo-feed.${isQuote ? `quote-${ariaKey}` : ariaKey}`, { preview, page: m.page ?? "", chapter: meta?.chapter ?? "", date: day?.aria ?? "" });
           const joined = enterRows?.get(m.id);
           const revealed = reveal !== null && i >= reveal;
           const order = revealed ? Math.min(i - GROUP_SHOWN, ENTER_MAX - 1) : joined !== undefined ? Math.min(joined, ENTER_MAX - 1) : undefined;
@@ -255,7 +257,12 @@ export function MemoFeedGroup({ group, expanded, onExpandedChange, selected, ent
               data-leaving={leavingIds.has(m.id) ? "" : undefined}
               style={order !== undefined ? ({ animationDelay: `calc(${order} * var(--seed-duration-d1))` } as CSSProperties) : undefined}
             >
-              <button type="button" className="mfg__row" data-selected={isRowSel(m.id) ? "" : undefined} aria-current={isRowSel(m.id) ? "true" : undefined} aria-label={aria} onClick={() => onOpenRow(m)} data-testid={quiet ? undefined : (marks.get(m.id) ?? (cutRows.has(m.id) ? "memo-search-card-long" : undefined))} data-memo-id={m.id}>
+              <button type="button" className="mfg__row" data-selected={isRowSel(m.id) ? "" : undefined} aria-current={isRowSel(m.id) ? "true" : undefined} aria-label={aria} onClick={() => onOpenRow(m)} data-testid={quiet ? undefined : (marks.get(m.id) ?? (cutRows.has(m.id) ? "memo-search-card-long" : undefined))} data-memo-id={m.id} data-quote={isQuote ? "" : undefined}>
+                {isQuote && (
+                  <span className="mfg__qmark" aria-hidden="true">
+                    {GlyphQuoteMark}
+                  </span>
+                )}
                 <Text as="span" className="mfg__body" textStyle="t5Regular" color="fg.neutral" data-testid="memo-feed-card-body" data-search={searching ? "" : undefined}>
                   {searching ? (
                     <MarkedText
@@ -276,6 +283,11 @@ export function MemoFeedGroup({ group, expanded, onExpandedChange, selected, ent
                     m.body.replace(/\s+/g, " ")
                   )}
                 </Text>
+                {isQuote && m.thought && (
+                  <Text as="span" className="mfg__thought" textStyle="t3Regular" color="fg.neutralMuted" aria-label={t("common.record.thought-aria", { thought: m.thought })} data-testid="memo-feed-card-thought">
+                    {searching ? <MarkedText text={m.thought} terms={terms} fit="line1" /> : m.thought.replace(/\s+/g, " ")}
+                  </Text>
+                )}
                 {meta && (
                   <Text as="span" className="mfg__meta" textStyle="t3Regular" color="fg.neutralMuted" data-testid="memo-feed-card-meta">
                     {meta.parts.map((p, k) =>

@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-237",
+  "phase": "audit",
+  "screen": "quote-pick",
+  "state": "selected",
+  "overlay": null,
+  "url": "/quote-pick?state=selected",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:db520e91e6785662dd742430471e43d3ab5178ea6b926ebf3c00223ecee62709",
+  "measuredAt": "2026-12-18T07:06:21.386Z",
+  "screenshot": "design/04-build/evidence/rv-237--quote-pick--selected@mobile--audit.png",
+  "elements": [
+    {
+      "selector": ".qp-photo",
+      "index": 0,
+      "tag": "div.qp-photo",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 68,
+        "width": 343,
+        "height": 128
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.qp-photo",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 132
+          },
+          "rgb": "rgb(247, 248, 249)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 132
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.06
+      }
+    },
+    {
+      "selector": "[data-testid=quote-photo-strip]",
+      "index": 0,
+      "tag": "div.quote-strip.qp-photo__strip",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 68,
+        "width": 343,
+        "height": 457.3
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.quote-strip.qp-photo__strip",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 296.7
+          },
+          "rgb": "rgb(247, 248, 249)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 296.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.06
+      }
+    },
+    {
+      "selector": ".qp-listhead",
+      "index": 0,
+      "tag": "div.qp-listhead",
+      "text": "전체 고르기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 258,
+        "width": 375,
+        "height": 52
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 284
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 379,
+            "y": 284
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

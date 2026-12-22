@@ -4,6 +4,10 @@ seedVersion: 2.6.1
 ---
 # 디자인 규칙 (SSOT)
 
+> **문장 단위 고르기 · 쪽 머리말 라운드 (2026-12-22 · 브랜치 quote-r5 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음(2안 없음) · 방향 A 「조용한 줄 목록」 그대로 · G2 승인 2026-12-22T13:37 · 사전 점검 회차 88 PASS)**: **새 절 0-16 신설** — ① 0-16a 판정 흐름(흐림 → 머리말 → 본문) · 판정 상수 한 곳(`QUOTE_FAINT` · `QUOTE_SPLIT` · `QUOTE_HEADER`) · 무손실 원칙 ② 0-16b 문장 나누기 기준(끝 부호 · 닫는 부호 · 숫자 사이 마침표 · 따옴표 대화 · 말줄임표 · 각주 숫자) ③ 0-16c 문단 묶음 · 문장 행 · 「이 문단 전체 고르기」 시각 규칙(문단 간격 `--seed-dimension-x4` · 들여쓰기 없음 · 눌림 48 · 사진 띠 문단 단위) ④ 0-16d 「이어지는 글」 표시(셋 이상 나뉘면 마지막 조각만 빼고 모두) · 500자 나눔 자리(쉼표 → 띄어쓰기) ⑤ 0-16e 쪽 머리말 판별 수치(흐림 뒤 남은 항목의 첫 · 마지막 항목 · 24자 이하 · 숫자 포함 · 끝 부호 없음) · 묶음 순서 · 두 묶음 사이 간격 ⑥ 0-16f 모션 ⑦ 0-16h 측정 · 0-16i 사용자 확인. 앞 절에는 **0-15a 「복원하지 않는 입구 2가지 · 보관 토스트 조건」**(rv-261) · **0-15d 「외부 전송 줄 문단 `quote-privacy-row` · 링크 앞 간격」**(rv-257)을 더했고 0-14b · 0-15b 머리에 「줄 → 문장」 가리킴을 달았다. **status 를 `confirmed` → `draft` 로 되돌렸다**(승인 뒤 설계가 바뀌어 G3 재승인 필요 — 확정은 사용자가 `/approve G3` 로만). 흐린 줄 기준값(0-15b)은 실사진 5장 · 34줄 확인으로 **그대로 둔다**.
+
+> **문장 수집 라운드 (2026-12-18 · 브랜치 quote-r1 · 대표 2안 quote-pick · memo-edit(문장 모드) · 시안 `src/preview/a` · `b` · 방향 A 「Bookself 시안 정제」 그대로 · **2안 선택 = A 「조용한 줄 목록」(사용자 결정 2026-12-18)** · G3 재승인 전 draft)**: **새 절 0-14 신설** — ① 0-14a 사진으로 담기 · 찍기(quote-capture) ② 0-14b 줄 고르기(quote-pick) ③ 0-14c 문장 입력(memo-edit 문장 모드 · 빠른 담기) ④ 0-14d 막힘 · 처음 쓸 때 ⑤ 0-14e 목록 · 피드(칩 · 문장 카드) ⑥ 0-14f 빠른 입구(books) ⑦ 0-14g 모션 ⑧ 0-14h G3 재승인 대상 · 사용자 확인. **status 를 `confirmed` → `draft` 로 되돌렸다**(승인 뒤 설계가 바뀌어 G3 재승인 필요 — 확정은 사용자가 `/approve G3` 로만).
+
 > **스크롤 내비게이션 라운드 (2026-12-05 · 브랜치 scroll-nav-r1 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 그대로 · G2 승인 2026-12-05T17:52 · 사전 점검 78 · 79 pc-230 ~ pc-239)**: **새 절 0-13 신설** — ① 0-13a ~ 0-13e 모바일(폭 < 768) 하단 바 숨김(아래로) · 보임(위로) 판정(맨 위 근처 · 숨김 · 보임 문턱 · 맨 끝 · 짧은 내용 · 흔들림) · 전환(`transform` 만 · `--seed-duration-d4` exit · `d5` enter · 움직임 줄이기는 바로) · 본문 아래 여유 · 안전 영역 · 포커스 진입 때 나타남 · 얼림(시트 · 입력 · 행동 토스트) · 앱이 움직인 스크롤 · 화면 옮김 뒤 보임 ② 0-13f 아래 고정 막대 · 토스트가 바를 따라 위치만 · register `bulk-select` · `bulk-error` 하단 바 없음(306줄 유지 · 768 판정) ③ 0-13g history 상단 바 고정(`pinned` · 높이 상한 56 · 월 머리 `top` · `scroll-padding-top` · 메모 찾기 중 예산 불변) ④ 0-13h books 안내 줄 고정 해제(막대 높이 · `scroll-margin`) ⑤ 0-13i 화면별 일관 적용표 ⑥ 0-13j 측정 기준 ⑦ 0-13k 쌓임(z) 개정 · 새 앱 변수 · `/build` 항목. 앞 절 0-4a · 0-4c · 0-4g · 0-8a · 0-10b · 0-10e · 0-10k · 1-2 · 228줄 · 306줄 · 6 · 8-1 · 8-3 에는 가리키는 줄을 달았다. 값은 위임받아 정한 것이라 `llm-inferred` 이고 P4 `measure` 로 확인한다. 기존 방향 · 그 밖 규칙 값은 바꾸지 않는다.
 
 > **설문 입구 라운드 (2026-12-05 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 그대로 · G2 승인 2026-12-05T02:39 · 사전 점검 77 pc-227 · pc-228 · PRD 8장 설문 입구)**: **새 절 0-12 신설** — ① 0-12a 두 입구 공통 링크 동작(`<a>` · `target="_blank"` · `rel="noopener noreferrer"` · 누름 기록은 기다리지 않고 따로 보냄 · 측정 정의 한 줄) ② 0-12b 마이 설문 입구 줄(다른 메뉴 줄과 같은 박스 · 같은 최소 높이 56 · 같은 원형 아이콘 · 설명 한 줄 · 오른쪽은 `›` 대신 `GlyphExternal`) ③ 0-12c 의견 남기기 입력 블록 뒤 설문 안내 + 입구(면 없는 보조 위계 · `작성 완료` 와 경쟁하지 않음) ④ 0-12d 360 실측 대상(사용자 결정 · 안내 한 줄 · 마이 설명 줄 폭 · 첫 화면 노출) ⑤ 0-12e 처리방침 두 문장(같은 문단 이어 붙임) ⑥ 0-12f 새 선 아이콘 `GlyphSurvey`. 기존 값은 바꾸지 않는다.
@@ -269,6 +273,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 - **넘침이 확인된 자리(고친다)**: 책 관리 **패널**(books · history · 768~)의 제목 · 모바일 책 관리 **시트 · 창**(books · 검색 · 등록 · ~767)의 제목 · 검색 → 책 관리 **가운데 창**(768~)의 제목(`seed-content-dialog__title`). 같은 글 규칙을 쓰는 다른 큰 제목(등록 첫 성공 무대 · 반납 기록 단계 머리 · 책 관리 머리의 저자 · 출판 줄 · 창 문구 속 책 제목)도 말줄임이 아니라 줄바꿈하는 자리면 같은 규칙을 받는다 — 코드에서 `keep-all` 인 사용자 글 상자를 모두 찾아 맞춘다(prototype-builder).
 - **이미 같은 규칙인 자리(변화 없음)**: 메모 본문 · 한 줄 평 글 · 메모 카드 챕터(1-13 · 1-15 C · 1-16 B).
 - **확인 기준(`measure`)**: 제목 네 가지(일본어 · 띄어쓰기 없는 영어 · 띄어쓰기 없는 한국어 · 띄어쓰기 있는 긴 한국어) × 폭 375 · 1280 × 위 자리에서 글 상자 오른쪽 끝 ≤ 안 여백 선(넘침 0) · 띄어쓰기 있는 한국어는 낱말 중간에서 끊기지 않는다.
+- **문장 속 [UI 이름]은 한 덩어리로 줄바꿈한다 (quote-r6 · rv-265 · `ui-detail:G` · `usability:이해가능성` · 앞 규칙 0-1f · 소개 slide-3 의 「이름 덩어리 nowrap」을 안내 노트로 넓힘)**: 위 항목들과 달리 이 줄은 **정해진 문구(content.json)** 가 대상이다 — 문구 속 대괄호 구간 `[ … ]`(화면의 단추 · 입력 이름을 가리키는 표시 · 예 「[직접 입력]」 · 「[다시 찍기]」)이 **줄 끝에서 둘로 갈리면** 바로 아래 같은 이름의 단추와 짝지어 읽기 어렵다(rv-265 — 768 창 「[직접 / 입력]」). 규칙: ① **문구(`content.json`)는 그대로 둔다**(대괄호 · 낱말 모두 수정 없음 — ux-writer 몫이 아니다) ② **렌더에서 감싼다** — 안내 문구를 그릴 때 `/\[[^\]\n]+\]/g` 구간을 `<span>`(글자 속성 없음)으로 감싸고 그 span 에 `white-space: nowrap`(`word-break: keep-all` 은 그대로). 대괄호 글자 자체는 지우지 않는다(문구 모양 그대로 · 읽는 도구도 같은 글을 읽는다) ③ **적용 자리 = 렌더 하나**(`<Text>` 래퍼 함수 한 곳 · 예 `renderUiNames(text)`): 새 노트가 아니라 **문구 속 대괄호가 있는 모든 안내 문장**에 같다 — 지금은 `quote-pick` 의 `header-only-note` · `faint-only-note` · `faint-only-note-with-header`(셋 다 「[직접 입력]」 포함) · 앞 규칙이 이미 묶는 소개 slide-3 · 이후 대괄호가 생기는 자리도 같은 함수 ④ **긴 구간이 칸보다 넓어지는 경우**(구간 폭 > 글 상자 폭 · 360 에서 대괄호 안이 두 낱말 이상 긴 문구)만 그 span 에 한해 `white-space: normal` 로 되돌려 넘침을 막는다(0-2i 위 ③ 「상자는 칸 폭을 넘지 않는다」가 우선). 구간 앞 · 뒤 줄바꿈은 일반 규칙(`keep-all`)대로. 확인 기준(`measure`): 대괄호가 있는 안내 문장 × 360 · 375 · 768 · 1024 에서 각 `[ … ]` span 의 `getClientRects().length` = 1(두 줄로 갈리지 않음) · 글 상자 오른쪽 끝 ≤ 안 여백 선(넘침 0) · `header-only` 768 창이 포함된다.
 
 ## 0-3. 브랜드 신호 (외부 리뷰 1R to-be 브랜딩 보강 · 사용자 결정 2026-11-22 「제안대로」 · 근거 `user` · `ref:토스` 아님 — 규칙 자체 근거: `law:폰 레스토르프 효과` · `law:미적 사용성 효과` · `law:제이콥의 법칙` · `ui-detail:F` · `ui-detail:H` · `quality-bar` 0 · 1 · `qb-02`)
 
@@ -1209,6 +1214,7 @@ PRD (e)의 「마이 한 덩어리」 개편은 **취소**한다(사용자가 to
 | 키보드 막(캡처 전용) | `z: keyboard-pad` | 20 | `KeyboardStandIn` · `memo-kb-capture-toggle` | 오버레이 위(입력 화면 위에 그려져야 한다) |
 | 드롭다운 메뉴 | `z: menu`(바깥 누르기 받이 `z: menu-catcher`) | 99999 · 99998(기존 값 유지) | 정렬 메뉴 등 | 오버레이 안에서도 위 |
 | 시트 · 창 · 딤 | SEED 포털(`ResponsiveDialog` · `ContentDialog` · `ActionSheet` — SEED 내장 층 · `base.css` 의 `seed-content-dialog__backdrop` 4 · `positioner` 5 는 포털 안 순서) | (SEED) | 책 관리 창 · 정렬 시트 · 달 목록 시트 · 반납 창 | 항상 셸 위(딤이 오버레이도 덮는다) |
+| 문장 찍기 · 고르기 창(768 이상 · 포털 루트 하나) | `z: quote-window` | 3 | `quote-capture-window` · `quote-pick-window` · `quote-capture-scrim`(0-15a) | **셸 전체(안 값 최대 20)보다 위 · SEED 포털 층(4 · 5)보다 아래** — 창 위 확인 창 · 시트가 가려지지 않는다. 떠 있는 동안 셸 `inert` |
 | 토스트 | `z: toast` | 2147483647(기존 값 유지) | 스낵바 · `toast-ghost` | 맨 위 · 조작을 막지 않는다(1-6) |
 
 확인(캡처 · measure): `search.results-first-register.first-success-stage` 4크기에서 붙는 머리(검색 칸 · 탭 줄)가 연출 위로 보이지 않고 `elementFromPoint` 로 연출 뒤 검색 칸이 눌리지 않는다 · books · history(memos · 검색 결과) · register 붙는 머리는 **목록 형제 위**(원래 문제가 닫힌 채 유지) · 시트 · 딤 · 토스트 · 반납 창 · `memo-flow` 창이 붙는 머리 위. 연출이 떠 있는 동안 본문은 `inert`.
@@ -1557,6 +1563,468 @@ SEED 아이콘 패키지가 설치돼 있지 않으므로(seed-inventory.md) 마
 - **Custom 명세 변경(custom-registry)**: `AppNav`(숨김 · 보임 · 포커스 진입 상태) · `MainTopBar`(변형 `pinned`) · `StickyActionBar`(바 따라 위치만) · `TabGuideRow`(막대 밖 흐름 줄) · `StickyHead`(검색 중 top · 월 머리 top 은 `--op-history-bar-h`).
 - **`/build` 가 고칠 것**: ① `AppShell` 모바일 하단 바 얹힘 + 판정 훅(문턱 · 얼림 · 앱 스크롤 한 길 `scrollByApp`) + `data-nav-hidden` ② 본문 `padding-bottom` · `scroll-padding-bottom` ③ 아래 막대 · 토스트가 바를 따라 위치만(`transform`) ④ 탭 · 칩 · 기록 토글 · 보기 바꿈 때 맨 위로(books 는 새로 · search 결과 탭은 기존) + search 끌면 키보드 내림 ⑤ history `pinned` 상단 바 · 줄이기 ③ 제목 줄만 지나감 · 월 머리 `top` · `scroll-padding-top` · 붙음 판정 기준선 · 달 바로 가기 목표 계산 ⑥ books 안내 줄을 막대 밖으로 · `--op-filter-bar-h` · `scroll-margin-top` ⑦ register `bulk-select` · `bulk-error` 하단 바 없음(모바일 · 768) ⑧ z 표 숫자 ⑨ 모의 데이터(books 내 책 14권 이상 · 빌린 책 18 · 사고 싶은 책 18 · history `scrolled` 이전 해 2개 이상 · 시나리오 전용 · prototype-builder).
 - **사용자 확인 후보**: ① 숨김 40 · 보임 24 · 맨 위 근처 40 · 짧은 내용 196(위임받아 정한 값 · 실기기에서 느낌 확인) ② history 줄이기 ③ 에서 제목 줄이 지나가고 스위치 줄만 고정(고정 상한 56) ③ 메모 찾기 중 상단 바 자리를 검색 줄이 대신(예산 불변 · 대안 계산 위) ④ register 일괄 선택 768 하단 바 없음(지금 빌드는 바를 그림) ⑤ 행동 토스트 중 위로 올려도 하단 바가 안 나타남(토스트가 사라진 뒤 정상).
+
+## 0-14. 문장 수집 (2026-12-18 · 브랜치 quote-r1 · 대표 2안 quote-pick · memo-edit · 시안 `src/preview/a` · `b` · **선택 A 「조용한 줄 목록」 · G3 재승인 전 draft** · 사전 점검 80 · 81 pc-240 ~ pc-256 · screens.json quote-capture · quote-pick(새 화면) · memo-edit · memo-list · history · books 「2026-12-17 문장 수집」 문단 · PRD 3-1 ~ 3-7)
+
+**한 줄 요약**: 책 속 문장을 **사진으로 찍어 글자로 읽고, 줄을 눌러 골라 문장 칸에 넣는** 흐름이 생긴다. 새 화면 둘(quote-capture 찍기 · quote-pick 줄 고르기) + 고친 화면 넷(memo-edit 문장 모드 · memo-list 기록 목록 · history 기록 보기 · books 빠른 입구). 방향 A 「Bookself 시안 정제」(0절 · 면 · 칩 · 카드 문법)는 **그대로**이고, 새 요소는 같은 면 · 같은 칩 · 같은 카드 모양을 따른다. 브랜드 초록은 화면마다 주 행동 하나(셔터 · 넣기 · 저장 · 직접 입력)에만, 선택 상태는 진한 중립(quality-bar 1 · 사용자 결정 2026-11-22).
+
+> 값은 모두 SEED 토큰 이름이다. 근거 태그는 항목에 단다. 시안 확인: `src/preview/a/quote/` · `src/preview/b/quote/`(공통 `src/preview/shared/quote/`) — 캡처 `design/05-review/preview/{a,b}--{quote-pick,memo-edit}@{크기}.png`. 문구는 `content.json` 키만 쓴다(`screens.quote-capture.*` · `screens.quote-pick.*` · `screens.memo-edit.quote-*` · `screens.memo-list.*quote*` · `screens.books.reading-now*`).
+
+### 0-14a. 사진으로 담기 · 찍기 (quote-capture · Custom `QuoteCaptureFrame`)
+
+| 항목 | 모바일 (375 · 360) | 태블릿 (768 · 1024) | 근거 |
+|---|---|---|---|
+| 화면 형태 | 전체 화면 카메라 — 어두운 면 `--seed-color-palette-static-black` · 위쪽 바 높이 `--seed-dimension-x14`(+ `--seed-safe-area-top`) 왼쪽 뒤로 · 제목 한 줄 | 가운데 창 — 폭 `calc(var(--seed-dimension-x16) * 7.5)`(약 480) · 모서리 `--seed-radius-r5` · 그림자 `--seed-shadow-s3` · 뒤는 `--seed-color-bg-overlay` · 닫기 · 카메라가 없으면 「사진 고르기」 파일 영역이 주 행동 자리 | vis-21 · ux-36 · law:제이콥의 법칙 |
+| 틀 · 안내 | 둥근 사각 틀(2px `--seed-color-palette-static-white` · `--seed-radius-r5` · 좌우 `--seed-dimension-x6`) 밖은 `--seed-color-bg-overlay` 로 어둡게 · 틀 아래 흰 안내 한 줄(`--seed-font-size-t4` · `--seed-font-weight-medium` · 대비 4.5:1 이상) | 안내는 파일 영역 안 | ux-32 · vis-21 |
+| 셔터 (주 행동) | 아래 가운데 · 지름 `--seed-dimension-x16` · 바깥 흰 링 + **안쪽 `--seed-color-bg-brand-solid` 원** · 눌림 `scale(0.94)` + 안쪽 원이 줄었다 돌아옴(`--seed-duration-d1` → `--seed-duration-d3` · `--seed-timing-function-pressed-scale`) | 카메라가 있으면 같은 셔터 | `law:힉스의 법칙` · `law:피츠의 법칙`(엄지 영역) · `law:폰 레스토르프 효과` |
+| 사진첩 · 직접 입력 | 셔터 왼쪽 · 오른쪽 글자 단추(`ActionButton` ghost medium · 흰 글자 · 눌림 영역 `--seed-dimension-x12`) — 「직접 입력」은 막히기 전에도 **늘 보임** | 파일 영역 아래 · 같은 단추 | ux-37 · usability:대체성 |
+| 첫 사용 한 줄 (first-use) | 안내 바로 밑 둘째 줄(`--seed-font-size-t3` · 흰 글자 · 줄 사이 `--seed-dimension-x2`) + 곁 「자세히」(ghost xsmall) — **모달 · 체크 · 띠 배너로 두지 않는다**(모달은 찍기를 막고 배너 모양은 건너뛰어 읽힘) · 첫 사진을 보낸 뒤 모든 길에서 사라짐 | 「사진 고르기」 단추 바로 아래 | `law:능동적 사용자의 역설` · `law:선택적 주의` · PRD 5 |
+
+### 0-14b. 줄 고르기 (quote-pick · 선택 A 「조용한 줄 목록」)
+
+> **quote-r5 (2026-12-22)**: 이 절의 「줄」은 이제 **문장**(사용자가 고르는 행)이다 — 서버 한 덩어리(항목)는 앱이 문장으로 나눈다. 행 모양(높이 · 안 여백 · 고른 행 면 · 체크 · 굵기 · 상태 줄 · 500자)은 그대로이고 나누기 · 문단 묶음 · 「이어지는 글」 · 쪽 머리말 묶음 · 「전체 고르기」 → 「읽은 글 전체 고르기」 범위는 **0-16** 이 정한다. 사진 띠는 문단 단위(0-16c).
+
+고르는 방식은 **글만 목록에서 줄 누르기**(계약 결정 — 사진 위 끌기는 쓰지 않는다). 아래 값이 선택된 A 의 값이다(B 「밑줄 긋기」는 고르지 않았다 — B 전용 Custom `QuoteLineMarker` · `QuotePill` · `QuoteInputCard` 와 `ChipTabs` 는 쓰지 않는다 · direction.md).
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 형태 | 모바일: 전체 화면 · 위쪽 바(`--seed-dimension-x14` · 왼쪽 뒤로 · 제목 `--seed-font-size-t6` bold · 오른쪽 「다시 찍기」 ghost small) · 태블릿: 가운데 넓은 창 — 폭 `min(calc(var(--seed-dimension-x16) * 14), calc(100% - var(--seed-dimension-x12)))` · 높이 `min(calc(100dvh - var(--seed-dimension-x12)), calc(var(--seed-dimension-x16) * 11))` · 왼쪽 사진 칸(폭 `calc(var(--seed-dimension-x16) * 5)`) + 오른쪽 목록 칸(스크롤은 오른쪽만) | PRD 3-7 「결과 화면은 패널보다 넓게」 · ui-detail:M |
+| 사진 (`QuotePhotoStrip`) | 모바일: 위에 작게 — 높이 `calc(var(--seed-dimension-x16) * 2)` · 좌우 `--seed-dimension-x4` · 모서리 `--seed-radius-r3` · 안쪽 1px `--seed-color-stroke-neutral-muted` · **고른 줄 자리에 반투명 띠**(`--seed-color-bg-neutral-inverted` · opacity 0 → 0.16 · `--seed-duration-d4`) · 눌러서 고르는 면이 아님 · 모바일은 고른 첫 줄 근처가 보이게 위치 이동(`--seed-duration-d6` · `--seed-timing-function-easing`) | vis-20 · `law:멘탈 모델` · `law:작업 기억` |
+| 안내 상자 | SEED `Callout`(tone neutral) 한 개 · 두 줄 이내 · 면 `--seed-color-bg-neutral-weak` · 글 `--seed-font-size-t3` muted · 안 여백 `--seed-dimension-x3` · `--seed-dimension-x4` | cmp-31 · ux-34 |
+| 「전체 고르기 / 모두 해제」 | 목록 위 오른쪽 글자 단추(ghost small · 눌림 영역 `--seed-dimension-x12`) · 고른 것이 전부면 「모두 해제」로 바뀜 · **쪽 머리 · 쪽수 줄까지 모든 줄을 고른다**(두 줄도 목록의 한 행 — 거르는 것은 사용자 · 0-14h ③) | ux-07 · `law:제이콥의 법칙` |
+| 줄 행 | SEED `Checkbox`(variant square · tone neutral) — **Root 전체가 한 줄 눌림 면** · 행 높이 ≥ `--seed-dimension-x12`(48) · 안 여백 위아래 `--seed-dimension-x3` · 체크 칸 ↔ 글 `--seed-dimension-x3` · 글 `--seed-font-size-t5` `--seed-line-height-t5` · keep-all · 줄 사이 틈 없음(눌림 면이 이어짐) | `law:피츠의 법칙` · register.bulk-select 문법 |
+| 고른 행 | 면 `--seed-color-bg-neutral-weak`(이어 고른 줄은 **면이 하나로 이어지고** 묶음의 첫 줄 위 · 끝 줄 아래만 모서리 `--seed-radius-r3` · 기준선 밖으로 `--seed-dimension-x2` 번짐) + 글 `--seed-font-weight-medium`(안 고른 줄 regular) + 체크 표시가 튀어나옴(`scale(0.6 → 1)` · `--seed-duration-d3` · `--seed-timing-function-enter-expressive`) · **색만으로 구분하지 않는다**(체크 + 면 + 굵기 세 신호 — 굵기로 줄바꿈이 바뀌지 않는지 P4 measure) | ui-detail:L · `usability:가시성` |
+| 상태 줄 · 넣기 | 아래 고정 막대: 위 `--seed-dimension-x3` · 좌우 `--seed-dimension-x4` · 아래 `--seed-dimension-x4` + `--seed-safe-area-bottom` · 위 1px `--seed-color-stroke-neutral-muted` · 상태 글자(`--seed-font-size-t3` medium muted · tabular-nums · 「n줄 · m자 / 500」) ↔ 「넣기」 `--seed-dimension-x2` · 「넣기」 = `ActionButton` brandSolid large(**이 화면의 주 행동 하나**) · 고른 줄 없음 · 500자 초과면 비활성 · 태블릿은 한 줄(상태 오른쪽 정렬 → 넣기 폭 `calc(var(--seed-dimension-x16) * 3)`) | `law:변화제시성` · `usability:사전방지성` |
+| 500자 초과 (selected-too-long) | 상태 글자 `--seed-color-fg-critical` + 아래 한 줄 이유(`--seed-font-size-t3` medium critical · 자르지 않음 · 줄을 다시 누르면 빠짐) | `law:포스텔의 법칙` |
+| 이어 붙이기 시트 (selected-existing · -held · -long) | SEED `ResponsiveDialog`(모바일 아래 시트 · 태블릿 가운데 창) · 제목 `--seed-font-size-t7` bold · 「이어 붙이기」 brandSolid large(주) + 설명 한 줄 · 「바꾸기」 neutralOutline large + 설명 한 줄 · 시트 안 위 여백 `--seed-dimension-x4`(손잡이와 겹치지 않게) · held: 「이 기기에 쓰던 글」 Badge + 보관 글 첫 줄 · long: 이어 붙이기 비활성 + 이유 한 줄(`--seed-color-fg-critical`) | `usability:오류회복성` · `law:손실 회피` |
+| 떠나기 확인 (quote-pick-leave-dialog) | SEED `ContentDialog` · 「고른 줄이 사라져요」 한 가지만 · 「나가기」 neutralSolid(**빨강 아님** — 데이터 삭제가 아니라 고른 줄이 사라지는 것) · 「계속 고르기」 ghost · 사진은 저장하지 않아 되돌리기 토스트로 되살릴 수 없는 **예외**(quality-bar 3 「되돌릴 수 있으면 토스트」의 예외) | 계약 · `law:손실 회피` |
+| 인식 중 (loading) | 위쪽 바는 그대로 · 본문 가운데 `ProgressCircle`(neutral 40) + 한 줄(`--seed-font-size-t5` medium muted) + 「취소」 ghost · 진행률은 약속하지 않음 | ux-35 · `law:도허티 임계` |
+| 글자를 못 찾음 · 인식 실패 (empty · error) | 사진(opacity 0.6 · 작게) + 기존 2D 일러스트(`search--no-result` · `state--error` · 112) + 이유 `--seed-font-size-t6` bold + 설명 `--seed-font-size-t4` muted + 세로 3단: 주 행동(empty = 「다시 찍기」 · error = 「다시 시도」 brandSolid) → 보조(error 만 「다시 찍기」 neutralOutline) → 글자 「직접 입력」 ghost. 장수 · 한도 안내 없음 | `usability:오류회복성` · ui-detail:E |
+
+### 0-14c. 문장 입력 (memo-edit 문장 모드 · 빠른 담기 · 선택 A 「조용한 줄 목록」의 한 열 폼)
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 「메모 · 문장」 구분 | SEED `SegmentedControl` 2칸 전폭 · 높이 `--seed-dimension-x12` · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = `--seed-color-bg-layer-default` 면 + 진한 글(브랜드 초록 아님) · **둘 다 눌림**(준비 중 표시 · 안내 창 · `memo-quote-coming-dialog` 는 폐기) · 쓰던 글은 지우지 않고 메모 칸 · 문장 칸을 따로 보관 · **고치기(quote-editing)에서는 구분을 숨긴다**(제목 「문장 수정」만 — 누를 수 없는 것을 단추처럼 꾸미지 않음) | `law:유사의 법칙` · `law:오컴의 면도날` · PRD 3-2 |
+| 칸 순서 | 위쪽 바(`MemoScreenBar` · 제목 `--seed-font-size-t6` bold + 책 제목 `--seed-font-size-t3` muted) → 구분 → [빠른 담기만 「담을 책」 줄] → **문장 칸** → 「사진으로 담기」 + 안내 → 내 생각 → 위치(챕터 · 쪽수) → 아래 고정 「저장」 | `law:힉스의 법칙` · `law:목표 구배 효과` |
+| 문장 칸 | SEED `TextField`(Textarea · size large · variant outline) · 최소 높이 `calc(var(--seed-dimension-x16) * 2.5)` · 글 `--seed-font-size-t5` · keep-all · 500자 · 남은 50자 이하에서 「n자 남음」(`--seed-font-size-t3` medium · 오른쪽 아래 · tabular-nums) · 한도에 닿으면 「500자까지 쓸 수 있어요」 한 줄 | 메모 칸과 같은 모양(일관성) |
+| 사진으로 담기 | 문장 칸 바로 아래 왼쪽 `ActionButton` neutralOutline medium(카메라 글리프 + 글자 · 눌림 영역 ≥ 44) — **보조 위계**(저장이 주 행동) · 문장 칸 아래 「n자 남음」 자리는 글자 수가 보일 때만 차지한다(없으면 접어 문장 칸과 단추 사이가 다른 칸 사이와 같음) · 옆에 「사진에서 가져왔어요 · 고칠 수 있어요」(`--seed-font-size-t3` muted · 체크 글리프 · 좁으면 아래 줄 · 들어올 때 투명도 + 올라옴 `--seed-duration-d6`) | `law:폰 레스토르프 효과` · ux-34 |
+| 내 생각 | `TextField`(Textarea) · 최소 높이 `calc(var(--seed-dimension-x16) * 1.5)` · 선택 입력 | 계약 |
+| 빠른 담기 책 줄 (`QuoteBookRow`) | 구분 바로 아래 · 면 `--seed-color-bg-neutral-weak` · `--seed-radius-r3` · 높이 ≥ `--seed-dimension-x12` · 「담을 책」 라벨(`--seed-font-size-t3` medium muted) + 책 제목 1줄 말줄임(`--seed-font-size-t5` bold) + 오른쪽 「바꾸기」(ghost small) · 책 미정이면 「책을 골라 주세요」 한 칸 + 저장 비활성 이유 한 줄 · 「바꾸기」 · 책 고르기 시트: `ResponsiveDialog` + 검색 칸(`TextField`) + 행(작은 표지 `--seed-dimension-x10` 폭 + 제목 + 고른 책 표시 · 높이 ≥ 56) | cmp-32 · `law:선택 과부하` · `usability:단축성` |
+| 불러온 글 줄 (held-loaded · draft-loaded) | `InlineBanner`(weak) 한 줄 「쓰던 글을 불러왔어요」 + 「지우기」(되돌리기 토스트) — 메모 draft-loaded 와 같은 문법 | `usability:일관성` |
+| 저장 실패 | 아래 고정 「저장」 바로 위 `--seed-dimension-x2` · `--seed-font-size-t3` medium `--seed-color-fg-critical` · 「저장」이 「다시 저장」으로 바뀜 | 메모 save-error 와 같음 |
+| 아래 고정 저장 | `StickyActionBar`(기존 규칙 그대로) · `ActionButton` brandSolid large · 문장 칸이 비면 비활성 + 이유 한 줄 | 0-9 · 1-15F |
+| 태블릿 | 문장 입력은 책 관리 패널 안(기존 규칙 그대로 · 구분 · 칸 모두 같은 testid) | PRD 4장 웹 전환 |
+
+### 0-14d. 막힘 두 가지 · 처음 쓸 때 · 보낸 뒤 (quote-capture 상태)
+
+| 상태 | 화면 | 근거 |
+|---|---|---|
+| permission-denied · limit-reached(+ -first-use · -after-send) | **같은 문법**: 카메라 자리에 전체 영역 안내 — 일러스트(120 · 권한 거부 = 기존 `register--camera-denied` · 한도 = **신규 `quote-capture--limit-reached` 필요**) → 이유 한 줄(`--seed-font-size-t6` bold) → 사정 + 직접 입력 가능(`--seed-font-size-t4` muted · balance) → **아래 고정 「직접 입력」 brandSolid large(주 행동)** · 권한 거부만 「사진첩」 neutralOutline large 한 개 더(권한이 따로일 수 있음) · 밝은 바탕(카메라를 열지 않음) | `law:제이콥의 법칙` · `usability:일반화 가능성` · `usability:사전방지성` |
+| limit-reached-after-send | limit-reached 와 같은 안내 + 이유 아래 「방금 사진은 남지 않았어요」(`--seed-font-size-t3` medium muted) | `usability:정확성` |
+| first-use 한 줄이 있는 곳 | 찍기 화면(틀 아래 둘째 줄) · 권한 거부의 사진첩 단추 바로 위 · 태블릿 파일 영역 단추 바로 아래 · **한도 안내에는 없다**(보낼 길이 없음) | PRD 5 · pc-246 |
+
+### 0-14e. 목록 · 피드 (memo-list 「기록 목록」 · history 「기록」 보기)
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 「전체 · 문장 · 메모」 칩 줄 (`RecordKindChipRow` · SEED `Chip` solid medium selectedFill neutral) | 머리 줄(건수 · 정렬) **바로 위** · 칩 사이 `--seed-dimension-x2` · 줄 높이 `--seed-dimension-x12` · 첫 칩 왼쪽 = 기준선 `--seed-dimension-x4` · **선택 = 진한 중립 채움**(브랜드 초록 아님 — books 상태 칩과 같은 컴포넌트) · 건수 없음(머리의 「n개」가 고른 칩 기준) · 선택 필수(한 번 더 눌러도 「전체」) · 기록이 1개 이상일 때만(0개면 칩 · 머리 줄 없이 빈 상태 하나) · 한쪽 종류가 0개여도 칩은 그대로 | ux-06 · `usability:학습성` · `law:오컴의 면도날` |
+| 히스토리에서의 칩 줄 | 「메모 찾기」 검색 칸과 첫 월 머리 사이 · **고정하지 않고 검색 칸과 함께 스크롤로 지나감**(머리 줄 스위치 + 붙는 월 머리가 이미 두 겹) · 검색 중에는 숨김(한 번에 하나의 거름 기준) | `law:선택적 주의` · `law:힉스의 법칙` |
+| 문장 카드 (`QuoteCard`) | 메모 카드와 **같은 면 · 같은 모서리**(`--seed-color-bg-neutral-weak` · `--seed-radius-r3` · 안 여백 `--seed-dimension-x4` · 그림자 없음) + **다른 모양**: 큰 인용 부호 글리프(`--seed-dimension-x8` · `--seed-color-palette-gray-400`) → `--seed-dimension-x2` → 문장 `--seed-font-size-t5` **`--seed-font-weight-medium`** → (내 생각이 있으면) `--seed-dimension-x3` + 1px `--seed-color-stroke-neutral-muted` 선 + `--seed-dimension-x3` + 내 생각 `--seed-font-size-t3` muted → `--seed-dimension-x2` → meta 한 줄(메모와 같은 두 span 규칙) · 5줄 접힘(문장 + 내 생각 합쳐) + 「더보기」 · 눌림 `scale(0.98)` · 왼쪽 선은 쓰지 않음(눌림 면과 겹쳐 흐려지고 기준선을 밀어서) | vis-22(반대로) · `law:유사의 법칙` · `law:공통 영역의 법칙` |
+| 문장 줄 (히스토리 묶음 안 · `MemoFeedGroup` 문장 줄) | 묶음 면 안에서 인용 모양(큰 인용 부호 + 본문 3줄 말줄임 + 내 생각 한 줄) · 펼치기 없음 · 같은 묶음에 메모 줄과 섞임 | 메모 피드와 같음 |
+| 칩별 빈 상태 | 칩 줄은 그대로 · 본문에 이유 한 줄(`--seed-font-size-t5` muted) + 다음 행동 하나(`ActionButton` neutralOutline medium — memo-list: 문장 칩 「문장 담기」 · 메모 칩 「메모 쓰기」 / history: 읽는 중인 책으로) · 일러스트 없음(칩 안의 빈 곳이라 가볍게) · 히스토리에는 빠른 입구를 두지 않음 | ux-06 · `usability:학습성` |
+| 기록 0개 (memo-list empty) | 기존 빈 상태 + 쓰기 단추 곁 「사진으로 문장 담기」 글자 단추(ghost medium) — 두 길(메모 · 문장)을 모두 보임 | `usability:대체성` |
+| 검색 결과 | 문장 · 내 생각도 찾음 · 일치 낱말 강조는 기존 0-10d(찾은 낱말 `<mark>` · 배경 `--seed-color-bg-warning-weak-pressed` · 글자색 그대로)를 그대로 따른다(rv-250) · 종류가 섞인 결과도 같은 카드 | 계약 [가정] |
+| 쓰기 단추 | 칩에 따라 열리는 모드가 다름(문장 칩 → 문장 · 그 외 → 메모) · 입력 위 구분으로 바꿀 수 있음 | `law:멘탈 모델` |
+
+### 0-14f. 빠른 입구 (books reading-now · reading-now-empty · reading-now-held)
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 자리 | 「지금 읽는 중」 묶음 맨 위 · 바 바로 아래 한 줄 · 쓸 수 있는 책(읽는 중 · 읽음 · 없지만 읽음 · 대여중)이 1권 이상일 때만(0권이면 그리지 않음) | books.purpose 결정 · `law:멘탈 모델` · `law:파레토 법칙` |
+| 입구 | SEED `ActionButton` neutralOutline medium · 카메라 글리프 + 「사진으로 문장 담기」 · 윤곽 알약(`--seed-radius-full`) · 눌림 영역 ≥ 44 · **보조 위계 — 책 카드 목록이 주인공**(반복 카드 안 그래픽 없음) | `law:폰 레스토르프 효과` · 0절 |
+| 이어 쓰기 | 보관 글이 있을 때만 입구 곁에 「쓰던 글 이어 쓰기」 글자 단추(ghost small · 입구보다 낮은 위계 · 읽어 주는 이름에 보관 글 첫 줄) | `law:자이가르닉 효과` · pc-240 |
+| 떠난 뒤 토스트 | 빠른 담기 입력에서 쓴 글을 두고 떠나면 이 묶음으로 돌아와 토스트(`Snackbar` + 「쓰던 글 이어 쓰기」 행동 · 기존 토스트 규칙 d4) | `usability:오류회복성` |
+
+### 0-14g. 모션 (motion.md 를 SEED 토큰으로 · 반응 · 전환 · 연출)
+
+| 화면 | 모션 | 길이 · 곡선 |
+|---|---|---|
+| 찍기 | 셔터 눌림 · 가운데 창 열림(아래에서 `--seed-dimension-x4` + 0.98 → 1 + 투명도) · 막힘 안내 등장(올라옴) | 눌림 `--seed-duration-d1` → `--seed-duration-d3` pressed-scale · 창 `--seed-duration-d6` enter · 안내 `--seed-duration-d5` enter |
+| 줄 고르기 | 행 등장 계단(행마다 `--seed-duration-d1` 씩 늦게 · 8번째 행까지 — 코드 `stagger(Math.min(i, 8))` = `calc(i * var(--seed-duration-d1))` · 앱 전체 목록(메모 카드 · 문장 카드)과 같은 방식 · rv-250 · 투명도 + `--seed-dimension-x1` 올라옴) · 체크 튀어나옴 · 고른 행 면 전환 · 사진 띠 투명도 · 사진 위치 이동 · 이어 붙이기 시트 열림 · 한도 초과 이유 나타남(투명도 + `--seed-dimension-x1` 올라옴) | 행 `--seed-duration-d5` enter · 체크 `--seed-duration-d3` enter-expressive · 면 `--seed-duration-d3` easing · 띠 `--seed-duration-d4` enter · 사진 이동 `--seed-duration-d6` easing · 시트 열림 `--seed-duration-d6` · 닫힘 `--seed-duration-d5` exit · 이유 줄 `--seed-duration-d4` enter |
+| 문장 입력 | 구분 바뀜(SEED 스위치 내장) · 사진에서 가져왔어요 줄 등장 · 책 줄 등장 · 저장 실패 줄 나타남(투명도 + `--seed-dimension-x1` 올라옴) · 「n자 남음」 나타남(투명도) | `--seed-duration-d4` easing · `--seed-duration-d6` enter · 저장 실패 줄 · 「n자 남음」 `--seed-duration-d4` enter · 시트 `--seed-duration-d6` |
+| 목록 · 피드 | 칩 선택 → 이전 목록 투명도 나감 → 새 목록 들어옴(스크롤은 맨 위) · 문장 카드 등장(투명도 + scale 0.96 → 1) · 새 문장 저장 뒤 면 강조 1.4초 한 번 | 나감 `--seed-duration-d4` exit · 들어옴 `--seed-duration-d5` enter · 카드 `--seed-duration-d4` enter-expressive |
+| 연출 | **이 라운드에는 피크 연출을 더하지 않는다** — 문장 저장은 반복 작업이고(과업 끝에만 · 한 흐름에 한 번 · motion.md 2) 저장 뒤 토스트가 끝을 맡는다 | — |
+| 움직임 줄이기 | 이동 · 크기 모션 끔 · 투명도만 `--seed-duration-d2` — 빠른 담기 책 줄 · 「사진에서 가져왔어요」 · 인용 카드 · 카드 안 안내 · 이유 줄 · 저장 실패 줄의 올라옴도 끈다 · 곡선은 SEED 토큰만(`--seed-timing-function-easing` · `enter`) (시안에 반영됨) | motion.md 4 |
+
+### 0-14h. 승인 뒤 바뀐 파일 (G3 재승인 대상) · 사용자 확인
+
+- 이 라운드에서 G3 승인 뒤 바뀐 설계 파일: `design/03-rules/design-rules.md`(0-14 신설 · status draft 로 되돌림) · `direction.md`(문장 수집 대표 2안 · 선택 A) · `seed-map.json`(새 화면 quote-capture 6 · quote-pick 10 상태 · memo-edit 「준비 중」 요소 폐기 + 구분 스위치 + 문장 상태 14 · memo-list · history · books 칩 · 입구 · 문장 카드) · `custom-registry.json`(5개 추가: QuoteCard · QuotePhotoStrip · QuoteCaptureFrame · RecordKindChipRow · QuoteBookRow · 기존 MemoFeedGroup · MemoScreenBar · StickyActionBar 는 사용처 갱신) · `visual-spec.json`(quote-capture · quote-pick 추가 + 바뀐 화면 새 결정). `content.json` 은 ux-writer 가 이미 쓴 상태라 이 에이전트는 고치지 않았다.
+- 승인 전 확인 필요(visual-spec `uncataloged` 와 같은 항목): ① ~~2안 선택~~ → **A 로 정해짐**(사용자 2026-12-18 · 이유: 앱 안 「여러 권 고르기」와 같은 체크 목록이라 새로 배울 것이 없음 `law:제이콥의 법칙` · 사진이 늘 보여 줄과 바로 대조 `law:작업 기억` · 체크 + 면 두 신호 · SEED 위주로 Custom 부담 적음 — 확인할 것 없음) ② 고른 행의 굵기 변화로 줄바꿈이 바뀌지 않는지(measure) ③ 쪽 머리 · 쪽수 줄도 목록의 한 행으로 둠(사용자가 거름) ④ 촬영 화면만 어두운 면 · 셔터 안쪽 원 = 브랜드 초록 ⑤ **신규 2D 소스 `quote-capture--limit-reached`**(코디네이터가 asset-registry 에 올려 만든다 · 만들기 전 자리표시) ⑥ 문장 카드의 인용 모양(큰 인용 부호 · 왼쪽 선 안 씀) ⑦ 히스토리 칩 줄 비고정(첫 화면 가림 measure) ⑧ 문장 칸 · 내 생각 칸 최소 높이가 키보드 열림 360×800 에서 저장 단추를 가리지 않는지(measure) ⑨ 시안의 사진 그림 · 자리표시 색에 쓴 팔레트 토큰(`--seed-color-palette-gray-*`)은 시안 한정 — 구현은 실제 사진.
+
+## 0-15. 문장 수집 후속 (2026-12-21 · 브랜치 quote-r4 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음 · 방향 A 「조용한 줄 목록」 그대로 · 사용자 시험 반영 · screens.json quote-capture · quote-pick · legal 의 「quote-r4」 문단 · 사전 점검 83 ~ 85 pc-258 ~ pc-265 · **status draft** — 확정은 사용자)
+
+> 앞선 0-14 와 다르면 이 절이 우선한다. 값은 모두 SEED 토큰 이름이고 `/build` 가 그대로 구현한다. 수치 판정은 P5 `measure` 값으로만 한다. 문구는 `content.json` 키만 쓴다(`screens.quote-capture.*.guide` · `file-area-hint` · `screens.quote-pick.faint-*`).
+
+### 0-15a. 찍기 · 고르기 창 띄우는 위치 (768 이상 · pc-258 · pc-260 · pc-264 · pc-265 · `usability:오류회복성` · `usability:일관성` · `law:제이콥의 법칙` · `quality-bar` 2장 「겹침 화면」)
+
+**왜 정하나**: 실제 시험에서 창이 오른쪽 책 관리 패널 안에 열렸다. 패널은 `transform`(또는 `contain`)을 가져 그 안의 `position: fixed` 는 **화면이 아니라 패널을 기준**으로 잡힌다(containing block). 그 결과 닫기가 가려지고, 뒤가 비치고, 안내 줄이 잘렸다. **창은 어디서 열든 패널의 자식이 아니다.**
+
+| 항목 | 규칙 |
+|---|---|
+| 적용 범위 | 폭 ≥ 768. 열리는 곳 4가지 모두 같다 — books 책 관리 패널(`panel-quote-capture` · `panel-quote-pick`) · history 메모 패널(`history-panel-quote-capture`) · reading-now 빠른 입구(`quote-quick-capture-window`) · 단독 화면 quote-capture · quote-pick. 모바일(< 768)은 기존 전체 화면 그대로(0-14a · 0-14b) |
+| 놓는 곳 (포털) | 창 · 어둡게 층은 **`document.body` 바로 아래 하나의 포털 루트**(SEED `Portal`)에 그린다 — **패널 · 목록 · 셸 · 어떤 `transform` · `filter` · `contain` · `will-change` 조상 안에도 두지 않는다**. 포털 루트 = `position: fixed; inset: 0; display: grid; place-items: center`(가운데 정렬은 `grid` 로 하고 창에 `transform` 으로 가운데를 잡지 않는다 — 열림 모션의 `transform` 과 겹치지 않게). 찍기 창 · 고르기 창은 **같은 포털 루트 하나**를 쓴다(창만 바뀌고 루트 · 어둡게 층은 그대로 · 「다시 찍기」 · 「넣기」 갈래에서 어둡게 층이 깜빡이지 않는다) |
+| 어둡게 층 | `quote-capture-scrim` 하나를 **두 창이 공유** — `position: absolute; inset: 0` · `--seed-color-bg-overlay` · 화면 전체(사이드바 · 하단 바 · 패널 포함). 모바일 전체 화면 창에는 두지 않는다 |
+| 찍기 창 `quote-capture-window` | 폭 `min(calc(var(--seed-dimension-x16) * 7.5), calc(100% - var(--seed-dimension-x12)))`(약 480) · 높이 내용만큼 · 최대 `calc(100dvh - var(--seed-dimension-x12))` 넘으면 창 **안**에서 스크롤 · 면 `--seed-color-bg-layer-default`(**불투명** · 뒤 글이 비치지 않음) · 모서리 `--seed-radius-r5` · 그림자 `--seed-shadow-s3` · 닫기 `quote-capture-back` 는 창 오른쪽 위 안(눌림 `--seed-dimension-x12`) |
+| 고르기 창 `quote-pick-window` | 폭 `min(calc(var(--seed-dimension-x16) * 14), calc(100% - var(--seed-dimension-x12)))`(0-14b 와 같음 · 720 ~ 896) · 높이 `min(calc(100dvh - var(--seed-dimension-x12)), calc(var(--seed-dimension-x16) * 11))` · 면 · 모서리 · 그림자 찍기 창과 같음 · 닫기 = `quote-pick-back`(인식 중에는 `quote-pick-cancel`) · **loading 중에도 떠 있다**(pc-265 — 기다림 기준이 아니라 측정 대상) |
+| 쌓임 (0-10k 표에 한 줄 더함) | 새 층 `z: quote-window` = **3** — 포털 루트 하나에만 쓰고 안의 어둡게 층 · 창은 DOM 순서(어둡게 층 먼저)로 쌓는다(안쪽 `z-index` 없음). 셸(`isolation: isolate` · 안 값 최대 `topbar-pinned` 5 · `keyboard-pad` 20 포함)은 한 덩어리로 이 층 **아래**, SEED 포털 층(`seed-content-dialog__backdrop` 4 · `positioner` 5 — 떠나기 확인 · 이어 붙이기 시트 · 책 고르기 시트)은 **위**, 토스트는 맨 위. 즉 **값 3 은 셸 전체보다 위 · SEED 대화 상자보다 아래**다 — 고르기 창 위에서 열리는 「고른 줄이 사라져요」 · 「이어 붙이기」 시트가 창에 가려지지 않는다. 주석 이름 `/* z: quote-window — design-rules 0-10k · 0-15a */` · 이 값 말고 다른 숫자 금지 |
+| 뒤 화면 | 창이 떠 있는 동안 셸(본문 · 사이드바 · 하단 바 · 패널)을 **`inert`** 로 둔다(0-10k 「화면 고정 오버레이」와 같은 규칙) · 창 `role="dialog"` · `aria-modal="true"` · 이름은 제목(`quote-capture` 제목 · `quote-pick.title`) · 포커스는 창 안 **닫기 다음 첫 조작 가능한 것**이 아니라 **창 제목(`tabindex="-1"`)**으로 한 번 들어가 읽는 도구가 어디 왔는지 안다 · Tab 순환은 창 안(포커스 가둠) |
+| 닫는 법 | 닫기 · `Esc` · **어둡게 층 누르기**가 모두 같은 일(각 창의 「뒤로」와 같음) — 찍기 창은 바로 닫힘 · 고르기 창은 **고른 줄이 있으면 떠나기 확인 창이 먼저**(바깥 누름 한 번으로 고른 줄을 잃지 않게 `law:손실 회피`). 창 본체 안 누름은 닫지 않는다 |
+| **닫은 뒤 포커스 복귀** | 창을 연 **그 단추**로 돌아간다 — 책 관리 패널의 `quote-photo-button` · 빠른 입구의 `quote-quick-entry` · 히스토리 패널의 사진 단추. 그 단추가 사라졌으면(패널이 다시 그려짐 · 값 전환) 같은 자리의 가장 가까운 보이는 조상(패널 머리 → 화면 제목)으로 한 번만 간다(포커스가 `BODY` 로 떨어지지 않게). 「넣기」로 닫으면 포커스는 기존 규칙대로 문장 칸(0-14c). 포커스는 대상이 보이는지 확인한 뒤 한 번에 옮긴다(0-10k ① 방식) |
+| 모션 | 열림: 어둡게 층 투명도 0 → 1 `--seed-duration-d5` · `--seed-timing-function-enter` / 창 아래에서 `--seed-dimension-x4` + `scale(0.98 → 1)` + 투명도 `--seed-duration-d6` · `--seed-timing-function-enter`(0-14g 와 같음). 닫힘: 창 투명도 `--seed-duration-d5` · `--seed-timing-function-exit` · 어둡게 층 `--seed-duration-d5`. **찍기 ↔ 고르기 갈아끼움**: 어둡게 층은 그대로, 나가는 창 투명도 `--seed-duration-d4` · exit → 들어오는 창 `--seed-duration-d6` · enter. 움직임 줄이기: 이동 · 크기 끄고 투명도만 `--seed-duration-d2`. **상태 주소(`?state=`) · 「자세히」 복원으로 열 때는 열림 모션을 건너뛴다**(캡처가 모션 끝난 상태) |
+| 측정 기준 (P5 `measure` · 크기 768 · 1024 · 열린 곳 4가지 각각) | ⓐ **가운데**: `|창 중심 x − 화면 폭/2| ≤ 1` 이고 창 rect 가 패널 rect 안에 갇히지 않음(창 폭 > 패널 폭이거나 창 중심이 패널 중심과 다름) ⓑ **뒤 전체 어둡게**: `quote-capture-scrim` rect = 화면(0,0,W,H) ±1 · 배경색 `--seed-color-bg-overlay` · `elementFromPoint`(패널 가운데 · 사이드바 · 하단 바 위치)가 모두 어둡게 층 ⓒ **불투명**: 창 배경색 알파 = 1 이고 창 rect 안 임의 5점의 `elementFromPoint` 가 창 자손 ⓓ **닫기 보임**: `quote-capture-back`(고르기는 `quote-pick-back` · loading 은 `quote-pick-cancel`) rect 가 창 rect 안 · 화면 안 · 크기 ≥ 44×44 ⓔ **포털 위치**: 창 · 어둡게 층의 조상 중 `transform` · `filter` · `contain` · `perspective` · `will-change`(transform) 을 가진 것이 없다(루트까지 `getComputedStyle` 전수) ⓕ **쌓임**: 창 위 · 떠나기 확인 창 · 이어 붙이기 시트가 창 위에 보이고 토스트가 그 위 ⓖ 창 아래 가장자리 ≤ 화면 아래 − `--seed-dimension-x6` · 1024×768 에서도 닫기 · 주 행동(넣기 · 사진 고르기)이 스크롤 없이 보임 ⓗ 창 안 줄바꿈 대상(0-15d)이 잘리지 않음. 모양이 4곳에서 같다는 증거 = 같은 testid · 같은 rect(오차 ±1) |
+
+**「자세히」 왕복 복원 (pc-264 ①안 · 768 이상 · `law:손실 회피` · `usability:오류회복성` · `usability:연결성`)**
+
+| 항목 | 규칙 |
+|---|---|
+| 이동 기록 | 찍기 창의 「자세히」(`quote-privacy-link`)로 legal 에 가기 직전 **방문 기록 항목에 복원 정보**를 남긴다: `{ origin: books | history | books.reading-now, 열려 있던 책 · 패널(책 id · 메모 보기 상태), 창: capture, 첫 사용 줄 여부, 스크롤 위치 }`. 이 값은 그 기록 항목에만 붙고 주소에는 쓰지 않는다 |
+| 돌아올 때 순서 | 뒤로 오면 ① 출발 화면(books · history · books.reading-now)을 **같은 모양**으로 연다 ② **패널을 다시 연다** — 쓰던 문장 · 내 생각 · 위치는 쓰던 글 보관(memo-edit 의 보관 칸)에서 그대로 되살린다 ③ **찍기 창을 다시 띄운다**(first-use 첫 줄 그대로) ④ 포커스는 창 안 「자세히」 링크로 돌아가고 창 안 스크롤 · 화면 스크롤은 떠난 자리 그대로. **되살리지 못한 채 목록만 보이는 일이 없다** — ②가 실패하면(책이 지워짐 등) 패널 없이 출발 화면만 열고 ③은 하지 않는다(창만 떠 있고 패널이 비는 것이 더 나쁨) |
+| 모션 | 복원은 **열림 모션 없이 바로 그려진다**(`?state=` 와 같은 방식 · 0-15a 모션 줄) — 돌아왔는데 다시 열리는 연출이 보이면 「새로 시작했다」로 오해한다 |
+| 쓰지 않는 길 | 창 위에서 시트 · 새 창으로 처리방침을 여는 갈래는 쓰지 않는다(모바일과 같게 — 이동으로만) |
+| 확인 | 겹침으로 캡처하지 않는다 — P4 가 `routes.json` 의 이동 시험으로 4곳(books 패널 · history 패널 · 빠른 입구) 각각 ①②③을 확인하고 P5 가 같은 시나리오로 본다 |
+
+**「자세히」 왕복 복원 — 하지 않는 입구 2가지 · 보관 토스트 (quote-r5 · rv-261 · pc-271 · pc-274 · 사용자 결정 2026-12-22 · `law:손실 회피` · `usability:기억성` · `usability:변화제시성` · `law:오컴의 면도날`)**
+
+| 항목 | 규칙 |
+|---|---|
+| 복원하는 입구 | 위 표 그대로 **4가지뿐** — books 책 관리 패널 · history 메모 패널 · 빠른 입구 books.reading-now · 단독 quote-capture 화면 |
+| **복원하지 않는 입구** | ① history 「등록 기록」 패널의 책 관리 → 메모 입력 → 찍기 창 ② 빠른 담기 저장 뒤 「보기」 목록(`QuickSavedList`) 위 입력 → 찍기 창. 두 곳은 「자세히」로 처리방침에 간 뒤 **뒤로 오면 출발 화면만**(① history 등록 기록 목록 · ② books 지금 읽는 중 목록) **같은 모양**으로 열린다 — **패널 · 찍기 창을 다시 띄우지 않는다**(위 「돌아올 때 순서」 ② ③ 을 하지 않는다 · 이동 기록에 복원 정보를 남기지 않는다). 출발 화면의 스크롤 · 탭 · 선택은 앱 공통 규칙(화면을 다녀와도 유지 · quality-bar 3장)대로 돌아온다 |
+| 이유(결정) | 두 입구는 PRD 의 두 가지 길(책에서 시작 · 지금 읽는 중 빠른 입구) 밖의 부가 진입이고, 「자세히」는 처음 쓸 때(first-use) 한 번만 있는 줄이라 겪는 사람이 적다. 복원하려면 입구마다 겹침 화면 · 이동 기록 · 이동 시험이 더 필요하다(Occam). 쓰던 글을 잃지 않는 것이 목적이고 글은 아래 보관 칸에 남는다 |
+| 쓰던 글 | ① 입구 · ② 입구 **모두 책 쓰던 글 보관 칸**(memo-edit). ② 의 `QuickSavedList` 는 책 하나의 메모 목록(MemoFlow · variant feed)이라 그 위 입력도 책 쓰던 글 보관 칸에 글을 남긴다(빠른 담기 보관 칸이 아니다 · rv-267). 글은 그 칸에 남아 그 책의 메모 입력을 다시 열면 불러와진다(`quote-draft-loaded`) |
+| **보관 토스트 (조건)** | 출발 화면이 열린 순간 **한 번**, 그리고 **보관할 글이 있을 때만**(문장 칸 · 내 생각 중 하나라도 글이 있을 때 · memo-edit (2) 조건 — 위치만 바뀐 것은 글이 아니다). **두 입구 모두 같은 토스트 `memo-draft-kept-toast` 하나**(문구 키 `memo-edit.typing.draft-kept-toast` 「쓰던 글을 이 기기에 남겨 뒀어요」 · 같은 자리 · **단추 없음** — 이 토스트는 어디서 뜨든 한 가지 모양이고 단추 있는 변형 · 따로 이름은 없다). **「쓰던 글 이어 쓰기」 단추(`quote-quick-draft-kept-action`)를 달지 않는다** — 달면 빈 빠른 담기 창이 열려 단추 말이 거짓이 된다(`usability:정확성`). `quote-quick-draft-kept-toast`(단추 있음)는 **빠른 담기 흐름 안에서 빠른 담기 보관 칸에 글이 남을 때만** 쓰는 별개 토스트이고 이 두 입구에서는 쓰지 않는다 — 그래서 같은 이름이 흐름에 따라 두 모양이 되지 않는다(이름 → 모양이 하나로 정해진다). 토스트는 testid 이름으로만 부르고 「쓰던 메모 보관 토스트」 같은 다른 이름을 쓰지 않는다. **글이 없으면 토스트 없음.** 새 요소 · 새 문구를 만들지 않는다 |
+| 토스트 규칙 | 위치 · 시간 · 쌓임 · 우선순위는 1-6 · 0-2g 그대로(앱 안 토스트 문법을 재사용한다 — `law:제이콥의 법칙`). 토스트가 가리키는 곳 = 글이 실제로 남은 곳(① ② 모두 그 책의 쓰던 글 보관 칸)이라 어긋나지 않는다 |
+| 확인 | 겹침으로 캡처하지 않는다(토스트도 두 입구 모두 캡처 안 함). P4 가 `routes.json` 의 이동 시험으로 ① ② 각각 「출발 화면만 열림 · 패널 · 창 없음」 과 토스트 두 갈래(글 있음 → `memo-draft-kept-toast` 하나 · 단추 없음 · 글 없음 → 없음)를 확인하고 P5 가 같은 시나리오로 본다 |
+
+### 0-15b. 흐리게 읽힌 조각 (quote-pick · faint-collapsed · faint-expanded · faint-only · 겹침 faint-folded-with-selection · pc-261 ~ pc-263 · 근거 `usability:사용자 주도권` · `usability:오류회복성` · `law:선택적 주의` · `law:점진적 공개` · `law:근접의 법칙` · `law:힉스의 법칙` · `ui-detail:H` · `ui-detail:L` · `llm-inferred` 수치)
+
+> **quote-r5 (2026-12-22)**: 이 절의 임계값 6개 · 판정 표는 **실사진 5장 · 34줄 확인으로 그대로 둔다**(잘못 내림 0 · 못 내림 0 · G3 재승인 사유 아님). 달라진 것: 판정 순서에서 **흐림이 쪽 머리말 판정보다 먼저**(0-16a) · 흐린 조각은 문장으로 나누지 않는다 · 묶음 순서는 본문 → 쪽 머리말 → 흐린 조각(0-16e) · ⑤ 의 「읽은 줄 전체 고르기 / 해제」는 이름이 「읽은 글 전체」이고 **본문 문장 행만** 대상이다.
+
+**서버가 주는 것**: `quote-ocr` 가 줄마다 `confidence`(0 ~ 1 · 소수 둘째 자리 · Vision 문단 확신도 · 없으면 1)를 준다. **판정은 앱이 한다**(서버는 거르지 않는다 — 임계값을 고쳐도 서버 배포가 필요 없게). 줄 순서(`l1 · l2 …`)는 **읽은 순서(위 → 아래)** 그대로이고 앱이 다시 정렬하지 않는다.
+
+**① 흐린 줄 판정 — 위에서부터 처음 맞는 한 줄로 정한다 (줄마다 · 한 곳의 상수로 둔다)**
+
+글자 수 `n` = 공백을 뺀 뒤 **글자(`\p{L}`)와 숫자(`\p{N}`)** 의 개수(한글 완성형 한 자 = 1 · 영문 한 자 = 1 · 숫자 한 자 = 1). 기호 · 부호(`$ — … · ※`)는 세지 않는다. `c` = 확신도(없으면 1).
+
+| 순서 | 조건 | 판정 | 이유 · 예 |
+|---|---|---|---|
+| ① | `n = 0` (기호 · 부호만) | **흐림** (확신도 무관) | 글이 아님 — 「$」 · 「—」 |
+| ② | `n = 1` 이고 숫자가 아님 | **흐림** (확신도 무관) | 한 글자 낱자는 잡음일 때가 대부분 — 「G」 · 「A」 |
+| ③ | 글자가 **모두 숫자**이고 `n ≤ 3` | `c < 0.60` 이면 흐림 · 아니면 **보통** | **쪽수 · 장 번호는 정상 줄이다** — 「02」 · 「3」 · 「128」은 확신도만 보고 짧다는 이유로 내리지 않는다 |
+| ④ | `n ≤ 2` (글자 포함) | `c < 0.90` 이면 흐림 | 아주 짧은 줄은 높은 확신도만 인정 — 「AN」 · 「En」 |
+| ⑤ | `3 ≤ n ≤ 6` | `c < 0.75` 이면 흐림 | 짧은 줄은 한 단계 엄격 — 「거기는 별」 · 「En Of」 |
+| ⑥ | `n ≥ 7` | `c < 0.60` 이면 흐림 | 긴 줄은 확신도가 낮을 때만 — 「vas is se pa」 |
+
+- 비교는 `<`(미만) · 확신도는 서버가 둔 둘째 자리 값 그대로(앱이 다시 반올림하지 않는다). 상수 이름은 구현이 정하되 **한 곳에 모아** 임계값만 바꾸면 되게 한다(P4 가 `QUOTE_FAINT` 같은 한 객체로 · 값 6개: `0.60` · `0.90` · `0.75` · `0.60` · 숫자 길이 3 · 짧음 경계 2 · 6).
+- 확신도가 오지 않으면(`c = 1`) ①② 만 작동한다 — 짧은 줄의 확신도 근거가 없을 때 정상 줄을 숨기는 쪽으로 틀리지 않기 위해서다. 숫자만 줄 · 영문 줄은 쓰는 말과 무관하게 같은 표를 쓴다(영문 책 · 외국어 문장을 틀린 값으로 거르지 않게 언어 분기를 두지 않는다 `law:오컴의 면도날`).
+- **실제 사례 대조 (웹캠 두 쪽 · 시험 결과 예측 `llm-inferred`)**: 「02」 → ③ 보통(`c ≥ 0.60` 일 때) · 「정량 데이터를 정제해보자」 → ⑥ 보통 · 「$」 → ① 흐림 · 「G」 → ② 흐림 · 「AN」 → ④ 흐림(`c < 0.90`) · 「En Of」(n=4) → ⑤ 흐림(`c < 0.75`) · 「거기는 별」(n=4) → ⑤ 흐림(`c < 0.75`) · 「vas is se pa」(n=9) → ⑥ 흐림(`c < 0.60`). **마지막 셋은 실제 확신도 값이 없어 수치 확인이 필요하다** — P4 가 같은 사진으로 줄마다 `confidence` 를 기록해(서버 로그 또는 개발 모드 한 줄) 위 판정 결과를 `design/04-build/evidence/` 에 남기고, 어긋나면 상수만 고친다. 임계값이 느슨해 엉터리가 보통 줄에 남아도 사용자가 거를 수 있고(0-14h ③), 엄격해 진짜 문장이 묶음으로 가도 펼치면 고를 수 있다 — **어느 쪽이 틀려도 잃는 것이 없다**.
+- 흐린 줄이 0개면 묶음 · 머리 · 안내가 모두 없다(기존 default · selected 그대로). 보통 줄이 0개 · 흐린 줄이 1개 이상이면 `faint-only`(아래 ⑥).
+
+**② 묶음 `QuoteFaintGroup` (Custom) — 위치 · 머리**
+
+| 항목 | 값 |
+|---|---|
+| 위치 | 보통 줄 목록 **맨 아래**(같은 스크롤 영역 · 상태 줄 · 넣기 막대 위). 보통 줄 목록과 사이: 위 `--seed-dimension-x6` + 머리 위 1px `--seed-color-stroke-neutral-muted`(`law:근접의 법칙` — 「읽은 줄」과 갈라 보임 · 줄 사이 틈이 없는 보통 줄 면과 구분) |
+| 머리 | **한 단추 전폭**(`button` · `aria-expanded` · `aria-controls` = 행 영역) · 높이 ≥ `--seed-dimension-x12`(48) · 안 여백 좌우 `--seed-dimension-x4`(기준선) · 왼쪽 글 「흐리게 읽힌 조각 n개」 `--seed-font-size-t4` `--seed-font-weight-medium` `--seed-color-fg-neutral-muted`(`faint-title`) · 오른쪽 끝 고른 개수(접힌 때만 · 아래) → 아래쪽 화살표 글리프(`--seed-dimension-x5` · 펼치면 `rotate(180deg)` · `svg` 에만 · `--seed-duration-d4` · `--seed-timing-function-easing`) · 눌림 `scale(0.98)` `--seed-duration-d1` → `d3` · 포커스 링 `--seed-color-stroke-focus-ring` · 이름 = `faint-expand-aria` / `faint-collapse-aria`(고른 조각이 있으면 `…-selected-aria`) |
+| 고른 개수 `quote-faint-count` | **묶음이 접힌 채 고른 조각이 1개 이상일 때만** 머리 오른쪽에 SEED `Badge`(variant weak · tone neutral · size medium · 「고른 조각 n개」 `faint-count`)로 보인다 — 펼치면 행이 직접 보이므로 숨긴다(같은 사실을 두 번 보이지 않음). 0개면 없다. 이 배지가 **숨은 선택이 없게 하는 신호**다(`law:변화제시성`). 색만 아니라 글자 + 배지 면 |
+| 펼친 때의 안내 한 줄 | `faint-expanded` 에서만 머리 바로 아래 `faint-hint` 한 줄(`--seed-font-size-t3` `--seed-color-fg-neutral-muted` · 위 `--seed-dimension-x1` · 두 줄 이내 · 360 에서 두 줄 가능 · keep-all · 잘리지 않음) — `faint-only` 에는 없다(그 상태는 노트가 이유를 말함) |
+
+**③ 펼침 · 접힘 — 모션 · 상태 유지 · 포커스 (`law:점진적 공개` · `usability:오류회복성`)**
+
+| 항목 | 규칙 |
+|---|---|
+| 처음 | 늘 **접힌 채** 열린다(`faint-collapsed`). `faint-only` 만 펼친 채 열린다. 묶음 펼침 상태는 이 화면 안에서만 기억하고(다시 찍으면 접힘으로 처음) 저장하지 않는다 |
+| 펼침 | 행 영역이 나타난다 — 높이는 **즉시** 정해지고(높이를 애니메이션하지 않는다 · `transform` · `opacity` 만) 행이 위에서부터 계단으로 투명도 0 → 1 + 올라옴 `--seed-dimension-x1` · 행마다 `--seed-duration-d1` 씩 늦게(**6번째 행까지**) · 행 `--seed-duration-d5` · `--seed-timing-function-enter`. 머리가 목록 영역 아래쪽 절반에 있으면 머리가 위로 오도록 부드럽게 스크롤(`--seed-duration-d6` · `--seed-timing-function-easing` · `YearShelfAccordion` 과 같은 방식 · 포커스는 머리에 남음) |
+| 접힘 | 행 투명도 1 → 0 `--seed-duration-d4` · `--seed-timing-function-exit` 뒤 `hidden` — **행은 지우지 않고 가려만 둔다**(고른 상태 · 상태 줄 · 사진 띠 모두 그대로). `hidden` 인 행은 탭 순서 · 읽는 도구에서 빠진다. 접는 순간 포커스가 행 안에 있었으면 **머리 단추로** 옮긴다(포커스가 사라지지 않게) |
+| 접어도 선택 유지 (pc-263) | 접기 · 펼치기는 **보기만 바꾼다** — 고른 흐린 줄 · 「n줄 · m자 / 500」 · 넣기 활성 · 사진 띠가 하나도 바뀌지 않는다. 접힌 머리의 `quote-faint-count` 가 그 선택을 알린다 |
+| 움직임 줄이기 | 이동 · 계단 끄고 투명도만 `--seed-duration-d2` · 자동 스크롤은 즉시(`scroll-behavior: auto`) · 화살표 회전 끔(상태는 `aria-expanded` 와 글리프 모양 바꿈이 아니라 회전 없이 위쪽 화살표로 교체) |
+
+**④ 흐린 줄 모양 (색 · 대비 · 눌림)**
+
+| 항목 | 값 |
+|---|---|
+| 행 | **보통 줄 행과 같은 부품 · 같은 크기**(SEED `Checkbox` square neutral · Root 전체가 눌림 면 · 높이 ≥ `--seed-dimension-x12` · 안 여백 `--seed-dimension-x3` · 글 `--seed-font-size-t5` `--seed-line-height-t5` · keep-all) — **글자 크기 · 굵기를 줄이지 않는다**(줄바꿈이 달라지지 않고 누를 면이 작아지지 않음 · `law:피츠의 법칙`) |
+| 안 고른 흐린 줄 | 글 `--seed-color-fg-neutral-muted`. **`opacity` 로 흐리게 만들지 않는다**(글자 대비가 떨어져 4.5:1 을 못 지킨다 · quality-bar 1장) — 색 토큰만. 측정: 면(`--seed-color-bg-layer-default`) 위 글자 대비 **4.5:1 이상**(measure) · 못 지키면 글을 `--seed-color-fg-neutral` 로 올리고 「흐림」 신호는 묶음 머리 · 위치 · 안내 한 줄만 맡긴다(대비가 우선) |
+| 고른 흐린 줄 | 보통 줄의 고른 행과 같다 — 면 `--seed-color-bg-neutral-weak`(이어 고른 줄과 면 이어짐은 **같은 묶음 안**에서만 · 묶음 머리를 건너뛰어 이어지지 않는다) + 글 `--seed-color-fg-neutral` `--seed-font-weight-medium` + 체크 표시(0-14b). 고르면 muted 가 아니라 진한 글로 돌아온다(대비 확보 · 「이 줄을 담는다」가 분명) |
+| 구분 | 흐린 줄은 **색만으로 구분하지 않는다** — 묶음 머리 · 위쪽 선 · 간격 · 위치(아래)가 구분이고 스크린 리더는 `faint-line-aria`(「…, 흐리게 읽힌 조각」)를 읽는다 |
+| 사진 띠 | 고른 흐린 줄도 사진 띠에 같은 방식으로 표시(위치는 서버 좌표) |
+
+**⑤ 「읽은 줄 전체 고르기 / 해제」 범위 · 읽기 순서 · 넣기 (pc-261 · 코디네이터 확인 2026-12-21)**
+
+| 항목 | 규칙 |
+|---|---|
+| 자리 | 보통 줄 목록 **머리**(목록 위 오른쪽 · 0-14b 그대로)에 있고 묶음과 떨어져 있다(`law:근접의 법칙`). **묶음이 접혔든 펼쳤든 같은 자리 · 같은 범위** |
+| 「읽은 줄 전체 고르기」(`line-all`) | **보통 줄만** 모두 고른다. 흐린 조각은 **하나씩만** 고른다(잡음이 한꺼번에 문장 칸에 들어가지 않게) · 이미 고른 흐린 조각은 그대로 둔다 |
+| 「읽은 줄 전체 해제」(`line-none`) | 고른 것이 **보통 줄 전부**일 때 이 이름으로 바뀐다. **보통 줄만 해제하고 고른 흐린 조각은 풀지 않는다**(「전체 해제」라는 이름이어도 — 이름이 「읽은 줄」 범위를 말하고 흐린 조각은 따로 고른 것이므로 · `usability:예측가능성`). 고른 흐린 조각을 풀려면 그 줄을 다시 누르거나 접힌 머리의 개수를 보고 펼쳐 누른다. 해제 뒤 고른 흐린 조각이 있으면 접힌 머리의 개수 배지가 남아 알린다 |
+| 보통 줄이 0개 | 단추를 **두지 않는다**(`faint-only` 포함 — 누르면 아무 일도 없는 단추 방지) |
+| 이름 | 「읽은 줄 전체 고르기」 · 「읽은 줄 전체 해제」(content `line-all` · `line-none`) — 낭독은 고르기 쪽에 「흐리게 읽힌 조각은 빼요」가 붙는다 |
+| **읽기 순서** | 보통 줄 · 흐린 줄 **모두 위 → 아래**(서버 `l1 · l2 …` 순) — **묶음 안 줄도 같은 순서**. 문장 칸에 넣는 글은 **고른 줄을 원래 위치 순서로** 이어 붙인다(보통 줄 뒤에 흐린 줄을 몰아 붙이지 않는다 — 사진에서 읽은 흐름이 유지되게). 합산(「n줄 · m자 / 500」 · 500자 넘음 · 이어 붙이기 시트)은 보통 · 흐린을 구분하지 않고 하나로 센다 |
+| Shift + 누르기(넓은 화면) | 사이 줄 범위는 **원래 위치 순서에서 사이에 있는 줄**을 고르되 **접힌 묶음 안 줄은 건드리지 않는다**(보이지 않는 줄을 모르게 고르지 않음). 펼친 묶음 안에서는 안 줄끼리만 |
+
+**⑥ faint-only (보통 줄 0개 · 흐린 줄만 — pc-262)**
+
+| 항목 | 값 |
+|---|---|
+| 첫 화면 | 위쪽 바(뒤로 · 제목 · **「다시 찍기」 `quote-retake`**) · 사진 → **노트 `quote-faint-only-note`**(「잘 읽히지 않은 줄만 찾았어요 …[직접 입력]으로 적어 주세요」) → 줄 머리 자리의 **「직접 입력」 `quote-manual`**(ghost small · 오른쪽 · 눌림 영역 `--seed-dimension-x12` · `empty` 의 「직접 입력」과 같은 testid · 같은 단추) → **펼친 묶음** → 아래 고정 상태 줄 · 넣기 |
+| 노트 | 안내 상자(`quote-pick-guide`)를 **대신하는** SEED `Callout`(tone neutral · 두 줄 이내 · 0-14b 안내 상자와 같은 면 · 글 · 여백) — 위에 한 줄을 더 얹지 않는다(첫 화면 높이를 아껴 흐린 줄이 아래로 밀리지 않게). `guide` 키는 이 상태에서 쓰지 않는다 |
+| 없는 것 | 「읽은 줄 전체 고르기 / 해제」 없음(보통 줄이 없음) · `faint-hint` 없음(노트가 이유를 말함) · 보통 줄 목록 없음 · 묶음 머리 위 선 · 간격은 노트 아래 `--seed-dimension-x3` |
+| 첫 화면 안 보임 (측정) | **스크롤 0** 에서 `quote-retake` · `quote-manual` · 첫 흐린 줄(`quote-line-faint-first`)이 모두 창(화면) 안 · 크기 360×800 · 375×812 · 768 · 1024 창 · 눌림 영역 ≥ 44. 첫 흐린 줄이 안 들어오면 사진 높이를 줄이지 않고 노트를 두 줄로 두며 사진 `calc(var(--seed-dimension-x16) * 2)` 그대로(고르기 방식 유지) |
+| 접기 | 묶음은 접을 수 있다 — 접으면 노트 · 두 회복 단추 · 머리만 남는다(고른 개수는 배지로) |
+| 주 행동 | 줄 고르기(collection) 그대로. 「다시 찍기」 · 「직접 입력」은 보조 글자 단추 — 이 화면에 브랜드 초록은 아래 「넣기」 하나뿐 |
+
+**⑦ 겹침 `faint-folded-with-selection`**: `faint-expanded` 에서 흐린 줄 하나(`quote-line-faint-first`)를 고르고 묶음을 다시 접은 모양 — 접힌 머리에 `quote-faint-count` 가 보이고 상태 줄 「1줄 · m자」 · 넣기 활성이 그대로여야 한다(content 는 `faint-expanded` 키를 쓴다).
+
+### 0-15c. 처리방침 5항 도착 (legal.privacy-anchor · rv-253 · rv-255 · 근거 `usability:연결성` · `usability:학습성` · `usability:정확성` · `ui-detail:C` · `ui-detail:G`)
+
+**상태**: 주소 `/legal?state=privacy-anchor&tab=privacy#privacy-5`(상태 주소 + 앵커) · 「자세히」(`quote-privacy-link`)로 온 도착도 같은 모양. 앵커 없이 열면(설정 · 온보딩 · 로그인) 기존 default 로 맨 위에서 열린다. 부품 · 간격은 1-11 그대로이고 **도착 규칙만** 더한다.
+
+| 항목 | 값 |
+|---|---|
+| 탭 | 「개인정보 처리방침」 탭이 선택(`aria-selected="true"` · 약관 패널 `hidden`) — 첫 그림부터 그렇다(약관이 먼저 그려졌다 바뀌지 않는다) |
+| 스크롤 | 5항(`privacy-5`)이 **첫 그림 때 이미 그 자리**에 있다 — 도착 스크롤은 모션 없이(`scroll-behavior: auto` · 화면 전환이므로 화면 안에서 미끄러지지 않는다) |
+| 가림 없음 | 5항 제목 위쪽에 `scroll-margin-top: calc(var(--seed-dimension-x14) + var(--seed-dimension-x4))`(고정 머리 56 + 여백 16 · 이미 `.legal__section` 에 있는 값 그대로 — 탭 줄이 머리 안에 포함됨 · 줄이 두 겹이 되면 값을 늘려야 하므로 measure 로 확인) |
+| 포커스 | 포커스가 5항 **제목**(`privacy-5` · `tabindex="-1"`)으로 간다 — 스크롤은 이미 끝났으므로 `focus({ preventScroll: true })` 로 두 번 움직이지 않는다 · 제목은 누르는 면이 아니므로 포커스 링을 그리지 않는다(`outline: none` — 프로그램으로 준 포커스 한정) · 읽는 도구가 「5. 외부 제공」을 읽는다 |
+| 5항 본문 | 제목 아래 본문에 설문 · 문장 사진 안내 문장(`privacy-5-survey-body`)이 같은 문단으로 이어진다(1-11) |
+| 도착 뒤 뒤로 | 768 이상 · 찍기 창에서 온 경우 0-15a 「자세히 왕복 복원」 · 모바일은 찍기 화면(스택) |
+
+**측정 기준 (rv-253 · P5 `measure` · 크기 360 · 375 · 768 · 1024 · 상태 `legal.privacy-anchor` 와 `quote-capture.first-use` 의 겹침 `privacy-5-arrival` 두 입구 모두)**:
+
+1. `legal-tab-privacy` 의 `aria-selected` 가 `true`.
+2. **제목이 보인다**: `privacy-5` rect 가 스크롤 영역 안 — `top ≥ 고정 머리 아래 선 + --seed-dimension-x4(16)` 이고 `bottom ≤ 화면 아래`(하단 고정 요소가 있으면 그 위).
+3. **머리에 가려지지 않는다**: 제목 rect 와 고정 머리(상단 바 · 탭 줄) rect 가 **겹치지 않는다** · 제목 상단 위 여백(= 제목 top − 머리 bottom) ≥ 16 · `elementFromPoint`(제목 가운데)가 제목 자신.
+4. **본문 첫 줄도 첫 화면 안**: 5항 본문 첫 줄 하단 ≤ 화면 아래(하단 고정 요소 위) — 제목만 걸리고 내용이 아래로 빠지지 않는다. 문서 끝이 짧아 제목이 머리 아래까지 올라올 수 없는 경우만 제외하되(측정이 알림) 그때도 2 · 3 은 지킨다.
+5. **포커스**: `document.activeElement` = `privacy-5`(제목) · `scrollTop` 이 포커스 이동 전후로 같다(두 번 움직이지 않음).
+6. **앵커 없이 열면 맨 위**(`scrollTop = 0` · 탭은 기본 탭) — 5항이 따라오지 않는다.
+
+### 0-15d. 촬영 안내 문구가 두 줄일 때 (quote-capture-guide · file-area-hint · quote-privacy-note · pc-258 · 근거 `ui-detail:G` · `ui-detail:H` · `law:선택적 주의` · `usability:가시성` · `quality-bar` 3장)
+
+새 문구(ux-writer · 2026-12-21): 모바일 `guide` 「담고 싶은 문단을 가까이, 화면에 가득 차게 찍어 주세요」 · 768 이상 파일 영역 `file-area-hint` 「담고 싶은 문단이 크고 또렷하게 보이는 사진을 골라 주세요」(카메라 없음 창에는 `guide` · 틀 없음). 360 · 창 안에서 **두 줄이 된다**고 가정하고 모양을 정한다.
+
+| 항목 | 값 |
+|---|---|
+| 줄 수 | `quote-capture-guide`(모바일 · 틀 아래) · `file-area-hint`(768 이상 · 카메라 없음 창) 모두 **최대 2줄** · 잘리거나 말줄임 없이 전부 보인다(`line-clamp` · `text-overflow` · 고정 `height` · `overflow: hidden` 을 쓰지 않는다) |
+| 글자 · 줄 간격 | `--seed-font-size-t4` `--seed-font-weight-medium` · 줄 높이 `--seed-line-height-t4` · **줄 사이 추가 간격 없음**(줄 높이만) · 가운데 정렬 · `word-break: keep-all` · `text-wrap: balance`(두 줄이 비슷한 길이로 나뉘어 마지막 줄에 한 글자만 남지 않음 · `ui-detail:G`) · 모바일 글자 색 `--seed-color-palette-static-white`(대비 4.5:1 이상 · 틀 밖 어두운 면 위) · 파일 영역은 `--seed-color-fg-neutral` |
+| 안내 ↔ 외부 전송 줄 | `guide` 와 `quote-privacy-note`(first-use 둘째 줄 · `--seed-font-size-t3` · 최대 2줄) 사이 `--seed-dimension-x2`(0-14a) · 파일 영역은 `quote-take` 단추 아래 `--seed-dimension-x4`(quote-r6 · 아래 「눌림 영역」 — 이웃 눌림과 틈 `--seed-dimension-x1`) 뒤 note |
+| **줄 수가 바뀌어도 움직이지 않는다** | 틀 아래 안내 블록(`guide` + 둘째 줄)은 **최악 줄 수(guide 2줄 + note 2줄)의 높이를 예약**해 틀 · 셔터 · 사진첩 · 직접 입력 위치가 줄 수에 따라 흔들리지 않게 한다(같은 화면 default ↔ first-use · 360 ↔ 375 에서 셔터 `top` 이 같다 `usability:예측가능성`). 예약 높이 = `2 × line-height-t4 + --seed-dimension-x2 + 2 × line-height-t3` |
+| 겹침 없음 (간격) | 틀 하단 ↔ 안내 상단 ≥ `--seed-dimension-x3` · 안내 블록 하단 ↔ 셔터 · 단추 상단 ≥ `--seed-dimension-x3` · 모바일 위쪽 바 · 틀 · 셔터 `rect` 와 안내 `rect` 가 겹치지 않는다. 틀 높이는 안내 줄 수에 따라 줄이지 않는다(틀이 줄면 찍는 범위가 변함) — 360×800 에서 맞지 않으면 틀 위 여백을 줄이는 쪽으로 푼다 |
+| 파일 영역 (768 이상 · 카메라 없음) | 창 안 `file-area-hint` 가 두 줄이어도 「사진 고르기」(`quote-take`)가 창 안 · 첫 화면 안(스크롤 0 · 1024×768 포함) · hint 와 단추 사이 `--seed-dimension-x3` |
+| 측정 (P5) | **quote-r5 개정: 외부 전송 줄은 문단 `quote-privacy-row` 로 잰다(아래 표 · rv-257)** — 대상: 360×800 · 375×812 모바일 `quote-capture-guide` · `quote-privacy-row`, 768 · 1024 창 `file-area-hint` · `quote-privacy-row`(first-use · 겹침 4개 모두 first-use 로 고정해 연다 · pc-259). 판정: ⓐ `scrollHeight ≤ clientHeight + 1`(잘림 없음) ⓑ 줄 수 = `round(rect.height / line-height)` ≤ 2 ⓒ 위 간격 표대로 rect 간 거리 ⓓ 같은 폭에서 default ↔ first-use 셔터 `top` 차 ≤ 1 ⓔ 없는 요소(카메라 없음 창의 `quote-capture-guide`)는 재지 않는다 |
+
+**외부 전송 줄 문단 `quote-privacy-row` · 링크 앞 간격 (quote-r5 · rv-257 · `ui-detail:G` · `ui-detail:B` · `law:근접의 법칙` · `law:피츠의 법칙`)**
+
+| 항목 | 값 |
+|---|---|
+| 구조 | 외부 전송 줄은 문단 `p.qf-privacy` **하나**이고 그 문단에 testid **`quote-privacy-row`**(문단 전체 — 글 span + 「자세히」 링크를 모두 담음)를 단다. `quote-privacy-note` 는 **글 span 만**(이름 그대로) · `quote-privacy-link` 는 링크 그대로 — 링크는 문단 안 글 span 바로 옆 같은 줄 흐름에 둔다(문단을 둘로 나누지 않는다) |
+| 줄 수 측정 대상 | 「두 줄 이내 · 잘림 없음」은 글 span 이 아니라 **`quote-privacy-row` 높이**로 잰다 — 링크가 셋째 줄로 넘어가도 잡힌다. 판정: ⓐ `scrollHeight ≤ clientHeight + 1` ⓑ 줄 수 = `round(rect.height / line-height)` ≤ 2 (`--seed-line-height-t3` · 링크 눌림 확장은 줄 높이에 넣지 않는다 — 아래 확장은 보이지 않는 면) ⓒ 링크의 글줄이 문단 안(둘째 줄 끝 · 글 span 과 같은 흐름)에 있다 |
+| **링크 앞 간격** | 「않아요」(글 span 끝)와 「자세히」(링크 글 시작) 사이 = **낱말 사이 간격**(일반 띄어쓰기 한 칸) — 링크 버튼의 **안 좌우 여백은 0**이고 앞 `margin-inline-start` 도 없다(버튼 안 여백이 낱말 간격보다 넓으면 링크가 떨어진 단추처럼 보인다). 측정: 글 span 마지막 글자 오른쪽 ↔ 링크 글 왼쪽 ≤ `--seed-dimension-x2`(8) |
+| 눌림 영역 (quote-r6 · rv-262 · 위쪽으로만 · `::after` · 이웃과 틈) | 보이는 글은 그대로 두고 **눌림만 넓힌다**(0-6e): 링크에 `::after`(보이지 않음 · `position: absolute`) — **위쪽으로만** 넓히고(`inset-block-start: calc(var(--seed-line-height-t3) - var(--seed-dimension-x12))` · 아래 끝 0 — 문단 아래는 창 안 여백이라 더 넓히지 않는다) 좌우로 각 `--seed-dimension-x2` 확장(글 span 위로 겹쳐도 글 span 은 누르는 면이 아니므로 문제 없다). **이웃 단추와의 최소 틈 `--seed-dimension-x1`(4)**: 넓힌 면의 위 끝 ↔ 바로 위 이웃 눌림 면(768 이상 = 「사진 고르기」 `quote-take`)의 아래 끝 사이가 ≥ 4 이고 두 면은 겹치지 않는다. **고른 방법 = 위 간격을 넓힌다**(위 넓힘을 줄이면 눌림이 44 밑으로 내려가므로 넓힘은 그대로 48 로 둔다): 768 이상에서 `quote-take` 아래 ↔ `quote-privacy-row` 위 간격을 **`--seed-dimension-x3`(12) → `--seed-dimension-x4`(16)** 로 한다(링크가 문단 둘째 줄이라 위 넓힘 = 48 − 18 = 30 · 넓힌 면의 위 끝은 문단 위 끝보다 30 − 18 = 12 위 · 단추 아래 끝은 16 위 → 틈 16 − 12 = 4. 이전 값 12 는 틈 0 이었다). 이 간격은 `quote-take` 아래라 단추 위치는 흔들리지 않고, 창 높이만 4 늘어난다(0-15a ⓖ · 1024×768 첫 화면 측정으로 확인). 파일 영역 · 768 이상 한정 — 모바일은 위 이웃이 눌림 면이 아니라 안내 글 span 이라 값 그대로. 눌림 rect 높이 ≥ 44 · 폭 ≥ 44 · 포커스 링 `--seed-color-stroke-focus-ring` 은 링크 글 둘레에 그린다. 측정: 768 · 1024 first-use 에서 링크 눌림 면 위 끝 − `quote-take` 아래 끝 ≥ 4 · 면 사이 겹침 0 · 눌림 높이 ≥ 44. 링크가 첫 줄에 오는 폭(위 간격으로 틈 4 를 못 지킴)이 측정되면 위 간격을 줄이지 말고 보고한다 |
+| 모양 | 글 `--seed-font-size-t3` · 링크는 같은 색 · 밑줄 · bold · 줄 정렬 가운데 · `text-wrap: balance` |
+| 측정 (rv-257 · rv-262) | 360×800 · 375×812 · 768 · 1024 모두: `quote-privacy-row` 줄 수 ≤ 2 · 링크 앞 간격 ≤ 8 · 링크 눌림 ≥ 44×44 · 같은 폭에서 default ↔ first-use 셔터 `top` 차 ≤ 1(위 예약 높이 그대로) · **768 · 1024 첫 사용 줄: 링크 눌림 면 위 끝 ↔ `quote-take` 아래 끝 ≥ 4(= `--seed-dimension-x1`) · 두 면 겹침 0** |
+
+### 0-15e. 이 라운드에 바뀐 것 · `/build` 가 고칠 것 · 사용자 확인
+
+- **바뀐 파일**: `design-rules.md`(0-15 신설 · 0-10k 쌓임 표에 `z: quote-window` 한 줄 · status draft) · `seed-map.json`(quote-pick `faint-collapsed` · `faint-expanded` · `faint-only` · legal `privacy-anchor` 추가 · quote-capture 안내 줄 규칙 갱신) · `custom-registry.json`(`QuoteFaintGroup` · `QuoteWindowLayer` 추가 · `QuoteCaptureFrame` · `QuotePhotoStrip` 사용처 갱신) · `visual-spec.json`(quote-pick · quote-capture · legal 새 결정). `content.json` 은 ux-writer 가 이미 썼다.
+- **`/build` 가 고칠 것**: ① 창 포털(`QuoteWindowLayer` · 0-15a) — 4곳 모두 같은 포털 · 쌓임 3 · `inert` · 포커스 복귀 · 어둡게 층 공유 ② 「자세히」 왕복 복원(방문 기록 항목에 복원 정보) ③ 흐린 줄 판정 한 곳의 상수 · `QuoteFaintGroup` · 읽은 순서 이어 붙이기 · 전체 고르기 범위 ④ legal 5항 도착(탭 · 포커스 · `scroll-margin`) ⑤ 안내 두 줄 모양 · 높이 예약 ⑥ measure(0-15a ⓐ~ⓗ · 0-15b 대비 · 첫 화면 · 0-15c 1~6 · 0-15d ⓐ~ⓔ) + 실제 사진으로 흐린 줄 판정 증거.
+- **사용자 확인이 필요한 결정**: ① 흐린 줄 임계값(`0.60` · `0.90` · `0.75` · `0.60` · 숫자 줄 길이 3)은 실제 확신도 값이 없는 **예측**이다 — P4 의 실사진 기록으로 확정 ② faint-only 에서 안내 상자 대신 노트를 둠(contract 의 「또는 대신」 선택) ③ 어둡게 층 누르기 = 뒤로(고른 줄이 있으면 확인 창) ④ 고른 흐린 줄이 muted 대신 진한 글로 돌아오는 것 ⑤ `QuoteFaintGroup` 을 SEED `Accordion` 대신 Custom 으로 둠(머리 오른쪽 고른 개수 배지 · 접어도 행을 지우지 않는 상태 유지 · 행 계단 모션을 담지 못함).
+
+## 0-16. 문장 단위 고르기 · 쪽 머리말 묶음 (2026-12-22 · 브랜치 quote-r5 · 규칙만 · `src/` · `src/preview/` 는 고치지 않음 · 시안 없음(2안 없음) · 방향 A 「조용한 줄 목록」 그대로 · G2 승인 2026-12-22T13:37 · 사전 점검 회차 88 PASS · pc-268 ~ pc-274 · screens.json quote-pick 「quote-r5」 문단 · quote-capture 「quote-r5 ①②」 · flows F9i 4 · 4a · F9j · rv-257 · rv-261 · **status draft** — 확정은 사용자)
+
+> 앞선 0-14 · 0-15 와 다르면 이 절이 우선한다. 값은 모두 SEED 토큰 이름이고 `/build` 가 그대로 구현한다. 수치 판정은 P5 `measure` 값으로만 한다. 문구는 `content.json` 키만 쓴다(`screens.quote-pick.*` 의 `para-*` · `cut-*` · `header-*` · `line-all` · `line-none` — ux-writer 가 이미 썼다). **「줄」과 「문장」**: 0-14b · 0-15b 에서 「줄」은 서버가 돌려준 한 덩어리(실제로는 문단 단위 — 실사진 5장 34조각 중 최대 351자)였다. 이 절부터 사용자가 고르는 행은 **문장**(또는 흐린 조각 · 쪽 머리말 조각 하나)이고, 서버 한 덩어리는 **항목**이라 부른다. 0-14b 의 행 모양(높이 · 안 여백 · 고른 행 면 · 체크 · 굵기)은 문장 행에 그대로 쓰고, 달라진 것만 아래에 적는다.
+
+**근거 (실사진 측정 · 2026-12-22 · retro.md 「흐린 줄 기준값 실사진 확인」)**: 사용자 휴대폰 사진 5장 · 34조각 — 문단 하나가 한 항목으로 오고(최대 351자) 쪽 머리말 · 쪽수 줄(「38 가상의 책 제목」 · 「1부_ 마을의 아침 49」)이 확신도가 높아 보통 줄에 섞였다. 한 문장만 담고 싶어도 문단 전체를 넣고 문장 칸에서 지워야 했다 — 나누는 복잡성은 사용자가 아니라 앱이 진다(`law:테슬러의 법칙`). 아래 예시 글은 모두 지어낸 것이고 실제 책 글이 아니다.
+
+### 0-16a. 판정 흐름 · 상수 한 곳 (`law:오컴의 면도날` · `usability:오류회복성` · `law:포스텔의 법칙`)
+
+항목 하나는 **위에서부터 처음 맞는 한 가지**로 정해진다(한 항목이 두 묶음에 들어가지 않는다).
+
+| 순서 | 판정 | 가는 곳 | 나누나 |
+|---|---|---|---|
+| ① | 흐림 — 0-15b ① 표(그대로) | 흐린 조각 묶음(맨 아래) | 나누지 않는다 — 항목 하나 = 행 하나(0-15b · 계약 1-b) |
+| ② | 쪽 머리말 · 쪽수 — 0-16e | 쪽 머리말 묶음(본문과 흐린 조각 사이) | 나누지 않는다 — 항목 하나 = 행 하나 |
+| ③ | 그 밖 = 본문 | 문단 묶음 · 문장 행(맨 위) | **나눈다** — 0-16b · 0-16d |
+
+- **흐린 판정이 머리말 판정보다 먼저다**(잘 안 읽힌 것이 우선 — 글이 틀렸을 수 있어 머리말로 믿지 않는다 · 계약 2).
+- **상수는 한 곳**에 모은다 — P4 는 판정 모듈 하나(이름은 구현이 정함)에 세 객체 `QUOTE_FAINT`(0-15b 값 그대로) · `QUOTE_SPLIT`(0-16b · 0-16d) · `QUOTE_HEADER`(0-16e)를 두고 세 판정 모두 그 모듈만 읽는다. 값 바꾸기는 이 모듈 한 곳이면 된다(서버 배포 · 화면 코드 수정 없음). 판정은 **앱이 기기에서** 한다 — 서버 · 사진 전송 계약은 그대로이고 글은 저장하지 않는다.
+- **읽은 순서**: 항목 순서(서버 `l1 · l2 …` 위 → 아래) × 항목 안 문장 순서. 고른 것을 문장 칸에 넣을 때는 **원래 위치 순서**로 공백 하나씩(「붙여 잇기」 자리만 예외 · 아래) 이어 붙인다 — 묶음 · 문단이 달라도 같다(흐린 조각 · 머리말 조각도 제 위치에 끼운다 · 0-15b ⑤). 문단 경계도 줄바꿈 없이 공백이다.
+- **무손실 원칙**: 나눈 문장 · 조각을 **모두** 골라 읽은 순서로 이으면 항목의 원문(연속 공백 · 줄바꿈을 공백 하나로 정리한 글)과 같다. 나누는 규칙이 틀려도 글을 잃지 않는다 — 어느 쪽이 틀려도 두 조각을 같이 고르면 된다.
+- **붙여 잇기 (quote-r6 · rv-266 · `usability:정확성` · `law:포스텔의 법칙`)**: 위 「공백 하나로 이음」의 **한 가지 예외** — **500자 나눔의 5번(공백도 쉼표도 없어 목표 위치에서 자른 것 · 0-16d)으로 생긴 조각끼리는 사이에 공백을 넣지 않고 그대로 붙여 잇는다.** 그 자름은 낱말 한가운데일 수 있어 공백을 끼우면 원문과 달라지기 때문이다. 규칙:
+  - **표지**: 5번으로 자른 조각에는 「붙여 잇기」 표지(내부 값 `joinNext` — 화면에 보이지 않는다 · 새 문구 · 요소 없음)를 **앞 조각에 단다**(뒤 조각과 붙는다는 뜻). 띄어쓰기(4번)에서 자른 조각은 표지가 없다 — 원래 공백이 있던 자리라 공백 하나가 원문과 같다. 쉼표 뒤(3번)는 **원문에서 쉼표 바로 뒤에 공백이 있었으면** 표지 없음, **공백 없이 글자가 이어졌으면**(예 「가,나」) 표지를 단다. 한 문장이 3번 · 4번 · 5번이 섞여 잘렸으면 이음마다 그 자리의 원문으로 따로 정한다(「자른 자리에 원문 공백이 없었다」 = 표지).
+  - **잇기**: 고른 조각을 읽은 순서로 이을 때 **바로 앞 조각이 `joinNext` 이고 뒤 조각이 같은 문장의 바로 다음 조각이면 공백 없이 붙인다.** 둘 중 하나만 골랐거나 사이에 다른 조각이 끼면(떨어진 둘) 일반 규칙대로 공백 하나. 문장 칸 넣기 · 상태 줄 m자 · 500 한도 판정 · 이어 붙이기 시트 · 단위 시험 **모두 같은 잇기 함수 하나**를 쓴다(셈과 결과가 어긋나지 않게).
+  - **무손실 식(고침)**: 나눈 조각을 **모두** 골라 위 잇기로 이으면 항목의 원문(공백 정리본)과 **글자까지** 같다(공백 하나로만 이은 결과와 같지 않아도 된다 — 5번 자름 자리는 붙여 잇는다). 0-16h ⓐ 가 이 식으로 잰다.
+- **상태 줄** 「n개 · m자 / 500」: n = 고른 문장 · 조각 개수(흐린 · 머리말 조각도 1개씩), m = 고른 것을 읽은 순서로 이은 글(보통 공백 하나로 · **「붙여 잇기」 자리는 공백 없이** — 위)의 글자 수(문장 칸에 들어갈 글자 수와 같다). 500 한도 · 넣기 비활성 · 이유 한 줄 · 자르지 않음은 0-14b 그대로.
+
+### 0-16b. 문장 나누기 기준 (`QUOTE_SPLIT` · 본문 항목에만 · 근거 `law:청킹` · `law:테슬러의 법칙` · `law:포스텔의 법칙` · `llm-inferred` 판단 규칙 — P4 가 지어낸 시험 글로 확인)
+
+글자 수 `n` 은 0-15b 와 같다(공백을 뺀 글자 · 숫자 개수). 항목 안 줄바꿈 · 연속 공백은 먼저 공백 하나로 정리하고 조각 앞뒤 공백은 지운다.
+
+| # | 규칙 | 예 (지어낸 글) |
+|---|---|---|
+| 1 | **끝 부호** = `.` `?` `!` `…` (전각 `。` `？` `！` 도 같게). `?!` · `!!` · `...`(마침표 셋 이상) · `……` 처럼 이어진 것은 **끝 부호 하나**로 본다 | 「바람이 불었다.」 · 「정말?!」 |
+| 2 | **나누는 자리** = 끝 부호 덩어리 + 뒤에 붙은 **닫는 부호**(아래 3)까지 앞 문장에 두고, 그 **뒤가 공백이거나 항목 끝**일 때만. 공백 없이 글자가 이어지면 나누지 않는다(`www.a.com` · `a.b`) | 「새벽 시장은 아직 졸고 있었다. 노인은 말없이 귤 상자를 옮겼다.」 → 문장 2개 |
+| 3 | **닫는 부호**(끝 부호 바로 뒤에 붙으면 앞 문장에 같이 둔다): `”` `’` `"` `」` `』` `)` `]` `》` `〉` `}` · **각주 표지** — 위첨자 숫자(`¹ ²`…) · `[3]` · `*` · `†` · 끝 부호 바로 뒤에 붙은 **숫자 1 ~ 2자리**(뒤가 공백일 때만) | 「바람이 불었다.2 아이는 돌아섰다.」 → 「바람이 불었다.2」 · 「아이는 돌아섰다.」 |
+| 4 | **숫자 사이 마침표는 끝 부호가 아니다** — `.` 의 앞 글자와 뒤 글자가 모두 숫자(`3.14` · `1.5배` · `2.6.1`). 숫자만으로 된 1 ~ 3자리 낱말 뒤 마침표(번호 · 목록 `2.`)도 나누지 않는다(4자리 이상은 연도라 문장 끝으로 본다) | 「온도는 3.14도였다. 그는 1.5배라고 했다.」 → 2개 · 「2. 두 번째 장면은 짧았다.」 → 1개 |
+| 5 | **영문 약어**: 마침표 앞 낱말이 영문 2자 이하(`J.` · `Mr.` · `Dr.` · `St.`)면 나누지 않는다 — 합치는 쪽이 안전한 쪽(0-16a 무손실) | 「J. K. 롤링의 책」 → 1개 |
+| 6 | **따옴표 안**(`“ ”` · `‘ ’` · `「 」` · `『 』` · 곧은 `"` 짝)에서는 끝 부호에서 나누지 않는다. 닫는 따옴표를 만난 뒤 **다음 글**이 — **여는 따옴표이거나 항목 끝**이면 거기서 나누고(따옴표 문장 하나로 끝), **서술(글자)**이면 그 서술이 끝나는 끝 부호까지 **한 문장**으로 잇는다. 곧은 `'` 는 아포스트로피와 구분할 수 없어 따옴표로 보지 않는다 | 「“오늘은 비가 올까요?” 아이가 물었다. 노인은 대답하지 않았다.」 → 2개(첫 문장 = 따옴표 + 서술) · 「“비가 와요.” “그래요?” 둘은 웃었다.」 → 「“비가 와요.”」 · 「“그래요?” 둘은 웃었다.」 |
+| 7 | **따옴표 짝이 안 맞으면**(열린 채 항목 끝 · 닫는 것만 있음 · 곧은 `"` 가 홀수 개) 그 항목은 **따옴표 규칙(6)을 끈다** — 끝 부호 · 닫는 부호 규칙만 쓴다. 쪽 경계 · 읽기 오류로 항목 전체가 한 문장이 되어 500자에 걸리는 것을 막는다 | — |
+| 8 | **말줄임표**(`…` · `...`)는 끝 부호 하나로 본다: 따옴표 밖이고 뒤가 공백 + 글이면 나눈다. **항목이 말줄임표로 시작하면**(앞 글 없음) 그 말줄임표에서는 나누지 않는다. 틀려도 두 조각을 같이 고르면 되므로(무손실) 말줄임표 앞뒤가 이어지는 문장이어도 잃는 것이 없다 | 「그는 한참 말이 없었다… 이윽고 입을 열었다.」 → 2개 |
+| 9 | **너무 짧은 조각은 붙인다**: 나눈 조각의 `n` 이 `minPiece` = **3** 미만이면 앞 조각에 붙인다(첫 조각이면 뒤 조각에 붙인다). 한 글자 대답 · 감탄이 따로 행이 되어 누르기 어려운 한 줄짜리 행이 되지 않게 | 「아! 네. 그랬다.」 → 1개(「아!」 · 「네.」 가 3 미만 → 붙음) · 「비가 왔다.」(n = 4) → 그대로 한 문장 |
+| 10 | 문장이 **하나뿐인 문단**(항목)은 묶음 머리 없이 **문장 행 하나**(요소를 늘리지 않는다 · 0-16c) | — |
+| 11 | 나눈 문장이 **500자를 넘으면** 0-16d 의 500자 나눔 | — |
+
+상수 `QUOTE_SPLIT`(값 · 모두 한 객체): 끝 부호 · 닫는 부호 · 각주 표지 문자 목록 · 번호 낱말 자릿수 `3` · 영문 약어 `2` · `minPiece` `3` · `maxLen` `500` · 쉼표 창 `0.25`(0-16d). 값은 `llm-inferred` — 실사진에서 어긋나면 상수 · 문자 목록만 고친다.
+
+**단독 숫자 항목**(예: 각주 「2」 · 쪽수 「128」 · 장 번호 「3」)은 0-15b ③ 대로 흐리지 않으면 정상 항목이다. **흐림 뒤 남은 항목의 첫 · 마지막 항목이면 쪽 머리말 묶음**(0-16e), **그렇지 않으면 본문 문장 행 하나**로 남는다(장 번호 보호 — retro 「각주 숫자 2 · 규칙 ③」과 같은 방침을 그대로 이어 간다).
+
+### 0-16c. 문단 묶음 · 문장 행 · 「이 문단 전체 고르기」 · 사진 띠 (계약 [1] · [1-a] · pc-268 · 근거 `law:청킹` · `law:근접의 법칙` · `law:공통 영역의 법칙` · `law:피츠의 법칙` · `usability:예측가능성` · `usability:사용자 주도권` · `ui-detail:C` · `ui-detail:D` · `ui-detail:G` · `ui-detail:L`)
+
+**형태**: 본문 목록은 문단(항목) 순서이고 문단마다 하나다. 문장이 **둘 이상**인 문단 = **문단 묶음**(`quote-para-first` · 이후 번호 · `role="group"` · 이름 `para-group-aria`) = 머리(단추) + 문장 행들. 문장이 **하나뿐**인 문단 = 머리 없는 문장 행 하나(`quote-para-*` 없음). 문장 행 `quote-line-first …` 의 번호는 **본문 문장 행을 읽은 순서로 센** 번호(문단 경계를 넘어 이어진다).
+
+| 항목 | 값 |
+|---|---|
+| 문단 사이 간격 | 문단(묶음 또는 한 행짜리 문단) 위 `margin-block-start: var(--seed-dimension-x4)` — **첫 문단은 없음**(목록 머리 ↔ 첫 행 `--seed-dimension-x1` 그대로 · visual-spec 0-14b). **문장 행 사이 틈은 없다**(0-14b — 눌림 면이 이어진다). 그래서 글과 글 사이는 문단 안 = 행 안 여백 위아래 `--seed-dimension-x3` × 2, 문단 사이는 그만큼 + `--seed-dimension-x4` — **문단 사이가 문단 안보다 확실히 넓다**(한 행짜리 문단끼리도 같다) |
+| 묶음 머리 (`quote-para-toggle-first …`) — quote-r6 · rv-264 개정 | SEED `ActionButton` ghost small(「읽은 글 전체 고르기」 `quote-line-all` 과 같은 부품 · 같은 눌림 · 포커스) — **글만 한 단계 약하게**: 글 `--seed-font-size-t3` `--seed-font-weight-medium` `--seed-color-fg-neutral-muted`(목록 머리 `quote-line-all` 은 `--seed-font-weight-bold` `--seed-color-fg-neutral` 그대로 — 범위가 넓은 명령이 더 진하다 · `law:유사의 법칙` · `ui-detail:A`). 면 위 글 대비 4.5:1 이상(measure) — 못 지키면 `--seed-color-fg-neutral` + `--seed-font-weight-medium` 로 올린다(굵기 차이는 남는다). **한 줄 높이 ≥ `--seed-dimension-x12`(48) · 폭 ≥ `--seed-dimension-x12`**(눌림은 그대로) · 머리 줄은 **오른쪽 정렬**이고 글 오른쪽 끝이 목록 머리의 「읽은 글 전체 고르기」 글 오른쪽 끝과 **같은 세로선**(±1) · 머리와 첫 문장 행 사이 틈 0 · 머리 줄 자체는 면이 없다(고른 면은 문장 행에만) |
+| **머리 글을 자기 문단 쪽으로 붙인다** (rv-264 ②) | 머리 줄 높이 48(눌림)은 그대로 두고 **보이는 글을 줄 아래쪽에 맞춘다**(`align-items: flex-end` · 글 아래 안 여백 `--seed-dimension-x1` · 위쪽 남는 몫은 눌림 면으로만 쓰이고 보이지 않는다). 그러면 글 ↔ 자기 첫 문장 행 글 거리 = `--seed-dimension-x1` + 행 위 안 여백 `--seed-dimension-x3` 뿐이고, 앞 문단 마지막 행 글 ↔ 머리 글 거리 = 행 아래 안 여백 `--seed-dimension-x3` + 문단 위 `--seed-dimension-x4` + 머리 줄의 위 몫(`--seed-dimension-x12` − 줄 높이 `--seed-line-height-t3` − `--seed-dimension-x1`)이라 **앞 문단과의 거리 > 자기 문단과의 거리**(측정 아래 ⓛ). 모양(글자 · 오른쪽 정렬 · 한 줄)은 그대로이고 모션 · 눌림 · 포커스 링은 단추 전체(48) 기준 |
+| **첫 문단이 묶음일 때 (목록 머리 바로 아래)** (rv-264 ①) | 목록 머리(「읽은 글 전체 고르기」 · 한 줄 48) 아래 첫 문단이 문단 묶음이면 첫 문단 머리 위에 `margin-block-start: var(--seed-dimension-x2)`(8)를 둔다 — 목록 머리 ↔ 첫 문단 머리 눌림 면 사이가 8 이상 떨어져 **같은 모양 단추 둘이 한 덩어리로 쌓이지 않는다**(눌림은 겹치지 않고 아래 단추 눌림 높이 48 그대로). 첫 문단이 한 행짜리(머리 없음)면 이 간격은 없다 — 목록 머리 ↔ 첫 행 `--seed-dimension-x1` 그대로. 첫 화면 안(ⓙ)이 안 맞으면 이 8 을 줄이지 말고 보고한다(사진 높이도 줄이지 않는다) |
+| 머리 글 바뀜 (pc-268) | 그 문단에 **안 고른 문장이 하나라도 있으면** `para-all`(「이 문단 전체 고르기」 — 누르면 나머지를 모두 고른다 · 이미 고른 것은 그대로) · **문단 안 문장이 모두 골라졌을 때만** `para-none`(「이 문단 전체 해제」 — 그 문단 문장을 모두 푼다). 문장 몇 개만 골라도 글은 「고르기」다. 읽어 주는 이름은 일부 고른 때 `para-all-partial-aria`(「n개 중 m개 골랐어요」). **「이어지는 글」 문장도 문단 전체에 든다**(빠지는 문장 없음). 글이 바뀔 때 폭이 달라져도 **오른쪽 정렬이라 왼쪽이 흔들리지 않는다** · 글 바뀜은 모션 없이 즉시 |
+| 문장 행 | 0-14b 줄 행 그대로 — SEED `Checkbox`(square · neutral) Root 전체가 눌림 면 · 행 높이 ≥ `--seed-dimension-x12` · 안 여백 위아래 `--seed-dimension-x3` · 좌우 `--seed-dimension-x2` · 체크 칸 ↔ 글 `--seed-dimension-x3` · 글 `--seed-font-size-t5` `--seed-line-height-t5` · `word-break: keep-all` · `overflow-wrap: anywhere`(0-2i) · `text-wrap: pretty`(마지막 줄에 한 글자만 남지 않게 · `ui-detail:G`). **글을 자르지 않는다** — 말줄임 · 줄 수 제한 · 접기 없음(고르는 근거가 글이다). 높이 = 내용(긴 문장은 여러 줄) |
+| **들여쓰지 않는다** | 묶음 안 문장 행도 문단 밖 행과 **같은 왼쪽 기준선**(체크 칸 왼쪽 = 기준선 `--seed-dimension-x4`) — 들여쓰면 글 열이 좁아져 360 에서 줄바꿈이 늘고(`ui-detail:G`) 한 화면에 기준선이 둘이 된다(quality-bar 1장 「정렬」). 문단 소속은 **머리 · 문단 간격 · 이어지는 고른 면**으로 보인다 |
+| 고른 행 면 | 0-14b 그대로(면 `--seed-color-bg-neutral-weak` · 글 `--seed-font-weight-medium` · 체크 · 색만으로 구분하지 않음). **면이 이어지는 것은 같은 문단 안**에서만 — 문단 사이 간격(`--seed-dimension-x4`) 때문에 다른 문단의 면과는 붙지 않는다. 연속 고른 구간의 첫 행 위 · 끝 행 아래만 모서리 `--seed-radius-r3` · 기준선 밖 `--seed-dimension-x2` 번짐(0-14b). 문단 전체를 고르면 머리 아래에 **둥근 면 한 덩어리**가 된다 |
+| 눌림 · 키보드 | 문장 행 · 머리 단추 모두 눌림 영역 ≥ 44(`--seed-dimension-x12`) — 행 사이 · 머리 ↔ 행 사이에 **눌림이 겹치지 않는다**(머리 줄 높이가 곧 눌림 높이). 탭 순서 = 읽은 순서(머리 → 그 문단 문장 행들 → 다음 문단). 포커스 링 `--seed-color-stroke-focus-ring`(0-14b). Shift + 누르기 = 읽은 순서로 **문단 경계를 넘어** 사이 문장 모두(접힌 묶음 안 조각은 건드리지 않음 · 0-15b ⑤) |
+| 사진 띠 (`QuotePhotoStrip` 확장) | **띠 하나 = 문단 하나**(서버가 준 문단 위치 `box` — 문장별 띠는 약속하지 않는다). 그 문단에 **고른 문장이 1개 이상**이면 문단 위치에 띠. 진하기: **일부만 고름 `opacity` 0.08 · 문단 전체 고름 0.16**(`--seed-color-bg-neutral-inverted` · 전환 `--seed-duration-d4` · `--seed-timing-function-easing`) — 띠는 「어느 문단인가」를 알리는 **보조 신호**이고 무엇이 골라졌는지의 사실은 목록(체크 + 면 + 굵기)이 말한다. 흐린 조각 · 머리말 조각 = 항목 하나 = 띠 하나(0.16). 모바일 사진 위치 이동 = **읽은 순서로 첫 고른 문장이 속한 문단**의 띠가 보이게(`--seed-duration-d6` · easing · 0-14b) |
+| 첫 화면 (default) | 스크롤 0 에서 **첫 문단 머리(있으면) + 첫 문장 행 하나가 온전히** 보이고 아래 상태 줄 · 넣기가 가리지 않는다 — 360×800 · 375×812 · 768 · 1024 창(측정). 안 들어오면 사진 높이 `calc(var(--seed-dimension-x16) * 2)` 를 줄이지 않고 **보고**한다(사용자 확인) |
+
+### 0-16d. 「이어지는 글」 표시 · 500자 나눔 자리 (`quote-cut-mark-first …` · 계약 [1-a] · [1-c] · pc-269 · pc-273 · 사전 점검 회차 88 메모 · 근거 `law:멘탈 모델` · `usability:사용자 주도권` · `usability:오류회복성` · `law:포스텔의 법칙`)
+
+**표시를 다는 행 — 「뒤에 이어지는 글이 있는가」 하나로 정한다**:
+
+| 경우 | 표시 |
+|---|---|
+| (a) **끝 부호로 끝나지 않은 문단의 마지막 문장**(쪽 끝에서 잘린 조각 · 앞 쪽에서 이어진 「…하고,」만 남은 문단 · 문장 하나뿐인 문단도 포함). 「끝 부호」 판정 = 0-16b 1 · 3(닫는 부호 · 각주 표지를 떼고 마지막 글자가 끝 부호인가) | 표시 |
+| (b) **500자 나눔으로 생긴 조각 중 마지막이 아닌 것 전부** — 두 조각이면 앞 조각 하나, **셋 이상이면 마지막 조각만 빼고 모두**(가운데 조각은 앞 조각이자 뒤쪽 조각이지만 뒤에 이어지는 조각이 있으므로 표시한다 · 회차 88 메모) | 표시 |
+| (c) 500자 나눔의 **마지막 조각** | 표시하지 않는다(문단 첫 조각 쪽과 같은 처리 · 사용자가 문장 칸에서 고친다) — **단 그 조각이 (a) 에 해당하면**(문단 마지막 + 끝 부호 없음) 표시한다 |
+| (d) 문장 끝 부호에서 나눈 그 밖의 문장 · 흐린 조각 · 머리말 조각 | 표시하지 않는다 |
+
+앞 문단의 이어지는 글과 다음 문단의 문장은 **앱이 이어 붙여 짐작하지 않는다**(틀린 글을 조용히 만들지 않음) — 사용자가 둘 다 골라 잇고 문장 칸에서 다듬는다.
+
+**표시 모양**: SEED `Badge`(variant **outline** · tone neutral · size medium — `weak` 는 고른 행 면 `--seed-color-bg-neutral-weak` 과 같아져 사라지므로 쓰지 않는다) · 글 `cut-mark` 「이어지는 글」(`--seed-font-size-t2` · Badge 기본). **위치 = 행의 글 열 안, 글 아래 새 줄**(글 오른쪽 끝에 붙이지 않는다 — 글 줄바꿈과 겹치지 않는다) · 위 간격 `--seed-dimension-x1`. 눌림은 행 전체에 포함되고 Badge 는 따로 누르는 면이 아니다(`pointer-events: none`). 색만으로 알리지 않는다(글자 + 테두리) · 읽어 주는 이름 `cut-line-aria` · `cut-line-selected-aria`(표시가 행 이름에 들어간다). 행 높이는 표시만큼 늘어난다.
+
+**500자 나눔 자리 (`QUOTE_SPLIT`)** — 문장 하나가 **500자(공백 포함 · 상태 줄 m자와 같은 글자 수)를 넘을 때만**. 실측 문단 최대 351자라 이 규칙이 일어나는 일은 드물다(P4 가 지어낸 긴 문장 시험 데이터로 확인 · 계약 pc-269).
+
+1. 조각 수 `k = ceil(L / 500)` (`L` = 문장 글자 수 · 520자면 `k` = 2).
+2. 자를 자리를 앞에서부터 하나씩 정한다. 목표 길이 `t` = 남은 길이 ÷ 남은 조각 수(조각이 **고르게** 나뉘게 — 500 + 20 같은 치우친 나눔을 피한다).
+3. 후보 = **쉼표 뒤**(`,` `、` `，` 뒤 · 쉼표는 앞 조각에 둔다) 중 ⓐ 앞 조각이 500자 이하이고 ⓑ 남은 글이 (남은 조각 수 − 1) × 500 이하가 되고 ⓒ 목표 `t` 에서 `t × 0.25`(쉼표 창) 안인 것 → **목표에 가장 가까운 쉼표**.
+4. 쉼표 후보가 없으면 **띄어쓰기**(ⓐ ⓑ 만 맞는 것 중 목표에 가장 가까운 공백 · 공백은 앞 조각 끝에 두지 않는다).
+5. 쉼표도 띄어쓰기도 없으면(공백 없는 긴 글) **목표 위치에서 자른다**(드문 최후 — 낱말 중간일 수 있고 표시가 붙는다). 이렇게 자른 조각은 **앞 조각에 「붙여 잇기」 표지 `joinNext`** 를 단다(0-16a — 다시 이을 때 공백 없이 붙인다).
+6. 조각 앞뒤 공백은 지운다. 나눈 조각을 읽은 순서로 이으면(0-16a 의 잇기 — 표지 자리는 붙여서) 원문과 같다(0-16a 무손실).
+
+나눈 조각은 같은 문단 안 인접 문장 행이다(행 번호는 이어진다). 한 문장이 나뉘어 문단이 두 행 이상이 되면 문단 묶음(머리 생김)이 된다. 나눈 뒤에도 고른 것의 합이 500자를 넘으면 `selected-too-long` 이 그대로 나오고 조각을 빼면 풀린다. 그래도 담을 만큼 나뉘지 않으면 위쪽 바 「다시 찍기」(`quote-retake`)로 돌아간다(계약 F9j 6).
+
+### 0-16e. 쪽 머리말 · 쪽수 묶음 · 두 접힌 묶음 (`QUOTE_HEADER` · `quote-header-group` · 계약 [2] · [2-a] · pc-270 · 근거 `law:멘탈 모델` · `law:선택적 주의` · `law:점진적 공개` · `law:근접의 법칙` · `usability:오류회복성` · `usability:사용자 주도권` · `llm-inferred` 수치)
+
+**판별 — 네 조건을 모두 만족할 때만(항목 하나 단위 · 흐린 판정 다음에 · 0-16a ②)**:
+
+| # | 조건 | 값 (`QUOTE_HEADER`) | 예 |
+|---|---|---|---|
+| ① | **읽힌 항목 중 첫 항목 또는 마지막 항목** — 흐림 판정(0-16a ②)에서 흐리지 않다고 남은 항목을 읽은 순서(= 서버가 준 위치 `box` 의 top 순 · 위 → 아래)로 세워 **맨 앞 1개 또는 맨 뒤 1개**. 첫 · 마지막 **둘 다** ②~④ 를 맞추면 둘 다 머리말. 항목이 1개뿐이면 그 항목이 첫이자 마지막이다. 사진 높이 비율 위치(`edge`)는 쓰지 않는다 — 가까이 찍으면 쪽 아랫부분이 사진 가운데에 오기 때문(실측: 머리말 top 0.912 · 0.581 · 0.642 · 0.669) | `position` = `firstOrLast`(흐리지 않은 항목의 읽은 순서 첫 · 마지막 각 1개). 위치(`box`)가 오지 않아 읽은 순서를 알 수 없으면 서버가 준 항목 순서(`l1 · l2 …`)를 쓴다 | 첫 항목 「38 가상의 책 제목」 · 마지막 항목 「49」 |
+| ② | **짧다** — `n`(공백 제외 글자 + 숫자 개수 · 0-15b)이 `maxChars` 이하 | `maxChars` = **24** | 「38 가상의 책 제목」 n = 8 · 「1부_ 마을의 아침 49」 n = 9 |
+| ③ | **숫자를 포함한다** — `\p{N}` 이 1개 이상(쪽수 단독 · 숫자 + 제목 · 제목 + 숫자) | `needDigit` = true | 「128」 · 「38 가상의 책 제목」 · 「마을의 아침 49」 |
+| ④ | **끝 부호로 끝나지 않는다** — 닫는 부호 · 각주 표지를 떼고 마지막 글자가 끝 부호(`. ? ! …`)가 아님(0-16b 1 · 3) | `noEndMark` = true | 「3시에 왔다.」 는 머리말이 아니다(본문에 남는다 — 진짜 문장을 잃지 않음) |
+
+- 본문 가운데 놓인 쪽수 · 장 번호 · 각주 숫자(「2」)는 첫 · 마지막 항목이 아니라 ① 에서 걸러져 **본문 행**으로 남는다(실측: 중간에 낀 각주 「2」 한 글자 · 확신도 0.98 은 본문으로 남음). 사진 첫 · 마지막 항목이어도 ② ~ ④ 에서 걸린다 — 긴 문단 · 숫자 없는 짧은 항목(「~적」 4자 · 목록 항목 10자) · 24자 초과 본문 문단(30자 · 숫자 포함)은 본문이다. 숫자 없는 쪽 머리(제목만)도 ③ 에서 걸려 본문이다 — 거르는 것은 사용자다(어느 쪽이 틀려도 잃는 것이 없다: 머리말이 본문에 남으면 사용자가 거르고 · 진짜 문장이 머리말로 가도 펼치면 고를 수 있다 `usability:오류회복성`).
+- **근거: 실측 4/4 · 오검출 0 (사진 5장 · 34항목 · 2026-12-22)** — 처음 기준(사진 위아래 끝 각 10%)은 머리말 4개 중 1개만 잡았다(머리말 top 0.912 · 0.581 · 0.642 · 0.669 · 글자 수 5~9자). 위 ① 로 바꾸니 4/4 를 잡고 본문 오검출은 0 이었다. `maxChars` 24 · 숫자 포함 · 끝 부호 없음은 그대로다. P4 는 같은 사진으로 항목마다 읽은 순서 · 첫/마지막 여부 · `n` · 판정을 `design/04-build/evidence/` 에 기록하고(0-15b ① 방식), 어긋나면 `QUOTE_HEADER` 값만 고친다. 사진 5장 · 글은 저장소 밖에 있다.
+- 머리말 항목은 문장으로 나누지 않는다(항목 하나 = 행 하나 · 표시 없음).
+
+**묶음 모양 · 동작**: 흐린 조각 묶음(0-15b ② ③ ④ ⑤)과 **같은 부품 구조 · 같은 모양 · 같은 동작**이다 — 접힌 채 열림(`header-collapsed`) · 머리 전폭 단추(`quote-header-toggle` · 높이 ≥ `--seed-dimension-x12` · `aria-expanded` · `aria-controls`) · 머리 글 `header-title`(「쪽 머리말 · 쪽수 n개」 · `--seed-font-size-t4` `--seed-font-weight-medium` `--seed-color-fg-neutral-muted`) · **접힌 채 고른 조각이 1개 이상일 때만** 머리 오른쪽 `quote-header-count`(SEED `Badge` weak neutral medium · `header-count`) · 접어도 행을 지우지 않고 가리기만(고른 조각 · 상태 줄 · 사진 띠 그대로 · pc-263 과 같은 규칙) · 접는 순간 포커스가 행 안이면 머리로 · 펼친 때의 `faint-hint` 같은 안내 줄은 **없다**. 행 `quote-line-header-first …` 은 문장 행과 같은 부품 · 같은 크기이고 글 색은 보통 줄과 같다(`--seed-color-fg-neutral` — 잘 읽힌 조각이므로 muted 로 낮추지 않는다 · 흐린 조각과의 차이는 묶음 · 이름이 말한다). 겹침 `header-folded-with-selection`: 머리말 조각 하나를 고르고 묶음을 다시 접은 모양(접힌 머리에 `quote-header-count` · 상태 줄 · 넣기 활성).
+
+**순서 · 간격**:
+
+| 항목 | 값 |
+|---|---|
+| 묶음 순서(위 → 아래) | **본문 → 쪽 머리말 · 쪽수 → 흐린 조각**. 몇 개가 있든 이 순서(없는 묶음은 건너뜀 · 묶음 안 읽은 순서는 항목 위 → 아래) |
+| 두 묶음 사이 (`groups-both`) | 각 묶음은 **자기 위**에 `--seed-dimension-x6` 간격 + 머리 위 1px `--seed-color-stroke-neutral-muted`(0-15b ② 그대로)를 갖는다 — 그래서 앞 묶음 끝(접힌 머리 아래 또는 펼친 마지막 행 아래) ↔ 뒤 묶음 머리 위 선 = `--seed-dimension-x6` 이고, 두 머리가 **두 번째 선 · 간격 때문에 한 덩어리로 붙어 보이지 않는다**(`law:근접의 법칙`). 둘 다 접힌 채 나란히 있다. 이름 · 아래 이유로 갈라 읽는다 |
+| 두 머리는 같은 모양 | 머리 글이 다르다(「쪽 머리말 · 쪽수 n개」 ↔ 「흐리게 읽힌 조각 n개」) — **뜻 구분은 글이 맡고 색 · 아이콘을 따로 두지 않는다**(Occam). 머리말 = 「잘 읽혔지만 본문이 아닌 것」 · 흐린 조각 = 「잘 안 읽힌 것」이라 같은 이름 · 같은 묶음으로 합치지 않는다(`law:멘탈 모델`) |
+| 본문이 없을 때 | 본문 문장이 0개면 「읽은 글 전체 고르기 / 해제」 `quote-line-all` 을 두지 않는다(0-15b ⑤ · 누르면 아무 일 없는 단추 방지). 이 단추의 범위 = **본문 문장 행만**(머리말 · 흐린 조각 묶음은 대상이 아니다 · 전체 해제도 본문만 풀고 고른 머리말 · 흐린 조각은 풀지 않는다) |
+| `header-only`(본문 · 흐린 조각 없음) | 머리말 묶음을 **펼친 채** 연다. 첫 화면: 위쪽 바(뒤로 · 제목 · `quote-retake`) · 사진 → 노트 `quote-header-only-note`(`header-only-note` · SEED `Callout` neutral · 안내 상자를 **대신함** · 두 줄 이내 · 0-14b 안내 상자와 같은 면 · 글 · 여백) → 줄 머리 자리 **`quote-manual`**(ghost small · 오른쪽 · 눌림 `--seed-dimension-x12` · `faint-only` 와 같은 부품) → 펼친 묶음 → 아래 고정 상태 줄 · 넣기. 스크롤 0 에서 `quote-retake` · `quote-manual` · 첫 머리말 조각이 모두 창 안(360×800 · 375×812 · 768 · 1024 · 눌림 ≥ 44) |
+| **본문 없음 + 흐린 조각 + 머리말 (faint-only · pc-270)** | 예외 없이 규칙 순서 — **머리말 묶음 접힘 → 흐린 조각 묶음 펼침**(위 → 아래). 안내 노트 `quote-faint-only-note` 는 「본문 글을 찾지 못했어요」 성격(문구는 ux-writer)이고, 머리말이 없을 때는 기존 「잘 읽히지 않은 줄만」 성격 그대로. 첫 화면 측정(0-15b ⑥)은 그대로이되 **접힌 머리말 머리(48 + 위 간격 · 선)만큼 아래로 밀린 첫 흐린 줄**이 360×800 에서도 창 안에 들어오는지 잰다. 안 들어오면 사진 높이를 줄이지 않고 노트를 두 줄로 두며(0-15b ⑥) 그래도 안 되면 보고한다 |
+
+**안내 노트 속 [UI 이름] 줄바꿈 (quote-r6 · rv-265)**: `quote-header-only-note` · `quote-faint-only-note` 의 「[직접 입력]」은 **한 덩어리로 줄바꿈**한다 — 규칙 본문은 0-2i 마지막 항목(렌더가 `[ … ]` 구간을 `white-space: nowrap` span 으로 감싼다 · 문구는 그대로). 768 창 `header-only` 노트가 첫 확인 대상이다.
+
+### 0-16f. 모션 (motion.md 를 SEED 토큰으로 · 반응 · 전환 · 연출 · 모두 `transform` · `opacity` 만)
+
+| 대상 | 모션 | 길이 · 곡선 |
+|---|---|---|
+| 쪽 머리말 묶음 펼침 · 접힘 | 0-15b ③ **그대로** — 행이 위에서부터 계단(행마다 `--seed-duration-d1` 씩 늦게 · 6번째 행까지 · 투명도 0 → 1 + `--seed-dimension-x1` 올라옴) · 접힘은 투명도 → `hidden` · 화살표 `rotate(180deg)`(svg 에만) · 눌림 `scale(0.98)`. **높이는 즉시 정해진다**(높이를 애니메이션하지 않음) — 위 묶음을 펼치면 아래 묶음(흐린 조각)은 **즉시 밀려 내려가고 그 머리가 움직이는 연출은 없다**(레이아웃 속성 애니메이션 금지 · 포커스는 눌린 머리에 남음) | 행 `--seed-duration-d5` · `--seed-timing-function-enter` · 접힘 `--seed-duration-d4` · `--seed-timing-function-exit` · 화살표 `--seed-duration-d4` · `--seed-timing-function-easing` · 눌림 `--seed-duration-d1` → `--seed-duration-d3` · `--seed-timing-function-pressed-scale` |
+| 「이 문단 전체 고르기」 | 누른 순간 머리 단추 눌림(SEED ghost 기본) → **안 고른 문장 행이 위에서 아래로 계단으로 고른 모양**이 된다: 면 · 체크 · 굵기가 행마다 `--seed-duration-d1` 씩 늦게 들어오되 **4번째 행까지만 늦추고 그 뒤 행은 4번째와 같이**(전체가 **0.3초 안**에 끝나게 · motion.md 「화면 안 UI 모션은 `--seed-duration-d6` 를 넘지 않는다」) · 체크 `scale(0.6 → 1)` · 면은 투명도 전환 · 사진 띠 0 → 0.16(이미 일부면 0.08 → 0.16) | 체크 `--seed-duration-d3` · `--seed-timing-function-enter-expressive` · 면 `--seed-duration-d3` · `--seed-timing-function-easing` · 띠 `--seed-duration-d4` · `--seed-timing-function-easing` |
+| 「이 문단 전체 해제」 | **계단 없이 모든 행이 동시에** 풀린다(되돌림이라 빠르게 · 체크 사라짐 + 면 투명도) · 띠 사라짐 | `--seed-duration-d3` · `--seed-timing-function-exit` · 띠 `--seed-duration-d4` · exit |
+| 문장 한 행 고르기 · 풀기 | 0-14g 그대로(체크 튀어나옴 · 면 전환 · 사진 띠 · 띠 진하기 0 ↔ 0.08 ↔ 0.16 은 위치 변화 없이 투명도만) | 0-14g |
+| 처음 열 때 행 등장 | 0-14g 그대로 — 계단 번호는 **문장 행을 읽은 순서로 센 번호**(8번째까지 `--seed-duration-d1` 씩). 묶음 머리는 **자기 문단 첫 문장 행과 같이** 들어온다. 「이어지는 글」 표시는 행과 같이 나타난다(따로 모션 없음) | `--seed-duration-d5` · `--seed-timing-function-enter` |
+| 머리 단추 글 바뀜(고르기 ↔ 해제) · 상태 줄 숫자 바뀜 | 글 · 숫자 교체는 모션 없이 즉시(레이아웃 흔들림 없음 · `tabular-nums`) | — |
+| 연출 | **더하지 않는다**(문장 고르기는 반복 작업 · motion.md 2) | — |
+| 움직임 줄이기 | 이동 · 계단 · 체크 크기 변화 · 화살표 회전 · 눌림 축소를 끄고 **투명도만** `--seed-duration-d2` · 자동 스크롤 즉시(`scroll-behavior: auto`) · 문단 전체 고르기 계단 없이 동시에 | motion.md 4 |
+| 캡처 · 상태 주소 | `?state=` 로 열면 등장 모션을 건너뛴 모션 끝난 상태 | 0-14g |
+
+### 0-16g. 복원하지 않는 입구와 보관 토스트 (0-15a 에 더함 · rv-261 · pc-271 · pc-274) · 외부 전송 줄 측정 대상 (0-15d 에 더함 · rv-257)
+
+이 두 가지는 **자리를 앞 절에 직접 적었다**: 「복원하지 않는 입구 2가지 · 보관 토스트 조건」은 0-15a 의 「자세히 왕복 복원」 바로 아래 표, 「외부 전송 줄 문단 `quote-privacy-row` · 링크 앞 간격」은 0-15d 의 표 아래 표다. 앞 절의 0-15a · 0-15d 문장과 다르면 그쪽의 새 줄이 우선한다.
+
+### 0-16h. 측정 기준 (P5 `measure` · 증거 `design/04-build/evidence/` · 크기 360×800 · 375×812 · 768 · 1024)
+
+| id | 대상 | 판정 |
+|---|---|---|
+| ⓐ | 문장 나누기(단위 시험 · 0-16b 의 지어낸 글 예 전부 + 따옴표 짝 안 맞는 글 + 500자 넘는 긴 문장 · **공백도 쉼표도 없는 500자 넘는 한 문장 포함**) | 예의 결과 개수 · 조각 글이 표와 같다 · **모든 조각을 0-16a 의 잇기 함수(보통 공백 하나 · 「붙여 잇기」 자리는 공백 없이)로 이으면 원문(공백 정리본)과 글자까지 같다**(무손실 · 시험도 같은 잇기 함수로 비교 · 5번 자름 조각 둘을 고르면 문장 칸 글에 공백이 끼지 않고 상태 줄 m자도 원문 글자 수와 같다) · 500자 나눔 조각은 모두 500자 이하 · 쉼표 → 띄어쓰기 → 자름 우선순위 |
+| ⓑ | 이어지는 글 표시 | 0-16d 표대로 — 끝 부호 없는 문단 마지막 문장 · 3조각 이상 나눔의 마지막 아닌 조각 모두에 `quote-cut-mark-*` 있음 · 마지막 조각 · 끝 부호가 있는 문장에는 없음 · Badge 글 대비 4.5:1 이상 · 행 눌림에 포함(Badge 의 `pointer-events: none`) |
+| ⓒ | 문단 간격 · 문장 행 틈 | 같은 문단 안 인접 문장 행 rect 사이 틈 = 0(±1) · 문단 사이 거리 ≥ `--seed-dimension-x4`(16) · **문단 사이 거리 > 문단 안 문장 행 사이 글 간격** |
+| ⓓ | 눌림 · 정렬 | 문장 행 · `quote-para-toggle-*` rect 높이 ≥ 44 · 폭 ≥ 44 · 서로 겹치지 않음 · 머리 단추 글 오른쪽 끝이 `quote-line-all` 글 오른쪽 끝과 ±1 · 묶음 안 문장 행의 왼쪽 기준선 = 문단 밖 행(들여쓰기 0) |
+| ⓔ | 고른 면 | 같은 문단 안 연속 고른 행의 면이 이어지고(틈 0) 서로 다른 문단의 면은 떨어져 있다 · 고른 ↔ 안 고른 글의 **줄 수가 같다**(굵기 변화로 줄바꿈 불변 — 0-14b 「고른 행」 규칙을 문장 행에도) |
+| ⓕ | 머리 글 바뀜 | 안 고른 문장이 하나라도 있으면 `para-all` · 모두 골랐을 때만 `para-none` · 누르면 각각 나머지 모두 고름 · 문단 모두 풂 · 「이어지는 글」 문장 포함 |
+| ⓖ | 사진 띠 | 띠 rect = 해당 문단 `box` 위치 ±1 · 고른 문장 있는 문단만 · 일부 0.08 · 전체 0.16(`opacity` 계산값) · 흐린 · 머리말 조각은 항목 하나 단위 |
+| ⓗ | 쪽 머리말 판정 | 실사진 5장 항목마다 위치 · 읽은 순서 · 첫/마지막 여부 · `n` · 숫자 포함 · 끝 부호 · 판정 결과를 표로 남긴다(0-15b 와 같은 증거 방식) · 「3시에 왔다.」 같은 끝 부호 문장은 머리말이 아님 · 본문 가운데 「2」는 본문 |
+| ⓘ | 묶음 순서 · 간격 (`groups-both` · `header-collapsed` · `faint-collapsed`) | 순서 본문 → 머리말 → 흐린 조각 · 두 머리 rect 사이 ≥ `--seed-dimension-x6`(24) + 위 선 1px · 두 머리 높이 ≥ 48 · 접힌 채 고른 개수 배지는 접힌 때만 · 접어도 상태 줄 · 넣기 · 띠가 안 바뀜 |
+| ⓙ | 첫 화면 | `default`: 첫 문단 머리 + 첫 문장 행이 온전히 창 안 · `header-only`: `quote-retake` · `quote-manual` · 첫 머리말 조각이 창 안 · `faint-only`(머리말과 함께): 첫 흐린 줄이 창 안(0-16e) · 눌림 ≥ 44 |
+| ⓚ | 모션 | 문단 전체 고르기가 0.3초(`--seed-duration-d6`) 안에 끝난다 · 해제는 동시 · 움직임 줄이기에서 이동 · 계단 없음 |
+| ⓛ (quote-r6 · rv-264) | 문단 머리 위계 · 붙임 | 첫 문단이 묶음인 상태(`long-result` · `selected-too-long` · `default`) × 360 · 375 · 768 · 1024: ① 문단 머리 글 계산값 `font-weight` 가 `quote-line-all` 보다 작고(medium < bold) 색이 `--seed-color-fg-neutral-muted`(또는 대비 폴백) · 글 대비 ≥ 4.5 ② `quote-line-all` 아래 끝 ↔ 첫 `quote-para-toggle-first` 위 끝 ≥ `--seed-dimension-x2`(8) ③ 눌림 rect 높이 ≥ 44 · 겹침 0 ④ **앞 문단 마지막 행 글 아래 ↔ 머리 글 위 거리 > 머리 글 아래 ↔ 자기 첫 문장 행 글 위 거리**(캡처 66 · 50 이던 것이 역전 — 증거 값 기록) ⑤ 머리 글 오른쪽 끝 = `quote-line-all` 글 오른쪽 끝 ±1 |
+| ⓜ (quote-r6 · rv-262) | 「자세히」 눌림 틈 | 768 · 1024 `quote-capture.first-use`: `quote-privacy-link` 눌림 면(`::after` 확장 포함 · rect 로 잴 수 없으면 `getBoundingClientRect` 에 확장 값을 더해 계산하고 값을 기록) 위 끝 − `quote-take` 아래 끝 ≥ 4(`--seed-dimension-x1`) · 겹침 0 · 눌림 높이 ≥ 44 · `quote-take` 아래 ↔ `quote-privacy-row` 위 = `--seed-dimension-x4`(16) |
+| ⓝ (quote-r6 · rv-265) | 안내 노트 [UI 이름] | 0-2i 마지막 항목의 확인 기준 — `header-only` · `faint-only`(둘 다 · 머리말 포함 문구도) × 360 · 375 · 768 · 1024: 각 `[ … ]` span 의 `getClientRects().length` = 1 · 넘침 0 |
+| ⓞ (quote-r6 · rv-266) | 붙여 잇기 | 0-16h ⓐ 의 500자 넘는 한 문장(공백 · 쉼표 없음): 5번 자름 조각 둘을 모두 골라 넣은 문장 칸 글 = 원문(공백 끼지 않음) · 상태 줄 m자 = 원문 글자 수 · 떨어진 둘만 고르면(사이 조각 빠짐) 일반 규칙의 공백 하나 |
+
+### 0-16i. 이 라운드에 바뀐 것 · `/build` 가 고칠 것 · 사용자 확인
+
+- **바뀐 파일**: `design-rules.md`(0-16 신설 · 0-15a 「복원하지 않는 입구 · 보관 토스트」 표 · 0-15d `quote-privacy-row` 표 · 0-14b · 0-15b 머리에 「줄 → 문장」 가리킴 · **status `confirmed` → `draft`**) · `seed-map.json`(quote-pick `header-collapsed` · `header-expanded` · `groups-both` · `header-only` 추가 · 본문 문장이 있는 상태에 문단 묶음 · 머리 단추 · 이어지는 글 요소 추가) · `custom-registry.json`(`QuoteParaGroup` · `QuoteHeaderGroup` 추가 · `QuotePhotoStrip` · `QuoteFaintGroup` 사용처 갱신) · `visual-spec.json`(quote-pick · quote-capture 새 결정) · `direction.md`(방향 A 그대로 한 줄). `content.json` 은 ux-writer 가 이미 썼다.
+- **`/build` 가 고칠 것**: ① 판정 모듈 한 곳(`QUOTE_FAINT` · `QUOTE_SPLIT` · `QUOTE_HEADER`) · 판정 순서(흐림 → 머리말 → 본문) ② 문장 나누기(0-16b) · 500자 나눔(0-16d) · 무손실 시험 ③ `QuoteParaGroup` · 문단 간격 · 머리 단추 글 바뀜 · 고른 면 문단 단위 · 이어지는 글 Badge ④ `QuoteHeaderGroup`(= `QuoteFaintGroup` 구조 재사용) · 묶음 순서 · 간격 · `header-only` · faint-only 순서(pc-270) ⑤ 사진 띠 문단 단위 · 진하기 두 단계 ⑥ 문단 전체 고르기 모션(4번째 행까지 계단) ⑦ 0-15a 복원하지 않는 입구 두 곳 · 토스트 조건 ⑧ `quote-privacy-row` 구조 · 링크 앞 간격(0-15d) ⑨ measure(0-16h ⓐ ~ ⓚ · 0-15d ⓐ ~ ⓔ 개정) + 실사진 머리말 판정 증거.
+- **사용자 확인이 필요한 결정**: ① 쪽 머리말 판별 — 위치는 「흐리지 않은 항목의 읽은 순서 첫 또는 마지막」(`edge` 0.10 은 폐기) · `maxChars` 24 · 숫자 포함 · 끝 부호 없음. 실사진 5장 34항목 실측 4/4 · 오검출 0 으로 정했다(2026-12-22) — P4 의 실사진 기록으로 다시 확인 ② 말줄임표 뒤에서 나눔(0-16b 8 — 틀려도 무손실) · 번호 낱말 3자리 · 영문 약어 2자 · `minPiece` 3 · 쉼표 창 0.25 — 모두 `llm-inferred` 판단 값 ③ 사진 띠를 문단 단위로 두고 일부 고름 0.08 · 전체 0.16 으로 구분(문장별 띠는 약속하지 않음 — 서버가 문단 위치만 준다) ④ 묶음 안 문장 행을 **들여쓰지 않음**(기준선 하나) ⑤ 「이어지는 글」 Badge 를 outline 으로 둠(`weak` 는 고른 면과 같아져 사라짐) ⑥ 500자 넘는 한 문장을 고르게(균형) 나눔(계약은 「쉼표 · 띄어쓰기 자리」만 정함 — 치우친 나눔 대신 목표 길이 방식).
+
+### 0-16j. quote-r6 작은 수정 (2026-12-22 · 브랜치 quote-r6 · 규칙만 · 2안 없음 · 새 화면 · 새 문구 없음 · rv-262 · 264 · 265 · 266 · **status confirmed → draft** — 확정은 사용자 `/approve G3`)
+
+| rv | 고친 곳 | 요약 | `/build` 가 고칠 것 |
+|---|---|---|---|
+| 262 | 0-15d 「눌림 영역」 · 「측정」 · 「안내 ↔ 외부 전송 줄」 | 눌림 넓힘 = 위쪽으로만 · `::after`(코드와 일치). **고른 방법 = 768 이상 `quote-take` 아래 간격 x3 → x4** 로 넓혀 이웃 눌림과 틈 ≥ `--seed-dimension-x1`(4) · 눌림 48 유지 | 파일 영역 note 위 간격 12 → 16 (768 · 1024) · 측정 ⓜ |
+| 264 | 0-16c 「묶음 머리」 · 「머리 글을 자기 문단 쪽으로」 · 「첫 문단이 묶음일 때」 | 문단 머리 글 한 단계 약하게(`font-weight-medium` · `fg-neutral-muted`) · 글을 줄 아래쪽에 붙임(눌림 48 그대로) · 첫 문단 머리 위 `--seed-dimension-x2` | 문단 머리 스타일 · 간격 · 측정 ⓛ |
+| 265 | 0-2i 마지막 항목 · 0-16e 한 줄 | 문구 속 `[ … ]` 구간 = 렌더에서 `white-space: nowrap` span(문구 그대로) | `renderUiNames` 한 함수 · 측정 ⓝ |
+| 266 | 0-16a 「붙여 잇기」 · 0-16d 5 · 6 · 0-16h ⓐ | 5번 자름 조각(원문에 공백 없던 자리)은 앞 조각에 `joinNext` 표지 · 잇기 함수 하나가 공백 없이 붙임 · 상태 줄 m자도 같은 함수 · 단위 시험도 같은 함수로 비교 | 판정 모듈 · 문장 칸 넣기 · 측정 ⓞ |
+| — | 0-15a 「쓰던 글」 · 「보관 토스트」 · 「토스트 규칙」 | 토스트를 testid 이름으로만 부르고 「쓰던 메모」 표현을 「쓰던 글 보관 칸」으로 통일(② 입구의 이름은 r7 에서 `memo-draft-kept-toast` 로 바로잡음 — 0-16k) | 없음(규칙 문구) |
+| — | 0-15d 「링크 앞 간격」 · 「모양」 | 지난 라운드 말(「지금 값 …」 · 「지금 그대로」 · 「값은 바꾸지 않는다」) 정리 | 없음 |
+| — | 1-14 C-1 | 부칙 `privacy-7` 본문 = `quoteEnabled` 켜짐이면 `privacy-7-body-with-quote`(3항과 같은 방식) | `LegalScreen` 본문 키 고르는 곳 한 줄 · 키는 ux-writer 가 이미 `content.json` 에 있음 |
+
+- **quote-r7 에서 위 「— / 0-15a」 줄을 바로잡았다**: 「토스트를 두 이름으로 부른다」는 ② 입구에 틀렸다(0-16k).
+- 사용자 확인: ① 0-15d 의 고른 방법(위 간격 넓힘)이 창 높이를 4 늘린다 — 1024×768 · 첫 화면 안에서 측정으로 확인(안 맞으면 값을 줄이지 말고 보고 — 다른 안인 「위 넓힘 축소」는 눌림이 44 밑으로 내려가 쓰지 않는다) ② 문단 머리 글이 muted 로 약해진다 — 대비가 4.5 를 못 지키면 폴백(`fg-neutral` + medium) 으로 둔다.
+
+### 0-16k. quote-r7 작은 수정 (2026-12-22 · 브랜치 quote-r7 · 규칙만 · 2안 없음 · 새 화면 · 새 문구 없음 · rv-267 · 268 · 269 · **status draft** — 확정은 사용자 `/approve G3`)
+
+| rv | 고친 곳 | 요약 | `/build` 가 고칠 것 |
+|---|---|---|---|
+| 267 | 0-15a 「쓰던 글」 · 「보관 토스트 (조건)」 · 「토스트 규칙」 · 「확인」 | 복원하지 않는 입구 ② 의 글은 **책 쓰던 글 보관 칸**에 남으므로 토스트도 ① 과 같은 `memo-draft-kept-toast`(문구 키 `memo-edit.typing.draft-kept-toast`). **단추 없음** — 「쓰던 글 이어 쓰기」 단추를 달면 빈 빠른 담기 창이 열려 거짓. 구분 방법: 이름 하나 = 모양 하나(`memo-draft-kept-toast` = 단추 없음 · `quote-quick-draft-kept-toast` = 단추 있음 · 빠른 담기 흐름 전용). 같은 이름의 변형 없음 | `useKeptReturnToast` 의 `"quick"` 갈래 → `memo-draft-kept-toast`(키 `memo-edit.typing.draft-kept-toast`) · 이동 시험 기대 이름 맞춤. 보이는 글자 변화 없음 |
+| 268 | (규칙에 같은 인용 없음) | 처리방침 5항 「줄 → 문장」은 ux-writer 몫 — 규칙 · seed-map · visual-spec 에 같은 문구 인용이 없어 고칠 곳 없음 | 없음 |
+| 269 | (규칙에 같은 키 없음) | `too-long-single-note` 키 · 「한 문장이 혼자 한도를 넘을 때」 상태 설명은 규칙 · seed-map · visual-spec · custom-registry 어디에도 없어 지울 곳 없음(`selected-too-long` 상태와 `too-long-note` 는 다른 것이라 그대로) | 없음 |
 
 ## 1. 레이아웃
 
@@ -2456,6 +2924,8 @@ SEED 아이콘 패키지가 설치돼 있지 않으므로(seed-inventory.md) 마
 - **자리**: 번호 항 「6. 이용자의 권리」 **다음 · 번호 없는 부칙(`privacy-7`) 앞**이다(번호 「7.」 = `privacy-event-title`). 구현은 `privacy-{1..6}` 반복 뒤에 `privacy-event` 항을 끼우고 `privacy-7`(부칙)을 마지막에 그린다(키 이름이 번호 규칙 밖이라 반복에 안 걸린다). 이용약관 탭에는 없다.
 - **줄 수(실측 · 16 / 24)**: 360 · 375 한 열에서 **9줄**(216) · 768 이상 열 576 에서 5줄(120) — 같은 탭의 「5. 외부 제공」과 같은 줄 수라 **가장 긴 항이 아니고** 새 줄바꿈 규칙이 필요 없다(`keep-all` · `text-wrap: pretty` 그대로 · 괄호 「(2026년 12월 31일)」 · 「(디스코드)」 안은 끊기지 않게 1-11 규칙).
 - **노출 기간**: 이벤트 시작 배포 때부터 **파기 완료일(2027-01-31)까지** 둔다. **날짜로 자동 숨기지 않는다** — 처리방침은 개정 절차(시행일 갱신)로 빼기 때문이다(screens.json legal 「그 뒤 처리방침 개정 때 뺀다」). `variant=event-ended` 에서도 그대로 보인다(종료 ≠ 파기 완료). 설정값 `purgeDate` 는 문구 일치 확인과 개정 시점 기준으로만 둔다(10절 51번 (d)).
+
+**C-1. 부칙(`privacy-7`) 본문 키 — 문장 수집 켜짐일 때 (quote-r6 · 처리방침 문장 수집 개정과 같은 방식 · `usability:정확성` · `writing:원칙8`)**: 부칙 본문은 **기능 켜짐(`quoteEnabled`)이면 `privacy-7-body-with-quote`**, 꺼짐이면 기존 `privacy-7-body` 를 쓴다 — 처리방침 「3. 카메라 사용」(`privacy-3-body` ↔ `privacy-3-body-with-quote`)이 이미 고르는 방식과 같다(시행일이 개정 사유와 함께 켜짐 때 바뀌므로 문서 전체가 한 상태로 맞는다). 제목(`privacy-7-title`) · 자리(이벤트 조항 뒤 마지막) · 모양 · 줄바꿈은 그대로이고 **새 요소 · 새 간격 없음**. 구현: `privacy-3` 의 본문 키 고르는 곳에 `privacy-7` 한 줄을 더한다(`doc === "privacy" && quoteEnabled && id === "privacy-7"` → `-with-quote`) — 키는 ux-writer 가 `content.json` 에 더하고(`screens.legal.default.privacy-7-body-with-quote`) 이 규칙은 키 이름만 정한다. 확인: `quoteEnabled` 켜짐 · 꺼짐 두 상태에서 부칙 본문이 각각 위 키의 글이고, 켜짐일 때 3항(카메라) · 부칙이 함께 `-with-quote` 글이다.
 
 **D. 새 그래픽 소스** — **요청 없음.** 안내는 글자뿐이다(아이콘은 누르는 요소로 읽히고, 이벤트 일러스트는 입력 화면 첫 줄에서 입력칸을 밀어 내린다). asset-registry 변경 없음.
 
@@ -3382,3 +3852,5 @@ SEED 아이콘 패키지가 설치돼 있지 않으므로(seed-inventory.md) 마
 58. **(새 · 2026-11-29 메모 피드 「메모가 많을 때」 라운드 · 0-8 · screens.json history.purpose [메모가 많을 때] · visual-spec `history` `uncataloged` 와 같은 항목)** 사용자 확인 후보 — (a) 월 머리 글자 = `t4` **Regular**(구조 계약의 「책 제목보다 한 단계 낮은 굵기」를 책 제목 Medium 기준으로 읽음 · 바탕 위에서 약해 보이면 책 제목 Bold · 월 머리 Medium 으로 한 단계씩 올리는 안) (b) 묶음 안 줄 눌림 = 면 색만(`scale` 없음) (c) 선택 표시 = 줄 · 머리 안쪽 2px 둘레 선 (d) 더 보기 줄 = 면 안 아코디언 끝 줄(등록 기록 버튼과 다름 · 구조 계약 (4) 의 알려진 차이) (e) 탭 다시 누르기 = 부드러운 스크롤 + 멀리서는 화면 한 장 위로 즉시 뛴 뒤 올림. (f) **[검수 71 · rv-208] 묶음 머리 한 줄**(사용자 결정 2026-11-29 「작은 표지 + 한 줄 머리」): 표지 28 × 40 · 높이 52 · 「지난 메모」 Badge 는 제목 뒤(제목이 먼저 말줄임 · 360 지난 메모 묶음 제목 약 142) · 150% 에서 날짜가 둘째 줄로 내려가는 기준(제목 최소 128) · 머리 제목은 Medium 유지(월 머리 Regular 와 한 단계 차이 그대로).
 
 59. **(새 · 2026-12-05 설문 입구 라운드 · 0-12 · visual-spec `my` · `feedback` · `legal` `uncataloged` 와 같은 항목 · pc-227 · pc-228)** 사용자 확인 후보 — (a) 마이 입구 앞 아이콘 `GlyphSurvey`(체크 목록 · 새 선 아이콘 · `llm-inferred` · pc-227 이 「아이콘 종류는 P3 · P4」로 위임) — 다른 그림을 원하면 알려 주세요. (b) 의견 남기기 입구의 모양(앞 아이콘 없음 · 면 없음 · 이름 t4 Medium · 설명 t3 · 오른쪽 `GlyphExternal` · 눌림 48) — 「보조 링크 위계」를 가이드 룰(`ui-detail:F` · `H`)로 풀어 낸 값이며 사용자가 모양을 따로 정한 적은 없다. (c) 캡처 · measure 는 설문 링크를 누르지 않고 누름 기록은 모의 응답으로 받는다(`llm-inferred` · 검증 방식). (d) 마이 입구 설명이 360 · 1024 오른쪽 열에서 한 줄을 넘길 것으로 계산됨(0-12d) — 실측 뒤 ux-writer 가 줄이거나, 줄 높이를 받아들이는 쪽으로 규칙을 바꿀지 결정이 필요할 수 있다.
+
+60. **(새 · 2026-12-18 문장 수집 라운드 · 0-14 · visual-spec `quote-pick` · `quote-capture` · `memo-edit` · `memo-list` · `history` · `books` `uncataloged` 와 같은 항목)** 사용자 확인 후보 — 0-14h 의 ① ~ ⑨ (2안 선택 · 고른 행 굵기 변화 · 쪽 머리 줄 · 촬영 화면 어두운 면 · 신규 2D 소스 `quote-capture--limit-reached` · 문장 카드 인용 모양 · 히스토리 칩 줄 비고정 · 키보드 열림 높이 · 시안 팔레트 토큰).

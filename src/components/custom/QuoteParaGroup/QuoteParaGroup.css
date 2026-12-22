@@ -1,0 +1,14 @@
+/* 문단 묶음 (design-rules 0-16c) — 머리 단추 + 문장 행들 · 문단 사이 위 간격 · 문장 행 사이 틈 0 · 들여쓰기 없음 */
+.qpg { list-style: none; }
+/* 머리 줄은 오른쪽 정렬 · 눌림 높이 ≥ 48 · 면 없음 · 머리와 첫 문장 행 사이 틈 0 */
+.qpg__head { display: flex; justify-content: flex-end; align-items: center; min-height: var(--seed-dimension-x12); padding: 0; }
+.qpg__head .seed-action-button { min-height: var(--seed-dimension-x12); }
+.qpg__rows { list-style: none; margin: 0; padding: 0; }
+
+/* quote-r6 · rv-264 (design-rules 0-16c 개정) — 문단 머리 글을 한 단계 약하게: 글 t3 medium · fg-neutral-muted (목록 머리 「읽은 글 전체 고르기」는 bold · fg-neutral 그대로 — 범위가 넓은 명령이 더 진하다)
+   눌림 높이 48 은 그대로 두고 보이는 글만 줄 아래쪽에 맞춘다(글 아래 안 여백 x1) — 앞 문단과의 거리 > 자기 문단과의 거리 */
+.qpg__head { align-items: flex-end; }
+.qpg__head .seed-action-button.seed-action-button { align-items: flex-end; padding-block: 0 var(--seed-dimension-x1); font-size: var(--seed-font-size-t3); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral-muted); }
+.qpg__head .seed-action-button.seed-action-button .seed-action-button__label, .qpg__head .seed-action-button.seed-action-button > * { font-weight: inherit; color: inherit; }
+/* 목록 머리 바로 아래 첫 문단이 묶음이면 첫 문단 머리 위 x2 — 같은 모양 단추 둘이 한 덩어리로 쌓이지 않는다(눌림 면은 겹치지 않는다) */
+.qp-paras > .qpg:first-child { margin-block-start: var(--seed-dimension-x2); }

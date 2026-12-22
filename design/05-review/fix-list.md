@@ -1,15 +1,12 @@
-해결됨 — 라운드 87 PASS
-해결됨 — 라운드 86 PASS (남은 Minor rv-236 은 review.json)
-해결됨 — 라운드 85 PASS
-해결됨 — 라운드 84 PASS (남은 Minor rv-233 ~ 235 는 review.json)
-해결됨 — 라운드 83 PASS
-해결됨 — 라운드 82 PASS (남은 Minor rv-230 ~ 232 는 review.json)
-해결됨 — 라운드 81 PASS
-# fix-list · 라운드 80 (달 목록 연도 칩 첫 검수 · 브랜치 memo-years-r1 · 최대 3라운드 — 수정 1/3)
+해결됨 — 라운드 94 PASS (rv-256 · rv-259 · rv-258 해결 · 남은 Minor rv-257 · rv-260 · rv-261 은 review.json 에 open)
 
-> 앞 fix-list 는 design/05-review/history/fix-list-r79.md 에 있다. 판정 전체: design/05-review/review.json (round 80).
+# fix-list · 라운드 93 (quote-r4 첫 검수 · 브랜치 quote-r4 · 이 기능의 fix 라운드 1/3)
+
+> 앞 fix-list(라운드 88 · 89~92 PASS 기록)는 design/05-review/history/fix-list-r92.md 에 있다. 판정 전체: design/05-review/review.json (round 93 · FAIL).
+> 미해결 Critical 0 · Major 1 · Minor 3. 아래 3개를 고치고 새 캡처로 재검수한다. 남은 Minor rv-257(외부 전송 줄 측정 대상 · 링크 앞 간격 · rules-builder)은 review.json 에 open 으로 두고 다음 라운드로 넘긴다.
 
 | 순위 | 지적 id | 화면.상태 | 심각도 | 고칠 것 | 담당 | 근거 태그 |
 |---|---|---|---|---|---|---|
-| 1 | rv-228 | history.memos-many-years.month-sheet-years | Major | 768 · 1024 가운데 창(320)에서 칩 4개가 37 넘쳐 「더 있음」 화살표가 잘린 칩 글자 위에 겹친다(「2⟩2」 · 「0⟨26」). 화살표를 불투명 끝 면 + 흐림 안에 두고 스크롤 영역 끝에 그 폭만큼 여백을 주거나 끝 흐림만 쓴다(0-10m ①). 4개면 창 안에 다 들어가게 할지는 rules-builder 판단 → 768 · 1024 month-sheet-years · year-chip-tap 을 다시 캡처하고 measure 로 겹침 0 을 확인한다 | prototype-builder | ui-detail:G · ui-detail:D · law:심미적 사용성 효과 |
-| 2 | rv-229 | books.default.memo-first-saved-view | Minor | 같은 캡처 흐름의 첫 click 시간 초과가 3라운드째(76 · 78 · 82) 되풀이된다. 실패 순간 book-card-reading-no-memo 의 inert · 덮개 · 애니메이션 상태를 기록해 원인을 확인한다 — 화면 결함이면 고치고 아니면 기다릴 요소를 보강한다 | prototype-builder | usability:반응성 · llm-inferred |
+| 1 | rv-256 | quote-capture.first-use (books 패널 · history 패널 · 빠른 입구 · 모바일 찍기 화면) | Major | design-rules 0-15a 「자세히 왕복 복원」 구현 — 「자세히」를 누를 때 지금 방문 기록 항목에 복원 정보(출발 화면 · 책 · 패널 · 메모 보기 · 찍기 창 · 첫 사용 · 스크롤)를 남기고, 뒤로 오면 출발 화면 → 패널(쓰던 글은 보관 칸에서) → 찍기 창(열림 모션 없이) → 포커스 「자세히」 순으로 되살린다. 패널을 못 되살리면 출발 화면만. 4갈래 이동 시험 결과를 build-log 에 남긴다. 범위를 미루려면 사용자 · rules-builder 가 0-15a 를 고쳐 재승인해야 한다 | prototype-builder | usability:오류회복성 · usability:기억성 · usability:연결성 · law:손실 회피 · prd |
+| 2 | rv-259 | books.reading-now.quote-quick-capture-window | Minor | 빠른 입구로 연 찍기 창 뒤에 빠른 담기 입력 창과 그 자체 어둡게 층이 함께 깔려 다른 세 입구보다 배경이 어둡고, 닫으면 입력으로 돌아갈 것처럼 보인다. startPhoto 로 열 때는 「넣기」 전까지 입력 창을 그리지 않거나 보이지 않게 두고 공유 어둡게 층 하나만 보이게 한다. 768 · 1024 캡처 · measure(창 뒤 같은 점의 화면 픽셀이 history 패널 경로와 같음)로 확인 | prototype-builder | usability:예측가능성 · law:멘탈 모델 · usability:일반화 가능성 |
+| 3 | rv-258 | legal.privacy-anchor | Minor | 처리방침 5항 제목에 프로그램으로 준 초점의 고리가 보인다(legal.css .legal__heading:focus-visible). 0-15c 대로 항 제목에는 고리를 그리지 않는다. 4크기 캡처에서 고리가 없는지 확인 | prototype-builder | ui-detail:H · usability:예측가능성 |

@@ -1,8 +1,8 @@
 {
-  "round": 87,
-  "reviewedAt": "2026-12-05",
-  "captureHash": "sha256:16ce712da2ccd54d3693039e7247294e955693a7f49491543cde9ccc5c1c143e",
-  "currentHash": "sha256:16ce712da2ccd54d3693039e7247294e955693a7f49491543cde9ccc5c1c143e",
+  "round": 97,
+  "reviewedAt": "2026-12-23",
+  "captureHash": "sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522",
+  "currentHash": "sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522",
   "viewports": {
     "mobile": {
       "width": 375,
@@ -65,9 +65,13 @@
     "books.default.wish-undo-toast-memos-draft",
     "books.default.memo-first-saved-toast",
     "books.default.memo-first-saved-view",
+    "books.default.book-manage-sheet-memo-row-with-quotes",
+    "books.default.delete-confirm-quotes",
     "books.default.panel-memo-edit",
     "books.default.panel-memo-edit-empty-chapter",
     "books.default.panel-memo-saved-toast",
+    "books.default.panel-quote-capture",
+    "books.default.panel-quote-pick",
     "books.default.panel-memo-edit-keyboard",
     "books.loading",
     "books.first-scan",
@@ -83,7 +87,9 @@
     "books.reading-now",
     "books.reading-now.book-manage-sheet",
     "books.reading-now.moved-out-toast",
+    "books.reading-now.quote-quick-capture-window",
     "books.reading-now-empty",
+    "books.reading-now-held",
     "books.wish-tab",
     "books.wish-tab.book-manage-sheet",
     "books.grid",
@@ -110,8 +116,15 @@
     "memo-list.long-memo",
     "memo-list.past-memos",
     "memo-list.draft-line",
+    "memo-list.with-quotes",
+    "memo-list.with-quotes.memo-sort-sheet-records",
+    "memo-list.filter-quote",
+    "memo-list.filter-memo",
+    "memo-list.filter-quote-empty",
+    "memo-list.filter-memo-empty",
+    "memo-list.long-quote",
+    "memo-list.past-records",
     "memo-edit.default",
-    "memo-edit.default.memo-quote-coming-dialog",
     "memo-edit.typing",
     "memo-edit.typing.memo-saved-toast",
     "memo-edit.typing.memo-draft-kept-toast",
@@ -129,7 +142,73 @@
     "memo-edit.draft-loaded",
     "memo-edit.draft-loaded.memo-draft-clear-toast",
     "memo-edit.draft-conflict",
+    "memo-edit.quote-empty",
+    "memo-edit.quote-typing",
+    "memo-edit.quote-typing.quote-saved-toast",
+    "memo-edit.quote-typing.quote-draft-kept-toast",
+    "memo-edit.quote-from-photo",
+    "memo-edit.quote-from-photo.quote-replace-undo-toast",
+    "memo-edit.quote-from-photo.memo-quote-kept-toast",
+    "memo-edit.quote-near-limit",
+    "memo-edit.quote-keyboard-open",
+    "memo-edit.quote-editing",
+    "memo-edit.quote-editing.quote-delete-undo-toast",
+    "memo-edit.quote-draft-loaded",
+    "memo-edit.quote-draft-loaded.quote-draft-clear-toast",
+    "memo-edit.quote-save-error",
+    "memo-edit.quote-quick-from-photo",
+    "memo-edit.quote-quick-from-photo.quote-book-switch-sheet",
+    "memo-edit.quote-quick-from-photo.quote-book-switch-sheet-search",
+    "memo-edit.quote-quick-from-photo.quote-book-switch-sheet-empty",
+    "memo-edit.quote-quick-from-photo.quote-quick-saved-toast",
+    "memo-edit.quote-quick-from-photo.quote-quick-saved-view",
+    "memo-edit.quote-quick-from-photo.quote-quick-draft-kept-toast",
+    "memo-edit.quote-quick-from-photo.memo-quote-kept-toast-quick",
+    "memo-edit.quote-quick-manual",
+    "memo-edit.quote-quick-manual.quote-book-switch-sheet-manual",
+    "memo-edit.quote-quick-manual.quote-quick-draft-kept-toast",
+    "memo-edit.quote-quick-no-book",
+    "memo-edit.quote-quick-no-book.quote-book-pick-sheet",
+    "memo-edit.quote-quick-no-book.quote-book-pick-sheet-empty",
+    "memo-edit.quote-quick-no-book.quote-quick-draft-kept-toast",
+    "memo-edit.quote-quick-book-has-draft",
+    "memo-edit.quote-quick-book-has-draft.quote-quick-draft-kept-toast",
+    "memo-edit.quote-quick-held-loaded",
+    "memo-edit.quote-quick-held-loaded.quote-draft-clear-toast",
+    "memo-edit.quote-quick-held-loaded.quote-quick-draft-kept-toast",
+    "memo-edit.memo-with-hidden-quote",
+    "memo-edit.memo-with-hidden-quote.memo-quote-kept-toast",
     "memo-edit.save-error",
+    "quote-capture.default",
+    "quote-capture.first-use",
+    "quote-capture.first-use.privacy-5-arrival",
+    "quote-capture.permission-denied",
+    "quote-capture.limit-reached",
+    "quote-capture.permission-denied-first-use",
+    "quote-capture.limit-reached-after-send",
+    "quote-pick.loading",
+    "quote-pick.default",
+    "quote-pick.faint-collapsed",
+    "quote-pick.faint-expanded",
+    "quote-pick.faint-expanded.faint-folded-with-selection",
+    "quote-pick.faint-only",
+    "quote-pick.header-collapsed",
+    "quote-pick.header-expanded",
+    "quote-pick.header-expanded.header-folded-with-selection",
+    "quote-pick.groups-both",
+    "quote-pick.header-only",
+    "quote-pick.selected",
+    "quote-pick.selected.quote-pick-leave-dialog",
+    "quote-pick.selected-too-long",
+    "quote-pick.selected-existing",
+    "quote-pick.selected-existing.quote-merge-sheet",
+    "quote-pick.selected-existing-held",
+    "quote-pick.selected-existing-held.quote-merge-sheet-held",
+    "quote-pick.selected-existing-long",
+    "quote-pick.selected-existing-long.quote-merge-sheet-long",
+    "quote-pick.long-result",
+    "quote-pick.empty",
+    "quote-pick.error",
     "search.default",
     "search.loading",
     "search.results",
@@ -200,8 +279,15 @@
     "history.memos.month-jump-far",
     "history.memos.search-close-field",
     "history.memos.memo-panel-position-order",
+    "history.memos.history-panel-quote-capture",
     "history.memos-one",
     "history.memos-one.memo-list-from-feed",
+    "history.memos-with-quotes",
+    "history.memos-with-quotes.memo-list-from-feed-quote",
+    "history.memos-filter-quote",
+    "history.memos-filter-memo",
+    "history.memos-filter-quote-empty",
+    "history.memos-filter-memo-empty",
     "history.memos-long",
     "history.memos-long.memo-list-from-feed",
     "history.memos-long.memo-list-from-feed-deep",
@@ -243,6 +329,8 @@
     "history.memo-search-results.month-sheet-in-search",
     "history.memo-search-results.month-jump-in-search",
     "history.memo-search-results.memo-panel-from-search",
+    "history.memo-search-results-quote",
+    "history.memo-search-results-quote.memo-list-from-search-quote",
     "history.memo-search-results-long",
     "history.memo-search-results-long.memo-list-from-search-long",
     "history.memo-search-results-past",
@@ -269,26 +357,22 @@
     "about.default",
     "legal.default",
     "legal.default.privacy-tab",
-    "legal.default.privacy-tab-addendum"
+    "legal.default.privacy-tab-addendum",
+    "legal.privacy-anchor"
   ],
   "scores": {
     "hierarchy": {
       "score": 5,
       "evidence": [
         {
-          "at": "books.nav-hidden",
-          "where": "화면 맨 위 붙는 막대 · mobile · mobile-min",
-          "observation": "아래로 훑은 자리에서 메인 상단 바 · 서재 제목 줄은 지나가고 탭 줄 + 칩 줄 막대만 맨 위에 남는다. 막대(.filter-bar__sticky) 높이 96 · y 0, 하단 바 윗선 y 812 = 화면 높이(화면 밖) — 측정: design/04-build/evidence/a88-bar--books--nav-hidden@mobile--audit.json · design/04-build/evidence/sn-01--books--nav-hidden@mobile--after.json. 목록이 화면 높이 812 전부를 쓴다(.shell__main 높이 812)."
+          "at": "quote-pick.selected-too-long",
+          "where": "위쪽 바 · 아래 고정 상태 줄 · 넣기 (375)",
+          "observation": "제목 「문장 고르기」 → 안내 → 고른 문단 → 아래 고정 상태 줄 · 넘음 안내 · 넣기 순서가 앞 라운드와 같다 — 이번 라운드 화면 배치 변경 없음(캡처 quote-pick--selected-too-long@mobile.png)."
         },
         {
-          "at": "history.scrolled",
-          "where": "고정 상단 바 · mobile-min · tablet-landscape",
-          "observation": "제목 「히스토리」 + 등록 기록 / 메모 스위치가 아래로 내린 자리에서도 위에 그대로 있다(.hist__head y 0 · 높이 56). 접힌 이전 해 연도 줄이 y 72 부터 71 간격으로 이어져 주 행동(펼침 ›)이 바 아래 화면 안에 온전히 보인다 — 측정: design/04-build/evidence/sn-13--history--scrolled@mobile-min--after.json · design/04-build/evidence/sn-16--history--scrolled@tablet-landscape--after.json."
-        },
-        {
-          "at": "register.bulk-select",
-          "where": "맨 아래 행동 막대 · 4크기",
-          "observation": "하단 바가 사라져 「상태 적용」 막대가 화면 맨 아래 하나의 주 행동으로 선다(375: 막대 y 735 · 높이 77 · 아랫선 812 · app-nav 0×0 / 768: 947 + 77 = 1024 / 1024: 사이드바 192×768 유지) — 측정: design/04-build/evidence/sn-12--register--bulk-select@mobile--after.json · @tablet · @tablet-landscape after.json."
+          "at": "legal.default.privacy-tab-addendum",
+          "where": "항 제목 → 본문 (375)",
+          "observation": "굵은 항 제목 아래 본문 · 마지막 「부칙」 순서 그대로(캡처 legal--default--privacy-tab-addendum@mobile.png)."
         }
       ]
     },
@@ -296,14 +380,14 @@
       "score": 5,
       "evidence": [
         {
-          "at": "books.nav-hidden-borrowed",
-          "where": "목록 · mobile · tablet-landscape",
-          "observation": "글자 크기 · 대비는 바뀌지 않았다(막대 글자 16px · 대비 17.06 — 측정: design/04-build/evidence/sn-09--books--nav-hidden-borrowed@mobile--after.json). 고정 막대 아래로 지나가는 행 글자가 막대 면(흰 바탕) 뒤로 가려져 겹쳐 읽히지 않는다(캡처)."
+          "at": "legal.privacy-anchor",
+          "where": "5항 둘째 문단 (1024)",
+          "observation": "바뀐 낱말(줄 → 문장)로 줄바꿈이 한 글자 밀렸을 뿐 문단 폭 · 줄 간격 · 글 크기가 다른 항과 같다(캡처 legal--privacy-anchor@tablet-landscape.png · legal--default--privacy-tab@tablet.png)."
         },
         {
-          "at": "history.memos-month-jumped",
-          "where": "고정 바 아래 월 머리 · mobile",
-          "observation": "도착한 월 머리 「2025년 3월」이 바 바로 아래 y 56 에 서서 바 · 머리 글자가 겹치지 않는다 — 측정: design/04-build/evidence/a88-hist--history--memos-month-jumped@mobile-min--audit.json."
+          "at": "quote-capture.first-use.privacy-5-arrival",
+          "where": "도착한 5항 (360)",
+          "observation": "「5. 외부 제공」이 첫 화면 위에 오고 문장 수집 문단까지 한 화면에 읽힌다(캡처 quote-capture--first-use--privacy-5-arrival@mobile-min.png)."
         }
       ]
     },
@@ -311,19 +395,9 @@
       "score": 5,
       "evidence": [
         {
-          "at": "books.nav-hidden-borrowed",
-          "where": "붙는 막대 · mobile-min",
-          "observation": "안내 줄 「다 읽고 반납하면 내 책에 남아요」가 목록과 함께 지나가(y −292) 붙는 막대가 탭 줄 44 만 남는다(.filter-bar__sticky 높이 44 · 0-13h 의 52 절약) — 측정: design/04-build/evidence/a88-bar--books--nav-hidden-borrowed@mobile-min--audit.json."
-        },
-        {
-          "at": "history.memos-scrolled",
-          "where": "위 고정 합 · mobile-min",
-          "observation": "고정 상단 바 56 + 붙은 월 머리 44 = 100(바 y 0 · 월 머리 y 56) · 하단 바는 숨음(y 800) — 360×800 의 12.5%. 0-13g 의 계산과 같다 — 측정: design/04-build/evidence/sn-13--history--memos-scrolled@mobile-min--after.json."
-        },
-        {
-          "at": "history.memo-search-results-long",
-          "where": "검색 머리 · tablet-landscape",
-          "observation": "메모 찾기 중 검색 머리 높이 90 · 상단 바는 같은 자리에서 불투명도 0 으로 빠져 예산(0-10b)이 그대로다 — 측정: design/04-build/evidence/a88-hist--history--memo-search-results-long@tablet-landscape--audit.json."
+          "at": "quote-pick.selected-too-long",
+          "where": "아래 고정 영역 (375)",
+          "observation": "키 삭제 뒤에도 고정 영역은 상태 줄 · 넘음 안내 한 줄 · 넣기 세 줄 그대로 — 빈 줄 · 빈 자리 없음(캡처 quote-pick--selected-too-long@mobile.png)."
         }
       ]
     },
@@ -331,19 +405,14 @@
       "score": 5,
       "evidence": [
         {
-          "at": "books.nav-hidden-borrowed",
-          "where": "목록 행 표지 · 제목 · 4크기",
-          "observation": "시나리오 전용 책이 「늦여름의 기억 / 어소율」 · 「정원사의 질문 / 채건우」 · 「하루 한 줄 습관 / 표하린」처럼 모두 다른 제목 · 저자로 서고, 표지는 목록의 다른 표지 없는 책(nav-hidden 의 「접어 둔 페이지의 지도」 · 「밑줄 긋는 오후」)과 같은 자리 모양이다. 표지 틀 폭 56 · 높이 81.2(목록 표지와 같은 400:580) — 측정: design/04-build/evidence/rv-236--books--nav-hidden-borrowed@mobile-min--audit.json. 태블릿 가로의 메타 줄도 출판사 · 연월이 줄마다 다르다(「여백 2025.01」 · 「서랍 2021.02」 · 캡처). rv-236 해결."
+          "at": "memo-edit.typing.memo-draft-kept-toast",
+          "where": "보관 토스트 이름 ↔ 모양",
+          "observation": "memo-draft-kept-toast = 단추 없음(캡처 memo-edit--typing--memo-draft-kept-toast@mobile.png) · quote-quick-draft-kept-toast = 「쓰던 글 이어 쓰기」 단추 있음(캡처 memo-edit--quote-quick-from-photo--quote-quick-draft-kept-toast@mobile.png) — 복원하지 않는 두 입구도 memo-draft-kept-toast 만 쓴다(photoReturn.ts 112행 · rv-267 해결)."
         },
         {
-          "at": "history.scrolled",
-          "where": "접힌 이전 해 연도 줄 · 4크기",
-          "observation": "2013 ~ 2022 해가 1 · 2 · 3권으로 섞이고 금액이 해마다 다르며(14,800 · 37,500 · 19,800 · 28,200원 …) 책등 색이 표지 없음 대체 6색에서 섞여 반복 무늬로 읽히지 않는다(캡처). 연도 수 · 고정 상단 바 · 줄 간격은 앞 라운드와 같다 — 측정: design/04-build/evidence/mk-01--history--scrolled@mobile--after.json."
-        },
-        {
-          "at": "books.nav-hidden",
-          "where": "하단 바 · 태블릿",
-          "observation": "768 하단 바 · 1024 사이드바는 스크롤 상태에서도 위치 · 크기가 같다(768 app-nav y 948 · 높이 76 / 1024 192×768) — 측정: design/04-build/evidence/sn-16--books--nav-hidden@tablet--after.json · design/04-build/evidence/sn-16--books--nav-hidden@tablet-landscape--after.json."
+          "at": "legal.default.privacy-tab-addendum",
+          "where": "5항 ↔ 고르기 화면 용어",
+          "observation": "처리방침도 고르는 단위를 「문장」으로 불러 「문장 고르기」 화면 제목 · 「문장을 눌러 골라 주세요」 안내와 같은 말이다(rv-268 해결)."
         }
       ]
     },
@@ -351,24 +420,14 @@
       "score": 5,
       "evidence": [
         {
-          "at": "books.nav-back",
-          "where": "하단 바 · mobile · mobile-min",
-          "observation": "위로 올린 자리에서 하단 바만 돌아오고(app-nav y 736 · 높이 76 → 아랫선 812) 메인 상단 바는 내려오지 않는다(y −400) — 측정: design/04-build/evidence/sn-02--books--nav-back@mobile--after.json · design/04-build/evidence/sn-02--books--nav-back@mobile-min--after.json. 숨김 · 보임 앞뒤 .shell__main 높이 812 같음(sn-04 의 clientHeight 부분)."
+          "at": "quote-capture.first-use",
+          "where": "복원하지 않는 입구 ① ② 보관 토스트",
+          "observation": "두 입구 모두 글이 실제로 남은 책 쓰던 글 보관 칸을 가리키는 단추 없는 토스트 하나 — 거짓 단추 없음 · 규칙 표와 코드 · 시험 기대 이름이 같다(design-rules 0-15a · privacy-norestore.cjs · build-log 8/8)."
         },
         {
-          "at": "my.default",
-          "where": "짧은 내용 · mobile-min",
-          "observation": "내용(.screen) 높이 778 < 본문 800 이라 스크롤 여유가 196 미만 — 하단 바 늘 보임(y 724) — 측정: design/04-build/evidence/sn-06--my--default@mobile-min--after.json."
-        },
-        {
-          "at": "books.nav-hidden",
-          "where": "판정 · 얼림 · 포커스 (코드 확인)",
-          "observation": "sn-05(맨 위 근처 · 맨 끝) · sn-07(포커스 진입) · sn-10(얼림) · sn-11(앱 스크롤 · 돌아옴)은 measure 증거가 없다. 코드로만 확인했다: src/lib/navScroll.ts alwaysShown(맨 위 40 · 남은 거리 ≤ 바 높이 · 여유 < 바 + 120) · frozen(dialog · menu · 입력 포커스 · 바 안 포커스 · snackbar 행동 버튼) · scrollByApp 한 길 · focusin 에서 바 보임 · AppNav.css :not(:focus-within) 일 때만 translateY(100%) · aria-hidden · inert 없음. 실제 조작 결과는 재지 않았다(notes)."
-        },
-        {
-          "at": "register.bulk-error",
-          "where": "맨 아래 막대 · tablet · tablet-landscape",
-          "observation": "768 은 하단 바 없이 「상태 바꾸기 · 다시 시도」 막대가 맨 아래에 서고, 1024 는 사이드바가 남아 다른 화면으로 가는 길이 있다. 출구는 머리 뒤로 하나(캡처)."
+          "at": "quote-pick.selected-too-long",
+          "where": "500자 넘음",
+          "observation": "넘음 안내와 회복 길(고른 글 다시 눌러 빼기 · 위쪽 바 「다시 찍기」)이 보이고 넣기가 비활성 — 과업을 마칠 길이 있다(캡처 quote-pick--selected-too-long@mobile.png)."
         }
       ]
     },
@@ -376,9 +435,14 @@
       "score": 5,
       "evidence": [
         {
-          "at": "books.nav-hidden",
-          "where": "개수 줄 · 제목",
-          "observation": "새 상태 5개는 새 문구 없이 기존 키를 재사용한다(content.json books.nav-hidden · nav-back · nav-hidden-borrowed · nav-hidden-wish 의 list-count = 「{ownership} {count}권」 · history.scrolled screen-title 「히스토리」). 캡처의 탭 · 칩 · 바 라벨이 앞 라운드와 같다. 시나리오 전용 책 이름은 모의 데이터라 문구 판정 밖(rv-236 에서 다룸)."
+          "at": "legal.default.privacy-tab-addendum",
+          "where": "5항 문장 수집 문단",
+          "observation": "「이용자가 문장을 고르기 전에」 — content.json 값과 캡처 글자가 같다(4크기 · privacy-anchor 포함)."
+        },
+        {
+          "at": "quote-pick.selected-too-long",
+          "where": "content.json",
+          "observation": "쓰이지 않던 too-long-single-note 키 · notes 가 정리됐다. lint-copy PASS(2026-12-22T22:58:20) — 경고는 처리방침 · 약관 하십시오체 「하시기 바랍니다」(앞 라운드부터 같은 의도된 법률 문체)."
         }
       ]
     }
@@ -3906,73 +3970,584 @@
       "suggestion": "시나리오 전용 책을 기존 표지 세트에서 돌려 쓰되 표지와 같은 제목 · 저자 · 출판사를 붙이고(제목에 「확인용」 같은 말 없이), 가격 · 해마다 권수를 조금씩 다르게 둔다. 상태 정의(18권 이상 · 스크롤 여유 ≥ 196)는 그대로.",
       "owner": "prototype-builder",
       "status": "resolved"
+    },
+    {
+      "id": "rv-237",
+      "at": "quote-pick.selected",
+      "where": "위쪽 바 아래 사진 띠 · 안내 상자 · 「전체 고르기」 · 첫 줄 행들 (mobile · mobile-min · 같은 모양 default · selected-too-long · long-result · selected-existing* 뒤 화면)",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:D",
+        "ui-detail:H",
+        "usability:이해가능성",
+        "law:작업 기억"
+      ],
+      "observation": "모바일에서 사진 띠(QuotePhotoStrip)가 정해진 자리 밖으로 흘러넘쳐 안내 상자 · 「전체 고르기」 · 줄 목록 위를 덮는다. 사진 속 회색 줄 막대가 「느리게 걷는 사람들」 · 「아침마다 같은 길을 걷다 보면 길이…」 행 글자 위에 겹치고, 안내 상자가 사진 한가운데 떠 있다. 자리(.qp-photo)는 높이 128 인데 그 안 사진 띠는 높이 457.3 으로 y 68~525 를 차지하고 「전체 고르기」 줄(y 258)과 첫 행들을 덮는다 — 측정: design/04-build/evidence/rv-237--quote-pick--selected@mobile--audit.json. 원인(코드 Read): .qp-photo 에 overflow 가 없고 .quote-strip 에 높이 100% 가 없어 사진 띠가 이미지 높이만큼 자란다. 실제 사진(불투명)이면 줄 글자가 사진 위에 놓여 읽기 어렵다. 태블릿(왼쪽 사진 칸)은 정상. 시안 A(preview-review qb-06 관찰)는 「사진 띠 → 안내 상자 → 체크 행」 순서였다. [라운드 89 해결] 사진 띠가 자리 안에 머문다 — .qp-photo · .quote-strip 모두 폭 343 · 높이 128 · 좌표 (16, 68), 안내 상자 y 208 · 「전체 고르기」 줄 y 258 · 첫 행 y 310 — 측정: design/04-build/evidence/rv-237--quote-pick--selected@mobile--after.json (mobile-min after 도). 캡처 selected · long-result · selected-existing* (mobile · mobile-min)에서 사진 띠 → 안내 상자 → 「전체 고르기」 → 체크 행 순서로 겹침 없이 보인다.",
+      "suggestion": "사진 띠가 .qp-photo 높이(x16 × 2)를 넘지 않게 — .qp-photo 에 overflow hidden 또는 .qp-photo__strip 에 height 100% — 하고, 고른 첫 줄 근처로 옮기는 transform 은 그 안에서만 움직이게. 고친 뒤 qr-rows 와 같은 방식으로 사진 띠 · 「전체 고르기」 · 첫 행 y 를 before/after 로 남긴다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-238",
+      "at": "quote-pick.selected.quote-pick-leave-dialog",
+      "where": "화면 가운데 떠나기 확인 창 (모든 크기)",
+      "dimension": "usability",
+      "severity": "Critical",
+      "tags": [
+        "usability:오류회복성",
+        "pyramid-1",
+        "usability:가시성",
+        "law:손실 회피"
+      ],
+      "observation": "줄을 고른 뒤 뒤로(모바일) · 닫기(태블릿)를 누르면 떠나기 확인 창이 열리지만 화면에 보이지 않는다. 겹침 화면 캡처 4장(mobile · mobile-min · tablet · tablet-landscape)이 모두 selected 와 같은 화면이고 창이 없다(태블릿은 바깥 딤만 한 단계 짙어짐). 창 요소는 있다: 폭 337.5 · 높이 250 · 좌표 (18.8, 281) — 그러나 그 자리 픽셀은 사진 띠 면 rgb(247, 248, 249)이고 창 흰 면이 아니다, 문장 흐름 창(.qf__window)은 375×812 로 전체를 덮는다 — 측정: design/04-build/evidence/rv-238--quote-pick--selected--quote-pick-leave-dialog@mobile--audit.json. 원인(코드 Read): .qf 가 position fixed · z-index 10 인데 ContentDialog 는 Portal 로 body 에 붙어 그 아래에 그려진다(이어 붙이기 시트는 .qf 안이라 보임). 사용자는 뒤로를 눌러도 아무 일도 없는 것처럼 보이고, 보이지 않는 모달이 포커스를 잡아 나갈 길이 막힌다. 「다시 찍기」(고른 줄 있음)도 같은 창(retake-title)을 쓰므로 같이 막힌다. [라운드 89 해결] 4개 크기 겹침 캡처 모두 흰 창 「나갈까요? · 고른 줄이 사라져요 · 계속 고르기 · 나가기」가 문장 흐름 화면 위 가운데에 보이고 뒤는 딤으로 가려진다(태블릿은 창 바깥 딤 위에 한 겹 더). 창 폭 337.5 · 높이 250 · 좌표 (18.8, 281) 자리 픽셀 면 rgb(255, 255, 255)(audit 때 rgb(247, 248, 249) 사진 띠) — 측정: design/04-build/evidence/rv-238--quote-pick--selected--quote-pick-leave-dialog@mobile--after.json (mobile-min · tablet · tablet-landscape after 도 같은 코드 해시). 「나가기」는 진한 중립(빨강 아님) · 「계속 고르기」 글자 단추.",
+      "suggestion": "떠나기 확인 창을 문장 흐름 층 위로 — Portal 대상을 .qf 안으로 두거나(이어 붙이기 시트와 같은 방식) 창 층을 design-rules 0-10k 의 z 순서 규칙에 맞춘다. 고친 뒤 4개 크기 겹침 캡처에서 「나갈까요? · 고른 줄이 사라져요 · 나가기 · 계속 고르기」가 보이는지, 「다시 찍기」 경로도 같은지 확인.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-239",
+      "at": "quote-pick.selected-existing-long.quote-merge-sheet-long",
+      "where": "아래 시트(모바일) · 가운데 창(태블릿)의 「이어 붙이기」와 그 아래 설명",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:사전방지성",
+        "usability:오류감지성",
+        "prd"
+      ],
+      "observation": "selected-existing-long 의 이어 붙이기 시트가 selected-existing 시트와 똑같다 — 「이어 붙이기」가 초록 활성이고 설명도 「지금 글 뒤에 고른 줄을 붙여요」이며, 계약 · design-rules 0-14b 의 「이어 붙이기 비활성 + 이유 한 줄(critical)」이 없다. 코드(QuotePhotoFlow appendBlocked = 이어 붙인 글자 수 > 500)는 있으나 모의(quoteMocks EXISTING_LONG + 고른 3줄)가 500자를 넘지 않아 그 갈래가 한 번도 그려지지 않는다. 500자 넘김을 막는 상태를 캡처로 확인할 수 없다. [라운드 89 해결] selected-existing-long 시트(4개 크기)에서 「이어 붙이기」가 회색 비활성 + 아래 빨간 이유 줄 「이어 붙이면 500자를 넘어요. 줄을 줄이거나 [바꾸기]를 눌러 주세요」 · 「바꾸기」만 누를 수 있다. 「이어 붙이기」 폭 343 · 높이 52 · 좌표 (16, 628) · 비활성 · 글자 rgb(209, 211, 216), 이유 줄 좌표 (16, 686) · 글자 rgb(235, 0, 59) — 측정: design/04-build/evidence/rv-239--quote-pick--selected-existing-long--quote-merge-sheet-long@mobile--after.json.",
+      "suggestion": "모의 EXISTING_LONG 을 고른 줄과 합쳐 500자를 넘게 늘리고(또는 preselect 줄을 늘림) 4개 크기에서 이어 붙이기 비활성 + 「…500자…」 이유 줄 · 「바꾸기」만 활성인 모습을 다시 캡처.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-240",
+      "at": "quote-capture.permission-denied-first-use",
+      "where": "아래 고정 묶음 맨 위 — 사진 보내기 안내 두 줄 + 「자세히」 (mobile · mobile-min · 같은 모양 permission-denied 본문 설명)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "ui-detail:G"
+      ],
+      "observation": "처음 쓸 때 안내 두 줄 「사진은 글자를 읽으려고 외부 서비스로 / 보내고, Bookself에는 저장하지 않아요」는 왼쪽 정렬인데 바로 아래 「자세히」는 가운데라 한 덩어리가 두 기준선으로 갈린다. 안내 글 줄(span) 폭 343 · 좌표 (16, 600) 왼쪽에서 시작 · 「자세히」 폭 61.7 · 좌표 (156.6, 640) 가운데 — 측정: design/04-build/evidence/rv-240--quote-capture--permission-denied-first-use@mobile--audit.json. 찍기 화면(first-use)과 태블릿에서는 같은 안내가 가운데 정렬이다. 또 권한 거부 설명 「…사진으로 담을 / 수 있어요.」가 「담을 수」 사이에서 줄이 바뀌어(375 · 360 · 768) design-rules 0-14d 의 balance 와 다르게 첫 줄이 꽉 차고 둘째 줄이 낱말 중간에서 시작한다. [라운드 89 일부 해결] 정렬은 풀렸다 — 안내 글 줄(span) 폭 343 · 좌표 (16, 600) 안에서 가운데 정렬 · 「자세히」 폭 61.7 · 좌표 (156.6, 640) — 측정: design/04-build/evidence/rv-240--quote-capture--permission-denied-first-use@mobile--after.json, 캡처(mobile)에서 두 줄 · 「자세히」가 한 가운데 축. 남은 것: 권한 거부 설명은 여전히 「…사진으로 담을 / 수 있어요.」로 「담을」 뒤에서 줄이 바뀐다(캡처 permission-denied-first-use@mobile · permission-denied@mobile-min). 설명 칸 폭 320 · 높이 38(두 줄) · 좌표 (27.5, 390.5) — 같은 after 측정. 첫 줄이 꽉 차 balance 효과가 보이지 않는다. [라운드 90 해결] 권한 거부 설명이 마침표 문장 단위 두 덩이로 렌더된다 — 캡처 permission-denied@mobile-min · permission-denied-first-use@mobile · permission-denied@tablet 모두 「설정에서 카메라와 사진 접근을 / 허용하면 사진으로 담을 수 있어요. / 지금은 [직접 입력]으로 문장을 담을 수 있어요」로 「담을 수」가 한 줄에 있다. 같은 모양을 쓰는 limit-reached@mobile-min 도 「다음 달에 다시 쓸 수 있어요. / 지금은 …」 문장 단위. 측정(mobile-min 360): 첫 문장 덩이 폭 312 · 높이 38(두 줄) · 좌표 (24, 417) · 둘째 문장 덩이 높이 19(한 줄) · 좌표 (24, 455) · 글자 14px — 측정: design/04-build/evidence/rv-240--quote-capture--permission-denied@mobile-min--audit.json. 문구는 content.json 그대로.",
+      "suggestion": "남은 것만: 권한 거부 설명의 줄바꿈 — 「담을 수 있어요」를 한 덩어리로 두거나(줄바꿈 금지 묶음) 폭을 줄여 balance 가 실제로 두 줄 길이를 맞추게.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-241",
+      "at": "memo-list.draft-line",
+      "where": "「전체 · 문장 · 메모」 칩 줄 바로 아래 「쓰던 메모」 줄 (같은 모양 memo-edit.memo-with-hidden-quote.memo-quote-kept-toast 뒤 목록)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B",
+        "law:근접의 법칙"
+      ],
+      "observation": "칩 줄과 「쓰던 메모」 줄 사이 틈이 없다 — 칩 줄 높이 48 · 좌표 (16, 72) 끝 y 120 = 쓰던 줄 시작 y 120 · 폭 343 · 높이 76 — 측정: design/04-build/evidence/rv-241--memo-list--draft-line@mobile--audit.json. 칩 아래가 「기록 n개」 머리 줄인 화면(with-quotes)은 칩과 머리 줄 사이가 떨어져 있어, 쓰던 줄이 칩에 붙은 칩의 일부처럼 보인다. [라운드 89 해결] 칩 줄 끝 y 120 → 「쓰던 글」 줄 시작 y 132(틈 12) — 칩 줄 폭 343 · 높이 48 · 좌표 (16, 72), 쓰던 줄 좌표 (16, 132) · 높이 76 — 측정: design/04-build/evidence/rv-241--memo-edit--memo-with-hidden-quote--memo-quote-kept-toast@mobile--after.json. memo-list.draft-line 캡처도 칩 아래 틈이 보인다.",
+      "suggestion": "쓰던 줄 위에 머리 줄과 같은 칩 아래 간격(칩 줄 → 다음 덩어리 규칙)을 둔다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-242",
+      "at": "history.memos-with-quotes",
+      "where": "「기록 찾기」 칸 아래 「전체 · 문장 · 메모」 칩 줄 (같은 모양 memos-filter-quote · memos-filter-memo · -empty 의 칩 줄과 빈 상태 글 · 모든 크기)",
+      "dimension": "consistency",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:D",
+        "usability:일관성",
+        "law:유사의 법칙"
+      ],
+      "observation": "히스토리 칩 줄의 첫 칩이 본문 기준선보다 16 안쪽에서 시작한다 — 「전체」 칩 좌표 (32, 124) · 아래 월 머리 「2026년 12월」 좌표 (16, 170) — 측정: design/04-build/evidence/rv-242--history--memos-with-quotes@mobile--audit.json. 칩 줄을 감싼 묶음은 x 16 에서 시작하지만(구현 증거 design/04-build/evidence/qr-chips--history--memos-with-quotes@mobile--after.json 의 memo-feed-chips x 16) 안쪽 여백이 한 번 더 들어갔다. design-rules 0-14e 「첫 칩 왼쪽 = 기준선 x4」와 다르고, 같은 컴포넌트인 memo-list 칩 줄은 x 16(design/04-build/evidence/rv-241--memo-list--draft-line@mobile--audit.json)이라 두 화면이 다르다. 칩별 빈 상태 글 · 「지금 읽는 중 보기」 단추도 같은 32 안쪽에서 시작한다. [라운드 89 해결] 「전체」 칩 좌표 (16, 124) · 월 머리 「2026년 12월」 좌표 (16, 170) — 측정: design/04-build/evidence/rv-242--history--memos-with-quotes@mobile--after.json. 캡처 memos-with-quotes(mobile · tablet) · memos-filter-quote-empty(mobile)에서 칩 줄 · 칩별 빈 상태 글 · 「지금 읽는 중 보기」가 검색 칸 · 월 머리와 같은 기준선.",
+      "suggestion": "히스토리 칩 줄(memo-feed__chips 안 kind-chips)의 안쪽 여백을 없애 첫 칩 왼쪽을 x 16 으로 — 검색 칸 · 월 머리 · 묶음 카드와 같은 기준선. 칩별 빈 상태 묶음도 같이.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-243",
+      "at": "books.reading-now-held",
+      "where": "화면 전체 (모든 크기)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:기억성",
+        "law:자이가르닉 효과",
+        "prd"
+      ],
+      "observation": "reading-now-held 캡처 4장이 「지금 읽는 중」 목록이 아니라 기본 서재(내 서재 19권 · 내 책 탭 · 상태 칩 · 목록)로 그려진다 — 계약 상태(빠른 입구 곁 「쓰던 글 이어 쓰기」)가 화면에 없어 확인할 수 없다. 코드(BooksScreen readingMode)는 urlState 가 reading-now · reading-now-empty 일 때만 「지금 읽는 중」으로 열고 reading-now-held 는 빠져 있다(모의는 seedDrafts 로 보관 글을 넣음). 「쓰던 글 이어 쓰기」 단추(content books.reading-now-held.quote-quick-resume)는 코드에 있으나 어느 캡처에서도 보이지 않는다. [라운드 89 해결] reading-now-held 캡처(mobile · tablet-landscape)가 「지금 읽는 중 11권」 목록으로 열리고, 입구 「사진으로 문장 담기」 오른쪽에 「쓰던 글 이어 쓰기」 글자 단추가 보인다. 단추 폭 122.4 · 높이 36 · 좌표 (191.3, 89), 입구 좌표 (16, 87) 높이 40(세로 중심 같음) — 측정: design/04-build/evidence/rv-243--books--reading-now-held@mobile--after.json.",
+      "suggestion": "readingMode 조건에 reading-now-held 를 더해 같은 화면으로 열고, 입구 곁 「쓰던 글 이어 쓰기」(ghost small · 읽어 주는 이름에 보관 글 첫 줄)가 보이는지 4개 크기 다시 캡처.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-244",
+      "at": "memo-edit.memo-with-hidden-quote.memo-quote-kept-toast",
+      "where": "목록 맨 위 「쓰던 메모」 줄 ↔ 아래 토스트",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙6",
+        "usability:일관성",
+        "usability:이해가능성"
+      ],
+      "observation": "같은 보관 글을 두 이름으로 부른다. 토스트는 「메모를 저장하고 문장은 쓰던 글로 남겼어요」인데, 같은 화면 맨 위 줄 이름은 「쓰던 메모」이고 그 아래 첫 줄이 「숨겨 둔 문장 한 줄」(문장)이다. memo-list draft-line · empty-draft 의 줄 이름도 「쓰던 메모」(content memo-list.draft-line.draft-row-label · aria 「쓰던 메모, 이어서 쓰기」), 카드 표시 · 이어 붙이기 시트 · 불러온 글 줄은 「쓰던 글」이다. 사전 점검 pc-249 의 「줄 이름은 종류 중립으로」가 반영되지 않았다. 줄을 누르면 onWrite(메모 모드)로 열려 문장 보관 글이면 열리는 모드도 어긋날 수 있다. [라운드 89 해결] memo-edit.memo-with-hidden-quote.memo-quote-kept-toast · memo-list.draft-line 캡처의 줄 이름이 「쓰던 글」이고 토스트 「메모를 저장하고 문장은 쓰던 글로 남겼어요」와 같은 낱말이다(content memo-list.*.draft-row-label · draft-row-aria 「쓰던 글, 이어서 쓰기」). 문장 보관 글 줄을 누르면 onWriteQuote 로 문장 모드가 열린다(MemoList.tsx Read). 남은 「쓰던 메모」 표기는 rv-251(Minor)로 따로.",
+      "suggestion": "줄 이름 · 읽어 주는 이름을 종류 중립 「쓰던 글」로(ux-writer · content memo-list.*.draft-row-label · -aria). 보관 글이 문장 모드면 줄을 눌렀을 때 문장 모드로 열리게(prototype-builder). 계약 쪽 pc-249 문단 정리는 structure-builder.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-245",
+      "at": "books.reading-now",
+      "where": "위쪽 바 「지금 읽는 중 11권」 · 「사진으로 문장 담기」 입구 · 「내 책 9권 · 빌린 책 2권」 줄 (mobile · tablet-landscape)",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "law:근접의 법칙",
+        "ui-detail:A"
+      ],
+      "observation": "제목 「지금 읽는 중 11권」 바로 밑에 붙어 있던 보조 줄 「내 책 9권 · 빌린 책 2권」(지난 라운드 캡처는 제목 아래 · 제목 글자 기준선) 사이에 입구 알약이 끼어, 보조 줄이 제목과 떨어지고 입구 아래에서 입구와 다른 기준선(제목 글자 기준선)으로 시작한다. 숫자 줄이 입구의 설명처럼 읽힌다. [라운드 89 해결] 보조 줄 「내 책 9권 · 빌린 책 2권」이 제목 바로 밑(좌표 (16, 56) · 높이 31)이고 입구는 그 아래 y 87 — 측정: design/04-build/evidence/rv-245--books--reading-now@mobile--after.json. 캡처 reading-now · reading-now-held(mobile · tablet-landscape) 같은 순서.",
+      "suggestion": "보조 줄을 제목 바로 밑(바 안)으로 되돌리고 입구는 그 아래 묶음 맨 위에(design-rules 0-14f 「바 바로 아래 한 줄」).",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-246",
+      "at": "memo-edit.quote-quick-from-photo.quote-book-switch-sheet-search",
+      "where": "책 고르기 시트 검색 칸 오른쪽 끝 지우기 표시 (같은 모양 quote-book-switch-sheet-empty · quote-book-pick-sheet-empty)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "law:심미적 사용성 효과"
+      ],
+      "observation": "검색 칸에 글을 넣으면 오른쪽에 파란 굵은 「×」가 보인다 — 브라우저 기본 검색 지우기 단추(type=\"search\" · 스타일 없음)라 앱의 다른 지우기(챕터 칸 회색 ×)와 색 · 모양이 다르다. 고정 점검 qb-01 「기본 브라우저 스타일 없음」에 걸린다. [라운드 89 해결] 캡처 quote-book-switch-sheet-search(mobile)에서 검색 칸 오른쪽 지우기가 앱 색의 가는 × 로 보이고 파란 기본 ×가 없다. 코드(MemoQuote.css)에 ::-webkit-search-cancel-button 숨김.",
+      "suggestion": "QuoteBookSheet 검색 칸의 기본 지우기 단추를 숨기고(::-webkit-search-cancel-button) 앱의 지우기 단추 규칙(memo-search-clear 와 같은 모양)으로.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-247",
+      "at": "quote-pick.selected-existing.quote-merge-sheet",
+      "where": "이어 붙이기 창 아래쪽 끝 (tablet-landscape · tablet · 모바일 시트도 바닥이 붙음)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B"
+      ],
+      "observation": "창 아래 여백이 위 여백의 절반이다 — 창 좌표 (272, 253) · 높이 262(끝 y 515) · 제목 y 269(위 여백 16) · 마지막 설명 「지금 글이 고른 줄로 바뀌어요…」 y 489 · 높이 18(끝 y 507, 아래 여백 8) — 측정: design/04-build/evidence/rv-247--quote-pick--selected-existing--quote-merge-sheet@tablet-landscape--audit.json. 모바일 시트도 마지막 설명이 화면 바닥 가까이에 붙는다. [라운드 89 해결] 창 좌표 (272, 249) · 높이 270(끝 y 519) · 제목 y 265(위 여백 16) · 마지막 설명 y 485 · 높이 18(끝 503, 아래 여백 16) — 측정: design/04-build/evidence/rv-247--quote-pick--selected-existing--quote-merge-sheet@tablet-landscape--after.json. 모바일 시트도 마지막 설명 좌표 (16, 778) · 높이 18(끝 796) · 화면 바닥 812 와 16 — 측정: design/04-build/evidence/rv-251--quote-pick--selected-existing--quote-merge-sheet@mobile--audit.json.",
+      "suggestion": "창 · 시트 아래 여백을 위와 같게(ResponsiveDialog 본문 아래 패딩 + 모바일 safe-area).",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-248",
+      "at": "memo-edit.quote-quick-from-photo.quote-book-switch-sheet",
+      "where": "책 고르기 시트 행의 작은 표지 자리 (「접어 둔 페이지의 지도」 · search 결과 「모모의 시간 도서관」)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "prd"
+      ],
+      "observation": "표지 없는 책의 작은 표지 자리가 옅은 회색 빈 사각형뿐이다. 서재 목록 · 책 관리 시트의 표지 없음 자리는 책등 띠 + 책 글리프가 있는데 시트 행만 글리프가 없어 「빈 자리 박스」처럼 보인다(고정 점검 qb-03 「표지 없음 자리도 같은 모양」). [라운드 89 해결] 책 고르기 시트 행 표지가 공통 표지(표지 없음 = 책등 띠 + 책 글리프) 폭 40 · 높이 58 · 좌표 (20, 492)… — 측정: design/04-build/evidence/rv-248--memo-edit--quote-quick-from-photo--quote-book-switch-sheet@mobile--after.json. 캡처 quote-book-switch-sheet · -search(mobile)에서 「접어 둔 페이지의 지도」 · 「모모의 시간 도서관」 자리에 글리프가 보인다.",
+      "suggestion": "시트 행 표지도 같은 표지 없음 컴포넌트(작은 크기)를 쓴다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-249",
+      "at": "memo-edit.quote-from-photo.quote-replace-undo-toast",
+      "where": "계약 겹침 단계(quote-photo-button → quote-shutter → …) · 태블릿",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:예측가능성",
+        "usability:일반화 가능성"
+      ],
+      "observation": "구현 반송 메모 판정: 태블릿은 카메라 없이 「사진 고르기」 파일 영역이 주 행동인데(캡처 quote-capture.default@tablet), 계약 겹침 단계가 quote-shutter 를 누른다. 구현은 QuoteCaptureFrame 에서 isCaptureBrowser() 일 때만 「사진 고르기」의 testid 를 quote-shutter 로 바꾸고 동작도 바꾼다(실사용은 quote-gallery · 파일 고르기). 캡처가 실제와 다른 갈래를 찍는 셈이라 캡처가 실사용 증거가 되지 못한다. 화면에 보이는 문제는 아니다. [라운드 90 해결] 계약(screens.json · flows.md 5단계 · routes.json open 첫 두 단계)이 quote-photo-button → quote-take 로 바뀌었고, 코드(QuoteCaptureFrame.tsx Read)는 isCaptureBrowser 로 testid · 동작을 바꾸는 갈래가 없다 — 모바일은 셔터를 감싼 칸이 quote-take(셔터 자신은 quote-shutter 유지) · 태블릿은 주 행동 「사진 고르기」 단추가 quote-take 이고 늘 파일 선택 창을 연다(캡처 quote-capture.default@tablet 의 초록 「사진 고르기」). 남은 isCaptureBrowser 는 카메라 영상 자리 standIn(틀만 그림 · testid · 동작 차이 없음)뿐. 태블릿 겹침 캡처(quote-replace-undo-toast@tablet)에 「문장을 바꿨어요 · 되돌리기」 토스트 · 「사진에서 가져왔어요 · 고칠 수 있어요」 줄이 보인다. 참고(화면 밖 · 코디네이터 몫): 이 캡처는 build-log 대로 파일 선택 창을 넘기는 플러그인 캡처 스크립트 복사본으로 찍었다 — 플러그인 scripts/lib/browser.mjs openOverlay 에는 파일 선택 창 처리가 아직 없어(Read), 플러그인 본체로 다시 찍으면 이 칸(태블릿 · 가로 태블릿)이 실패할 수 있다.",
+      "suggestion": "계약 수정이 필요하다(structure-builder): 겹침 단계를 크기와 무관한 「사진 넣기 주 행동」 testid(예: quote-take — 모바일 셔터 · 태블릿 사진 고르기 공통)로 바꾸거나 태블릿 전용 단계(quote-gallery + 파일 넣기)를 둔다. 그 뒤 prototype-builder 가 isCaptureBrowser 갈래를 없앤다.",
+      "owner": "structure-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-250",
+      "at": "quote-pick.default",
+      "where": "줄 목록 행 등장 계단 모션 (코드)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "law:도허티 임계"
+      ],
+      "observation": "design-rules 0-14g 는 행 등장 간격을 「행마다 d1 의 3분의 1」로 정했는데, 구현은 lint-tokens(미등록 변수) 때문에 stagger(Math.min(i, 8)) — 행마다 d1 · 최대 8칸으로 바꿨다(build-log 「검사 때문에 바꾼 값」). 값은 SEED 토큰이고 8칸 상한이 있어 쓰는 데 막힘은 없지만 규칙과 코드가 다르다. 또 0-14e 「검색 결과 — 일치 낱말 bg-neutral-weak-pressed + 굵게」는 기존 0-10 찾은 낱말 강조(bg-warning-weak-pressed · 글자색 그대로)와 부딪치고, 구현 · 캡처(history.memo-search-results-quote)는 기존 노란 강조를 따른다. [라운드 90 해결] design-rules.md 0-14g 행 등장 계단이 「행마다 --seed-duration-d1 씩 · 8번째 행까지 — stagger(Math.min(i, 8))」로, 0-14e 검색 강조가 「기존 0-10d(<mark> · bg-warning-weak-pressed · 글자색 그대로)」로 고쳐졌다. 코드 QuotePhotoFlow.tsx:363 stagger(Math.min(i, 8)) 와 캡처 history.memo-search-results-quote@mobile-min 의 옅은 노랑 강조(제목 · 문장 · 메모 모두)가 규칙과 같다. G3 재승인 17:40:34 뒤.",
+      "suggestion": "rules-builder 가 0-14g 행 간격을 구현 값(stagger d1 · 8칸 상한)으로, 0-14e 검색 강조를 기존 0-10 규칙 참조로 고쳐 규칙과 코드를 맞춘다(재승인 묶음에 포함).",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-251",
+      "at": "settings.memo-drafts.logout-dialog",
+      "where": "로그아웃 확인 창 설명 「이 계정으로 이 기기에 쓰던 메모 {count}개가 지워져요」 (같은 문구 갈래: 사고 싶은 책으로 바꿀 때 토스트 · 메모 삭제 확인 안내)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "usability:일관성"
+      ],
+      "observation": "rv-244 로 「쓰던 글」이 문장 · 메모 종류 중립 이름이 됐고(ux-writing.project.md 용어 사전 54행) 이 기기 보관 글에 문장 보관 글(kind quote)도 들어가는데, 보관 글 전체를 가리키는 문구 몇 곳이 아직 「쓰던 메모」다: settings.memo-drafts.logout-dialog-description 「이 계정으로 이 기기에 쓰던 메모 {count}개가 지워져요」 · logout-dialog-note · common.toast.wish-draft-keep-note 「쓰던 메모는 이 기기에 남아 있어요」 · common.memo.delete-note-draft-only. 문장 보관 글만 있는 사람이 「쓰던 메모 1개」를 보면 무엇이 지워지는지 헷갈린다. (메모 모드 안의 memo-edit.typing.draft-kept-toast · draft-loaded.* 의 「쓰던 메모」는 메모 글에만 쓰여 맞다.) 캡처 settings.memo-drafts.logout-dialog 의 문구는 지난 라운드와 같고(모의 보관 글은 메모뿐), 문장 보관 글이 이 수에 들어가는 것은 content.json · 코드(memoDraft · deviceStorage) Read 로 봤다. [라운드 90 해결] 보관 글 전체를 가리키는 문구가 「쓰던 글」로 바뀌었다(content.json 기존 값 변경 · G3 재승인): 캡처 settings.memo-drafts.logout-dialog@mobile-min 「이 계정으로 이 기기에 쓰던 글 3개가 지워져요」 · 「사고 싶은 책이나 읽기 전 책에 쓰던 글도 포함돼요. 다시 로그인해도 돌아오지 않아요」. ux-writer 가 메모 모드 문구(draft-kept-toast · draft-loaded-line · draft-clear-toast)도 함께 「쓰던 글」로 맞춰, 캡처 memo-edit.typing.memo-draft-kept-toast 「쓰던 글을 이 기기에 남겨 뒀어요」 · memo-edit.draft-loaded 「쓰던 글을 불러왔어요 · 지우기」 · quote-quick-draft-kept-toast 「쓰던 글을 이 기기에 남겨 뒀어요 · 쓰던 글 이어 쓰기」가 메모 · 문장 구분 없이 같은 낱말이다. content.json 에 「쓰던 메모」 0건(Grep).",
+      "suggestion": "보관 글 전체(문장 · 메모 섞임)를 세는 · 가리키는 문구는 「쓰던 글」로(ux-writer · content 기존 값 변경 — 재승인 묶음). 메모 모드 전용 문구는 그대로.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-252",
+      "at": "legal.default.privacy-tab",
+      "where": "처리방침 탭 5. 외부 제공 본문 (mobile-min · tablet · tablet-landscape)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "law:청킹",
+        "writing:원칙10",
+        "ui-detail:C"
+      ],
+      "observation": "문장 사진 문단(privacy-5-quote-body)이 5항 본문 한 문단 끝에 이어 붙어, 5항이 책 검색 · 의견 남기기 · 이벤트 이메일 · 설문 · 문장 사진 다섯 주제를 한 덩어리로 담는다. 360 에서 5항 본문 높이 480(4항 120) · 그중 문장 사진 부분 높이 235 — 화면 높이 800 의 절반이 넘는 한 문단이라 처음 쓸 때 안내의 「자세히」로 온 사람이 문장 사진 이야기가 어디서 시작하는지 찾기 어렵다(tablet 캡처에서도 5항이 문단 나눔 없이 13줄). 측정: design/04-build/evidence/rv-252--legal--default--privacy-tab@mobile-min--audit.json · design/04-build/evidence/rv-252--legal--default--privacy-tab@tablet--audit.json [라운드 92 해결] 5항 문장 사진 설명이 같은 section 안 두 번째 문단(p · data-testid privacy-5-quote-body)으로 나뉘었다. 360 에서 5항 첫 문단 높이 264 · 둘째 문단 높이 288, 두 문단 사이 8(항 제목↔본문 간격과 같음 · 항 사이 간격 24보다 좁아 같은 항으로 묶여 보임) — 측정: design/04-build/evidence/rv-253--legal--default--privacy-tab@mobile-min--audit.json. 768 에서 첫 문단 144 · 둘째 168, 둘째 문단이 새 줄 왼쪽 기준선(x 96)에서 시작 — 측정: design/04-build/evidence/rv-253--legal--default--privacy-tab@tablet--audit.json (전체 캡처에서 「문장 사진에서 글자를 읽을 때는…」이 별도 문단으로 보인다). 같은 이유로 1항 privacy-1-quote-body 도 두 번째 문단(360 높이 72 · 768 높이 48)으로 나뉘었다 — 1항 · 5항이 같은 방식이라 일관되고, 문구는 content.json 과 같다. 설문 문장은 여전히 5항 첫 문단 끝 span 이지만 제안의 선택 사항이라 막지 않는다.",
+      "suggestion": "문장 사진 부분을 5항 안의 별도 문단(같은 section 안 두 번째 p, 위 간격은 문단 간격)으로 나누거나 앞에 짧은 소제목을 둔다. 설문 문단도 같은 방식이면 더 좋다 — 문구는 그대로.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-253",
+      "at": "quote-capture.first-use",
+      "where": "처음 쓸 때 안내 아래 「자세히」 → 처리방침 탭",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:단축성",
+        "llm-inferred"
+      ],
+      "observation": "「자세히」(QuotePhotoFlow goPrivacy)는 /legal?tab=privacy 를 연다 — 처리방침 탭 맨 위(1항)에서 시작하고, 안내 「사진은 글자를 읽으려고 외부 서비스로 보내고, Bookself에는 저장하지 않아요」를 자세히 설명하는 문단은 5항 끝에 있다. 360 에서 5항 본문은 1항 아래로 여러 화면 내려가야 나온다(rv-252 측정 파일의 좌표). 링크로 연 곳과 찾는 내용이 떨어져 있다. [라운드 92 — 코드 반영 확인 · 도착 화면 미관찰 · open 유지] 코드: QuotePhotoFlow.tsx:212 goPrivacy 가 /legal?tab=privacy#privacy-5 로 바뀌었고(quote-privacy-link 를 쓰는 첫 사용 · 권한 거부 첫 사용 · 태블릿 파일 영역이 모두 이 함수), LegalScreen.tsx 47~56행 effect 가 route.hash 가 처리방침 항 id 일 때만 section.scrollIntoView(움직임 줄이기 · data-instant 면 behavior auto) 뒤 그 항 h2(tabIndex -1)에 preventScroll 초점을 준다. legal.css .legal__section scroll-margin-top = x14 + x4 · .legal__heading:focus-visible 초점 고리(SEED focus-ring). 설정(MyScreen go-privacy) · 로그인(terms-view-privacy) 입구는 /legal?tab=privacy 그대로라 맨 위에서 열린다. 탭을 바꾸면 pick 의 replaceState 가 앵커를 지워 되돌아와도 다시 스크롤하지 않는다. 측정: 고정 머리 .sub-bar 높이 56 · y 0 — 360 · 375 · 768 모두 같음(design/04-build/evidence/rv-253--legal--default--privacy-tab@mobile-min--audit.json · design/04-build/evidence/rv-253--legal--default--privacy-tab@mobile--audit.json · design/04-build/evidence/rv-253--legal--default--privacy-tab@tablet--audit.json). 따라서 scroll-margin(56 + 16)이면 제목이 머리 아래 16 자리에 놓일 계산이지만, 그 도착 화면 자체는 측정하지 못했다 — measure 는 routes.json 의 화면×상태 · 겹침 화면 여는 단계로만 열고, /legal?tab=privacy#privacy-5 주소나 「자세히」를 누른 뒤의 화면은 계약(screens.json · routes.json)에 없다(rv-255). 제목 위치 · 초점 요소를 본 증거가 없어 해결로 바꾸지 않는다. [라운드 93 — 해결] 새 겹침 화면 quote-capture.first-use.privacy-5-arrival(「자세히」를 누른 도착) 캡처 4장 · legal.privacy-anchor 캡처 4장을 열었다 — 모두 처리방침 5항 제목 「5. 외부 제공」이 고정 머리 바로 아래에 있고 본문 첫 줄이 첫 화면 안이다(768 은 문서 끝이 짧아 제목이 더 아래 — 0-15c 4번 예외). 5항 제목 y 72 · 머리 아래 선 56 + 16 — 측정: design/04-build/evidence/rv-253--quote-capture--first-use--privacy-5-arrival@mobile-min--audit.json · design/04-build/evidence/r4-build--legal--privacy-anchor@mobile--after.json",
+      "suggestion": "rv-255 로 도착 상태가 계약에 들어오면 그 캡처 · measure(5항 h2 rect.y ≥ 머리 높이 · document.activeElement = 5항 h2)로 확인해 해결로 바꾼다. 코드 변경은 더 필요 없어 보인다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-254",
+      "at": "legal.default.privacy-tab",
+      "where": "처리방침 탭 1항 끝 · 5항 문장 사진 문단",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙8",
+        "usability:이해가능성"
+      ],
+      "observation": "1항은 「문장 담기에서 이용자가 저장한 문장과 [내 생각]은 … 서재 기록으로 수집」하고, 5항은 「서비스는 사진과 읽어 낸 글을 저장하지 않고」라고 쓴다. 저장한 문장은 읽어 낸 글에서 고른 줄이라, 두 문장을 나란히 읽으면 「읽어 낸 글을 저장하지 않는다」가 저장한 문장까지 안 남긴다는 뜻으로 읽힐 수 있다. 3항 → 5항 참조(「문장 사진의 처리는 5항에서 설명합니다」)와 처음 쓸 때 안내의 뜻(사진은 외부 서비스로 · Bookself에는 저장 안 함)은 맞다. [라운드 92 해결] content.json privacy-5-quote-body 가 「서비스는 사진과, 이용자가 줄을 고르기 전에 사진에서 읽어 낸 글 전체를 저장하지 않습니다. 이용자가 골라 저장한 문장만 1항에 따라 서재 기록으로 남습니다.」로 바뀌어 저장하지 않는 범위(사진 · 고르기 전 인식 글 전체)와 남는 범위(고른 문장 → 1항)가 나뉘었다. 캡처 legal.default.privacy-tab@tablet-landscape · measure 텍스트(design/04-build/evidence/rv-253--legal--default--privacy-tab@tablet--audit.json)의 둘째 문단과 글자 단위 같음. 1항 「저장한 문장과 [내 생각]은 … 서재 기록으로 수집」과 이제 어긋나지 않는다. 덧붙은 「Google의 공식 안내에 따르면 …」 문장은 출처를 밝힌 외부 쪽 설명이라 서비스 약속과 구분된다. 하십시오체 · 마침표 · Google 표기 맞음 · lint-copy PASS(warnings 는 기존 「하시기 바랍니다」 2건, 이번 키 아님).",
+      "suggestion": "5항을 「사진과 읽어 낸 글은 저장하지 않고(이용자가 저장한 문장은 1항처럼 서재 기록으로 남습니다)」처럼 범위를 밝힌다 — ux-writer.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-255",
+      "at": "quote-capture.first-use",
+      "where": "「자세히」(quote-privacy-link) 를 누른 뒤 처리방침 5항 도착 화면 (계약 밖)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:단축성",
+        "usability:정확성",
+        "prd"
+      ],
+      "observation": "rv-253 수정으로 「자세히」가 처리방침 5항으로 바로 스크롤해 여는 새 도착 모습이 생겼는데, screens.json 의 legal 상태 · overlays 와 routes.json 에 이 모습이 없다(legal.default 의 겹침 화면은 privacy-tab · privacy-tab-addendum 두 개뿐 · quote-capture.first-use 에는 겹침 화면 없음). 그래서 캡처 index.json(322 키)에 도착 화면이 없고, measure 도 그 주소를 열 수 없어 5항 제목이 고정 머리(높이 56 — 측정: design/04-build/evidence/rv-253--legal--default--privacy-tab@mobile-min--audit.json)에 가리지 않는지 · 초점이 5항 제목에 가는지를 증거로 남길 수 없다. 처음 쓸 때 안내의 신뢰 문구(사진은 외부로 · 저장 안 함)를 확인하러 가는 길이라 검수 범위에 들어와야 한다. [라운드 93 — 해결] 계약에 legal 상태 privacy-anchor 와 quote-capture.first-use 겹침 화면 privacy-5-arrival(quote-privacy-link 누르기)이 들어왔고 routes.json · 캡처 index.json 에 둘 다 4개 크기로 있다(키 332).",
+      "suggestion": "계약에 도착 모습을 더한다 — 예: legal 에 상태 privacy-anchor(주소 /legal?state=default&tab=privacy#privacy-5 · 시나리오 legal.default 재사용 · 주 행동 none 사유 「읽기 화면」) 또는 quote-capture.first-use 겹침 화면으로 quote-privacy-link 를 누르는 단계. structure-builder 가 screens.json 에, prototype-builder 가 routes.json · 캡처에 반영한다(구조 변경이라 G2 재승인 묶음). 더하면 rv-253 을 그 캡처 · measure 로 닫는다.",
+      "owner": "structure-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-256",
+      "at": "quote-capture.first-use",
+      "where": "「자세히」(quote-privacy-link) → 처리방침 5항 → 뒤로 (768 이상 책 관리 패널 · 히스토리 패널 · 빠른 입구 찍기 창, 모바일 찍기 화면)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:오류회복성",
+        "usability:기억성",
+        "usability:연결성",
+        "law:손실 회피",
+        "prd"
+      ],
+      "observation": "design-rules 0-15a 「자세히 왕복 복원」(pc-264 ①안 · G3 승인 2026-12-22T02:16 · 0-15e /build ②)이 구현되지 않았다 — build-log quote-r4 반송 ②가 스스로 밝힌다. 코드: QuotePhotoFlow.tsx 262행 goPrivacy 는 navigate(\"/legal?tab=privacy#privacy-5\") 한 줄뿐이고 방문 기록 항목에 복원 정보(출발 화면 · 책 · 패널 · 창 · 스크롤)를 남기는 곳이 src 어디에도 없다(history.state 를 쓰는 곳은 router 의 app · overlay 표지와 BooksScreen focused 뿐). router.ts 는 화면을 살려 두지 않고(뒤로 = popstate → 화면을 새로 그림) 찍기 창 · 책 관리 패널 · 메모 입력은 모두 컴포넌트 상태(MemoEdit photoOpen · BooksScreen quickOpen)라, 처리방침에서 뒤로 오면 출발 화면 목록만 보이고 패널 · 찍기 창이 닫혀 있다 — 규칙이 콕 집어 막은 「되살리지 못한 채 목록만 보이는 일」 그대로다. 쓰던 글은 MemoEdit 의 보관(draftStore · 300ms · pagehide)으로 남아 잃지는 않지만, 사용자는 책 → 문장 · 메모 → 「쓰던 글」 이어 쓰기 → 사진으로 담기를 다시 찾아 눌러야 한다. 0-15c 「도착 뒤 뒤로」의 모바일 줄(찍기 화면 스택)도 같은 이유로 지켜지지 않는다(모바일 찍기 화면도 MemoEdit 안 상태). 이 길은 처음 쓸 때(first-use)마다 신뢰 문구를 확인하러 가는 길이라 이 기능을 처음 쓰는 사람 모두가 지날 수 있다. 계약(규칙 · flows pc-264)이 정한 회복 동작이 화면에서 빠진 것이므로 과업은 끝나지만 헤매게 되는 Major 로 본다. 캡처 · measure 로는 볼 수 없는 이동이라 코드로 판정했다(0-15a 「확인」 줄 — P4 이동 시험으로 확인할 항목인데 build-log 에 그 시험 기록이 없다). [라운드 94 — 해결] src/lib/photoReturn.ts 의 leaveForPrivacy 가 「자세히」를 누르는 순간 떠 있는 층(books 패널 · 시트 · 빠른 담기 · 메모 틀 · 메모 입력 · 모아 보기 패널 · 찍기 창)이 알려 준 모습을 지금 방문 기록 항목의 history.state.photoReturn 에만 남기고(주소 · 저장소에는 쓰지 않음) 이동한다 — 0-15a 「이동 기록」 줄의 origin(books | history | books.reading-now) · 책 · 패널 · 메모 보기 · 첫 사용 · 스크롤(화면 · 창 안)을 모두 담는다. 돌아오면 peekReturn 이 data-instant 로 열림 모션을 끄고(0-15a 모션 줄) BooksScreen(memoBookId 로 책을 다시 열고 restoreMemo) · MemoFeed(받은 목록에서 그 메모를 찾아 패널) · QuotePhotoFlow(restoreWindow — 창 안 스크롤 · 포커스 「자세히」) 순으로 되살리고, 책이 없으면 memoRestore 를 비워 출발 화면만 연다(②실패 → ③안 함). 4갈래 이동 시험 design/04-build/unit/privacy-roundtrip.cjs 를 읽었다 — 입구까지 실제 누르기(books 패널 · history 패널 · 빠른 입구 · 모바일 3갈래, 1024 · 768 · 375) → 「자세히」 → privacy-5 도착 → 브라우저 뒤로 → 창 · 패널 · 포커스 = quote-privacy-link 를 판정 조건으로 둔다. 그 스크립트가 남긴 돌아온 뒤 화면 9장(scratchpad rt-*.png · 04:50)을 열었다: books 패널 1024 · 빠른 입구 1024 · history 패널 768 은 출발 화면 + 오른쪽 패널(문장 담기 입력) + 가운데 찍기 창 + 처음 쓸 때 줄 「사진은 … 저장하지 않아요 자세히」가 떠나기 전 모습대로이고, 모바일 375 는 찍기 화면 + 처음 쓸 때 줄이다. build-log 의 결과 9/9 통과 · 추가 시험(쓰던 문장 보존 · 뒤로 한 단계씩) · 대체 시험(책 삭제 → 목록만 · 창 없음)과 맞는다. 0-15a 의 ①②③④ 와 실패 갈래가 구현됐다. 남은 점: 추가 · 대체 시험 스크립트는 저장소가 아니라 scratchpad(ext.cjs · fallback.cjs)에만 있어 다시 돌릴 수 없다(참고). 되살리지 않는 두 길은 rv-261 로 따로.",
+      "suggestion": "0-15a 표대로 「자세히」를 누를 때 history.replaceState 로 지금 항목에 { origin, bookId, 패널 · 메모 보기 상태, window: \"capture\", firstUse, scrollTop } 를 남기고, 출발 화면이 popstate 로 다시 그려질 때 그 값을 읽어 ① 같은 화면 ② 패널(쓰던 글은 draftStore 에서) ③ 찍기 창(열림 모션 없이 · data-instant 방식) ④ 포커스 = 창 안 「자세히」 순으로 되살린다. ②가 실패하면 출발 화면만. books 패널 · history 패널 · 빠른 입구 · 모바일 찍기 화면 4갈래를 각각 이동 시험(routes.json 이동 시험 또는 scratchpad)으로 확인해 build-log 에 남긴다. 범위를 다음 라운드로 미루려면 rules-builder · 사용자가 0-15a 를 고쳐 재승인해야 한다(지금은 확정 규칙). [라운드 94] 해결 — 추가(ext) · 대체(fallback) 시험도 design/04-build/unit/ 에 옮겨 두면 다음 라운드에 같은 시나리오로 다시 본다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-257",
+      "at": "quote-capture.first-use",
+      "where": "틀 아래 외부 전송 줄 「사진은 … 저장하지 않아요 자세히」 (4개 크기)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "ui-detail:B",
+        "law:근접의 법칙"
+      ],
+      "observation": "build-log 반송 ①의 구조(testid quote-privacy-note 를 글 span 에 두고 링크 quote-privacy-link 를 같은 p.qf-privacy 안 옆 요소로)를 판정했다. 0-15d 의 뜻 — 외부 전송 줄 전체가 최대 2줄 · 잘림 없음 · 링크 눌림 48 — 은 지켜진다: 문단 p.qf-privacy 높이 36.5(줄 높이 두 줄 + 링크 정렬 0.5) · 링크 48×61.7 이 문단 안 둘째 줄에 있고 4개 크기 모두 같다(360 폭 312 · 375 폭 327 · 768 · 1024 창 폭 414) — 측정: design/04-build/evidence/rv-257--quote-capture--first-use@mobile-min--audit.json · design/04-build/evidence/rv-257--quote-capture--first-use@mobile--audit.json · design/04-build/evidence/rv-257--quote-capture--first-use@tablet--audit.json · design/04-build/evidence/rv-257--quote-capture--first-use@tablet-landscape--audit.json. 그러나 ① 계약의 측정 대상 이름 quote-privacy-note 가 이제 글 span 만 가리켜, span 높이 33(두 줄)만으로는 링크가 셋째 줄로 넘어가도 잡히지 않는다 — 0-15d 측정 ⓐ ⓑ 는 문단 단위여야 뜻이 산다. ② 링크 버튼의 안쪽 여백 때문에 둘째 줄 「않아요」와 「자세히」 사이가 낱말 사이보다 눈에 띄게 넓다(span 끝 ↔ 링크 왼쪽 + 버튼 안 여백 · 캡처 4장 모두) — 한 문장에 이어 붙인 링크가 따로 떨어진 단추처럼 보인다. 둘 다 과업 영향 없음. [라운드 94 — open 유지] 이번 라운드 범위 밖(build-log 참고 ②) · 캡처 quote-capture.first-use@mobile-min 에서 「않아요」와 「자세히」 사이 간격이 그대로 넓다. [라운드 95 — 해결] 0-15d 개정대로 문단 p.qf-privacy 에 testid quote-privacy-row 가 달렸고 측정 대상이 문단이 됐다: 문단 높이 36(두 줄) · 글 span quote-privacy-note 33 · 링크 33.7×18 이 문단 둘째 줄 안(1024 창: 문단 (305, 437.5) 414×36 · 링크 (575.8, 455.5)) — 측정: design/04-build/evidence/rv-262--quote-capture--first-use@tablet-landscape--audit.json · design/04-build/evidence/rv-262--quote-capture--first-use@tablet--audit.json · design/04-build/evidence/q5-build--quote-capture--first-use@mobile-min--after.json. 링크 안 여백이 0 이 되어 캡처 4장(quote-capture.first-use 360 · 375 · 768 · 1024)과 permission-denied-first-use 4장 모두 「않아요」와 「자세히」 사이가 낱말 사이 간격과 같아 보인다.",
+      "suggestion": "rules-builder: 0-15d 측정 대상을 「외부 전송 줄 문단(p.qf-privacy · 새 testid 예: quote-privacy-row)」로 고치고 quote-privacy-note 는 글 span 으로 둔다는 구조를 규칙에 적는다(structure-builder 가 screens.json testid 를 함께 맞춤). 링크 앞 간격은 낱말 간격에 가깝게(버튼 안 여백 0 + 눌림 영역은 ::before 확장 또는 음수 margin-inline) 둘지 규칙에서 정한다.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-258",
+      "at": "legal.privacy-anchor",
+      "where": "처리방침 5항 제목 「5. 외부 제공」 둘레 (360 · 375 · 768 · 1024 상태 주소 도착)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H",
+        "usability:예측가능성"
+      ],
+      "observation": "legal.privacy-anchor 캡처 4장 모두 5항 제목에 파란 초점 고리 사각형이 그려져 있다 — 0-15c 「포커스」 줄은 「제목은 누르는 면이 아니므로 포커스 링을 그리지 않는다(outline: none — 프로그램으로 준 포커스 한정)」. 같은 도착을 「자세히」를 눌러 연 quote-capture.first-use.privacy-5-arrival 캡처 4장에는 고리가 없다 — legal.css 6행 .legal__heading:focus-visible 고리가 남아 있어 브라우저가 키보드 · 주소 직접 열기처럼 포인터 입력이 없던 도착을 focus-visible 로 보는 경우 고리가 나온다. 누를 수 없는 제목이 눌러 볼 수 있는 것처럼 보인다. 주소로 바로 열거나 키보드로 「자세히」를 누른 경우에만 보여 Minor. [라운드 94 — 해결] 새 캡처 legal.privacy-anchor 4장 중 360 · 1024 를 열었다 — 「5. 외부 제공」 둘레에 고리가 없다. 4크기 모두 5항 제목 왼쪽 바깥 바탕 픽셀 rgb(94,152,254)(고리) → rgb(255,255,255) · 제목 y 72(768 은 272 — 0-15c 4번 문서 끝 예외) — 측정: design/04-build/evidence/rv-258--legal--privacy-anchor@mobile-min--after.json · design/04-build/evidence/rv-258--legal--privacy-anchor@mobile--after.json · design/04-build/evidence/rv-258--legal--privacy-anchor@tablet--after.json · design/04-build/evidence/rv-258--legal--privacy-anchor@tablet-landscape--after.json. 코드: legal.css 5행 .legal__heading:focus, :focus-visible { outline: none } (0-15c 「포커스」 줄). 「자세히」 도착(privacy-5-arrival@mobile)도 고리 없음.",
+      "suggestion": "0-15c 대로 프로그램 초점인 항 제목에는 고리를 그리지 않는다(.legal__heading:focus-visible 규칙을 지우거나 [data-programmatic-focus] 일 때 outline none). 키보드 사용자의 위치 알림이 필요하다고 보면 rules-builder 가 0-15c 를 고쳐 정한다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-259",
+      "at": "books.reading-now.quote-quick-capture-window",
+      "where": "가운데 찍기 창 뒤 — 빠른 담기 입력 창 「문장 담기」가 어둡게 층 아래 깔림 (768 · 1024)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:예측가능성",
+        "law:멘탈 모델",
+        "usability:일반화 가능성"
+      ],
+      "observation": "빠른 입구로 연 찍기 창 뒤에 빠른 담기 입력 창(quick-quote · 「문장 담기」 · 메모/문장 · 「책을 고르면 저장할 수 있어요」 · 저장)이 이미 열려 어둡게 층 아래 보인다 — 다른 세 입구(books 패널 · history 패널 · 단독 화면)는 창 뒤가 출발 화면뿐이다. 찍기 창은 같은 자리 · 같은 크기(272,160 · 480×448 — history 패널과 같음)지만, 입력 창의 자체 어둡게 층(.quick-dim)과 공유 어둡게 층이 겹쳐 뒤 배경이 더 어둡다(사이드바 같은 점의 화면 픽셀 rgb(76,76,76) · history 패널 경로 rgb(139,139,139)) — 측정: design/04-build/evidence/rv-259--books--reading-now--quote-quick-capture-window@tablet-landscape--audit.json · design/04-build/evidence/qb-01--history--memos--history-panel-quote-capture@tablet-landscape--audit.json. flows F9c 1 · build-log ⑥은 「빠른 입구 → 바로 찍기 창 · 찍기 창 뒤로 = 지금 읽는 중 묶음」인데, 뒤에 입력 창이 보이면 닫으면 그 입력으로 돌아갈 것으로 읽힌다(실제는 exitOnPhotoBack 으로 둘 다 닫힘). 0-15a 「모양이 4곳에서 같다」에서 뒤 모습만 어긋난다. [라운드 94 — 해결] 새 캡처 books.reading-now.quote-quick-capture-window 768 · 1024 두 장을 열었다 — 창 뒤에 「지금 읽는 중 11권」 목록 · 오른쪽 책 관리 패널만 어둡게 보이고, 빠른 담기 입력 창 「문장 담기」 · 그 자체 어둡게 층은 보이지 않는다(다른 세 입구와 같은 모습). 공유 어둡게 층 화면 픽셀 rgb(76,76,76) → rgb(139,139,139) · history 패널 경로 같은 점 rgb(139,139,139) · 어둡게 층 rect 화면 전체 · 창 rect 그대로 480×448 — 측정: design/04-build/evidence/rv-259--books--reading-now--quote-quick-capture-window@tablet--after.json · design/04-build/evidence/rv-259--books--reading-now--quote-quick-capture-window@tablet-landscape--after.json · design/04-build/evidence/rv-259--history--memos--history-panel-quote-capture@tablet--after.json · design/04-build/evidence/rv-259--history--memos--history-panel-quote-capture@tablet-landscape--after.json. 코드: MemoQuote.css 61행 .memo-flow[…][data-photo-front] { visibility: hidden } — 입력 창은 넣기 전까지 보이지 않는다.",
+      "suggestion": "startPhoto 로 열 때는 찍기 창을 닫거나 넣기 전까지 입력 창을 그리지 않거나(또는 투명도 0 · 자체 어둡게 층 없이) 공유 어둡게 층 하나만 보이게 한다. 넣기 뒤 입력 창이 나타날 때의 갈아끼움 모션은 0-15a 찍기 ↔ 고르기와 같은 방식.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-260",
+      "at": "books.default",
+      "where": "화면 전체 (mobile 375×812 캡처 한 장)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "캡처 design/04-build/captures/books--default@mobile.png 가 흰 화면 한 장이다(전체 1297장 중 밝기 차이가 없는 캡처는 이 한 장뿐 — 다른 세 크기 · 앞 커밋 캡처는 정상). 같은 코드 해시로 이번에 다시 연 측정 화면(design/04-build/evidence/rv-260--books--default@mobile--audit.png)은 서재 머리 · 탭 · 칩 · 목록 · 하단 바가 정상으로 그려진다 — tab-own 114.3×44 · 좌표 (16,56) · .shell__main 375×812 — 측정: design/04-build/evidence/rv-260--books--default@mobile--audit.json. 그래서 제품 퇴행으로 보지 않고 캡처 기록 결함으로 본다. 다만 이번 라운드가 books 화면의 첫 그림(peekReturn · data-instant · adoptOverlays)을 건드렸으므로 가끔 빈 화면이 되는지는 다시 캡처로 확인해야 한다. 이 칸의 판정은 측정 화면으로 했다. [라운드 95 — 해결] 새 캡처 design/04-build/captures/books--default@mobile.png 를 열어 보니 서재 머리 · 탭 · 칩 · 목록 · 아래 탭 바가 정상으로 그려져 있다. 전체 캡처 1317장을 밝기 차이로 다시 훑어 흰 화면 0장(scratchpad 스크립트 · 파일 조회만).",
+      "suggestion": "다음 캡처에서 books.default@mobile 이 정상인지 본다. 다시 빈 화면이면 원인(첫 그림 투명도 · data-instant 해제 시점 등)을 찾는다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-261",
+      "at": "quote-capture.first-use",
+      "where": "「자세히」 → 처리방침 → 뒤로 — history 「등록 기록」 패널의 책 관리 → 메모 입력 → 찍기 창 · 빠른 담기 저장 뒤 「보기」 목록(QuickSavedList) 위 입력 → 찍기 창 (768 이상)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:기억성",
+        "usability:예측가능성",
+        "usability:오류회복성"
+      ],
+      "observation": "build-log 가 밝힌 되살리지 않는 두 길을 코드로 봤다. ① history 등록 기록 패널: HistoryScreen 의 useBookManage 에는 restoreMemo 연결이 없고 MemoFeed 가 그려지지 않아 history 층 값이 없으므로 복원 정보 origin 이 books 로 적히며, 돌아오면 HistoryScreen 은 등록 기록 목록만 연다(패널 · 찍기 창 없음). ② QuickSavedList(MemoFlow variant feed)는 books 층의 memoBookId 가 manage.memoStage 에서만 와 null 이라 memoRestore 가 비어 지금 읽는 중 목록만 열린다. 판정: 0-15a 「적용 범위」 · 「확인」 줄은 열리는 곳을 books 패널 · history 메모 패널 · 빠른 입구 · 단독 화면 4가지로 적었고 두 길은 그 목록에 없다 — 계약(screens.json overlays · routes.json)에도 이 두 입구의 찍기 창은 없다. 그래서 이번 fix(rv-256) 범위를 지키지 않은 것은 아니다. 그러나 build-log 가 기댄 「패널을 못 되살리면 출발 화면만」 줄은 책이 지워졌을 때처럼 되살리기에 실패한 경우를 말하고, 같은 줄이 「되살리지 못한 채 목록만 보이는 일이 없다」고 정했다 — 처음부터 되살리지 않는 길은 그 예외가 아니다. 사용자가 보기에는 같은 찍기 창 · 같은 「자세히」인데 입구에 따라 돌아온 모습이 다르다. 쓰던 글은 보관 칸에 남아 잃지 않고, 두 길 모두 자주 지나는 입구가 아니라 Minor. [라운드 95 — 해결] 0-15a 에 「복원하지 않는 입구 2가지 · 보관 토스트」 표가 생겨(사용자 결정 2026-12-22) 두 길이 규칙상 「출발 화면만」이 됐다. 코드(src/lib/photoReturn.ts): 복원하는 입구 4가지(books 패널 memoBookId · history 메모 패널 · 빠른 입구 · 단독 화면)만 복원 정보를 남기고, 나머지는 id · origin · overlays 와 보관 여부(kept)만 남긴다 — 스크롤 0 은 `> 0` 조건이라 적용되지 않아 출발 화면 스크롤은 앱 공통 동작대로. 보관할 글이 있을 때만 출발 화면이 열린 순간 토스트 1회(useKeptReturnToast · keptShown 으로 1회 보장) · 떠나는 순간 입력 칸이 띄우던 토스트는 leavingForPrivacy() 로 처리방침 위에 뜨지 않는다. 이동 시험 design/04-build/unit/privacy-norestore.cjs 8칸(입구 2 × 768/1024 × 글 있음/없음) — build-log 기록 8/8. 반송 ② (「보기」 목록 위 입력은 실제로 책 쓰던 글 보관에 남으므로 책 쪽 「쓰던 글 보관」 토스트만) 은 규칙의 「토스트가 가리키는 곳 = 글이 실제로 남은 곳」 원칙과 맞다 — 규칙 표 ② 의 토스트 이름(quote-quick-draft-kept-toast)만 rules-builder 가 고쳐 적으면 된다(사용자에게 보이는 결함 아님).",
+      "suggestion": "rules-builder: 0-15a 적용 범위에 두 입구를 넣을지(넣으면 structure-builder 가 겹침 화면 · prototype-builder 가 restoreMemo 연결 · 이동 시험 추가) 또는 「복원하지 않는 입구 — 출발 화면만」으로 명시해 뺄지 정한다. 빼면 이 지적은 규칙대로가 된다.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-262",
+      "at": "quote-capture.first-use",
+      "where": "찍기 창 안 「사진 고르기」 단추 바로 아래 외부 전송 줄의 「자세히」 (768 · 1024)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "law:피츠의 법칙",
+        "usability:사전방지성",
+        "ui-detail:L"
+      ],
+      "observation": "build-log 「검사 때문에 바꾼 값」대로 「자세히」 눌림 넓힘이 위쪽으로만 간다(quote-flow.css 42행 ::after · inset-block 시작 = line-height − 48 · 끝 0). 1024 창: 링크 (575.8, 455.5) 높이 18 → 넓힌 면 위 끝 425.5 · 좌우 567.8~617.5, 「사진 고르기」 (416, 373.5) 192×52 → 아래 끝 425.5 — 768 창: 링크 y 583.5 → 넓힌 면 위 끝 553.5, 「사진 고르기」 y 501.5 높이 52 → 아래 끝 553.5. 두 크기 모두 두 눌림 면이 틈 0 으로 맞닿는다(겹치지는 않음) — 측정: design/04-build/evidence/rv-262--quote-capture--first-use@tablet-landscape--audit.json · design/04-build/evidence/rv-262--quote-capture--first-use@tablet--audit.json. 그래서 「사진 고르기」 오른쪽 아래 끝을 조금만 아래로 누르면 사진 고르기 대신 처리방침으로 떠난다(돌아오면 0-15a 복원 · 잃는 것은 없음). 규칙 0-15d 「눌림 영역」 줄은 아직 ::before · 위아래로 48 이라 적혀 있어 코드와 다르다(반송 ①). 눌림 48 · 줄 높이 36 · 잘림 없음은 지켜진다. [라운드 96 — 해결] 0-15d 가 코드(위쪽으로만 · ::after)와 같아졌고, 고른 방법은 768 이상 「사진 고르기」 아래 간격 x3 → x4(QuoteCaptureFrame.css .qframe__area-guide:not(:empty) 위 --seed-dimension-x1). 다시 쟀다 — 768: 「사진 고르기」 (288, 499.5) 192×52 → 아래 끝 551.5 · 「자세히」 y 585.5 높이 18 · 1024: 「사진 고르기」 (416, 371.5) 192×52 → 아래 끝 423.5 · 「자세히」 y 457.5 높이 18. 두 크기 모두 「사진 고르기」가 2 올라가고 「자세히」가 2 내려가 넓힌 눌림 면(라운드 95 와 같은 위쪽 넓힘 · 코드 변경 없음)과의 틈이 0 → 4 — 측정: design/04-build/evidence/rv-262--quote-capture--first-use@tablet--audit.json · design/04-build/evidence/rv-262--quote-capture--first-use@tablet-landscape--audit.json (빌더 파생 거리 ⓜ 「틈 4 · 겹침 0 · 눌림 48」 design/04-build/evidence/q6--geometry.json 와 같다). 캡처 quote-capture--first-use@tablet-landscape.png 에서 창 아래 끝이 첫 화면 안이고 「직접 입력」까지 스크롤 없이 보인다.",
+      "suggestion": "rules-builder: 0-15d 눌림 영역 줄을 코드(위쪽으로만 · ::after)에 맞추고, 이웃 단추와의 최소 틈(예: --seed-dimension-x1 이상)을 같이 정한다. 위로 넓힐 몫을 줄이거나(예: 위 넓힘을 「사진 고르기」 아래 끝까지 틈을 남기는 값으로) 768 · 1024 의 문단 위 간격을 넓히는 쪽 중 고른다.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-263",
+      "at": "books.default.book-manage-sheet-one-liner-typing",
+      "where": "캡처 기록 2장 — books--default--book-manage-sheet-one-liner-typing@tablet-landscape.png(오른쪽 책 관리 패널 아래) · memo-edit--quote-from-photo--quote-replace-undo-toast@mobile-min.png(위 머리 아래)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "앞 커밋 캡처와 픽셀 비교해 차이가 큰 캡처를 열었더니 두 장이 같은 화면의 다른 크기 · 앞 커밋 캡처와 다르게 찍혔다. ① 한 줄 평 입력 중(1024): 패널이 맨 위로 스크롤된 채라 입력 칸 아래 도움말 「검색에서 한눈에 보이게 50자까지 쓸 수 있어요」 · 「38자 남음」이 패널 밖으로 잘렸다(앞 커밋 캡처에는 보였다). ② 「문장을 바꿨어요 · 되돌리기」 토스트(360): 위에 「쓰던 글을 불러왔어요 · 지우기」 줄이 함께 찍혀 같은 칸 375 · 768 · 1024 캡처와 다르다. 같은 코드 해시로 measure 로 다시 열면 두 화면 모두 정상이다 — ① 「38자 남음」 (927, 667.2) 56×18 이 창 높이 768 안 · ② 불러온 글 줄 없음(memo-edit-body 글이 「메모 문장 사진으로 담기 …」로 시작) — 측정: design/04-build/evidence/rv-263--books--default--book-manage-sheet-one-liner-typing@tablet-landscape--audit.json · design/04-build/evidence/rv-263--memo-edit--quote-from-photo--quote-replace-undo-toast@mobile-min--audit.json. 그래서 제품 퇴행이 아니라 캡처 기록 결함(스크롤이 끝나기 전 · 앞 시나리오의 보관 칸이 남은 상태에서 찍힘)으로 본다. 두 칸의 판정은 측정 화면으로 했다. 캡처는 Figma 기록의 원본이라 틀린 모습이 남는다. [라운드 96 — 해결] 이번 캡처를 열었다 — books--default--book-manage-sheet-one-liner-typing@tablet-landscape.png 는 입력 칸 아래 도움말 「검색에서 한눈에 보이게 50자까지 쓸 수 있어요」 · 「38자 남음」이 패널 안에 보이고, memo-edit--quote-from-photo--quote-replace-undo-toast@mobile-min.png 는 「쓰던 글을 불러왔어요」 줄 없이 「문장을 바꿨어요 · 되돌리기」 토스트 하나만 보인다. 캡처 설정은 바꾸지 않았다(build-log) — 다시 같은 모습이 나오면 이 지적을 다시 연다.",
+      "suggestion": "prototype-builder: 다음 캡처에서 두 칸이 정상인지 본다. 다시 같으면 ① 겹침 여는 방법의 waitFor 뒤에 입력 칸 스크롤이 끝나기를 기다리는 조건(예: one-liner-counter 가 창 안) ② 캡처 시작 때 쓰던 글 보관 칸 비우기를 routes.json · 캡처 설정으로 맞춘다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-264",
+      "at": "quote-pick.long-result",
+      "where": "목록 머리 「읽은 글 전체 고르기」 바로 아래 첫 문단 머리 「이 문단 전체 고르기」 (4개 크기) · default 의 문단 머리 위아래 여백",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "law:유사의 법칙",
+        "law:근접의 법칙",
+        "usability:예측가능성",
+        "ui-detail:A"
+      ],
+      "observation": "① 첫 문단이 문장 둘 이상인 묶음이면(long-result · selected-too-long 캡처) 같은 부품 · 같은 글 크기 · 같은 오른쪽 선의 굵은 단추 두 개가 틈 없이 쌓인다 — 「읽은 글 전체 고르기」 (217.5, 262) 134.5×48 바로 아래 「이 문단 전체 고르기」 (217.5, 310) 134.5×48, 두 단추 모두 글자 14px · 700 — 측정: design/04-build/evidence/rv-264--quote-pick--long-result@mobile-min--audit.json. 범위가 다른 두 명령이 한 덩어리 목록처럼 보여 어느 단추가 무엇을 고르는지 글을 끝까지 읽어야 구분된다(전체 해제 상태에서는 「읽은 글 전체 해제 / 이 문단 전체 해제」). ② 문단 머리 글이 자기 문단보다 앞 문단 쪽으로 크게 떨어져 보이지 않는다 — default(360)에서 앞 문단 행 (8, 310) 높이 52.5 · 머리 (217.5, 378.5) 높이 48 · 자기 첫 문장 행 (8, 426.5) 높이 52.5 → 글 가운데끼리 앞 행 ↔ 머리 66 · 머리 ↔ 자기 첫 행 50 — 측정: design/04-build/evidence/rv-264--quote-pick--default@mobile-min--audit.json. 캡처에서 머리 글이 두 문단 사이 흰 띠 가운데쯤 떠 보인다. 규칙 0-16c 의 수치(머리 줄 48 · 머리 ↔ 첫 행 틈 0 · 문단 위 x4)는 그대로 지켜졌다 — 규칙 수준의 위계 문제다. 과업은 막히지 않는다(이름이 다르고 되돌릴 수 있다). [라운드 96 — 해결] 0-16c 개정대로 문단 머리 글이 한 단계 약해지고 자기 문단 쪽으로 붙었다. 다시 쟀다 — long-result 360: 「읽은 글 전체 고르기」 (217.5, 262) 134.5×48 · 14px · 700 · rgb(26, 28, 32) ↔ 「이 문단 전체 고르기」 (224.6, 318) 127.4×48 · 13px · 500 · rgb(85, 93, 109) · 글 대비 6.62 → 두 단추 사이 8 · 모양이 다르다 — 측정: design/04-build/evidence/rv-264--quote-pick--long-result@mobile-min--audit.json. default 360: 앞 문단 행 (8, 310) 높이 52.5 · 머리 (224.6, 378.5) 높이 48 · 자기 첫 행 (8, 426.5) — 측정: design/04-build/evidence/rv-264--quote-pick--default@mobile-min--audit.json · 보이는 글끼리 앞 행 ↔ 머리 57 > 머리 ↔ 자기 첫 행 25.5(빌더 파생 거리 ⓛ design/04-build/evidence/q6--geometry.json · 4크기 같은 값). 캡처 quote-pick--default@mobile-min.png · quote-pick--long-result@mobile-min.png · quote-pick--selected-too-long@mobile.png 에서 머리 글이 회색 작은 글로 자기 문단 첫 행 바로 위에 붙고 목록 머리와 다른 단추로 읽힌다.",
+      "suggestion": "rules-builder: ① 첫 문단이 묶음일 때 목록 머리와 문단 머리 사이를 띄우거나(예: 목록 머리 아래 x2) 문단 머리 모양을 한 단계 낮춘다(t3 medium · neutral-muted 등 — 목록 머리보다 약하게). ② 문단 머리를 자기 문단 쪽으로 붙인다 — 머리 줄 눌림 48 은 두고 보이는 글을 아래쪽에 맞추거나(align-items: flex-end + 눌림 확장) 문단 위 간격을 머리 위로 몰아 앞 문단과 더 떨어뜨린다.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-265",
+      "at": "quote-pick.header-only",
+      "where": "사진 아래 안내 노트 둘째 줄 (768 창)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "usability:이해가능성"
+      ],
+      "observation": "캡처 quote-pick--header-only@tablet.png 에서 노트 「쪽 머리말 · 쪽수만 찾았어요. 본문 글은 다시 찍거나, [직접 입력]으로 적어 주세요」가 「…다시 찍거나, [직접」 / 「입력]으로 적어 주세요」로 갈려 문장 속 UI 이름 대괄호 묶음이 두 줄로 쪼개진다. 바로 아래 같은 이름의 「직접 입력」 단추와 짝지어 읽기 어렵다. 360 · 375 · 1024 캡처는 「[직접 입력]」이 한 줄 안이고, faint-only@tablet 은 문장 길이가 달라 쪼개지지 않는다 — 768 창의 이 문장만 걸린다. 앞 규칙(0-1f · 소개 slide-3)은 이름 덩어리를 nowrap 으로 묶어 항목 사이에서만 줄을 바꾸는데, 안내 노트의 [UI 이름] 에는 그런 줄이 없다. [라운드 96 — 해결] src/lib/uiNames.tsx renderUiNames 한 곳이 [ … ] 구간을 .ui-name(white-space: nowrap · base.css) span 으로 감싼다(문구 그대로 · 안내 노트 3종 · 막힘 설명 · 이어 붙이기 막힘 · 넘음 안내 · 저장 이유). 다시 쟀다 — header-only 768: 노트 (376, 228) 344×68 안의 「[직접 입력]」 span (390, 264) 61.5×16 · 한 줄 높이 — 측정: design/04-build/evidence/rv-265--quote-pick--header-only@tablet--audit.json. 캡처 quote-pick--header-only@tablet.png 에서 「…다시 찍거나,」 / 「[직접 입력]으로 적어 주세요」로 이름 덩어리 앞에서 줄이 갈린다(빌더 ⓝ: header-only · faint-only × 4크기 8칸 모두 getClientRects 1).",
+      "suggestion": "rules-builder: 문장 속 [UI 이름] 은 한 덩어리로 줄바꿈한다(대괄호 안 white-space: nowrap)는 줄을 0-2i 또는 0-16e 노트 줄에 더하고, prototype-builder 가 노트 문구 렌더에서 [ … ] 구간을 nowrap span 으로 감싼다(content.json 문구는 그대로).",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-266",
+      "at": "quote-pick.selected-too-long",
+      "where": "500자 넘는 공백 · 쉼표 없는 한 문장을 나눈 조각 두 개를 함께 골라 넣을 때 (문장 칸)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:정확성",
+        "law:포스텔의 법칙"
+      ],
+      "observation": "build-log 「알아 둘 것」과 단위 시험을 판정했다. design/04-build/unit/quote-split.check.mjs 98행은 공백 · 쉼표 없는 긴 글을 자른 경우만 조각을 빈 문자로 이어(join(\"\")) 원문과 비교하고, 다른 경우는 공백 하나로 이어 비교한다. 그런데 고른 것을 문장 칸에 넣는 규칙(0-16a 「읽은 순서」 · 상태 줄 m자)은 언제나 공백 하나로 잇는다 — 그래서 이 경우 두 조각을 모두 고르면 낱말 한가운데 공백이 하나 끼어 원문과 달라진다. 0-16a 무손실 원칙(「모두 골라 읽은 순서로 이으면 항목의 원문과 같다」)과 0-16h ⓐ(「공백 하나로 이으면 원문과 같다」)의 글자 그대로의 뜻에는 어긋난다. 다만 글자를 잃지는 않고(공백 하나가 더해질 뿐) 0-16d 5 가 「드문 최후 — 낱말 중간일 수 있다」고 미리 적은 경우이며, 한국어 책 본문에서 공백도 쉼표도 없는 500자 넘는 한 문장은 거의 생기지 않는다(실사진 문단 최대 351자). 사용자는 문장 칸에서 공백 하나를 지우면 된다 → Minor. [라운드 96 — 해결] 코드 열람: src/lib/quoteJudge.ts 의 splitLongPieces 가 자른 자리에 원문 공백이 없었으면 joinNext 표지를 달고, 잇기 함수 joinParts(같은 항목의 바로 다음 조각이면 공백 없이 · 아니면 공백 하나) 한 곳을 joinPicked 가 쓴다 — 문장 칸 넣기 · 상태 줄 m자 · 500 한도(QuotePhotoFlow.tsx 194행 text) 가 모두 같은 글이다. 단위 시험 quote-split.check.mjs 도 같은 joinParts 로 원문과 비교한다(공백 · 쉼표 없는 620자 · 1100자 3조각 · 사이가 빈 두 조각은 공백 하나). 0-16a 「붙여 잇기」 · 0-16d 5 · 6 · 0-16h ⓐ 와 맞다(build-log 기록 54/54).",
+      "suggestion": "rules-builder: 0-16a 무손실 원칙에 이 예외를 적거나(자름 5 의 조각끼리는 공백 없이 잇는다) — 잇는 쪽을 고친다면 prototype-builder 가 자름 5 로 생긴 조각에 「붙여 잇기」 표지를 두고 넣을 때 · 상태 줄 m자 셀 때 공백 없이 잇는다(단위 시험도 같은 잇기 함수로 비교).",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-267",
+      "at": "quote-capture.first-use",
+      "where": "「자세히」 → 처리방침 → 뒤로 — 빠른 담기 저장 뒤 「보기」 목록(QuickSavedList) 위 입력 → 찍기 창 (복원하지 않는 입구 ② · 768 이상) · 돌아온 books 지금 읽는 중 목록 아래 토스트",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:예측가능성",
+        "usability:일반화 가능성",
+        "usability:정확성"
+      ],
+      "observation": "build-log 반송 ① 을 판정했다. 코드: QuickSavedList 는 MemoFlow(variant feed · 책 하나의 메모 목록)라 그 위 입력은 책 쓰던 글 보관 칸에 글을 남긴다(src/screens/_shared/memo/QuickQuote.tsx 107행). 돌아오면 useKeptReturnToast(\"quick\")(src/lib/photoReturn.ts 106행)가 문구 「쓰던 글을 이 기기에 남겨 뒀어요」(quote-quick-from-photo.quick-draft-kept-toast) · 이름 quote-quick-draft-kept-toast · 단추 없이 띄운다. [사용자 화면] 문제 없다 — 보이는 글자는 ① 입구의 memo-draft-kept-toast(memo-edit.typing.draft-kept-toast)와 글자까지 같고, 그 말(이 기기에 남김)은 사실이며, 글은 그 책의 메모 입력을 다시 열면 불러와진다(① 입구와 같은 길). 「쓰던 글 이어 쓰기」 단추를 달지 않은 것은 옳다 — 달면 빈 빠른 담기 창이 열려 단추 말이 거짓이 된다(usability:정확성). [규칙] 0-15a 표 ② 줄(「쓰던 글」 = 빠른 담기 보관 칸 · 「보관 토스트」 = quote-quick-draft-kept-toast · 이어 쓰기 단추 포함)이 사실과 다르고, 같은 표의 원칙(「그 보관 칸에 맞는 기존 토스트 하나」 · 「토스트가 가리키는 곳 = 글이 실제로 남은 곳」)으로도 ② 는 책 쓰던 글 보관 칸 → memo-draft-kept-toast 가 맞다(라운드 95 rv-261 해결 줄에서 이미 그렇게 적었으나 0-16j 가 반대로 고쳤다). 지금 상태는 같은 이름 quote-quick-draft-kept-toast 가 빠른 담기 흐름에서는 단추가 있는 토스트, 이 입구에서는 단추 없는 토스트로 두 모양이 되어, 이름으로 화면을 가리키는 시험 · 측정 · Figma 기록이 서로 다른 것을 같은 것으로 본다. 사용자에게 보이지 않으므로 Minor. [라운드 97 — 해결] 0-15a 「쓰던 글」 · 「보관 토스트 (조건)」 · 「토스트 규칙」 · 「확인」 줄이 ① ② 두 입구 모두 책 쓰던 글 보관 칸 → memo-draft-kept-toast(단추 없음) 하나로 바뀌었고, quote-quick-draft-kept-toast(단추 있음)는 빠른 담기 흐름 안에서만 쓴다고 적었다(0-16k 267 · 0-16j 정정 줄). 코드 열람: src/lib/photoReturn.ts useKeptReturnToast 가 입구와 상관없이 t(\"screens.memo-edit.typing.draft-kept-toast\") · testId memo-draft-kept-toast 하나만 띄운다(\"quick\" 갈래 삭제 · 호출부 BooksScreen.tsx 124행 \"quick\" · HistoryScreen.tsx 63행 \"memo\" 그대로 · 매개변수는 쓰지 않음). quote-quick-draft-kept-toast 를 띄우는 곳은 src 전체에서 MemoEdit.tsx 247행(빠른 담기 흐름 · 「쓰던 글 이어 쓰기」 단추 quote-quick-draft-kept-action 포함) 한 곳만 남았다 — 이름 하나에 모양 하나. 단위 시험 design/04-build/unit/privacy-norestore.cjs 는 두 입구 모두 want=memo-draft-kept-toast · other=quote-quick-draft-kept-toast(뜨면 안 됨)로 바뀌었고 build-log 기록 8/8. 캡처: memo-edit--typing--memo-draft-kept-toast@mobile.png 는 단추 없는 「쓰던 글을 이 기기에 남겨 뒀어요」 한 줄, memo-edit--quote-quick-from-photo--quote-quick-draft-kept-toast@mobile.png 는 같은 글 + 오른쪽 「쓰던 글 이어 쓰기」 단추 — 두 이름의 두 모양이 서로 섞이지 않는다. 사용자가 보는 글자는 앞 라운드와 같다(복원하지 않는 입구의 토스트는 규칙대로 캡처하지 않음).",
+      "suggestion": "rules-builder: 0-15a 「쓰던 글」 · 「보관 토스트」 줄의 ② 를 「책 쓰던 글 보관 칸 → memo-draft-kept-toast(단추 없음)」로 고친다 — 그러면 두 입구 모두 memo-draft-kept-toast 하나라 표가 단순해진다. 그 뒤 prototype-builder: useKeptReturnToast 의 \"quick\" 갈래를 memo-draft-kept-toast(문구 키 memo-edit.typing.draft-kept-toast)로 바꾸고 privacy-norestore.cjs 기대 이름을 맞춘다(보이는 글자 변화 없음). 「쓰던 글 이어 쓰기」 단추를 원하면 이 입구의 입력을 빠른 담기 보관 칸으로 옮기는 별도 구조 결정이 먼저다(이번에는 권하지 않음 — 부가 진입 · 겪는 사람 적음 · law:오컴의 면도날).",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-268",
+      "at": "legal.default.privacy-tab-addendum",
+      "where": "처리방침 「5. 외부 제공」 둘째 문단 셋째 문장 (privacy-5-quote-body · 문장 수집 켜짐 · 4크기 · privacy-anchor 같은 키)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "writing:원칙8"
+      ],
+      "observation": "캡처 legal--default--privacy-tab@tablet.png · legal--default--privacy-tab-addendum@mobile.png 의 5항 문장 수집 문단이 「서비스는 사진과, 이용자가 줄을 고르기 전에 사진에서 읽어 낸 글 전체를 저장하지 않습니다」라고 적는다. quote-r5 부터 고르는 단위는 「문장」이다 — 같은 기능 화면은 「문장 고르기」 제목 · 「문장을 눌러 골라 주세요」 안내 · 상태 줄 「n개」로 부른다. 처리방침만 앞 단위 「줄」로 남아 같은 동작을 다른 말로 부른다. 뜻은 통하고(고르기 전 읽은 글 전체를 저장하지 않음) 법적 사실(저장하지 않는 범위)은 바뀌지 않으므로 Minor. 문장 수집 스위치가 운영에서 꺼져 있어 이 문단은 아직 사용자에게 나간 적이 없다 — 지금 고치면 시행일을 따로 바꿀 일이 없다. [라운드 97 — 해결] content.json screens.legal.default · privacy-anchor 두 곳의 privacy-5-quote-body 가 「이용자가 문장을 고르기 전에」로 바뀌었다(notes 에 quote-r7 rv-268 · 시행일 2026.12.22. 유지). 캡처를 열었다 — legal--default--privacy-tab-addendum@mobile.png · legal--default--privacy-tab@tablet.png · legal--privacy-anchor@tablet-landscape.png · quote-capture--first-use--privacy-5-arrival@mobile-min.png 모두 5항 둘째 문단이 「서비스는 사진과, 이용자가 문장을 고르기 전에 사진에서 읽어 낸 글 전체를 저장하지 않습니다」이고 부칙 「이 방침은 2026.12.22.부터 시행합니다.」는 그대로다. 같은 문단의 다른 문장 · 줄바꿈 모양 · 문단 간격 변화 없음.",
+      "suggestion": "ux-writer: screens.legal.default · privacy-anchor 두 곳의 privacy-5-quote-body 에서 「이용자가 줄을 고르기 전에」 → 「이용자가 문장을 고르기 전에」(또는 「담을 글을 고르기 전에」)로 맞춘다. 시행일(privacy-7-body-with-quote 2026.12.22.)은 그대로.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-269",
+      "at": "quote-pick.selected-too-long",
+      "where": "content.json screens.quote-pick.selected-too-long.too-long-single-note (화면에 나오지 않는 문구 키)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "build-log 반송 ② 를 판정했다. splitLongPieces(src/lib/quoteJudge.ts 272행)는 500자가 넘는 문장을 쉼표 → 띄어쓰기 → 자름 순으로 나누고 마지막 수단(자름)이 있어 모든 조각이 500자 이하다(단위 시험 「공백도 쉼표도 없으면 목표 위치에서 자름」 · 「1100자 → 3조각」이 조각마다 ≤ 500 을 확인). 그래서 「한 조각이 혼자 한도를 넘는」 경우가 구조상 없고, 그 경우에만 쓰도록 적힌 too-long-single-note 「한 문장이 {max}자를 넘어요. [다시 찍기]로 필요한 부분만 가까이 찍어 주세요」를 부르는 코드가 없다(src Grep 0). 계약 F9j 6 의 「그래도 어렵다면 다시 찍기」 회복 길은 문구가 아니라 위쪽 바 「다시 찍기」(quote-retake)로 늘 보이므로 빠지는 길은 없다. 합이 넘는 경우는 too-long-note 「500자까지 넣을 수 있어요. 고른 글을 다시 누르면 빠져요」가 그대로 나온다(캡처 quote-pick--selected-too-long@mobile.png). 쓰이지 않는 키 · 사실과 다른 notes(「코드: … 한도를 넘을 때만」)는 다음에 문구를 손볼 사람이 이 경우가 있다고 오해하게 만든다 — 사용자 영향 없음 → Minor. [라운드 97 — 해결] content.json 에서 quote-pick.selected-too-long.too-long-single-note 키와 notes 줄이 지워졌다. 검색: src · design/02-structure · design/03-rules 어디에도 too-long-single-note 를 부르는 곳이 없고(design-rules 0-16k 269 줄의 설명 문장만), 같은 상태의 too-long-note 는 남아 캡처 quote-pick--selected-too-long@mobile.png 아래에 「16개 · 647자 / 500」 · 「500자까지 넣을 수 있어요. 고른 글을 다시 누르면 빠져요」 · 비활성 「넣기」가 앞 라운드와 같은 자리에 보인다 — 빠진 문구 · 빈 자리 없음. 회복 길 「다시 찍기」는 위쪽 바 오른쪽에 그대로 있다. lint-code-copy · check-coverage PASS(2026-12-22T23:01:47).",
+      "suggestion": "ux-writer: too-long-single-note 키와 notes 줄을 지운다(정리 대상). 지우기 전 rules-builder 가 0-16d 5 의 「자름(마지막 수단)」이 늘 있어 혼자 넘는 조각이 생기지 않는다는 줄을 확인해 적어 두면 다음 라운드에 다시 만들지 않는다. lint-code-copy · check-coverage 는 쓰이지 않는 키를 막지 않으므로 손으로 정리한다.",
+      "owner": "ux-writer",
+      "status": "resolved"
     }
   ],
   "fixedChecks": [
     {
       "id": "qb-01",
-      "at": "books.nav-hidden-borrowed",
+      "at": "legal.default.privacy-tab-addendum",
       "result": "보임",
-      "observation": "수정 대상 5상태(books nav-hidden · nav-back · nav-hidden-borrowed · nav-hidden-wish · history scrolled)를 열었다(nav-hidden-borrowed@mobile · @mobile-min · @tablet-landscape · nav-hidden-wish@mobile · @tablet · nav-hidden@mobile-min · nav-back@mobile · history scrolled@mobile · @mobile-min · @tablet). 「스크롤 확인용 책 N」 · 「확인 N」 · 같은 표지 반복이 사라졌고, 제목 · 저자 · 값 · 출판사가 줄마다 다르다. 표지 없는 줄은 기본 브라우저 모양이나 빈 박스가 아니라 design-rules 의 표지 없음 자리 모양(책등 띠 + 책 윤곽)이라 임시 화면으로 읽히지 않는다. 빌린 책 탭은 한 화면이 거의 표지 없음 자리로 채워져 기본 목록보다 단조롭지만, 실제 사용자에게도 생길 수 있는 모습이고 정렬 · 간격은 다른 줄과 같다. 붙는 막대 · 고정 상단 바 · 하단 바 모양은 앞 라운드와 같다.",
+      "observation": "라운드 97 — 바뀐 캡처 81키(index 제외) 중 이번 차이가 닿는 처리방침 4종(privacy-tab · privacy-tab-addendum · privacy-anchor · privacy-5-arrival)과 보관 토스트 두 장 · quote-pick selected-too-long 을 열었다. 나머지는 날짜 글자만 바뀐 것을 확인했다(memo-list--default@mobile.png 의 날짜가 12.22 → 12.23 · 12.21 → 12.22 등 하루씩 밀림 · 배치 같음 — 캡처한 날이 하루 지남). 임시처럼 보이는 요소 · 기본 브라우저 모양 · 빈 박스 없음.",
       "finding": null
     },
     {
       "id": "qb-02",
-      "at": "register.bulk-error",
+      "at": "quote-pick.selected-too-long",
       "result": "보임",
-      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] 초록은 하단 바 · 사이드바 등록 원과 화면의 주 행동(bulk-error 「다시 시도」 · already-registered 「상태 확인하기」)에만 있다. 선택 탭 · 스위치 · 칩 「전체」 · 패널 소유 상태 선택은 진한 중립. 빨강은 패널 「삭제」뿐. 이번 라운드에 새 색 쓰임 없음.",
+      "observation": "이번 차이에 색 변경 없음 — 고르기 창의 브랜드 초록은 「넣기」(활성일 때) 하나 · 이 상태에서는 비활성 회색, 빨강은 500자 넘음 상태 줄 · 안내 한 줄, 체크 · 고른 면은 진한 중립(캡처 quote-pick--selected-too-long@mobile.png). 토스트는 진한 중립 면 + 흰 글.",
       "finding": null
     },
     {
       "id": "qb-03",
-      "at": "books.nav-hidden-borrowed",
+      "at": "books.default",
       "result": "보임",
-      "observation": "시나리오 책의 표지 없음 자리가 표지와 같은 틀(폭 56 · 높이 81.2 = 400:580)이다 — 측정: design/04-build/evidence/rv-236--books--nav-hidden-borrowed@mobile-min--audit.json. 면(rgb(243, 244, 245))과 흰 바탕(rgb(255, 255, 255))의 면 대비는 1.1:1 로 낮지만, 같은 측정의 틀 안쪽 선 · 왼쪽 책등 띠 · 가운데 책 윤곽 아이콘(글자색 rgb(134, 139, 148))이 있어 캡처에서 자리 모양이 바탕과 구분된다(375 · 360 · 768 · 1024). design-rules 7절 「표지 없는 자리」 정의(면 bg-neutral-weak · 안쪽 1px · 책등 띠 · 아이콘 · 그림자 없음)와 같다. 구현 보고의 「대표색」은 목록 표지가 아니라 히스토리 책등 색(coverColor)에만 쓰인다 — 목록은 회색 자리 모양(캡처). 흰 표지(고요한 시간에 대하여 · 느리게 걷는 법)도 nav-hidden@mobile-min 에서 그림자 · 선으로 구분된다.",
+      "observation": "표지 부품 변경 없음 — 빠른 담기 토스트 캡처 뒤 books 목록의 표지 비율 · 모서리 · 표지 없음 자리(옅은 면 + 책 글리프)가 그대로(캡처 memo-edit--quote-quick-from-photo--quote-quick-draft-kept-toast@mobile.png).",
       "finding": null
     },
     {
       "id": "qb-04",
-      "at": "books.nav-hidden",
+      "at": "quote-pick.selected-too-long",
       "result": "보임",
-      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] 검수 칸 248(앞 라운드 243 + 새 상태 5) 모두 캡처가 있다. 새 상태는 데이터가 있는 스크롤 모습이고, books · history · register 의 loading(스켈레톤) · empty · error(다시 시도) 캡처는 그대로 있다. 빈 · 짧은 목록은 0-13b 대로 하단 바 늘 보임(my.default@mobile-min 측정 — sn-06).",
+      "observation": "상태 · 겹침 변경 없음 · 캡처 키 337 = reviewed 337 · 빠진 칸 0. 데이터 화면의 로딩 · 빈 · 오류 캡처는 코드 차이가 닿지 않는다(이번 코드 차이는 photoReturn.ts 토스트 갈래뿐).",
       "finding": null
     },
     {
       "id": "qb-05",
-      "at": "books.nav-hidden-wish",
+      "at": "quote-pick.selected-too-long",
       "result": "보임",
-      "observation": "사고 싶은 책 값 「14,600원」 · 「16,800원」 · 「17,200원」 · 「12,500원」 등 줄마다 다르고 쉼표 · 단위가 붙으며 오른쪽 끝선이 맞는다(nav-hidden-wish@tablet). 히스토리 연도 줄 「64,300원」 · 「28,500원」 · 「14,800원」 … 「15,900원」과 「4권」 · 「3권」 · 「1권」이 라벨 붙은 채 오른쪽 끝선이 맞는다(history.scrolled 4크기).",
+      "observation": "상태 줄 「16개 · 647자 / 500」 — 숫자마다 단위. 금액 화면 변경 없음.",
       "finding": null
     },
     {
       "id": "as-01",
-      "at": "books.nav-hidden",
+      "at": "legal.default.privacy-tab-addendum",
       "result": "보임",
-      "observation": "이번 라운드 새 그래픽 파일 없음 — 바뀐 파일은 src/mocks/scenarios.ts · src/mocks/data/db.ts 뿐이고 추가 줄에 /assets/ · http 가 없다(coverUrl: null). 기존 표지(밤의 도서관 · 오래된 별의 노래 · 생각의 정원 등)가 캡처에서 깨짐 · 늘어짐 · 흐림 없이 보인다.",
+      "observation": "새 그래픽 소스 없음 — 이번 코드 차이(src/lib/photoReturn.ts)에 /assets/ · http 없음.",
       "finding": null
     },
     {
       "id": "mo-01",
-      "at": "books.nav-hidden",
+      "at": "memo-edit.typing.memo-draft-kept-toast",
       "result": "보임",
-      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] 0-13d 필수 모션이 코드에 있고 SEED 토큰만 쓴다: AppNav.css 숨김 transform translateY(100%) var(--seed-duration-d4) var(--seed-timing-function-exit) · 나타남 var(--seed-duration-d5) var(--seed-timing-function-enter) · StickyActionBar.css 같은 시간 · 곡선으로 위치만 · base.css 토스트 영역 transform 따라가기 · history.css 붙은 선 opacity d3 easing · BookFilterBar.css 안내 줄 나감 opacity d3 exit. 추가 줄에 직접 ms · cubic-bezier 0. 실제 재생 시간은 재지 않았다(build-log 자체 확인만).",
+      "observation": "모션 변경 없음 — 보관 토스트는 앱 공통 토스트(useToast) 그대로라 등장 · 사라짐 모션이 다른 토스트와 같다. 이번 차이에 transition · animation 추가 없음.",
       "finding": null
     },
     {
       "id": "mo-02",
-      "at": "books.nav-hidden",
+      "at": "memo-edit.typing.memo-draft-kept-toast",
       "result": "보임",
-      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] prefers-reduced-motion: reduce 에서 하단 바(AppNav.css .app-nav transition none) · 아래 고정 막대(StickyActionBar.css) · 토스트 영역(base.css) 모두 transition none — 미끄러짐 없이 바로. 앱 스크롤 부드러움도 motionOff() 면 건너뛴다(navScroll.ts scrollByApp).",
+      "observation": "prefers-reduced-motion 처리 변경 없음 — 이번에 새 이동 모션이 없다.",
       "finding": null
     },
     {
       "id": "mo-03",
-      "at": "books.nav-hidden",
+      "at": "quote-capture.first-use",
       "result": "보임",
-      "observation": "[라운드 87 — 화면 코드 · CSS · 문구 변경 없음(git diff: src/mocks 2파일뿐) · 캡처에서 다시 확인] 하단 바 항목 :active(scale 0.94 · 등록 원 bg-brand-solid-pressed) · :focus-visible(stroke-focus-ring) 정의 그대로이고, 숨은 바에 포커스가 들어오면 :not(:focus-within) 조건이 풀려 바로 나타난다(AppNav.css) — aria-hidden · inert · visibility 를 쓰지 않는다. 탭 · 칩 · 스위치 · 「상태 적용」(bulk-select 비활성 회색 · 캡처) · 「다시 시도」 · 「상태 바꾸기」 상태 구분이 캡처에 보인다.",
+      "observation": "새 조작 요소 없음 — 복원하지 않는 입구 ② 토스트에 단추를 달지 않았으므로 눌림 · 포커스 · 비활성 상태를 새로 정할 것이 없다. 빠른 담기 흐름의 「쓰던 글 이어 쓰기」 단추는 앞 라운드와 같다.",
       "finding": null
     }
   ],
   "verdict": "PASS",
-  "notes": "라운드 87 — fix 재검수(브랜치 mock-data-r1 · rv-236 시나리오 모의 데이터). 코드 해시 = 캡처 해시 sha256:16ce712da2ccd54d3693039e7247294e955693a7f49491543cde9ccc5c1c143e(code-hash.mjs 재계산 일치) · 검수 칸 248(앞 라운드와 같음). 바뀐 파일은 src/mocks/scenarios.ts · src/mocks/data/db.ts(FALLBACK_COLORS export)뿐 — 화면 코드 · CSS · content.json · 규칙 그대로(git diff HEAD -- src). 앞 라운드: design/05-review/history/review-r86.json.\n[본 방법] books nav-hidden-borrowed@mobile · @mobile-min · @tablet-landscape · nav-hidden-wish@mobile · @tablet · nav-hidden@mobile-min · nav-back@mobile · history scrolled@mobile · @mobile-min · @tablet 를 열었다. 다른 칸은 코드 변경이 모의 데이터에 한정되어 해시 · 범위만 맞췄다.\n[측정] 구현 증거 mk-01--*--after.json 5건(mobile · 코드 해시 현재와 같음)은 sn 측정과 같은 선택자 · 자리다(app-nav y 812 숨음 · nav-back y 736 · .hist__head y 0). 검수에서 rv-236--books--nav-hidden-borrowed@mobile-min--audit.json 1건(표지 틀 · 표지 없음 자리)을 더 쟀다.\n[표지 판단] 기존 표지 그림에는 제목이 박혀 있어 다른 제목에 붙이면 어긋난다는 구현 판단에 동의한다. 표지 없음 자리 모양은 design-rules 에 정의된 디자인된 자리이고 qb-03 · qb-01 을 지킨다. 다만 빌린 책 탭 한 화면이 표지 없음 자리로 채워지는 것은 기록 · 영상 소재로는 단조로울 수 있다 — 지적으로 올리지 않았고, 소재로 쓸 때는 기본 상태 캡처를 쓰는 편이 낫다.\n[판정] rv-236 resolved · 새 지적 없음 · 미해결 Critical 0 · Major 0 · Minor 0 · 6차원 모두 5 → PASS."
+  "notes": "라운드 97 — quote-r7 수정 라운드(design-rules 0-16k · 0-15a 「쓰던 글」 · 「보관 토스트 (조건)」 · 「토스트 규칙」 · 「확인」 · 0-16j 정정 줄 · content.json privacy-5-quote-body 두 곳 · too-long-single-note 삭제) 검수. 코드 해시 = 캡처 해시 sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522(플러그인 code-hash.mjs 재계산 일치) · 캡처 index.json capturedAt 2026-12-22T16:20:36.171Z · 캡처 1317장 · 키 337 = reviewed 337 · 빠진 칸 0. 앞 라운드: design/05-review/history/review-r96.json. [본 방법] git 차이(src/lib/photoReturn.ts · privacy-norestore.cjs · content.json · design-rules.md) 열람 · src 검색(useKeptReturnToast 호출부 · quote-quick-draft-kept-toast · memo-draft-kept-toast · too-long-single-note) · 바뀐 캡처 중 처리방침 4종 · 보관 토스트 두 장 · quote-pick selected-too-long 열람 · 날짜만 바뀐 캡처는 memo-list--default@mobile.png 를 앞 커밋 캡처와 나란히 대조. 이번 라운드에 화면 배치 · 크기 변경이 없어 수치 지적이 없고 measure 는 돌리지 않았다(수치를 쓰지 않음). 앞 3회 캡처 FAIL(겹침 click 시간 초과)은 4회째 PASS 로 index.json 이 새로 쓰였고 해시가 현재 코드와 같다 — 판정 근거는 이 4회째 캡처. [앞 라운드 open] rv-267 · rv-268 · rv-269 모두 해결. [결과] 새 지적 없음. 미해결 Critical 0 · Major 0 · Minor 0 · 모든 차원 5점 → PASS. fix-list 쓰지 않음(라운드 93 fix-list 는 이미 해결 줄이 있음). 참고(지적 아님): 운영 문장 수집 스위치가 꺼진 채라 켜는 날이 2026.12.22. 보다 늦으면 부칙 시행일을 그날로 바꿀지는 켜기 전에 사용자가 정할 일."
 }

@@ -1,0 +1,291 @@
+{
+  "tool": "measure",
+  "tag": "q6-l",
+  "phase": "after",
+  "screen": "quote-pick",
+  "state": "selected-too-long",
+  "overlay": null,
+  "url": "/quote-pick?state=selected-too-long",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:fcfea8bcc0b8cfd4624276e2228332cb9099b9c2bcb7abdd3b667280cc56394b",
+  "measuredAt": "2026-12-22T12:06:11.389Z",
+  "screenshot": "design/04-build/evidence/q6-l--quote-pick--selected-too-long@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=quote-line-all]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "읽은 글 전체 해제",
+      "disabled": false,
+      "rect": {
+        "x": 244.6,
+        "y": 262,
+        "width": 122.4,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 250.6,
+            "y": 286
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 240.6,
+            "y": 286
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-para-toggle-first]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "이 문단 전체 해제",
+      "disabled": false,
+      "rect": {
+        "x": 250.8,
+        "y": 318,
+        "width": 116.2,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 256.8,
+            "y": 342
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 246.8,
+            "y": 342
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-para-toggle]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "이 문단 전체 해제",
+      "disabled": false,
+      "rect": {
+        "x": 250.8,
+        "y": 553,
+        "width": 116.2,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 256.8,
+            "y": 577
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 246.8,
+            "y": 577
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-para-toggle]",
+      "index": 1,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "이 문단 전체 해제",
+      "disabled": false,
+      "rect": {
+        "x": 250.8,
+        "y": 983.5,
+        "width": 116.2,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 256.8,
+            "y": 1007.5
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 246.8,
+            "y": 1007.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=quote-para-toggle]",
+      "index": 2,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "이 문단 전체 해제",
+      "disabled": false,
+      "rect": {
+        "x": 250.8,
+        "y": 1345.5,
+        "width": 116.2,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 256.8,
+            "y": 1369.5
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 246.8,
+            "y": 1369.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=quote-para-toggle]",
+      "index": 3,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "이 문단 전체 해제",
+      "disabled": false,
+      "rect": {
+        "x": 250.8,
+        "y": 1655,
+        "width": 116.2,
+        "height": 48
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.qf__window"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 256.8,
+            "y": 1679
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 246.8,
+            "y": 1679
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

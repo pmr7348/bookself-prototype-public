@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "r4-build",
+  "phase": "after",
+  "screen": "quote-capture",
+  "state": "first-use",
+  "overlay": null,
+  "url": "/quote-capture?state=first-use",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:0bd5d478a3dd8fa1b72b6d0509ac4767d0fc68adbd54c6d678ebfdfd79ec3b5c",
+  "measuredAt": "2026-12-21T19:30:00.117Z",
+  "screenshot": "design/04-build/evidence/r4-build--quote-capture--first-use@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=file-area-hint]",
+      "index": 0,
+      "tag": "p.qframe__hint",
+      "text": "담고 싶은 문단이 크고 또렷하게 보이는 사진을 골라 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 225.1,
+        "y": 470.2,
+        "width": 317.7,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.qframe__hint",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 231.1,
+            "y": 479.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 221.1,
+            "y": 479.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-privacy-note]",
+      "index": 0,
+      "tag": "span",
+      "text": "사진은 글자를 읽으려고 외부 서비스로 보내고, Bookself에는 저장하",
+      "disabled": false,
+      "rect": {
+        "x": 267.4,
+        "y": 566.2,
+        "width": 233.1,
+        "height": 33
+      },
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 273.4,
+            "y": 582.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 263.4,
+            "y": 582.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=quote-take]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "사진 고르기",
+      "disabled": false,
+      "rect": {
+        "x": 288,
+        "y": 501.2,
+        "width": 192,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(46, 94, 78)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.qframe__drop"
+      },
+      "surface": "rgb(46, 94, 78)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 294,
+            "y": 527.2
+          },
+          "rgb": "rgb(46, 94, 78)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 284,
+            "y": 527.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.43,
+        "surfaceOnBackdrop": 6.74,
+        "pixelSurfaceOnBackdrop": 6.74
+      }
+    },
+    {
+      "selector": "[data-testid=quote-capture-window]",
+      "index": 0,
+      "tag": "div.qf__window",
+      "text": "문장 찍기 담고 싶은 문단이 크고 또렷하게 보이는 사진을 골라 주세요 사",
+      "disabled": false,
+      "rect": {
+        "x": 144,
+        "y": 288,
+        "width": 480,
+        "height": 448
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.qf-bar__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 150,
+            "y": 512
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 140,
+            "y": 512
+          },
+          "rgb": "rgb(135, 135, 135)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.59
+      }
+    }
+  ]
+}

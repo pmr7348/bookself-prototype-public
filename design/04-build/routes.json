@@ -872,6 +872,104 @@
             ],
             "waitFor": "memo-card-highlight"
           }
+        },
+        {
+          "id": "book-manage-sheet-memo-row-with-quotes",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-quotes"
+              }
+            ],
+            "waitFor": "memo-row"
+          }
+        },
+        {
+          "id": "delete-confirm-quotes",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-quotes"
+              },
+              {
+                "click": "delete-button"
+              }
+            ],
+            "waitFor": "delete-memo-note"
+          }
+        },
+        {
+          "id": "panel-quote-capture",
+          "kind": "dialog",
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              },
+              {
+                "click": "memo-row"
+              },
+              {
+                "click": "memo-write-button"
+              },
+              {
+                "click": "memo-kind-quote"
+              },
+              {
+                "click": "quote-photo-button"
+              }
+            ],
+            "waitFor": "quote-capture-window"
+          }
+        },
+        {
+          "id": "panel-quote-pick",
+          "kind": "dialog",
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "tab-own"
+              },
+              {
+                "click": "book-card-memos"
+              },
+              {
+                "click": "memo-row"
+              },
+              {
+                "click": "memo-write-button"
+              },
+              {
+                "click": "memo-kind-quote"
+              },
+              {
+                "click": "quote-photo-button"
+              },
+              {
+                "click": "quote-take"
+              }
+            ],
+            "waitFor": "quote-pick-guide"
+          }
         }
       ]
     },
@@ -1048,6 +1146,22 @@
             ],
             "waitFor": "moved-out-toast"
           }
+        },
+        {
+          "id": "quote-quick-capture-window",
+          "kind": "dialog",
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "quote-quick-entry"
+              }
+            ],
+            "waitFor": "quote-capture-window"
+          }
         }
       ]
     },
@@ -1056,6 +1170,18 @@
       "state": "reading-now-empty",
       "url": "/books?state=reading-now-empty",
       "scenario": "books.reading-now-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "books",
+      "state": "reading-now-held",
+      "url": "/books?state=reading-now-held",
+      "scenario": "books.reading-now-held",
       "viewport": [
         "mobile",
         "mobile-min",
@@ -1411,6 +1537,104 @@
       ]
     },
     {
+      "screen": "memo-list",
+      "state": "with-quotes",
+      "url": "/memo-list?state=with-quotes",
+      "scenario": "memo-list.with-quotes",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-sort-sheet-records",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-sort-button"
+              }
+            ],
+            "waitFor": "memo-sort-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "filter-quote",
+      "url": "/memo-list?state=filter-quote",
+      "scenario": "memo-list.filter-quote",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "filter-memo",
+      "url": "/memo-list?state=filter-memo",
+      "scenario": "memo-list.filter-memo",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "filter-quote-empty",
+      "url": "/memo-list?state=filter-quote-empty",
+      "scenario": "memo-list.filter-quote-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "filter-memo-empty",
+      "url": "/memo-list?state=filter-memo-empty",
+      "scenario": "memo-list.filter-memo-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "long-quote",
+      "url": "/memo-list?state=long-quote",
+      "scenario": "memo-list.long-quote",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-list",
+      "state": "past-records",
+      "url": "/memo-list?state=past-records",
+      "scenario": "memo-list.past-records",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
       "screen": "memo-edit",
       "state": "default",
       "url": "/memo-edit?state=default",
@@ -1420,20 +1644,6 @@
         "mobile-min",
         "tablet",
         "tablet-landscape"
-      ],
-      "overlays": [
-        {
-          "id": "memo-quote-coming-dialog",
-          "kind": "dialog",
-          "open": {
-            "steps": [
-              {
-                "click": "memo-kind-quote"
-              }
-            ],
-            "waitFor": "memo-quote-coming-dialog"
-          }
-        }
       ]
     },
     {
@@ -1656,9 +1866,900 @@
     },
     {
       "screen": "memo-edit",
+      "state": "quote-empty",
+      "url": "/memo-edit?state=quote-empty",
+      "scenario": "memo-edit.quote-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-typing",
+      "url": "/memo-edit?state=quote-typing",
+      "scenario": "memo-edit.quote-typing",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-saved-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-kind-quote"
+              },
+              {
+                "fill": "quote-input",
+                "value": "아무리 먼 길도 한 걸음부터 시작한다"
+              },
+              {
+                "click": "memo-save"
+              }
+            ],
+            "waitFor": "quote-saved-toast"
+          }
+        },
+        {
+          "id": "quote-draft-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-kind-quote"
+              },
+              {
+                "fill": "quote-input",
+                "value": "아무리 먼 길도 한 걸음부터 시작한다"
+              },
+              {
+                "click": "memo-back-button"
+              }
+            ],
+            "waitFor": "quote-draft-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-from-photo",
+      "url": "/memo-edit?state=quote-from-photo",
+      "scenario": "memo-edit.quote-from-photo",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-replace-undo-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-photo-button"
+              },
+              {
+                "click": "quote-take"
+              },
+              {
+                "click": "quote-line-first"
+              },
+              {
+                "click": "quote-pick-done"
+              },
+              {
+                "click": "quote-merge-replace"
+              }
+            ],
+            "waitFor": "quote-replace-undo-toast"
+          }
+        },
+        {
+          "id": "memo-quote-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-kind-memo"
+              },
+              {
+                "fill": "memo-input",
+                "value": "내 생각 한 줄"
+              },
+              {
+                "click": "memo-save"
+              }
+            ],
+            "waitFor": "memo-quote-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-near-limit",
+      "url": "/memo-edit?state=quote-near-limit",
+      "scenario": "memo-edit.quote-near-limit",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-keyboard-open",
+      "url": "/memo-edit?state=quote-keyboard-open",
+      "scenario": "memo-edit.quote-keyboard-open",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-editing",
+      "url": "/memo-edit?state=quote-editing",
+      "scenario": "memo-edit.quote-editing",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-delete-undo-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-delete-button"
+              }
+            ],
+            "waitFor": "quote-delete-undo-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-draft-loaded",
+      "url": "/memo-edit?state=quote-draft-loaded",
+      "scenario": "memo-edit.quote-draft-loaded",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-draft-clear-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-draft-clear"
+              }
+            ],
+            "waitFor": "quote-draft-clear-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-save-error",
+      "url": "/memo-edit?state=quote-save-error",
+      "scenario": "memo-edit.quote-save-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-quick-from-photo",
+      "url": "/memo-edit?state=quote-quick-from-photo",
+      "scenario": "memo-edit.quote-quick-from-photo",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-book-switch-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-book-change"
+              }
+            ],
+            "waitFor": "quote-book-sheet"
+          }
+        },
+        {
+          "id": "quote-book-switch-sheet-search",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-book-change"
+              },
+              {
+                "fill": "quote-book-search",
+                "value": "모모"
+              }
+            ],
+            "waitFor": "quote-book-option-first"
+          }
+        },
+        {
+          "id": "quote-book-switch-sheet-empty",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-book-change"
+              },
+              {
+                "fill": "quote-book-search",
+                "value": "ㅁㅁㅁㅁ"
+              }
+            ],
+            "waitFor": "quote-book-empty"
+          }
+        },
+        {
+          "id": "quote-quick-saved-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-save"
+              }
+            ],
+            "waitFor": "quote-quick-saved-toast"
+          }
+        },
+        {
+          "id": "quote-quick-saved-view",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-save"
+              },
+              {
+                "click": "quote-quick-saved-view"
+              }
+            ],
+            "waitFor": "quote-card-highlight"
+          }
+        },
+        {
+          "id": "quote-quick-draft-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-back-button"
+              }
+            ],
+            "waitFor": "quote-quick-draft-kept-toast"
+          }
+        },
+        {
+          "id": "memo-quote-kept-toast-quick",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-kind-memo"
+              },
+              {
+                "fill": "memo-input",
+                "value": "내 생각"
+              },
+              {
+                "click": "memo-save"
+              }
+            ],
+            "waitFor": "memo-quote-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-quick-manual",
+      "url": "/memo-edit?state=quote-quick-manual",
+      "scenario": "memo-edit.quote-quick-manual",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-book-switch-sheet-manual",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-book-change"
+              }
+            ],
+            "waitFor": "quote-book-sheet"
+          }
+        },
+        {
+          "id": "quote-quick-draft-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "fill": "quote-input",
+                "value": "직접 쓴 문장"
+              },
+              {
+                "click": "memo-back-button"
+              }
+            ],
+            "waitFor": "quote-quick-draft-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-quick-no-book",
+      "url": "/memo-edit?state=quote-quick-no-book",
+      "scenario": "memo-edit.quote-quick-no-book",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-book-pick-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-book-choose"
+              }
+            ],
+            "waitFor": "quote-book-sheet"
+          }
+        },
+        {
+          "id": "quote-book-pick-sheet-empty",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-book-choose"
+              },
+              {
+                "fill": "quote-book-search",
+                "value": "ㅁㅁㅁㅁ"
+              }
+            ],
+            "waitFor": "quote-book-empty"
+          }
+        },
+        {
+          "id": "quote-quick-draft-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-back-button"
+              }
+            ],
+            "waitFor": "quote-quick-draft-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-quick-book-has-draft",
+      "url": "/memo-edit?state=quote-quick-book-has-draft",
+      "scenario": "memo-edit.quote-quick-book-has-draft",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-quick-draft-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-back-button"
+              }
+            ],
+            "waitFor": "quote-quick-draft-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "quote-quick-held-loaded",
+      "url": "/memo-edit?state=quote-quick-held-loaded",
+      "scenario": "memo-edit.quote-quick-held-loaded",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-draft-clear-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-draft-clear"
+              }
+            ],
+            "waitFor": "quote-draft-clear-toast"
+          }
+        },
+        {
+          "id": "quote-quick-draft-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-back-button"
+              }
+            ],
+            "waitFor": "quote-quick-draft-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
+      "state": "memo-with-hidden-quote",
+      "url": "/memo-edit?state=memo-with-hidden-quote",
+      "scenario": "memo-edit.memo-with-hidden-quote",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-quote-kept-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-save"
+              }
+            ],
+            "waitFor": "memo-quote-kept-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "memo-edit",
       "state": "save-error",
       "url": "/memo-edit?state=save-error",
       "scenario": "memo-edit.save-error",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-capture",
+      "state": "default",
+      "url": "/quote-capture?state=default",
+      "scenario": "quote-capture.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-capture",
+      "state": "first-use",
+      "url": "/quote-capture?state=first-use",
+      "scenario": "quote-capture.first-use",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "privacy-5-arrival",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-privacy-link"
+              }
+            ],
+            "waitFor": "privacy-5"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "quote-capture",
+      "state": "permission-denied",
+      "url": "/quote-capture?state=permission-denied",
+      "scenario": "quote-capture.permission-denied",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-capture",
+      "state": "limit-reached",
+      "url": "/quote-capture?state=limit-reached",
+      "scenario": "quote-capture.limit-reached",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-capture",
+      "state": "permission-denied-first-use",
+      "url": "/quote-capture?state=permission-denied-first-use",
+      "scenario": "quote-capture.permission-denied-first-use",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-capture",
+      "state": "limit-reached-after-send",
+      "url": "/quote-capture?state=limit-reached-after-send",
+      "scenario": "quote-capture.limit-reached-after-send",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "loading",
+      "url": "/quote-pick?state=loading",
+      "scenario": "quote-pick.loading",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "default",
+      "url": "/quote-pick?state=default",
+      "scenario": "quote-pick.default",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "faint-collapsed",
+      "url": "/quote-pick?state=faint-collapsed",
+      "scenario": "quote-pick.faint-collapsed",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "faint-expanded",
+      "url": "/quote-pick?state=faint-expanded",
+      "scenario": "quote-pick.faint-expanded",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "faint-folded-with-selection",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-line-faint-first"
+              },
+              {
+                "click": "quote-faint-toggle"
+              }
+            ],
+            "waitFor": "quote-faint-count"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "faint-only",
+      "url": "/quote-pick?state=faint-only",
+      "scenario": "quote-pick.faint-only",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "header-collapsed",
+      "url": "/quote-pick?state=header-collapsed",
+      "scenario": "quote-pick.header-collapsed",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "header-expanded",
+      "url": "/quote-pick?state=header-expanded",
+      "scenario": "quote-pick.header-expanded",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "header-folded-with-selection",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-line-header-first"
+              },
+              {
+                "click": "quote-header-toggle"
+              }
+            ],
+            "waitFor": "quote-header-count"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "groups-both",
+      "url": "/quote-pick?state=groups-both",
+      "scenario": "quote-pick.groups-both",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "header-only",
+      "url": "/quote-pick?state=header-only",
+      "scenario": "quote-pick.header-only",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "selected",
+      "url": "/quote-pick?state=selected",
+      "scenario": "quote-pick.selected",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-pick-leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-pick-back"
+              }
+            ],
+            "waitFor": "quote-pick-leave-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "selected-too-long",
+      "url": "/quote-pick?state=selected-too-long",
+      "scenario": "quote-pick.selected-too-long",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "selected-existing",
+      "url": "/quote-pick?state=selected-existing",
+      "scenario": "quote-pick.selected-existing",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-merge-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-pick-done"
+              }
+            ],
+            "waitFor": "quote-merge-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "selected-existing-held",
+      "url": "/quote-pick?state=selected-existing-held",
+      "scenario": "quote-pick.selected-existing-held",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-merge-sheet-held",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-pick-done"
+              }
+            ],
+            "waitFor": "quote-merge-held-preview"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "selected-existing-long",
+      "url": "/quote-pick?state=selected-existing-long",
+      "scenario": "quote-pick.selected-existing-long",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "quote-merge-sheet-long",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quote-pick-done"
+              }
+            ],
+            "waitFor": "quote-merge-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "long-result",
+      "url": "/quote-pick?state=long-result",
+      "scenario": "quote-pick.long-result",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "empty",
+      "url": "/quote-pick?state=empty",
+      "scenario": "quote-pick.empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "quote-pick",
+      "state": "error",
+      "url": "/quote-pick?state=error",
+      "scenario": "quote-pick.error",
       "viewport": [
         "mobile",
         "mobile-min",
@@ -2717,6 +3818,31 @@
             ],
             "waitFor": "memo-find-field"
           }
+        },
+        {
+          "id": "history-panel-quote-capture",
+          "kind": "dialog",
+          "viewport": [
+            "tablet",
+            "tablet-landscape"
+          ],
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-first"
+              },
+              {
+                "click": "memo-write-button"
+              },
+              {
+                "click": "memo-kind-quote"
+              },
+              {
+                "click": "quote-photo-button"
+              }
+            ],
+            "waitFor": "quote-capture-window"
+          }
         }
       ]
     },
@@ -2744,6 +3870,80 @@
             "waitFor": "memo-list-back"
           }
         }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-with-quotes",
+      "url": "/history?state=memos-with-quotes",
+      "scenario": "history.memos-with-quotes",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-feed-quote",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-feed-card-quote"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-filter-quote",
+      "url": "/history?state=memos-filter-quote",
+      "scenario": "history.memos-filter-quote",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-filter-memo",
+      "url": "/history?state=memos-filter-memo",
+      "scenario": "history.memos-filter-memo",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-filter-quote-empty",
+      "url": "/history?state=memos-filter-quote-empty",
+      "scenario": "history.memos-filter-quote-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "history",
+      "state": "memos-filter-memo-empty",
+      "url": "/history?state=memos-filter-memo-empty",
+      "scenario": "history.memos-filter-memo-empty",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
       ]
     },
     {
@@ -3319,6 +4519,32 @@
     },
     {
       "screen": "history",
+      "state": "memo-search-results-quote",
+      "url": "/history?state=memo-search-results-quote",
+      "scenario": "history.memo-search-results-quote",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ],
+      "overlays": [
+        {
+          "id": "memo-list-from-search-quote",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "memo-search-card-quote"
+              }
+            ],
+            "waitFor": "memo-list-back"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "history",
       "state": "memo-search-results-long",
       "url": "/history?state=memo-search-results-long",
       "scenario": "history.memo-search-results-long",
@@ -3589,13 +4815,6 @@
         "mobile-min",
         "tablet",
         "tablet-landscape"
-      ],
-      "confirmUrls": [
-        {
-          "id": "event-ended",
-          "url": "/feedback?state=default&variant=event-ended",
-          "note": "종료 뒤 모양 확인 주소(msw 모드만 · 필수 상태 아님 · 캡처 목록 아님)"
-        }
       ]
     },
     {
@@ -3676,6 +4895,18 @@
             "waitFor": "privacy-addendum"
           }
         }
+      ]
+    },
+    {
+      "screen": "legal",
+      "state": "privacy-anchor",
+      "url": "/legal?state=privacy-anchor&tab=privacy#privacy-5",
+      "scenario": "legal.privacy-anchor",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
       ]
     }
   ]

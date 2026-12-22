@@ -202,3 +202,6 @@ aside.panel-idle, .panel-idle-sk, .panel-sk { padding-inline: var(--op-container
 @media (max-width: 767px) {
   .shell__main--navbar :is(.books, .hist, .reg, .my, .search) { padding-bottom: 0; }
 }
+
+/* 문구 속 [UI 이름] — 줄 끝에서 둘로 갈리지 않는 한 덩어리 (design-rules 0-2i · quote-r6 rv-265 · 렌더는 lib/uiNames.tsx 한 곳) */
+.ui-name { white-space: nowrap; }

@@ -53,6 +53,7 @@ export const GlyphCamera = wrap(
   </>,
 );
 export const GlyphChevronDown = wrap(<path d="m6 9 6 6 6-6" />);
+export const GlyphChevronUp = wrap(<path d="m6 15 6-6 6 6" />);
 
 // 보기 전환(목록 · 격자) · 구매(가방) — 클로드 제작 인라인 SVG
 export const GlyphViewList = wrap(
@@ -154,5 +155,12 @@ export const GlyphMemoFind = wrap(
     <path d="M9 9h4M9 13h2" />
     <circle cx="16" cy="16" r="3" />
     <path d="m18.2 18.2 2.3 2.3" />
+  </>,
+);
+/** 인용 부호 — 문장 카드 머리 (채운 모양) */
+export const GlyphQuoteMark = wrap(
+  <>
+    <path fill="currentColor" stroke="none" d="M6.2 17.5c-1.3-1.1-2-2.7-2-4.8 0-3.6 2.1-6.3 5.6-7.7l.9 1.4c-2 1-3 2.4-3.1 4h2.6v7.1H6.2Z" />
+    <path fill="currentColor" stroke="none" d="M15.4 17.5c-1.3-1.1-2-2.7-2-4.8 0-3.6 2.1-6.3 5.6-7.7l.9 1.4c-2 1-3 2.4-3.1 4h2.6v7.1h-4Z" />
   </>,
 );
