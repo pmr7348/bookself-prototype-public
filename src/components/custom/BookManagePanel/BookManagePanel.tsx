@@ -298,7 +298,7 @@ function RecordActions({ ctl, rec }: { ctl: BookManageCtl; rec: RecordDraft }) {
 
 /**
  * 메모 줄 — 한 줄 평 칸 아래 · 정보 줄 위의 「가는 곳」 줄 (design-rules 1-15 A). 창 안 값(칩)이 바뀌면 그 자리에서 바뀐다.
- * 메모 n(쓸 수 있는 책 · 메모 있음) / 메모 쓰기(0개) / 쓰던 메모(0개 + 새 메모 쓰던 글) / 지난 메모 n(읽기 전) · 사고 싶은 책 · 메모 없는 읽기 전 책은 줄이 없다
+ * 메모 n(쓸 수 있는 책 · 메모 있음) / 메모 쓰기(0개) / 쓰던 메모(0개 + 새 메모 쓰던 글) / 지난 기록 n(읽기 전) · 사고 싶은 책 · 메모 없는 읽기 전 책은 줄이 없다
  */
 /** 메모 첫 안내를 보이던 줄이 바로 다시 그려질 때 이어 보이려는 표시 */
 const hintCarry = { book: "", until: 0 };
@@ -984,8 +984,8 @@ export function BookManageSheet({ ctl }: { ctl: BookManageCtl }) {
     <>
       <ResponsiveDialog.Root open={isOpen} onOpenChange={(o) => !o && ctl.close()} bottomSheetRootProps={{ handleOnly: true }}>
         <Portal>
-          {!mobile && <ResponsiveDialog.Backdrop />}
-          <ResponsiveDialog.Positioner className={mobile ? "manage-win-pos" : undefined}>
+          {!mobile && <ResponsiveDialog.Backdrop className="manage-layer" />}
+          <ResponsiveDialog.Positioner className={mobile ? "manage-win-pos" : "manage-layer"}>
             <ResponsiveDialog.Content data-testid="book-manage-sheet" className={mobile ? "manage-win" : undefined} style={mobile && kbHeight !== null ? { height: kbHeight } : undefined}>
               {book && (
                 <>
@@ -1035,11 +1035,11 @@ export function BookManageSheet({ ctl }: { ctl: BookManageCtl }) {
                     )}
                   </ResponsiveDialog.Body>
                   {showStep && stepRec ? (
-                    <ResponsiveDialog.Footer className="rec__foot" data-enter="">
+                    <ResponsiveDialog.Footer className="rec__foot" data-enter="" data-toast-anchor="">
                       <RecordActions ctl={ctl} rec={stepRec} />
                     </ResponsiveDialog.Footer>
                   ) : book.ownership !== null ? (
-                    <ResponsiveDialog.Footer data-out={swap.out ? "" : undefined}>
+                    <ResponsiveDialog.Footer data-out={swap.out ? "" : undefined} data-toast-anchor="">
                       <ResponsiveDialog.Action asChild>
                         <ActionButton variant="brandSolid" size="large" data-testid="sheet-close">
                           {t("common.manage.sheet-done")}

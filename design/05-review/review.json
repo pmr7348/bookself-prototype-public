@@ -1,8 +1,8 @@
 {
-  "round": 97,
-  "reviewedAt": "2026-12-23",
-  "captureHash": "sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522",
-  "currentHash": "sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522",
+  "round": 106,
+  "reviewedAt": "2026-12-28",
+  "captureHash": "sha256:b1d2c814e1c0331d1fbf1cc6aab27ca673d52b43ed59f2550bcabab1bc5992b3",
+  "currentHash": "sha256:b1d2c814e1c0331d1fbf1cc6aab27ca673d52b43ed59f2550bcabab1bc5992b3",
   "viewports": {
     "mobile": {
       "width": 375,
@@ -210,6 +210,7 @@
     "quote-pick.empty",
     "quote-pick.error",
     "search.default",
+    "search.default-first",
     "search.loading",
     "search.results",
     "search.results.book-manage-sheet",
@@ -365,14 +366,14 @@
       "score": 5,
       "evidence": [
         {
-          "at": "quote-pick.selected-too-long",
-          "where": "위쪽 바 · 아래 고정 상태 줄 · 넣기 (375)",
-          "observation": "제목 「문장 고르기」 → 안내 → 고른 문단 → 아래 고정 상태 줄 · 넘음 안내 · 넣기 순서가 앞 라운드와 같다 — 이번 라운드 화면 배치 변경 없음(캡처 quote-pick--selected-too-long@mobile.png)."
+          "at": "books.nav-hidden",
+          "where": "책 관리 창 「완료」 (네 크기)",
+          "observation": "토스트가 「완료」 위에 앉아 초록 주 행동이 온전히 보인다(rv-292 해결)."
         },
         {
-          "at": "legal.default.privacy-tab-addendum",
-          "where": "항 제목 → 본문 (375)",
-          "observation": "굵은 항 제목 아래 본문 · 마지막 「부칙」 순서 그대로(캡처 legal--default--privacy-tab-addendum@mobile.png)."
+          "at": "register.bulk-done",
+          "where": "완료 연출 아래 버튼 묶음 (네 크기)",
+          "observation": "되돌리지 못한 토스트가 「목록에서 보기」 위에 앉고 버튼을 덮지 않는다."
         }
       ]
     },
@@ -380,14 +381,9 @@
       "score": 5,
       "evidence": [
         {
-          "at": "legal.privacy-anchor",
-          "where": "5항 둘째 문단 (1024)",
-          "observation": "바뀐 낱말(줄 → 문장)로 줄바꿈이 한 글자 밀렸을 뿐 문단 폭 · 줄 간격 · 글 크기가 다른 항과 같다(캡처 legal--privacy-anchor@tablet-landscape.png · legal--default--privacy-tab@tablet.png)."
-        },
-        {
-          "at": "quote-capture.first-use.privacy-5-arrival",
-          "where": "도착한 5항 (360)",
-          "observation": "「5. 외부 제공」이 첫 화면 위에 오고 문장 수집 문단까지 한 화면에 읽힌다(캡처 quote-capture--first-use--privacy-5-arrival@mobile-min.png)."
+          "at": "books.default.wish-undo-toast",
+          "where": "아래 토스트 (360 · 375)",
+          "observation": "「사고 싶은 책으로 바꾸고 / 형식 · 평가를 지웠어요」가 두 줄로 고르게 나뉜다."
         }
       ]
     },
@@ -395,9 +391,9 @@
       "score": 5,
       "evidence": [
         {
-          "at": "quote-pick.selected-too-long",
-          "where": "아래 고정 영역 (375)",
-          "observation": "키 삭제 뒤에도 고정 영역은 상태 줄 · 넘음 안내 한 줄 · 넣기 세 줄 그대로 — 빈 줄 · 빈 자리 없음(캡처 quote-pick--selected-too-long@mobile.png)."
+          "at": "history.memos.book-manage-from-memo-list",
+          "where": "768 · 1024 목록 열",
+          "observation": "토스트가 목록 열 폭 안에 있고 오른쪽 패널로 걸치지 않는다."
         }
       ]
     },
@@ -405,29 +401,34 @@
       "score": 5,
       "evidence": [
         {
-          "at": "memo-edit.typing.memo-draft-kept-toast",
-          "where": "보관 토스트 이름 ↔ 모양",
-          "observation": "memo-draft-kept-toast = 단추 없음(캡처 memo-edit--typing--memo-draft-kept-toast@mobile.png) · quote-quick-draft-kept-toast = 「쓰던 글 이어 쓰기」 단추 있음(캡처 memo-edit--quote-quick-from-photo--quote-quick-draft-kept-toast@mobile.png) — 복원하지 않는 두 입구도 memo-draft-kept-toast 만 쓴다(photoReturn.ts 112행 · rv-267 해결)."
-        },
-        {
-          "at": "legal.default.privacy-tab-addendum",
-          "where": "5항 ↔ 고르기 화면 용어",
-          "observation": "처리방침도 고르는 단위를 「문장」으로 불러 「문장 고르기」 화면 제목 · 「문장을 눌러 골라 주세요」 안내와 같은 말이다(rv-268 해결)."
+          "at": "memo-edit.quote-quick-from-photo.quote-quick-saved-view",
+          "where": "「보기」 목록과 그 위 창 (네 크기)",
+          "observation": "어느 면에서든 토스트가 그 면의 가운데 · 아래 고정 영역 위에 앉는다(rv-294 해결)."
         }
       ]
     },
     "usability": {
-      "score": 5,
+      "score": 4,
       "evidence": [
         {
-          "at": "quote-capture.first-use",
-          "where": "복원하지 않는 입구 ① ② 보관 토스트",
-          "observation": "두 입구 모두 글이 실제로 남은 책 쓰던 글 보관 칸을 가리키는 단추 없는 토스트 하나 — 거짓 단추 없음 · 규칙 표와 코드 · 시험 기대 이름이 같다(design-rules 0-15a · privacy-norestore.cjs · build-log 8/8)."
+          "at": "history.memos.memo-list-from-feed",
+          "where": "목록이 닫힌 뒤 (네 크기)",
+          "observation": "누른 줄이나 다음 묶음으로 포커스가 돌아온다(rv-291 해결)."
         },
         {
-          "at": "quote-pick.selected-too-long",
-          "where": "500자 넘음",
-          "observation": "넘음 안내와 회복 길(고른 글 다시 눌러 빼기 · 위쪽 바 「다시 찍기」)이 보이고 넣기가 비활성 — 과업을 마칠 길이 있다(캡처 quote-pick--selected-too-long@mobile.png)."
+          "at": "memo-edit.quote-quick-from-photo.quote-quick-saved-toast",
+          "where": "토스트 「보기」",
+          "observation": "rv-296(Minor) — 화면을 옮긴 뒤 누르면 아무것도 열리지 않는다."
+        },
+        {
+          "at": "history.memo-search-results",
+          "where": "결과 개수 · 되돌리기",
+          "observation": "rv-297(Minor) — 개수가 줄지 않고 되돌린 기록이 결과로 돌아오지 않는다."
+        },
+        {
+          "at": "memo-list.default",
+          "where": "브라우저 뒤로",
+          "observation": "rv-298(Minor) — 포커스가 문서 맨 위로 간다."
         }
       ]
     },
@@ -435,14 +436,9 @@
       "score": 5,
       "evidence": [
         {
-          "at": "legal.default.privacy-tab-addendum",
-          "where": "5항 문장 수집 문단",
-          "observation": "「이용자가 문장을 고르기 전에」 — content.json 값과 캡처 글자가 같다(4크기 · privacy-anchor 포함)."
-        },
-        {
-          "at": "quote-pick.selected-too-long",
-          "where": "content.json",
-          "observation": "쓰이지 않던 too-long-single-note 키 · notes 가 정리됐다. lint-copy PASS(2026-12-22T22:58:20) — 경고는 처리방침 · 약관 하십시오체 「하시기 바랍니다」(앞 라운드부터 같은 의도된 법률 문체)."
+          "at": "books.default.delete-confirm-memos",
+          "where": "확인 창 (네 크기)",
+          "observation": "함께 지워지는 기록 수를 말하고, 되돌린 뒤에도 수가 맞다. 이번에 바뀐 문구는 없다."
         }
       ]
     }
@@ -4481,73 +4477,457 @@
       "suggestion": "ux-writer: too-long-single-note 키와 notes 줄을 지운다(정리 대상). 지우기 전 rules-builder 가 0-16d 5 의 「자름(마지막 수단)」이 늘 있어 혼자 넘는 조각이 생기지 않는다는 줄을 확인해 적어 두면 다음 라운드에 다시 만들지 않는다. lint-code-copy · check-coverage 는 쓰이지 않는 키를 막지 않으므로 손으로 정리한다.",
       "owner": "ux-writer",
       "status": "resolved"
+    },
+    {
+      "id": "rv-273",
+      "at": "search.default-first",
+      "where": "검색창 아래 시작 안내 설명 줄",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:예측가능성",
+        "ui-detail:E"
+      ],
+      "observation": "SearchScreen 의 noHistory 첫 값이 false 라, 이력 없는 사람이 들어와도 첫 그리기에는 기본 안내 「서점에서 이미 가진 책인지 바로 확인해 보세요」가 보였다가 api.hadHistory() 응답 뒤 「찾은 책을 눌러 서재에 등록할 수 있어요」로 바뀐다. books 첫 안내에서 들어오면 이력은 이미 알고 있는데(firstStep.ts setHistoryKnown) 검색 화면이 그 값을 쓰지 않는다. 캡처(msw · 빠른 응답)에는 안 보이고 실제 모드에서 안내 페이드 중 글이 바뀔 수 있다 — 코드로 본 것. [라운드 99 — 그대로] SearchScreen.tsx 는 이번 라운드에 바뀌지 않았고 noHistory 첫 값이 여전히 false 다. 캡처 search--default-first 4장은 앞 커밋과 바이트가 같다. 처리 여부는 다음 라운드로 이어 간다. [라운드 100 — 그대로] SearchScreen.tsx 36행 noHistory 첫 값이 여전히 false 다. 이번 라운드에 바뀐 코드가 없다. [라운드 101 — 그대로] SearchScreen.tsx 의 noHistory 첫 값이 여전히 false 다. 이번에 고치지 않았다. [라운드 102 — 해결] 설명 줄을 SearchStartGuide.tsx 로 떼어 처음 그릴 때 아는 값으로 정하고, 모르면 자리만 잡았다가 한 번만 그린다. 코드로 본 경계: 응답과 1.2초 제한 가운데 먼저 온 것 하나만 쓰고(늦은 답은 기억만) · 실패하면 기본 설명을 그리고 다음에 다시 묻는다 · 로그아웃 · 탈퇴 · 로그인 화면 진입 때 값을 비우고, 그 전에 물은 답은 번호가 달라 새 값을 덮지 않는다. 움직임 줄이기에서도 기다리는 시간은 줄지 않는다. 증거 15건 모두 통과: design/04-build/evidence/record-names-r2--search-hint.json. 새 캡처 네 크기에서 두 안내 모두 맞는 글이다.",
+      "suggestion": "firstStep.ts 가 알고 있는 이력 값(또는 ?focus=1 진입)을 첫 값으로 쓰고, 모를 때만 응답을 기다린 뒤 설명 줄을 그린다(줄 높이는 같으니 자리만 잡아 둠).",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-274",
+      "at": "memo-edit.quote-empty",
+      "where": "아래 고정 「저장」 바로 위 이유 줄 (quote-save-reason) — 문장 칸은 비고 「내 생각」만 적었을 때",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙6",
+        "usability:일관성",
+        "usability:회복",
+        "prd"
+      ],
+      "observation": "옛 이름이 남은 곳이다. content.json 의 save-reason-thought-only 가 「내 생각만 남기려면 [메모]를 눌러 주세요」 그대로인데, 눌러야 할 위쪽 구분의 이름은 이번에 「내 메모」로 바뀌었다. 이 줄은 저장이 막혔을 때 나갈 길을 알려 주는 유일한 문장이고, 화면에 없는 이름을 대괄호로 지목한다. 프로젝트 라이팅 규칙(문장 속 버튼 · 칸 이름은 [ ] 로 그 이름을 그대로) · 용어 하나 원칙에 어긋난다. 이 줄이 뜨는 상태는 계약에 따로 없어 캡처에는 없다 — 코드로 확인: MemoEdit.tsx 576행이 문장 칸이 비고 내 생각이 있을 때 이 키를 고르고 872행이 그린다. 구분 이름은 캡처 memo-edit--quote-empty 네 크기에서 「내 메모」로 보인다. 키보드 · 낭독으로 이름을 찾는 사람은 「메모」 칸을 찾지 못한다. [라운드 100 — 해결] 문구가 「내 생각만 남기려면 [내 메모]를 눌러 주세요」로 바뀌었다. 증거 화면 8장(전체 화면 네 크기 · 히스토리 패널 · 서재 패널 768 · 1024)을 열어 보니 위 구분의 「내 메모」와 글자까지 같고 모두 한 줄 · 잘림 없음 — 측정: design/04-build/evidence/record-names-fix1--fit.json",
+      "suggestion": "ux-writer: 「내 생각만 남기려면 [내 메모]를 눌러 주세요」로 바꾼다. 대괄호 안 이름은 구분의 kind-memo 값과 글자까지 같게 두고, notes 에 「구분 이름이 바뀌면 함께 바꾼다」를 남긴다. 패널(768)에서 줄바꿈을 확인한다. 코드는 바꿀 것이 없다.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-275",
+      "at": "history.memos-one",
+      "where": "캡처 history--memos-one@mobile-min.png 전체",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "이 캡처가 흰 화면 한 장이다(전체 1321장의 밝기 차이를 훑어 완전히 흰 것은 이 한 장뿐 · 나머지 세 크기와 앞 커밋 캡처는 정상). 같은 코드 해시로 다시 연 측정 화면은 머리 · 기록 찾기 · 칩 「전체 · 책 속 문장 · 내 메모」 · 카드 · 탭바가 정상이고 칩 줄은 폭 328 · 높이 48 이다 — 측정: design/04-build/evidence/rv-275--history--memos-one@mobile-min--audit.json. 앞서 rv-260(books.default)에서도 한 장만 흰 화면이었다가 다시 캡처해 사라졌다. 제품 결함으로 보지 않고 캡처 기록 결함으로 본다. 이 칸의 360 판정은 측정 화면으로 했다. capture 게이트는 흰 화면을 거르지 못해 PASS 로 나온다. [라운드 100 — 해결] 새 캡처 history--memos-one@mobile-min.png 를 열었다. 머리 · 기록 찾기 · 칩 · 카드 · 탭바가 다른 세 크기와 같은 구성으로 보인다. 전체 1321장 색 분포를 다시 훑어 한 색뿐인 장은 없다.",
+      "suggestion": "rv-274 를 고친 뒤 하는 새 캡처에서 이 장이 정상인지 확인한다. 흰 화면이 두 번째 나온 것이므로, 캡처 직후 한 가지 색뿐인 장을 찾아 그 장만 다시 찍는 확인을 build 절차에 넣는 것을 권한다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-276",
+      "at": "history.memos-filter-quote",
+      "where": "오른쪽 빈 패널 제목 · 설명 (768 · 1024)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "usability:일관성"
+      ],
+      "observation": "「책 속 문장」을 골라 왼쪽에 문장만 있는데 패널은 「메모를 고르면 여기서 읽어요」 · 「메모를 누르면 그 메모가, 책 제목을 누르면 그 책의 메모 목록이 열려요」라고 한다. 프로젝트 용어 규칙은 둘을 묶어 부를 때 「기록」 · 「책 기록 목록」이다. 이 문구는 전부터 있었지만 칩이 「내 메모」(내 말)로 좁혀지면서 「메모」가 문장까지 가리키는 말로 읽히기 어려워졌다. 문장을 눌러도 패널에 잘 열리므로 과업에는 영향이 없어 Minor. [라운드 100 — 해결] 768 · 1024 빈 패널이 「기록을 고르면 여기서 읽어요」 · 「기록을 누르면 그 기록이, 책 제목을 누르면 그 책 기록 목록이 열려요」로 보인다. 칩 세 가지 · 검색 · 달 시트 뒤에서도 같다. 불러오는 중 · 오류 · 더 불러오기 · 묶음 낭독 · 뒤로 이름도 「기록」으로 맞춰졌다.",
+      "suggestion": "ux-writer: common.memo-feed.panel-idle-title · panel-idle-description 을 「기록을 고르면 여기서 읽어요」 · 「기록을 누르면 그 기록이, 책 제목을 누르면 그 책의 기록 목록이 열려요」처럼 바꾼다. 같은 뿌리인 묶음 낭독(group-head-aria 「메모 모두 보기」 · group-more-aria)과 더 불러오기 문구(「메모를 더 불러오지 못했어요」)도 함께 본다.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-277",
+      "at": "memo-edit.quote-quick-from-photo.memo-quote-kept-toast-quick",
+      "where": "화면 아래 토스트 문구 첫머리 (네 크기 모두)",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "usability:정확성",
+        "pyramid-2",
+        "writing:원칙1",
+        "prd"
+      ],
+      "observation": "토스트에 책 제목 대신 자리표시 글자가 그대로 나온다 — 「{title} 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요」. 네 크기 캡처와 다시 연 측정 화면에서 모두 같다 — 측정: design/04-build/evidence/rv-277--memo-edit--quote-quick-from-photo--memo-quote-kept-toast-quick@mobile--audit.json. 원인: src/screens/_shared/memo/QuickQuote.tsx 88행이 제목 값을 넘기지 않고 문구를 부른다(바로 아래 quick-saved-toast 는 넘긴다). 이번 라운드가 만든 것이 아니다 — 문장 수집을 처음 넣은 커밋 d62d89a 부터 있었고 앞 라운드 검수(98 PASS 포함)가 놓쳤다. 빠른 담기에서 문장을 둔 채 「내 메모」로 바꿔 저장하면 실제 사용자에게 보인다. 저장은 되지만 어느 책에 저장됐는지 알려 주는 자리가 깨져 있어 Major. [라운드 101 — 해결] QuickQuote.tsx 88행이 책 제목 값을 넘긴다. 새 캡처 네 장 모두 「밑줄 긋는 오후 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요」로 보이고, 두 줄 · 잘림 없음 · 「쓰던 글 이어 쓰기」와 겹치지 않는다. 긴 제목은 360 · 375 · 768 네 줄 · 1024 세 줄로 늘고 잘림 · 화면 밖 · 버튼 겹침이 없다 — 측정: design/04-build/evidence/rv-277--toast-fit.json",
+      "suggestion": "QuickQuote.tsx 88행 호출에 { title: chosen?.title ?? \"\" } 를 넘긴다. 문구 값은 그대로. 긴 제목에서 줄 수 · 잘림도 네 크기로 확인한다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-278",
+      "at": "quote-pick.header-collapsed",
+      "where": "캡처 quote-pick--header-collapsed@tablet-landscape.png 창 안",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "이 캡처가 쪽 머리말 접힘 화면이 아니라 불러오는 중(「사진에서 글자를 읽고 있어요」 · 취소)으로 찍혔다. 나머지 세 크기와 앞 커밋 캡처는 정상이고, 같은 코드 해시로 다시 연 1024 화면에는 「쪽 머리말 · 쪽수 2개」 줄이 폭 552 · 높이 48 로 나온다 — 측정: design/04-build/evidence/rv-278--quote-pick--header-collapsed@tablet-landscape--audit.json. 제품 결함이 아니라 캡처 시점 결함으로 보고, 이 칸의 1024 판정은 측정 화면으로 했다. 한 색 화면 훑기로는 걸리지 않는다. [라운드 101 — 해결] 새 캡처를 열었다. 문장 세 줄, 그 아래 「쪽 머리말 · 쪽수 2개」 접힌 줄과 펼침 화살표, 비활성 「넣기」와 이유 글이 보인다. 불러오는 중이 아니다.",
+      "suggestion": "다음 캡처에서 이 장이 접힘 화면인지 확인한다. 캡처 뒤 loading 이 아닌 상태가 불러오는 중으로 찍힌 장이 없는지 보는 확인을 더하는 것을 권한다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-279",
+      "at": "settings.default.withdraw-dialog",
+      "where": "탈퇴 확인 창 설명 둘째 줄 (768 · 1024)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "「문장」이 더해지며 설명이 한 줄을 넘어, 768 · 1024 에서 둘째 줄에 「없어요」 한 낱말만 남는다(360 · 375 는 두 줄이 고르게 나뉨). 설명 폭 432 · 2줄 · 잘림 없음 — 측정: design/04-build/evidence/record-names-fix1--fit.json. 뜻은 다 읽히고 사라지는 것을 빠짐없이 알려 문구 변경 자체는 맞다. [라운드 101 — 그대로] 이번에 고치지 않았다. 문구 · 코드 · 규칙이 같다. [라운드 102 — 해결] 둘째 줄이 「메모가 모두 사라지고 되돌릴 수 없어요」로 채워져 한 낱말만 남는 일은 없어졌다(줄 수 · 창 크기 · 버튼 자리 그대로 — 측정: design/04-build/evidence/record-names-r2--fit.json). 대신 첫 줄이 「문장 ·」로 끝나게 된 것은 rv-282 로 따로 적는다.",
+      "suggestion": "확인 창 설명에 이 앱의 다른 안내 글처럼 text-wrap: balance 를 쓴다(예: .delete-q__memo). 문구는 줄이지 않는다. 확인 창 설명 전체에 쓸지는 rules-builder 가 한 줄로 정한다.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-280",
+      "at": "history.memo-search-results",
+      "where": "캡처 6장 — memo-search-results@mobile-min · @tablet-landscape, -quote@tablet, -long@mobile-min (흰 화면) · -long@mobile, -past@tablet-landscape (불러오는 중)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "「기록 찾기」 결과 화면 캡처 가운데 네 장이 완전히 흰 화면이고 두 장은 결과 대신 불러오는 중 자리표시로 찍혔다. 여섯 장 모두 이어진 구간에서 찍혔다. 제품 결함으로 보지 않는다: 같은 코드 해시로 다시 연 여섯 화면은 모두 결과 목록이 정상이고(측정: design/04-build/evidence/rv-280--history--memo-search-results@mobile-min--audit.json 외 같은 이름 5개), 히스토리 5개 상태 × 네 크기를 8번씩 160번 다시 열었을 때 떴던 화면이 사라진 적은 없다. 한 번만 흰 화면이었고 그때 브라우저가 네트워크 중단(ERR_NETWORK_IO_SUSPENDED)을 알렸다. 캡처 때도 같은 이유였는지는 확인하지 못했다. 이 여섯 칸의 판정은 측정 화면으로 했다. capture 게이트는 PASS 로 나와 이런 장을 거르지 못한다(rv-260 · rv-275 · rv-278 에 이어 되풀이). [라운드 102 — 해결] 새 캡처 여섯 장을 직접 열어 모두 결과 목록임을 확인했다. 전체 1321장 검사에서도 흰 화면 0 · 잘못 찍힌 불러오는 중 0(design/04-build/evidence/captures-sanity.json). 이 검사는 겹침 화면 안의 목록만 불러오는 중인 경우는 못 찾는다.",
+      "suggestion": "다음 캡처에서 여섯 장이 결과 목록인지 확인한다. 캡처가 화면 불러오기 실패를 오류로 잡고, 정한 시간만 기다리는 대신 그 상태의 대표 요소가 보인 뒤 찍게 하는 것을 하네스 개선으로 권한다. 캡처하는 동안 컴퓨터 절전을 끈다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-281",
+      "at": "memo-edit.quote-quick-from-photo.memo-quote-kept-toast-quick",
+      "where": "아래 토스트 둘째 줄 (1024)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "책 제목이 제대로 들어가면서 1024 에서 둘째 줄에 「남겼어요」 한 낱말만 남는다. 360 · 375 · 768 은 두 줄이 고르게 나뉜다. 제목 길이에 따라 달라지고 뜻은 다 읽힌다. 잘림 없음 — 측정: design/04-build/evidence/rv-277--toast-fit.json [라운드 102 — 해결] 네 크기 모두 「밑줄 긋는 오후 책에 메모를 / 저장하고 문장은 쓰던 글로 남겼어요」로 나뉘어 한 낱말만 남지 않는다 — 측정: design/04-build/evidence/record-names-r2--fit.json",
+      "suggestion": "rv-279 와 함께 정한다. 두 줄이 되는 토스트 글에도 text-wrap: balance 를 쓸지 rules-builder 가 한 줄로 정한다. 문구는 그대로 둔다.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-282",
+      "at": "settings.default.withdraw-dialog",
+      "where": "탈퇴 확인 창 설명 첫 줄 끝 (네 크기 모두)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "줄을 고르게 나누면서 첫 줄이 「서재의 책 기록과 한 줄 평 · 문장 ·」로 끝나고 「메모가」가 다음 줄로 떨어진다. 가운뎃점이 줄 끝에 매달려 목록이 끊긴 것처럼 보인다. 360 · 375 는 앞 라운드에 「…문장 · 메모가 / 모두 사라지고…」로 더 잘 나뉘던 자리라 이 점만은 나빠졌다. 사라지는 것과 되돌릴 수 없다는 뜻은 다 읽혀 Minor. — 측정: design/04-build/evidence/record-names-r2--fit.json [라운드 103 — 해결] 네 크기 모두 「…한 줄 평 · 문장 · 메모가 / 모두 사라지고 되돌릴 수 없어요」 두 줄로 나뉜다(캡처 4장을 열어 확인 · 측정: design/04-build/evidence/record-names-r2-fix1--fit.json).",
+      "suggestion": "balance 는 그대로 두고 문구 값에서 묶을 자리를 줄바꿈 없는 공백(U+00A0)으로 바꾼다(0-2a 와 같은 방법 · 보이는 글자는 그대로). 이 문장은 「평 · 문장 · 메모가」의 가운뎃점 양옆을 모두 묶는다 — 「문장 · 메모」만 묶으면 「평 ·」이 줄 끝에 남을 수 있다. 0-2a 의 묶음 대상에 「문장 · 메모」와 「가운뎃점 앞」을 rules-builder 가 더하고, 값은 ux-writer 가 고친다. 네 크기에서 줄 수가 2줄 그대로인지 다시 잰다.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-283",
+      "at": "history.date-selected.wish-undo-toast",
+      "where": "아래 토스트 — 히스토리(360 · 375 · 768) · 등록 화면(360 · 375) 캡처와 360 측정의 긴 조합",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "둘째 줄이 「·」로 시작하거나 첫 줄이 「·」로 끝나는 토스트가 여섯 문장 있다. (1) 「사고 싶은 책으로 바꾸고 형식 / · 평가 · 한 줄 평을 지웠어요」 — 캡처 다섯 장(히스토리 360 · 375 · 768, 등록 360 · 375)에서 보인다 (2) 「형식 · 한 줄 평을 지우고 문장 / · 메모와 쓰던 글은 보관했어요」 (3) 「형식 · 평가를 지우고 문장 · / 메모와 쓰던 글은 보관했어요」 (4)(5) 「안 읽고 반납 · 없지만 읽음으로 바꾸고 독서 상태 / · 형식 · 평가 · 한 줄 평을 지웠어요」 (6) 「읽는 중으로 바꾸고 독서 상태 · / 형식 · 평가 · 한 줄 평을 지웠어요」. (2)~(6)은 360 에서 글을 바꿔 넣어 잰 결과이고 다른 크기의 줄 나눔은 재지 않았다. 줄머리의 점은 글머리표처럼 보이지만 두 줄 안에서 뜻은 다 읽히고 되돌리기도 그대로라 Minor. — 측정: design/04-build/evidence/record-names-r2--fit.json [라운드 103 — 해결] 히스토리 · 검색 · 등록 화면 캡처에서 「사고 싶은 책으로 바꾸고 / 형식 · 평가 · 한 줄 평을 지웠어요」로 나뉜다. 측정 파일의 줄 글자를 다시 세어 겹침 화면 220건 · 토스트 문구 184건에 줄머리 · 줄 끝 「·」가 0건임을 확인했다(측정: design/04-build/evidence/record-names-r2-fix1--fit.json). moved-out-toast-erased 의 세 줄은 rv-288 로 따로 적는다.",
+      "suggestion": "rv-282 와 한 번에 고친다. 토스트 문구의 가운뎃점 앞 공백은 모두 U+00A0 로(줄이 「·」로 시작하지 않게), 「문장 · 메모」는 양쪽 모두 U+00A0 로 묶는다. moved-out-toast-erased 는 「상태 · 형식」도 양쪽을 묶어 줄 끝에 점이 남지 않게 한다. 고친 뒤 이 여섯 문장을 네 크기에서 다시 재 2줄 이하인지 확인한다.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-284",
+      "at": "history.memos",
+      "where": "「문장 · 메모」 보기와 기록 찾기 결과의 묶음 머리 — 책 제목 뒤 「지난 메모」 표시",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "usability:일관성"
+      ],
+      "observation": "읽기 전 책의 묶음이면 안에 문장이 있어도 표시가 늘 「지난 메모」다(MemoFeedGroup.tsx 221행이 past-mark 하나만 쓰고 past-mark-quote 는 쓰는 곳이 없다). 같은 책의 책 관리 창 줄은 이번에 「지난 기록 n」이 됐고, 이 머리의 낭독 이름도 이미 「지난 기록 모두 읽기」라 보이는 말만 어긋난다. 코드로 본 것이고, 지금 캡처의 묶음은 메모뿐이라 화면에서는 맞는 말로 보인다. 읽기 전으로 되돌린 책의 문장에서만 생기고 읽기만 된다는 뜻은 전해져 Minor. [라운드 103 — 해결] 묶음 머리가 「지난 기록」이다. 문장이 든 읽기 전 책 묶음은 계약 캡처에 없어 구현 증거 화면(design/04-build/evidence/record-names-r2-fix1--past-group-long@*.png)으로 네 크기를 보았다. 긴 제목이 말줄임되고 표시 · 날짜와 겹치지 않는다.",
+      "suggestion": "표시를 「지난 기록」 하나로 바꾼다(글자 수가 같아 자리 변화 없음). 용어 표의 「지난 메모」 줄과 0-8b 의 표시 이름도 함께 맞춘다. 문장이 든 읽기 전 책 묶음을 모의 데이터에 하나 넣어 캡처로 확인한다.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-285",
+      "at": "memo-edit.chapter-prefilled",
+      "where": "챕터 칸 아래 보조 줄 「지난 메모의 챕터예요」",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6"
+      ],
+      "observation": "미리 채우는 챕터는 문장과 메모를 가리지 않고 최근 기록에서 가져오고(lib/memo.ts lastChapter), 문장을 담을 때도 같은 줄이 뜬다. 그래서 방금 담은 문장의 챕터에도 「지난 메모」라고 말할 수 있다. 용어 표의 「지난 메모」(읽기만 되는 메모)와도 뜻이 다르다. 문장에서 가져온 경우는 코드로 본 것이다. 챕터 값은 칸에 보이고 바로 고칠 수 있어 Minor. [라운드 103 — 해결] 메모 쓰기 · 문장 담기 · 책 관리 패널의 챕터 칸 아래가 모두 「최근 기록의 챕터예요」다.",
+      "suggestion": "「최근 기록의 챕터예요」처럼 종류를 가리지 않고 「지난」을 쓰지 않는 말로 바꾼다.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-286",
+      "at": "legal.default.privacy-tab",
+      "where": "개인정보 처리방침 4항 본문 첫 · 둘째 줄 (360 · 768 · 1024)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "이번에 「문장」을 더한 4항의 늘어놓은 말이 768 · 1024 에서 「…이력과 한 줄 평 / · 문장 · 메모 작성…」으로 줄머리에 「·」가 오고, 360 에서는 첫 묶음이 「문장 ·」로 끝난다. 이번 라운드가 토스트 · 확인 창에서 없앤 것과 같은 모양이다(768 은 캡처, 360 · 1024 는 구현 증거 화면 record-names-r2-fix1--privacy-on@*.png 로 봄 · 375 의 4항은 보지 못함). 문장 추가 전 문구도 1024 에서 같은 자리에서 갈렸고 1항에도 비슷한 줄이 있어 새로 생긴 문제만은 아니다. 뜻은 다 읽혀 Minor. [라운드 104 — 해결] 1항 · 4항의 가운뎃점 양옆이 U+00A0 로 묶였고(문구 파일에서 글자 확인), 네 크기 모두 줄머리 · 줄 끝 「·」가 0줄이다(측정: design/04-build/evidence/record-names-r2-fix2--misc.json · 360 · 375 의 4항은 증거 화면, 768 은 캡처로 봄). 360 · 375 · 768 에서 「한 줄 / 평」 사이로 줄이 바뀌는 곳은 남지만 이름 속 공백을 묶지 않기로 한 결정이고 뜻이 읽혀 지적하지 않는다.",
+      "suggestion": "4항(privacy-4-body-with-quote · legal.default 와 legal.privacy-anchor 두 곳)의 「한 줄 평 · 문장 · 메모」 가운뎃점 양옆을 U+00A0 로 묶는다. 1항 등 긴 본문까지 넓힐지는 rules-builder 가 0-2a 에 정한다. 보이는 글자가 같으면 시행일은 그대로다.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-287",
+      "at": "register.first-success",
+      "where": "캡처 1장 — register--first-success@mobile-min.png",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "360 캡처가 첫 등록 성공 화면이 아니라 등록 기본(스캔) 화면이다(register--default@mobile-min.png 과 같은 그림). 제품 결함으로 보지 않는다: 같은 코드 해시로 360 을 세 번 다시 열어 세 번 모두 성공 화면이 떴다(폭 360 · 높이 800 — 측정: design/04-build/evidence/rv-287--register--first-success@mobile-min--audit.json). 상태를 받아 오기 전에 찍힌 것으로 보인다(추정). captures-sanity 는 흰 화면과 「불러오는 중」만 견주어 이 장을 놓쳤다. 모든 상태를 서로 견준 결과, 한 크기만 다른 상태로 찍힌 장은 이것 하나다. 이 칸의 360 판정은 측정 화면으로 했다. [라운드 104 — 해결] 360 캡처를 직접 열어 첫 등록 성공 화면임을 확인했다. 같은 화면을 360 에서 새로 열어도 성공 화면이다. captures-sanity 의 새 검사(한 크기만 다른 상태와 같은 장)도 0건이다(design/04-build/evidence/captures-sanity.json).",
+      "suggestion": "다음 캡처에서 이 장이 성공 화면인지 확인한다. captures-sanity 에 「같은 화면의 다른 상태와 한 크기에서만 같은 장」 검사를 더한다. 상태의 대표 요소가 보인 뒤 찍게 하는 것은 하네스 개선으로 권한다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-288",
+      "at": "books.default.moved-out-toast",
+      "where": "화면에 뜨지 않는 문구 키 screens.books.default.moved-out-toast-erased",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "usability:일관성"
+      ],
+      "observation": "규칙 1-6 은 이 문구를 「360 에서 2줄 이하 · 3줄이면 실패」의 대상으로 이름까지 적었는데, 상태가 「없지만 읽음」이면 360 · 375 에서 「없지만 읽음으로 바꾸고 / 독서 상태 · 형식 · 평가 · 한 줄 평을 / 지웠어요」 세 줄이다(글 치환 · 측정: design/04-build/evidence/record-names-r2-fix1--fit.json). 다만 src 에 이 키를 부르는 곳이 없고 키를 조립하는 코드도 없다. BooksScreen 은 값이 지워지는 변경이면 이 토스트를 내지 않고 wish-undo-toast 가 갈음한다. 사용자에게 보이지 않아 Minor. [라운드 104 — 해결] content.json 과 src 에 moved-out-toast-erased 가 없다. design-rules 에는 지난 결정 기록 한 줄에만 남아 있다.",
+      "suggestion": "쓰지 않는 키와 그 notes 를 content.json 에서 지우고(ux-writer), design-rules 1-6 의 재는 대상에서 이 이름을 뺀다(rules-builder). 문구를 줄여 맞출 필요는 없다.",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-289",
+      "at": "history.memos.book-manage-from-memo-list",
+      "where": "폰(360 · 375) 히스토리 「문장 · 메모」 → 기록 줄 → 기록 목록 맨 위 책 제목 「밑줄 긋는 오후 ›」",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "pyramid-1",
+        "usability:피드백",
+        "prd"
+      ],
+      "observation": "제목 줄을 눌러도 화면이 그대로다. 책 관리 창은 실제로 열리지만 기록 목록 뒤에 깔려 보이지 않는다. 375 에서 터치로 열어 보면 창이 화면 전체 크기로 있는데 화면 가운데 맨 위 요소는 여전히 기록 카드이고, 그동안 보이는 목록은 화면 낭독기에서 숨겨진다(aria-hidden). 「기록 찾기」 결과와 「지난 기록」 묶음에서 들어간 목록도 같다. 규칙 1-16 G 는 책 관리 창이 「메모 목록 위에 아래에서 올라온다」이다. 360 · 375 캡처도 기록 목록과 같은 그림이고(측정: design/04-build/evidence/rv-289--history--memos--book-manage-from-memo-list@mobile--audit.json 의 화면), 768 · 1024 는 패널이라 정상이다. 원인: 2026-11-30 커밋 2bc4cf4 가 .memo-flow[data-variant=\"feed\"] 의 겹침 순서를 10 으로 올렸는데 SEED 창은 2 다(MemoFlow.css 9행). 이번 수정이 만든 것이 아니라 그때부터 있었고 지난 검수들이 놓쳤다. ‹ 로 나갈 수 있고 책 탭에서도 책 관리를 열 수 있어 Critical 은 아니지만, 누를 수 있게 보이는 버튼이 폰에서 아무 일도 하지 않는 것처럼 보여 Major. [라운드 104 — 해결] 360 · 375 에서 터치로 직접 눌러 확인했다. ① memos · memos-long · 기록 찾기 결과 세 길 모두 책 제목 → 책 관리 창이 화면 맨 위에 보임 → X → 같은 스크롤 자리의 목록, 포커스는 제목 줄. 브라우저 뒤로도 같다(memos). ② 읽기 전 책(도시의 새벽)의 목록에서도 창이 위에 뜬다. ③ 문장 찍기 창은 목록 위에 열리고, 닫으면 쓰던 문장이 남은 입력으로 돌아온다. ④ 메모 삭제 → 「되돌리기」를 누르면 지운 메모가 다시 보인다. ⑤ 지난번에 보지 못한 확인 창: 책 삭제 · 반납 질문 · 문장 고르기의 「나갈까요?」가 모두 위에 뜨고 취소 쪽 버튼이 눌린다. ⑥ 「사고 싶은 책」으로 바꾼 뒤 토스트의 「되돌리기」로 피드의 기록이 돌아온다.",
+      "suggestion": "폰에서 책 관리 창(ManageSheet)이 기록 목록보다 위에 그려지게 한다 — 0-10k 표의 「시트 · 창 · 딤은 오버레이도 덮는다」를 실제 값으로 맞춘다. 고친 뒤 360 · 375 에서 창이 보이고, X · 뒤로로 같은 스크롤 자리의 목록에 돌아오는지, memos · memos-long · 기록 찾기 결과 세 길에서 확인한다. 같은 표의 다른 SEED 창(확인 창 등)이 memo-flow window · feed 위에 뜨는지도 함께 잰다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-290",
+      "at": "memo-edit.quote-quick-from-photo.quote-quick-saved-view",
+      "where": "폰(360 · 375) 책 탭 「지금 읽는 중」 → 「사진으로 문장 담기」 → 저장 → 토스트 「보기」 → 기록 목록 맨 위 책 제목 「바다가 보이는 부엌 ›」",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:예측가능성",
+        "usability:일관성",
+        "prd"
+      ],
+      "observation": "제목 줄을 누르면 책 관리가 열리지 않고 기록 목록이 닫히며 「지금 읽는 중」 목록으로 돌아간다. 이 줄에는 「›」가 있고 화면 낭독 이름도 「바다가 보이는 부엌, 책 관리 열기」다. 규칙 1-16 G 는 어느 길로 왔든 이 줄이 책 관리 창을 연다고 정했고, 뒤로와 같게 두는 예외는 책 관리에서 들어온 때뿐이다. 히스토리에서 연 같은 모양의 목록은 책 관리를 연다. 360 · 375 에서 실제 책 화면의 길로 눌러 두 크기 모두 같았다. 원인: BooksScreen 이 QuickSavedList 에 책 관리를 여는 동작을 넘기지 않아 MemoFlow 332행이 나가기로 갈음한다. 768 · 1024 도 목록이 닫힌다. 이때 오른쪽 패널에 같은 책의 책 관리가 보였는데, 원래 고른 책이 같은 책이어서인지 다른 책으로는 확인하지 않았다. 이번 수정이 만든 것이 아니라 문장 담기가 들어온 커밋 d62d89a 때부터 있었고, 지난 검수들이 놓쳤다. 이 상태의 캡처는 주소로 연 다른 화면(/memo-list)을 찍어 이 길이 캡처에 나타나지 않는다. 잃는 기록이 없고 돌아온 목록에서 책을 누르면 책 관리를 열 수 있어 Critical 은 아니다. [라운드 105 — 해결] 네 크기에서 책 화면의 길(「지금 읽는 중」 → 「사진으로 문장 담기」 → 직접 입력 · 사진 두 길 → 저장 → 「보기」)로 직접 눌렀다. 제목 줄을 누르면 그 책의 책 관리 창이 목록 위에 뜨고, X · 「완료」 · 브라우저 뒤로(768 · 1024 는 딤 누름 · Esc 도)로 닫으면 같은 스크롤 자리의 목록으로 돌아와 포커스가 제목 줄에 있다. 768 · 1024 에서 오른쪽 패널에 다른 책(밤의 도서관)이 골라져 있어도 창은 담은 책(밑줄 긋는 오후)을 열고, 목록을 닫으면 패널에는 원래 고른 책이 그대로 있다. 이 창에서 책을 지우거나 「사고 싶은 책」으로 바꾸면 목록이 닫히고 되돌리기가 된다. 768 · 1024 는 패널 전환이 아니라 가운데 창이다(notes 의 규칙 판단 ①).",
+      "suggestion": "「보기」 목록의 제목 줄이 책 관리를 열게 한다. 폰은 목록 위에 책 관리 창을 띄우고 닫으면 같은 자리의 목록으로 돌아온다. 이 목록은 셸 안에 있어 뒤 막기(useInertBehind)가 body 의 책 관리 창 자리까지 막으므로, 여는 동작만 넘기면 창이 눌리지 않을 수 있다 — 함께 본다. 768 · 1024 는 오른쪽 패널을 그 책의 책 관리로 바꾼다. 열지 않기로 정한다면 「›」 · 누름 · 낭독 이름을 함께 없애고 규칙 1-16 G 에 예외를 적는다(rules-builder). 네 크기에서 책 화면의 길로 직접 눌러 확인한다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-291",
+      "at": "history.memos.memo-list-from-feed",
+      "where": "기록 목록이 닫힌 뒤 히스토리 피드 · 기록 찾기 결과",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:대체성"
+      ],
+      "observation": "목록이 닫힌 뒤 포커스가 누른 자리로 돌아가지 않고 문서 맨 위(BODY)로 간다. 직접 본 경우: 360 · 375 에서 책 관리로 「사고 싶은 책」으로 바꿔 목록이 닫힐 때, 네 크기에서 「기록 찾기」 결과에서 연 목록을 ‹ 로 닫을 때, 768 · 1024 에서 책 관리를 다녀온 뒤 ‹ 로 닫을 때. 책 삭제로 닫히는 경우는 구현 증거로만 봤다(design/04-build/evidence/record-names-r2-fix2--flow@mobile.json). 360 · 375 의 memos · memos-long 에서 ‹ 로 닫으면 누른 기록으로 제대로 돌아온다. 키보드 · 화면 낭독 사용자는 처음부터 다시 찾아가야 하지만 터치 사용자에게는 보이지 않고 과업도 끝나 Minor. 전부터 있던 동작이고 규칙 0-19f 에 다음 라운드 후보로 적혀 있다(768 · 1024 의 ‹ 는 그 목록에 없다). [라운드 105 — 그대로 열어 둠] 이번 수정 범위가 아니다. 책 화면의 「보기」 목록을 ‹ 로 닫을 때와, 그 목록이 책 삭제 · 「사고 싶은 책」 변경으로 닫힐 때도 네 크기 모두 포커스가 문서 맨 위로 간다. 0-19f 후보에 이 길을 더한다. [라운드 106 — 해결] 네 크기에서 직접 눌렀다. 히스토리 피드: ‹ 는 누른 줄 · 묶음 머리로, 키보드 Enter 로 닫으면 둘레선도 보인다. 연 줄을 지우면 다음 줄, 마지막 줄이면 이전 줄, 묶음이 없어지면 다음 묶음 머리, 기록이 모두 없어지면 제목 「히스토리」다. 책 삭제 · 「사고 싶은 책」은 다음 책의 묶음 머리다. 「기록 찾기」 결과도 같고, 결과가 모두 빠지면 빈 결과 제목이다. 책 화면 「보기」 목록은 ‹ · 책 삭제 · 「사고 싶은 책」 모두 「사진으로 문장 담기」로 간다. /memo-list 의 ‹ · 책 삭제 · 「사고 싶은 책」은 고른 책 탭으로 간다. 폰 피드의 브라우저 뒤로도 누른 줄이다. 기준 커밋 a3c7a22 는 같은 길에서 문서 맨 위로 갔다. /memo-list 의 브라우저 뒤로만 남아 rv-298 로 따로 적었다.",
+      "suggestion": "닫힌 뒤 포커스 자리를 규칙으로 정한다: ‹ 로 닫으면 누른 결과 줄(숨겨 둔 피드의 같은 줄이 아니라 보이는 줄) · 책이 피드에서 사라졌으면 다음 묶음의 첫 기록이나 화면 제목. 0-19f 에 768 · 1024 의 ‹ 를 더한다.",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-292",
+      "at": "books.nav-hidden",
+      "where": "폰(360 · 375) 책 목록을 내려 하단 바가 숨은 채 책 → 「기록 n」 → 메모 저장(또는 삭제) → ‹ → 책 관리 창 맨 아래 「완료」",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:F",
+        "usability:효율성"
+      ],
+      "observation": "「메모를 저장했어요」 · 「메모를 삭제했어요」 토스트가 책 관리 창의 「완료」를 덮어 글자가 보이지 않고 초록 윗부분만 띠로 남는다. 규칙 1-6 은 토스트가 아래 고정 주 행동을 가리지 않게 한다. 이번 수정에서 생겼다: 같은 길을 수정 전 코드(c22d7e7)로 돌리면 토스트가 화면 밖에 떠 「완료」는 온전했지만 「되돌리기」를 누를 수 없었다. 하단 바가 보이는 채로 들어오면 토스트가 「완료」 위에 앉아 겹치지 않는다. Minor 로 둔 이유: 가려진 「완료」 자리를 눌러도 창이 닫히고(두 크기 직접 누름), X 가 보이며, 토스트는 몇 초 뒤 사라지고 잃는 것이 없다. [라운드 106 — 해결] 360 · 375 에서 하단 바가 숨은 채와 보이는 채 모두 기록 삭제 · 쓰던 글 보관 토스트가 「완료」 윗변 위에 앉아 겹치지 않는다. 768 · 1024 의 가운데 창도 같다. 「되돌리기」가 눌리고 창은 닫히지 않는다.",
+      "suggestion": "폰의 책 관리 창이 떠 있는 동안에는 토스트가 창 아래 고정 「완료」 윗변 위에 앉게 한다(기록 목록의 「메모 쓰기」 위에 앉는 것과 같은 방식). 하단 바가 숨은 때와 보이는 때를 모두 확인한다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-293",
+      "at": "books.nav-hidden",
+      "where": "폰(360 · 375) 책 목록을 내려 하단 바가 숨은 채 책 삭제 → 토스트가 떠 있는 동안 위로 스크롤 → 하단 바",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:효율성",
+        "law:피츠의 법칙"
+      ],
+      "observation": "하단 바가 다시 올라오는데 「…책을 삭제했어요」 토스트는 화면 맨 아래에 그대로 있어 탭 다섯 개를 덮는다. 그동안 탭 자리를 누르면 토스트가 받는다. 규칙 0-13f 는 토스트가 바를 따라 자리를 옮기게 한다. 바가 보이는 채 뜬 토스트는 바를 따라 제대로 움직인다. 되돌리기가 있는 토스트에서는 바가 얼려 있어 생기지 않는다. 바가 돌아온 뒤의 겹침은 수정 전 코드에서도 같은 자리라 이번에 새로 생긴 것은 아니다. 몇 초 안에 사라지고 그 뒤 탭이 눌려 Minor. [라운드 106 — 해결] 360 · 375 에서 바가 숨은 채 뜬 삭제 토스트가 바가 나타나면 그 위로 올라가고, 바가 숨으면 내려온다. 탭 다섯 개를 덮지 않는다.",
+      "suggestion": "바가 숨은 채 뜬 토스트도 바가 나타나면 바 높이만큼 올라가게 한다. rv-292 와 같은 원인(토스트 영역의 아래 간격이 뜰 때의 값으로 굳음)이라 함께 고친다.",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-294",
+      "at": "history.memos.book-manage-from-memo-list",
+      "where": "768 · 1024 — ① 히스토리 패널에서 메모 삭제 → 제목 「›」 → 책 관리로 바뀐 뒤의 토스트 ② 책 화면 「보기」 목록(768)과 그 위 책 관리 창 안 기록 목록(768 · 1024)의 토스트",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "usability:일관성"
+      ],
+      "observation": "토스트가 지금 보는 면과 줄이 맞지 않는다. ① 1024 에서는 왼쪽으로 치우쳐 사이드바와 목록에 걸치고, 768 에서는 하단 바 위가 아니라 목록 중간 높이에 떠 있다. 규칙 vd-10 은 이때 목록 열 가운데 · 표준 아래 간격이다. 수정 전 코드에서도 같은 자리였다. ② 가운데 창 · 전체 화면 목록인데 뒤에 있는 책 목록 열에 맞춰 앉아 창 왼쪽 밖으로 걸친다. 창 안 목록은 이번에 새로 생긴 길이다. 「메모 쓰기」는 가리지 않고 「되돌리기」가 눌려 Minor. [라운드 106 — 해결] 768 · 1024 에서 ① 패널 목록에서 책 관리로 바뀌면 토스트가 목록 열 가운데 · 바(1024 는 화면) 아래쪽 표준 자리로 옮긴다. ② 「보기」 목록과 그 위 창 · 창 안 목록에서는 앞에 보이는 면의 가운데에 앉고 면 밖으로 걸치지 않는다.",
+      "suggestion": "토스트의 가로 기준을 뒤 화면의 목록 열이 아니라 맨 앞에 보이는 면(창 · 전체 화면 목록 · 패널)에서 잡는다. 패널의 아래 고정 영역이 사라지면 목록 열 가운데 · 표준 자리로 다시 계산되게 한다. 창 위 토스트의 가로 기준은 1-6 에 한 줄 더한다(rules-builder).",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-295",
+      "at": "history.memos.book-manage-from-memo-list",
+      "where": "기록 목록에서 메모 삭제 → 제목 「›」 → 책 관리가 열린 채 토스트 「되돌리기」 → 「기록 n」 줄 · 책 삭제 확인 창의 「기록 n개도 함께 지워져요」 (네 크기)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:피드백",
+        "ui-detail:I"
+      ],
+      "observation": "되돌리기로 메모가 살아났는데 책 관리의 개수는 줄어든 채다(17개인 책이 16으로 남음). 그대로 「삭제」를 누르면 확인 창도 하나 적게 말한다. 책 관리를 닫았다 다시 열면 맞는 수가 나온다. 히스토리와 책 화면의 「보기」 목록 두 길 모두 네 크기에서 같다. 이번에 개수가 목록을 따라가게 하면서 되돌리기만 빠진 것이다. 수정 전에는 반대로 지운 뒤에 옛 수가 남았다. 토스트가 떠 있는 동안에만 생기고 지워지는 범위는 확인 창이 그대로 알려 Minor. [라운드 106 — 해결] 히스토리 · 책 화면 「보기」 · /memo-list 세 길, 네 크기에서 되돌린 바로 뒤 「기록 n」 줄과 책 삭제 확인 창의 수가 삭제 전과 같다. 목록을 닫은 뒤 되돌린 때도 같다.",
+      "suggestion": "목록이 알려 주는 개수를 열려 있는 책 관리 창 · 패널의 책에도 반영한다(되돌리기 포함).",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-296",
+      "at": "memo-edit.quote-quick-from-photo.quote-quick-saved-toast",
+      "where": "「지금 읽는 중」 → 「사진으로 문장 담기」 → 저장 → 토스트가 떠 있는 동안 ‹ 로 책 목록에 가거나 다른 탭으로 이동 → 토스트 「보기」",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:피드백",
+        "usability:예측가능성"
+      ],
+      "observation": "「보기」를 누르면 토스트만 사라지고 기록 목록이 열리지 않는다. ‹ 로 책 목록에 간 때는 네 크기에서, 히스토리 탭으로 옮긴 때는 375 에서 확인했다. 기준 커밋 a3c7a22 를 따로 띄워 375 에서 같은 길로 눌러도 같으므로 이번 수정이 만든 것이 아니다. 화면을 옮기지 않고 누르면 제대로 열린다. 캡처는 주소로 연 다른 화면을 찍어 이 길이 나타나지 않는다. 토스트가 떠 있는 몇 초 안에 화면을 옮긴 때에만 생기고 문장은 이미 저장돼 있어 Minor. 늘 반응이 없던 rv-289 · 290(Major)과 이 점이 다르다.",
+      "suggestion": "화면을 옮긴 뒤에도 「보기」가 담은 책의 기록 목록을 열게 한다. 열 수 없다면 화면을 옮길 때 토스트의 「보기」를 없앤다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-297",
+      "at": "history.memo-search-results",
+      "where": "「기록 찾기」 결과 → 기록 → 책 제목 「›」 → 「사고 싶은 책」 → 토스트 「되돌리기」 (네 크기)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:피드백",
+        "ui-detail:I"
+      ],
+      "observation": "① 책이 결과에서 빠졌는데 위의 개수는 그대로다. 「책」을 찾으면 줄은 10개에서 5개로 줄지만 「기록 10개」로 남는다. ② 「되돌리기」를 눌러도 빠진 5개가 결과로 돌아오지 않는다. 그 책의 기록만 나온 결과에서는 되돌린 뒤에도 「맞는 기록이 없어요」다. 낱말을 지우고 다시 찾으면 10개가 모두 나오므로 기록은 남아 있다. 기준 커밋에서도 375 에서 같아 이번 수정이 만든 것이 아니다. 드문 길이고 다시 찾으면 풀려 Minor.",
+      "suggestion": "결과에서 책이 빠지면 개수도 함께 줄이고, 되돌리면 같은 낱말로 결과를 다시 불러온다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-298",
+      "at": "memo-list.default",
+      "where": "/memo-list → 브라우저 · 기기 뒤로 → 책 화면 (네 크기)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:대체성"
+      ],
+      "observation": "화면의 ‹ 로 닫으면 포커스가 고른 책 탭으로 가지만 브라우저 뒤로 돌아가면 문서 맨 위로 간다. 규칙 0-20d 표는 이 줄의 「‹ · 뒤로」를 같은 자리로 정한다. 앱 안의 이동을 흉내 내 확인했고 기준 커밋도 375 에서 같다. 주소로 여는 화면에서만 생기고 터치 사용자에게는 보이지 않아 Minor.",
+      "suggestion": "뒤로로 /memo-list 를 떠날 때도 ‹ 와 같은 포커스 처리를 한다.",
+      "owner": "prototype-builder",
+      "status": "open"
     }
   ],
   "fixedChecks": [
     {
       "id": "qb-01",
-      "at": "legal.default.privacy-tab-addendum",
+      "at": "books.default.memo-first-saved-toast",
       "result": "보임",
-      "observation": "라운드 97 — 바뀐 캡처 81키(index 제외) 중 이번 차이가 닿는 처리방침 4종(privacy-tab · privacy-tab-addendum · privacy-anchor · privacy-5-arrival)과 보관 토스트 두 장 · quote-pick selected-too-long 을 열었다. 나머지는 날짜 글자만 바뀐 것을 확인했다(memo-list--default@mobile.png 의 날짜가 12.22 → 12.23 · 12.21 → 12.22 등 하루씩 밀림 · 배치 같음 — 캡처한 날이 하루 지남). 임시처럼 보이는 요소 · 기본 브라우저 모양 · 빈 박스 없음.",
+      "observation": "라운드 106 — 달라진 캡처 41장과 직접 찍은 화면에 기본 브라우저 스타일 · 빈 상자가 없다. 토스트가 앞면과 줄이 맞는다.",
       "finding": null
     },
     {
       "id": "qb-02",
-      "at": "quote-pick.selected-too-long",
+      "at": "books.default.delete-confirm-memos",
       "result": "보임",
-      "observation": "이번 차이에 색 변경 없음 — 고르기 창의 브랜드 초록은 「넣기」(활성일 때) 하나 · 이 상태에서는 비활성 회색, 빨강은 500자 넘음 상태 줄 · 안내 한 줄, 체크 · 고른 면은 진한 중립(캡처 quote-pick--selected-too-long@mobile.png). 토스트는 진한 중립 면 + 흰 글.",
+      "observation": "라운드 106 — 초록은 주 행동과 등록 원, 고른 탭 · 칩은 진한 중립, 빨강은 삭제와 함께 지워진다는 줄에만 있다. 색을 바꾼 코드는 없다.",
       "finding": null
     },
     {
       "id": "qb-03",
-      "at": "books.default",
+      "at": "books.default.memo-first-saved-toast",
       "result": "보임",
-      "observation": "표지 부품 변경 없음 — 빠른 담기 토스트 캡처 뒤 books 목록의 표지 비율 · 모서리 · 표지 없음 자리(옅은 면 + 책 글리프)가 그대로(캡처 memo-edit--quote-quick-from-photo--quote-quick-draft-kept-toast@mobile.png).",
+      "observation": "라운드 106 — 목록 · 창 · 묶음 머리의 표지가 같은 비율 · 모서리다. 표지 없음과 흰 표지(느리게 걷는 법)도 바탕과 나뉜다.",
       "finding": null
     },
     {
       "id": "qb-04",
-      "at": "quote-pick.selected-too-long",
+      "at": "search.error",
       "result": "보임",
-      "observation": "상태 · 겹침 변경 없음 · 캡처 키 337 = reviewed 337 · 빠진 칸 0. 데이터 화면의 로딩 · 빈 · 오류 캡처는 코드 차이가 닿지 않는다(이번 코드 차이는 photoReturn.ts 토스트 갈래뿐).",
+      "observation": "라운드 106 — 캡처 키 338 = reviewed 338. 달라진 오류 캡처(검색)는 그림 + 「다시 시도」이고, 나머지 불러오는 중 · 빈 화면 · 오류는 앞 라운드와 바이트가 같다.",
       "finding": null
     },
     {
       "id": "qb-05",
-      "at": "quote-pick.selected-too-long",
+      "at": "history.memo-search-results",
       "result": "보임",
-      "observation": "상태 줄 「16개 · 647자 / 500」 — 숫자마다 단위. 금액 화면 변경 없음.",
+      "observation": "라운드 106 — 정가 「15,000원」 쉼표 · 단위와 「정가」 · 「등록일」 라벨이 있다. 결과 개수가 옛 값으로 남는 것은 표기가 아니라 rv-297 로 다룬다.",
       "finding": null
     },
     {
       "id": "as-01",
-      "at": "legal.default.privacy-tab-addendum",
+      "at": "register.first-success",
       "result": "보임",
-      "observation": "새 그래픽 소스 없음 — 이번 코드 차이(src/lib/photoReturn.ts)에 /assets/ · http 없음.",
+      "observation": "라운드 106 — registry ready 35 · public 과 소스 원본 변경 없음. src(모의 · 시안 제외)의 외부 주소는 예스24 · 설문 링크 둘뿐이다. 깨짐 · 늘어짐 · 흐림 없음.",
       "finding": null
     },
     {
       "id": "mo-01",
-      "at": "memo-edit.typing.memo-draft-kept-toast",
+      "at": "books.nav-hidden",
       "result": "보임",
-      "observation": "모션 변경 없음 — 보관 토스트는 앱 공통 토스트(useToast) 그대로라 등장 · 사라짐 모션이 다른 토스트와 같다. 이번 차이에 transition · animation 추가 없음.",
+      "observation": "라운드 106 — 토스트 이동은 SEED 시간 · 곡선 토큰만 쓴다. 더한 줄에 직접 적은 ms · cubic-bezier 가 없다. 처음 뜰 때는 제자리에서 들어온다.",
       "finding": null
     },
     {
       "id": "mo-02",
-      "at": "memo-edit.typing.memo-draft-kept-toast",
+      "at": "books.default.delete-done-toast",
       "result": "보임",
-      "observation": "prefers-reduced-motion 처리 변경 없음 — 이번에 새 이동 모션이 없다.",
+      "observation": "라운드 106 — 움직임 줄이기 처리가 88개 파일에 있다. 375 에서 켜고 열어 보니 토스트 자리 이동 전환이 빠져 있다.",
       "finding": null
     },
     {
       "id": "mo-03",
-      "at": "quote-capture.first-use",
+      "at": "history.memos.memo-list-from-feed",
       "result": "보임",
-      "observation": "새 조작 요소 없음 — 복원하지 않는 입구 ② 토스트에 단추를 달지 않았으므로 눌림 · 포커스 · 비활성 상태를 새로 정할 것이 없다. 빠른 담기 흐름의 「쓰던 글 이어 쓰기」 단추는 앞 라운드와 같다.",
+      "observation": "라운드 106 — 새 조작 요소가 없다. 키보드로 닫은 뒤 돌아온 줄에 둘레선이 보이고, 토스트 버튼은 SEED 부품 그대로다.",
       "finding": null
     }
   ],
   "verdict": "PASS",
-  "notes": "라운드 97 — quote-r7 수정 라운드(design-rules 0-16k · 0-15a 「쓰던 글」 · 「보관 토스트 (조건)」 · 「토스트 규칙」 · 「확인」 · 0-16j 정정 줄 · content.json privacy-5-quote-body 두 곳 · too-long-single-note 삭제) 검수. 코드 해시 = 캡처 해시 sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522(플러그인 code-hash.mjs 재계산 일치) · 캡처 index.json capturedAt 2026-12-22T16:20:36.171Z · 캡처 1317장 · 키 337 = reviewed 337 · 빠진 칸 0. 앞 라운드: design/05-review/history/review-r96.json. [본 방법] git 차이(src/lib/photoReturn.ts · privacy-norestore.cjs · content.json · design-rules.md) 열람 · src 검색(useKeptReturnToast 호출부 · quote-quick-draft-kept-toast · memo-draft-kept-toast · too-long-single-note) · 바뀐 캡처 중 처리방침 4종 · 보관 토스트 두 장 · quote-pick selected-too-long 열람 · 날짜만 바뀐 캡처는 memo-list--default@mobile.png 를 앞 커밋 캡처와 나란히 대조. 이번 라운드에 화면 배치 · 크기 변경이 없어 수치 지적이 없고 measure 는 돌리지 않았다(수치를 쓰지 않음). 앞 3회 캡처 FAIL(겹침 click 시간 초과)은 4회째 PASS 로 index.json 이 새로 쓰였고 해시가 현재 코드와 같다 — 판정 근거는 이 4회째 캡처. [앞 라운드 open] rv-267 · rv-268 · rv-269 모두 해결. [결과] 새 지적 없음. 미해결 Critical 0 · Major 0 · Minor 0 · 모든 차원 5점 → PASS. fix-list 쓰지 않음(라운드 93 fix-list 는 이미 해결 줄이 있음). 참고(지적 아님): 운영 문장 수집 스위치가 꺼진 채라 켜는 날이 2026.12.22. 보다 늦으면 부칙 시행일을 그날로 바꿀지는 켜기 전에 사용자가 정할 일."
+  "notes": "라운드 106 — record-names-r3 첫 검수. 코드 해시 = 캡처 해시 sha256:b1d2c814e1c0331d1fbf1cc6aab27ca673d52b43ed59f2550bcabab1bc5992b3 · 캡처 1321장 · 키 338 = reviewed 338. 앞 라운드: design/05-review/history/review-r105.json. [캡처] 105(a3c7a22)와 바이트로 견주어 1280장이 같고 41장이 다르다. 41장은 앞뒤를 나란히 놓아 모두 열었고 같은 장은 앞 판정을 잇는다. 달라진 까닭은 모의 기록의 순서가 열 때마다 뒤바뀌는 것, 찍은 순간의 모션 차이, 쓰던 글 줄이 남은 차이, 1024 한 줄 평 캡처 2장의 패널 스크롤 차이다. 한 줄 평은 1024 에서 네 번 열어 글자 수 안내가 모두 보였다. [직접 누름] 개발 서버(5853)에서 네 크기(폰 터치 · 768~ 클릭)로 눌렀다. 구현 담당의 스크립트를 임시 폴더에 복사해 다시 돌리고, 빠진 길은 따로 만든 스크립트로 보았다. 화면 오류 0. 새 지적은 기준 커밋을 따로 띄워 375 에서 견주었다. [판정] rv-291 ~ 295 해결, rv-289 · 290 은 다시 깨지지 않음, 새 Minor 셋(rv-296 ~ 298)은 모두 전부터 있던 것이다. 미해결 Critical · Major 0. 이번 수정으로 새로 깨진 곳은 찾지 못했다. [새로 깨진 곳 확인] 토스트 겹침 화면 47종(768 · 1024 는 46종), 토스트가 뜬 채 검색 · 등록 · 히스토리 · 마이로 이동, 첫 등록 성공 · 일괄 완료 연출, 768 · 1024 달 목록, 문장 찍기 창과 「되돌리기」, 문장 담기 저장 뒤 「보기」 토스트에서 아래 고정 영역을 덮지 않고 화면 밖으로 나가지 않는다. [768 「삭제」 덮임 — 지적하지 않음] 토스트가 가운데 창 본문의 「삭제」를 덮는 것은 처음 스크롤 자리에서만이다. 창 본문을 끝까지 내리면 768 · 1024 모두 「삭제」가 온전히 드러나 눌린다. 규칙 0-20a 의 기준선 그대로이고, 올리면 다른 조작을 덮는다. 다만 768 에서 마우스를 「삭제」 자리의 토스트 위에 두면 16초를 기다려도 토스트가 사라지지 않았다. 마우스를 치우거나 내리면 된다. 폰에서도 토스트가 본문의 「기록」 줄 · 형식 칩 · 책 카드 · 책 정보 링크 · 마이의 약관 줄을 몇 초 덮지만 고정 버튼과 탭은 덮지 않는다. 폰에서 끝까지 내려도 「이 책 정보 · 예스24」 링크는 토스트가 사라질 때까지 덮인다. [참고] 토스트 「되돌리기」를 누르면 그 버튼이 사라져 포커스가 문서 맨 위로 간다. 규칙 0-20d 가 되돌리기 뒤 포커스를 옮기지 않는다고 정해 지적하지 않았다. 다음에 규칙을 손볼 때 함께 볼 만하다. [한계] 첫 등록 연출 위 토스트는 응답을 「첫 등록」으로 바꿔 열었고 일괄 완료는 되돌리기 실패를 흉내 내 띄웠다. 하단 바가 숨은 채 들어간 「보기」 목록은 바가 숨을 만큼 내리면 「사진으로 문장 담기」도 화면 밖으로 나가 누름으로 만들지 못했다. 「보기」 목록의 책 카드 대체 자리는 「사진으로 문장 담기」가 늘 있어 열지 못했다. already-in-library-toast 와 768 · 1024 의 quote-replace-undo-toast 도 열지 못했다. 모의 데이터만 썼고 실제 기기 · 실제 키보드 · 운영 주소 · 화면 낭독기는 보지 않았다."
 }

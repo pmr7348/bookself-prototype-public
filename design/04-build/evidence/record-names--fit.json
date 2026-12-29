@@ -1,0 +1,3242 @@
+[
+  {
+    "case": "books-panel-edit",
+    "viewport": "mobile",
+    "scale": 1,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row",
+      "memo-write-button"
+    ],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 343,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 39.5,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 55.2,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "books-panel-edit",
+    "viewport": "mobile-min",
+    "scale": 1,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row",
+      "memo-write-button"
+    ],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 328,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 160,
+            "height": 48,
+            "textWidth": 39.5,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 160,
+            "height": 48,
+            "textWidth": 55.2,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "books-panel-edit",
+    "viewport": "tablet",
+    "scale": 1,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row",
+      "memo-write-button"
+    ],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 278,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 135,
+            "height": 48,
+            "textWidth": 39.5,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 135,
+            "height": 48,
+            "textWidth": 55.2,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "books-panel-edit",
+    "viewport": "tablet-landscape",
+    "scale": 1,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row",
+      "memo-write-button"
+    ],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 286,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 139,
+            "height": 48,
+            "textWidth": 39.5,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 139,
+            "height": 48,
+            "textWidth": 55.2,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "books-panel-edit",
+    "viewport": "mobile",
+    "scale": 1.5,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row",
+      "memo-write-button"
+    ],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 343,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 59.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 82.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "books-panel-edit",
+    "viewport": "mobile-min",
+    "scale": 1.5,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row",
+      "memo-write-button"
+    ],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 328,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 160,
+            "height": 48,
+            "textWidth": 59.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 160,
+            "height": 48,
+            "textWidth": 82.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "books-panel-edit",
+    "viewport": "tablet",
+    "scale": 1.5,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row",
+      "memo-write-button"
+    ],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 278,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 135,
+            "height": 48,
+            "textWidth": 59.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 135,
+            "height": 48,
+            "textWidth": 82.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "books-panel-edit",
+    "viewport": "tablet-landscape",
+    "scale": 1.5,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row",
+      "memo-write-button"
+    ],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 286,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 139,
+            "height": 48,
+            "textWidth": 59.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 139,
+            "height": 48,
+            "textWidth": 82.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "books-panel-list",
+    "viewport": "mobile",
+    "scale": 1,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "books-panel-list",
+    "viewport": "mobile-min",
+    "scale": 1,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "books-panel-list",
+    "viewport": "tablet",
+    "scale": 1,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 278,
+        "scrollWidth": 278,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "books-panel-list",
+    "viewport": "tablet-landscape",
+    "scale": 1,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 286,
+        "scrollWidth": 286,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "books-panel-list",
+    "viewport": "mobile",
+    "scale": 1.5,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "books-panel-list",
+    "viewport": "mobile-min",
+    "scale": 1.5,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "books-panel-list",
+    "viewport": "tablet",
+    "scale": 1.5,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 278,
+        "scrollWidth": 279,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": false,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "books-panel-list",
+    "viewport": "tablet-landscape",
+    "scale": 1.5,
+    "url": "/books?state=default",
+    "steps": [
+      "tab-own",
+      "book-card-memos",
+      "memo-row"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 286,
+        "scrollWidth": 286,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "edit-quick",
+    "viewport": "mobile",
+    "scale": 1,
+    "url": "/memo-edit?state=quote-quick-manual",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 343,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 39.7,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 54.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quick",
+    "viewport": "mobile-min",
+    "scale": 1,
+    "url": "/memo-edit?state=quote-quick-manual",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 328,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 160,
+            "height": 48,
+            "textWidth": 39.7,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 160,
+            "height": 48,
+            "textWidth": 54.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quick",
+    "viewport": "tablet",
+    "scale": 1,
+    "url": "/memo-edit?state=quote-quick-manual",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 528,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 260,
+            "height": 48,
+            "textWidth": 39.7,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 260,
+            "height": 48,
+            "textWidth": 54.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quick",
+    "viewport": "tablet-landscape",
+    "scale": 1,
+    "url": "/memo-edit?state=quote-quick-manual",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 528,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 260,
+            "height": 48,
+            "textWidth": 39.7,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 260,
+            "height": 48,
+            "textWidth": 54.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quick",
+    "viewport": "mobile",
+    "scale": 1.5,
+    "url": "/memo-edit?state=quote-quick-manual",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 343,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 59.6,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 82.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quick",
+    "viewport": "mobile-min",
+    "scale": 1.5,
+    "url": "/memo-edit?state=quote-quick-manual",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 328,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 160,
+            "height": 48,
+            "textWidth": 59.6,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 160,
+            "height": 48,
+            "textWidth": 82.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quick",
+    "viewport": "tablet",
+    "scale": 1.5,
+    "url": "/memo-edit?state=quote-quick-manual",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 528,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 260,
+            "height": 48,
+            "textWidth": 59.6,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 260,
+            "height": 48,
+            "textWidth": 82.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quick",
+    "viewport": "tablet-landscape",
+    "scale": 1.5,
+    "url": "/memo-edit?state=quote-quick-manual",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 528,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 260,
+            "height": 48,
+            "textWidth": 59.6,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 260,
+            "height": 48,
+            "textWidth": 82.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quote",
+    "viewport": "mobile",
+    "scale": 1,
+    "url": "/memo-edit?state=quote-empty",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 343,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 39.7,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 54.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quote",
+    "viewport": "mobile-min",
+    "scale": 1,
+    "url": "/memo-edit?state=quote-empty",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 328,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 160,
+            "height": 48,
+            "textWidth": 39.7,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 160,
+            "height": 48,
+            "textWidth": 54.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quote",
+    "viewport": "tablet",
+    "scale": 1,
+    "url": "/memo-edit?state=quote-empty",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 590,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 291,
+            "height": 48,
+            "textWidth": 39.7,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 291,
+            "height": 48,
+            "textWidth": 54.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quote",
+    "viewport": "tablet-landscape",
+    "scale": 1,
+    "url": "/memo-edit?state=quote-empty",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 590,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 291,
+            "height": 48,
+            "textWidth": 39.7,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 291,
+            "height": 48,
+            "textWidth": 54.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quote",
+    "viewport": "mobile",
+    "scale": 1.5,
+    "url": "/memo-edit?state=quote-empty",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 343,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 59.6,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 82.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quote",
+    "viewport": "mobile-min",
+    "scale": 1.5,
+    "url": "/memo-edit?state=quote-empty",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 328,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 160,
+            "height": 48,
+            "textWidth": 59.6,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 160,
+            "height": 48,
+            "textWidth": 82.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quote",
+    "viewport": "tablet",
+    "scale": 1.5,
+    "url": "/memo-edit?state=quote-empty",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 590,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 291,
+            "height": 48,
+            "textWidth": 59.6,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 291,
+            "height": 48,
+            "textWidth": 82.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "edit-quote",
+    "viewport": "tablet-landscape",
+    "scale": 1.5,
+    "url": "/memo-edit?state=quote-empty",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [],
+    "segments": [
+      {
+        "width": 590,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 291,
+            "height": 48,
+            "textWidth": 59.6,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 291,
+            "height": 48,
+            "textWidth": 82.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-feed",
+    "viewport": "mobile",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-feed",
+    "viewport": "mobile-min",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-feed",
+    "viewport": "tablet",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 376,
+        "scrollWidth": 376,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-feed",
+    "viewport": "tablet-landscape",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 440,
+        "scrollWidth": 440,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-feed",
+    "viewport": "mobile",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-feed",
+    "viewport": "mobile-min",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-feed",
+    "viewport": "tablet",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 376,
+        "scrollWidth": 376,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-feed",
+    "viewport": "tablet-landscape",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 440,
+        "scrollWidth": 440,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-panel-edit",
+    "viewport": "mobile",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote",
+      "memo-write-button"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "width": 343,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 39.5,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 55.2,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-panel-edit",
+    "viewport": "mobile-min",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote",
+      "memo-write-button"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "width": 328,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 160,
+            "height": 48,
+            "textWidth": 39.5,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 160,
+            "height": 48,
+            "textWidth": 55.2,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-panel-edit",
+    "viewport": "tablet",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote",
+      "memo-write-button"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 376,
+        "scrollWidth": 376,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "width": 278,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 135,
+            "height": 48,
+            "textWidth": 39.5,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 135,
+            "height": 48,
+            "textWidth": 55.2,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-panel-edit",
+    "viewport": "tablet-landscape",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote",
+      "memo-write-button"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 440,
+        "scrollWidth": 440,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "width": 286,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 139,
+            "height": 48,
+            "textWidth": 39.5,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 139,
+            "height": 48,
+            "textWidth": 55.2,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-panel-edit",
+    "viewport": "mobile",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote",
+      "memo-write-button"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "width": 343,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 59.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 167.5,
+            "height": 48,
+            "textWidth": 82.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-panel-edit",
+    "viewport": "mobile-min",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote",
+      "memo-write-button"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "width": 328,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 160,
+            "height": 48,
+            "textWidth": 59.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 160,
+            "height": 48,
+            "textWidth": 82.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-panel-edit",
+    "viewport": "tablet",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote",
+      "memo-write-button"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 376,
+        "scrollWidth": 376,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "width": 278,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 135,
+            "height": 48,
+            "textWidth": 59.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 135,
+            "height": 48,
+            "textWidth": 82.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-panel-edit",
+    "viewport": "tablet-landscape",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote",
+      "memo-write-button"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 440,
+        "scrollWidth": 440,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "width": 286,
+        "height": 56,
+        "items": [
+          {
+            "text": "내 메모",
+            "width": 139,
+            "height": 48,
+            "textWidth": 59.3,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 139,
+            "height": 48,
+            "textWidth": 82.9,
+            "lines": 1,
+            "clipped": false,
+            "paddingInline": "24px 24px",
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "history-panel-list",
+    "viewport": "mobile",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      },
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-panel-list",
+    "viewport": "mobile-min",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      },
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-panel-list",
+    "viewport": "tablet",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 376,
+        "scrollWidth": 376,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      },
+      {
+        "clientWidth": 278,
+        "scrollWidth": 278,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-panel-list",
+    "viewport": "tablet-landscape",
+    "scale": 1,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote"
+    ],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 440,
+        "scrollWidth": 440,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      },
+      {
+        "clientWidth": 286,
+        "scrollWidth": 286,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-panel-list",
+    "viewport": "mobile",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      },
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-panel-list",
+    "viewport": "mobile-min",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      },
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-panel-list",
+    "viewport": "tablet",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 376,
+        "scrollWidth": 376,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      },
+      {
+        "clientWidth": 278,
+        "scrollWidth": 279,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": false,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "history-panel-list",
+    "viewport": "tablet-landscape",
+    "scale": 1.5,
+    "url": "/history?state=memos-with-quotes",
+    "steps": [
+      "memo-feed-card-quote"
+    ],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 440,
+        "scrollWidth": 440,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      },
+      {
+        "clientWidth": 286,
+        "scrollWidth": 286,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "memo-list",
+    "viewport": "mobile",
+    "scale": 1,
+    "url": "/memo-list?state=with-quotes",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "memo-list",
+    "viewport": "mobile-min",
+    "scale": 1,
+    "url": "/memo-list?state=with-quotes",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "memo-list",
+    "viewport": "tablet",
+    "scale": 1,
+    "url": "/memo-list?state=with-quotes",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 590,
+        "scrollWidth": 590,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "memo-list",
+    "viewport": "tablet-landscape",
+    "scale": 1,
+    "url": "/memo-list?state=with-quotes",
+    "steps": [],
+    "rootFontSize": "16px",
+    "chips": [
+      {
+        "clientWidth": 590,
+        "scrollWidth": 590,
+        "needed": 219.2,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 52.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 83.2,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          },
+          {
+            "text": "내 메모",
+            "width": 67.7,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "14px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "memo-list",
+    "viewport": "mobile",
+    "scale": 1.5,
+    "url": "/memo-list?state=with-quotes",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 343,
+        "scrollWidth": 343,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "memo-list",
+    "viewport": "mobile-min",
+    "scale": 1.5,
+    "url": "/memo-list?state=with-quotes",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "memo-list",
+    "viewport": "tablet",
+    "scale": 1.5,
+    "url": "/memo-list?state=with-quotes",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 590,
+        "scrollWidth": 590,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  },
+  {
+    "case": "memo-list",
+    "viewport": "tablet-landscape",
+    "scale": 1.5,
+    "url": "/memo-list?state=with-quotes",
+    "steps": [],
+    "rootFontSize": "24px",
+    "chips": [
+      {
+        "clientWidth": 590,
+        "scrollWidth": 590,
+        "needed": 278.8,
+        "oneRow": true,
+        "allInside": true,
+        "chips": [
+          {
+            "text": "전체",
+            "width": 64.3,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "책 속 문장",
+            "width": 110.9,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          },
+          {
+            "text": "내 메모",
+            "width": 87.6,
+            "height": 36,
+            "lines": 1,
+            "clipped": false,
+            "fontSize": "21px"
+          }
+        ]
+      }
+    ],
+    "segments": []
+  }
+]

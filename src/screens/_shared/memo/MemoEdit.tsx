@@ -44,7 +44,7 @@ type Props = {
   book: Book | null;
   /** 빠른 담기 — 책을 고르는 줄 · 쓰던 글은 빠른 담기 보관 칸에 둔다 (design-rules 0-14c) */
   quick?: { books: Book[]; onBook: (id: string) => void; onResume?: () => void; /** 빠른 입구로 연 찍기 창이 앞에 떠 있는 동안 true — 그동안 이 입력 창 · 그 어둡게 층은 그리지 않는다 (design-rules 0-15a) */ onEntryPhoto?: (on: boolean) => void };
-  /** 새 글을 문장 모드로 연다 (목록의 문장 칩 · 빈 상태에서 눌렀을 때) */
+  /** 새 글을 문장 모드로 연다 (목록의 「책 속 문장」 칩 · 빈 상태에서 눌렀을 때) */
   startQuote?: boolean;
   /** 열자마자 사진 흐름도 같이 연다 */
   startPhoto?: boolean;

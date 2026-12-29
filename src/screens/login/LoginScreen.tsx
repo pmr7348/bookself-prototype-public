@@ -8,6 +8,7 @@ import { HeroVisual } from "../../components/custom/HeroVisual/HeroVisual";
 import { api } from "../../lib/api";
 import { clearAuthFailure } from "../../lib/authReal";
 import { t } from "../../lib/content";
+import { forgetHistory } from "../../lib/firstStep";
 import { takeFlash } from "../../lib/flash";
 import { navigate, useRoute } from "../../lib/router";
 import { clearSearchMemory } from "../../lib/searchMemory";
@@ -41,6 +42,7 @@ export default function LoginScreen() {
   // 탈퇴를 마치고 온 로그인 화면 — 끝난 일을 알린다 (ft-03 · ft-20)
   useEffect(() => {
     clearSearchMemory();
+    forgetHistory();
     if (takeFlash("withdrawn")) toast.show({ message: t("screens.login.default.withdrawn-toast"), testId: "withdrawn-toast" });
   }, [toast]);
 

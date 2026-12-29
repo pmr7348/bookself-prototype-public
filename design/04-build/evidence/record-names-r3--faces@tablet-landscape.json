@@ -1,0 +1,436 @@
+{
+ "viewport": "tablet-landscape",
+ "at": "2026-12-27T17:38:38.882Z",
+ "cases": {
+  "screen-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    280,
+    635,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 464,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-col-N": {
+   "toast": "delete-done-toast",
+   "box": [
+    216,
+    716,
+    440,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-ebook",
+     "fixed": false,
+     "w": 440,
+     "h": 44
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "screen-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "panel-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    697,
+    578,
+    286,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "표지가 마음에 들어서 샀는데 첫 장부터 좋다",
+     "fixed": false,
+     "w": 286,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "return-dialog-A": {
+   "toast": "wish-undo-toast",
+   "box": [
+    216,
+    712,
+    440,
+    48
+   ],
+   "overlapDialog": false,
+   "dialogPress": "눌림",
+   "pass": true
+  },
+  "win---list-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    280,
+    558,
+    464,
+    48
+   ],
+   "gap": 8.2,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "걷는 속도로 읽으니 문장이 달라 보인다3장·",
+     "fixed": false,
+     "w": 448,
+     "h": 25
+    },
+    {
+     "what": "작가의 말을 먼저 읽을 걸 그랬다프롤로그·2",
+     "fixed": false,
+     "w": 448,
+     "h": 11
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "panel-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win---list-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "body-col-A": {
+   "toast": "wish-undo-toast",
+   "box": [
+    216,
+    712,
+    440,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-ebook",
+     "fixed": false,
+     "w": 440,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "screen-write-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    280,
+    635,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-input",
+     "fixed": false,
+     "w": 464,
+     "h": 22
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-col-A-action": {
+   "action": "눌림",
+   "keep": null,
+   "pass": true
+  },
+  "quick-saved-body-A": {
+   "toast": "quote-quick-saved-toast",
+   "box": [
+    216,
+    712,
+    440,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-reading-no-memo",
+     "fixed": false,
+     "w": 440,
+     "h": 6
+    },
+    {
+     "what": "book-card-reading-draft-only",
+     "fixed": false,
+     "w": 440,
+     "h": 42
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "panel-manage-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    216,
+    712,
+    440,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "마흔 가지 방법 중 첫 번째는 아침에 십 분",
+     "fixed": false,
+     "w": 440,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quote-window-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    280,
+    496,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---done-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    280,
+    543,
+    464,
+    48
+   ],
+   "gap": 8.2,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "panel-manage-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "quote-window-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win---confirm-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    280,
+    543,
+    464,
+    48
+   ],
+   "gap": 8.2,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true,
+   "overlapDialog": false,
+   "cancel": "눌림",
+   "winAfter": 1
+  },
+  "quick-list-A": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    280,
+    635,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---done-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "quick-list-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "quick-window-A": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    280,
+    543,
+    464,
+    48
+   ],
+   "gap": 8.2,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "status-done",
+     "fixed": false,
+     "w": 212,
+     "h": 30
+    },
+    {
+     "what": "status-read-not-owned",
+     "fixed": false,
+     "w": 212,
+     "h": 30
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---closed-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    280,
+    635,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 464,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quick-window-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win---reopened-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    280,
+    543,
+    464,
+    48
+   ],
+   "gap": 8.2,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "status-done",
+     "fixed": false,
+     "w": 212,
+     "h": 30
+    },
+    {
+     "what": "status-read-not-owned",
+     "fixed": false,
+     "w": 212,
+     "h": 30
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---list-N": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    280,
+    562,
+    464,
+    44
+   ],
+   "gap": 8.2,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "걷는 속도로 읽으니 문장이 달라 보인다3장·",
+     "fixed": false,
+     "w": 448,
+     "h": 21
+    },
+    {
+     "what": "작가의 말을 먼저 읽을 걸 그랬다프롤로그·2",
+     "fixed": false,
+     "w": 448,
+     "h": 11
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---done-N": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    280,
+    547,
+    464,
+    44
+   ],
+   "gap": 8.2,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  }
+ },
+ "errors": []
+}

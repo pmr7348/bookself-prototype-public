@@ -1,0 +1,162 @@
+{
+ "viewport": "tablet-landscape",
+ "at": "2026-12-27T15:54:51.641Z",
+ "cases": {
+  "returnFlow": {
+   "undo": {
+    "view": "눌림",
+    "title": "OK",
+    "returnButton": "OK",
+    "returnDialog": "OK",
+    "read": "OK",
+    "recordClose": "OK",
+    "afterRecord": {
+     "url": "/books?view=reading",
+     "lists": 1,
+     "title": "작은 습관의 과학",
+     "listScroll": 0,
+     "expanded": 0,
+     "cards": 3,
+     "sheet": 0,
+     "focus": "memo-list-title-row",
+     "inertLeft": [
+      "books",
+      "app-nav"
+     ]
+    },
+    "returnToast": "OK",
+    "toastAction": "OK",
+    "end": {
+     "url": "/books?view=reading",
+     "lists": 1,
+     "title": "작은 습관의 과학",
+     "listScroll": 0,
+     "expanded": 0,
+     "cards": 3,
+     "sheet": 0,
+     "focus": "BODY",
+     "inertLeft": [
+      "books",
+      "app-nav"
+     ]
+    }
+   },
+   "view": {
+    "view": "눌림",
+    "title": "OK",
+    "returnButton": "OK",
+    "returnDialog": "OK",
+    "read": "OK",
+    "recordClose": "OK",
+    "afterRecord": {
+     "url": "/books?view=reading",
+     "lists": 1,
+     "title": "작은 습관의 과학",
+     "listScroll": 0,
+     "expanded": 0,
+     "cards": 3,
+     "sheet": 0,
+     "focus": "memo-list-title-row",
+     "inertLeft": [
+      "books",
+      "app-nav"
+     ]
+    },
+    "returnToast": "OK",
+    "toastAction": "OK",
+    "end": {
+     "url": "/books?tab=own&filter=read_not_owned&focus=97911942104111",
+     "lists": 0,
+     "title": null,
+     "listScroll": null,
+     "expanded": null,
+     "cards": null,
+     "sheet": 0,
+     "focus": "toast-view-button",
+     "inertLeft": []
+    }
+   },
+   "unread": {
+    "view": "눌림",
+    "title": "OK",
+    "returnButton": "OK",
+    "unread": "OK",
+    "after": {
+     "url": "/books?view=reading",
+     "lists": 0,
+     "title": null,
+     "listScroll": null,
+     "expanded": null,
+     "cards": null,
+     "sheet": 0,
+     "focus": "BODY",
+     "inertLeft": []
+    },
+    "toast": "OK",
+    "toastUndo": "OK"
+   }
+  },
+  "quickSortAndCount": {
+   "view": "눌림",
+   "apiCount": 13,
+   "sortOpen": "OK",
+   "sortMenu": "OK",
+   "sortPick": "OK",
+   "title": "OK",
+   "manageRow": "기록 13",
+   "noView": {
+    "apiCount": 1,
+    "manageRow": "기록 1"
+   }
+  },
+  "firstSavedView": {
+   "memo": {
+    "writeRow": "OK",
+    "save": "OK",
+    "view": "OK",
+    "title": "OK",
+    "result": "OK",
+    "focus": "BODY"
+   },
+   "quote": {
+    "writeRow": "OK",
+    "kind": "OK",
+    "save": "OK",
+    "view": "OK",
+    "title": "OK",
+    "result": "OK",
+    "focus": "BODY"
+   }
+  },
+  "success": {
+   "stage-primary": {
+    "stage": "OK",
+    "button": "OK",
+    "gone": "OK",
+    "inertLeft": []
+   },
+   "stage-secondary": {
+    "stage": "OK",
+    "button": "OK",
+    "gone": "OK",
+    "inertLeft": []
+   }
+  },
+  "historyCount": {},
+  "routeStale": {
+   "ebookKept": "true",
+   "afterDelete": {
+    "url": "/books",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "BODY",
+    "inertLeft": []
+   }
+  }
+ },
+ "errors": []
+}

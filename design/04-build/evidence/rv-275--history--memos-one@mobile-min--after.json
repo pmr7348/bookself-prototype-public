@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-275",
+  "phase": "after",
+  "screen": "history",
+  "state": "memos-one",
+  "overlay": null,
+  "url": "/history?state=memos-one",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:11c3f780c4d7ee9052104c4620e1661e9c127749b2ceac7348f07114cc164a0d",
+  "measuredAt": "2026-12-27T07:25:09.617Z",
+  "screenshot": "design/04-build/evidence/rv-275--history--memos-one@mobile-min--after.png",
+  "elements": [
+    {
+      "selector": "main",
+      "index": 0,
+      "tag": "main.shell__main.shell__main--nav",
+      "text": "히스토리 등록 기록 문장 · 메모 기록 찾기 전체 책 속 문장 내 메모 ",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 800
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 400
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 400
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

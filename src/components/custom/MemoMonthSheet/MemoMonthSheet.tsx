@@ -15,7 +15,7 @@ type Props = {
   onClose: () => void;
   /** feed = 「메모가 있는 달」 · 「메모 n개」 / search = 「찾은 메모가 있는 달」 · 「찾은 메모 n개」 */
   mode: "feed" | "search";
-  /** 기록 종류 칩 — 문장 · 메모를 골랐으면 건수 글이 그 종류로 바뀐다 (design-rules 0-14e) */
+  /** 기록 종류 칩 — 책 속 문장 · 내 메모를 골랐으면 건수 글이 그 종류로 바뀐다 (design-rules 0-14e) */
   kind?: "all" | "quote" | "memo";
   status: "loading" | "ready" | "error";
   rows: MonthSheetRow[];

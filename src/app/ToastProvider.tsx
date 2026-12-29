@@ -1,6 +1,7 @@
-import { Snackbar, useBreakpointValue, useSnackbarAdapter } from "@seed-design/react";
-import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from "react";
+import { Snackbar, useSnackbarAdapter } from "@seed-design/react";
+import { createContext, useContext, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from "react";
 import { motionOff, tokenMs } from "../lib/hooks";
+import { placeToast, type ToastPlace } from "./toastPlacement";
 
 export type ToastOptions = {
   message: string;
@@ -25,100 +26,55 @@ export type ToastOptions = {
 /** SEED Snackbar 기본 표시 시간(4000ms)의 두 배 */
 const ACTION_TIMEOUT = 8000;
 
-/** 하단 고정 행동 막대(StickyActionBar)가 있으면 그 높이를 돌려준다 — 토스트가 막대의 주 버튼을 덮지 않게 위로 올린다 (rv-73).
- *  막대는 토스트 기본 자리(탭바 위) 바로 위에 붙어 있어 막대 높이만큼 올리면 막대 윗선 위에 앉는다. 막대가 늦게 생기거나 사라져도(예: 로그인 확인 뒤 약관 화면) 따라간다 */
-function useBarLift(aboveSheet = false, elRef?: RefObject<HTMLElement | null>, tabletRef?: RefObject<boolean>) {
-  const [lift, setLift] = useState(0);
-  const liftNow = useRef(0);
-  const [inWin, setInWin] = useState(false);
-  // 768~ 메모 흐름의 아래 고정 영역 위에 앉는 토스트의 가로 자리 — 패널이면 패널 안쪽 폭(md2-06)
-  const [dock, setDock] = useState<{ dx: number; w: number; fit?: boolean } | null>(null);
-  useEffect(() => {
+/** 토스트 자리 — 떠 있는 동안 늘 `placeToast` 의 식을 따른다(뜰 때 값으로 굳히지 않는다 · design-rules 0-20c). 화면이 바뀔 때만 한 프레임에 한 번 다시 잰다(매 프레임 돌지 않는다) */
+function useToastPlace(elRef: RefObject<HTMLElement | null>, topOfWindow: boolean) {
+  const [place, setPlace] = useState<ToastPlace | null>(null);
+  useLayoutEffect(() => {
+    const el = elRef.current;
+    if (!el) return;
     let raf = 0;
+    let move = "";
     const sync = () => {
-      const bar = Math.round(document.querySelector<HTMLElement>('[data-testid="sticky-action-bar"], [data-testid="memo-action-bar"]')?.getBoundingClientRect().height ?? 0);
-      // data-toast-avoid 가 붙은 줄(예: 로그인 약관 안내)이 있으면 토스트 아랫면이 그 윗선 위에 오게 올린다 (rv-73) — 사이는 영역 안쪽 여백만큼
-      const avoid = document.querySelector<HTMLElement>("[data-toast-avoid]");
-      const region = document.querySelector<HTMLElement>(".seed-snackbar-region");
-      let over = 0;
-      if (avoid && region) {
-        const rr = region.getBoundingClientRect();
-        const pad = parseFloat(getComputedStyle(region).paddingBottom) || 0;
-        over = Math.max(0, Math.round(rr.bottom - pad - avoid.getBoundingClientRect().top + pad));
-      }
-      // 책 관리 창(시트)이 같이 열리는 토스트는 시트 윗면 바로 위 x4 에 앉는다 — 표준 자리(탭바 위)에 두면 시트 맨 아래(완료 · 삭제 · 출처 줄)를 가린다 (1-6 · already-in-library-toast)
-      let aboveSheetLift = 0;
-      const sheet = aboveSheet ? document.querySelector<HTMLElement>('.seed-bottom-sheet__content[data-testid="book-manage-sheet"]') : null;
-      if (sheet && region) {
-        const rr = region.getBoundingClientRect();
-        const pad = parseFloat(getComputedStyle(region).paddingBottom) || 0;
-        const gap = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--seed-dimension-x4")) || 16;
-        aboveSheetLift = Math.max(0, Math.round(rr.bottom - pad - sheet.getBoundingClientRect().top + gap));
-      }
-      let next = Math.max(bar, over, aboveSheetLift);
-      // 768~ 메모 흐름(목록 · 쓰기)의 아래 고정 영역은 화면 아래가 아니라 패널 · 창 안에 떠 있다 — 토스트는 그 영역 윗변 위 x2 에 앉고(기준은 화면 아래가 아니라 그 영역의 윗변),
-      // 패널이면 패널 안쪽 폭(막대 좌우 안 여백 안) 안에 둔다 (design-rules 1-6 「토스트 자리」 · md2-06). 모바일(~767)은 위 막대 높이 올림 그대로
-      let nextDock: { dx: number; w: number; fit?: boolean } | null = null;
-      const memoBar = !aboveSheet && tabletRef?.current ? document.querySelector<HTMLElement>('[data-testid="memo-action-bar"]') : null;
-      if (memoBar && region && elRef?.current) {
-        const el = elRef.current;
-        const rr = region.getBoundingClientRect();
-        const gap = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--seed-dimension-x2")) || 8;
-        // 토스트의 원래 아랫면(올림 · 들어오는 모션을 뺀 값) — 배치 값(offset)은 변환(transform · translate)을 무시한다
-        const op = el.offsetParent as HTMLElement | null;
-        const natBottom = op ? op.getBoundingClientRect().top + op.clientTop + el.offsetTop + el.offsetHeight : rr.bottom - (parseFloat(getComputedStyle(region).paddingBottom) || 0);
-        next = Math.max(0, Math.round(natBottom - memoBar.getBoundingClientRect().top + gap));
-        if (memoBar.closest('[data-variant="panel"]')) {
-          const br = memoBar.getBoundingClientRect();
-          const cs = getComputedStyle(memoBar);
-          const left = br.left + (parseFloat(cs.paddingLeft) || 0);
-          const right = br.right - (parseFloat(cs.paddingRight) || 0);
-          // 토스트는 토스트 영역 가운데에 놓인다 — 영역 가운데에서 패널 안쪽 가운데까지 옮긴다(폭을 바꿔도 값이 흔들리지 않는다)
-          nextDock = { dx: Math.round((left + right) / 2 - (rr.left + rr.right) / 2), w: Math.round(right - left) };
-        }
-      }
-      // 768~ 목록 + 패널 화면(books · history)의 토스트는 목록 열 가운데에 앉는다 — 패널 위로 걸치지 않는다 (design-rules 0-6h vd-10). 세로(표준 아래 간격)는 그대로 · 폭은 열 안으로만 제한
-      if (!nextDock && !aboveSheet && region && elRef?.current && tabletRef?.current) {
-        const col = document.querySelector<HTMLElement>(".books[data-panel] > .books__col, .hist-wrap[data-panel] > .hist");
-        if (col) {
-          const cr = col.getBoundingClientRect();
-          const rr = region.getBoundingClientRect();
-          nextDock = { dx: Math.round((cr.left + cr.right) / 2 - (rr.left + rr.right) / 2), w: Math.round(cr.width), fit: true };
-        }
-      }
-      setDock((d) => (d?.dx === nextDock?.dx && d?.w === nextDock?.w ? d : nextDock));
-      // 모바일 책 관리 창(화면 전체를 덮는 창)이 열린 채 뜨는 토스트는 위쪽 바 바로 아래 x4 에 앉는다 — 아래쪽은 형식 · 평가 · 「완료」 같은 조작을 가린다 (1-6 · already-in-library-toast).
-      // 토스트는 화면 아래에 놓이므로 `올림값 = 자연 위치 − 목표 위치` 로 위쪽 바 밑까지 올려 보낸다
-      const topbar = aboveSheet ? document.querySelector<HTMLElement>('.manage-win [data-testid="manage-topbar"]') : null;
-      const el = elRef?.current;
-      if (topbar && el) {
-        const gap = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--seed-dimension-x4")) || 16;
-        const natural = el.getBoundingClientRect().top + liftNow.current;
-        next = Math.round(natural - (topbar.getBoundingClientRect().bottom + gap));
-      }
-      liftNow.current = next;
-      setLift(next);
-      setInWin(!!(topbar && el));
+      raf = 0;
+      // 하단 바를 따라가는 이동은 바와 같은 시간 · 곡선 (0-13f) — 그 밖의 이동은 d4 easing (base.css)
+      if (move) el.dataset.move = move;
+      else delete el.dataset.move;
+      move = "";
+      const next = placeToast(el, topOfWindow);
+      setPlace((p) => (p?.x === next?.x && p?.y === next?.y && p?.width === next?.width && p?.maxWidth === next?.maxWidth ? p : next));
     };
-    sync();
-    const mo = new MutationObserver(() => {
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(sync);
+    const later = () => {
+      if (!raf) raf = requestAnimationFrame(sync);
+    };
+    const mo = new MutationObserver((records) => {
+      const rest = records.filter((r) => !el.contains(r.target));
+      if (!rest.length) return;
+      if (rest.some((r) => r.attributeName === "data-nav-hidden" && r.target === document.documentElement)) {
+        move = document.documentElement.getAttribute("data-nav-hidden") === "true" ? "nav-hide" : "nav-show";
+      }
+      later();
     });
-    mo.observe(document.body, { childList: true, subtree: true });
-    // 단계 교체 모션(올라옴 · 투명도)이 끝난 뒤 막대의 제자리 윗변으로 다시 맞춘다 — 모션 중 값으로 앉으면 몇 px 어긋난다
-    const onAnimEnd = () => {
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(sync);
-    };
-    document.addEventListener("animationend", onAnimEnd, true);
+    // 처음 뜰 때는 제자리에서 들어온다 — 첫 값을 그린 뒤에야 이동 전환을 켠다
+    sync();
+    const placed = requestAnimationFrame(() => requestAnimationFrame(() => el.setAttribute("data-placed", "")));
+    mo.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ["data-nav-hidden", "data-open", "data-leaving", "data-closing", "data-stage", "inert", "hidden", "style", "class"] });
+    const ro = new ResizeObserver(later);
+    ro.observe(el);
+    ro.observe(document.documentElement);
+    window.addEventListener("resize", later);
+    document.addEventListener("animationend", later, true);
+    document.addEventListener("transitionend", later, true);
     return () => {
       mo.disconnect();
-      document.removeEventListener("animationend", onAnimEnd, true);
+      ro.disconnect();
+      window.removeEventListener("resize", later);
+      document.removeEventListener("animationend", later, true);
+      document.removeEventListener("transitionend", later, true);
+      cancelAnimationFrame(placed);
       cancelAnimationFrame(raf);
     };
   }, []);
-  return { lift, inWin, dock };
+  return place;
 }
 
 /** 나가는 토스트의 사본을 같은 자리에 잠깐 남겨 투명도로 사라지게 한다 — 새 토스트는 같은 순간 들어오므로 둘이 겹쳐 쌓이지 않고 교체로 보인다 (design-rules 1-6 · 8절 「토스트 교체」). 사본은 눌리지 않고 읽히지 않는다 */
@@ -128,18 +84,15 @@ function spawnGhost(clone: HTMLElement, rect: DOMRect) {
   clone.removeAttribute("tabindex");
   clone.setAttribute("aria-hidden", "true");
   clone.classList.add("toast-ghost");
-  Object.assign(clone.style, { left: `${rect.left}px`, top: `${rect.top}px`, width: `${rect.width}px`, height: `${rect.height}px` });
+  // 사본은 지금 보이는 자리(rect)에 그대로 둔다 — 원래 것의 이동값을 한 번 더 더하지 않는다
+  Object.assign(clone.style, { translate: "none", transition: "none", left: `${rect.left}px`, top: `${rect.top}px`, width: `${rect.width}px`, height: `${rect.height}px` });
   document.body.appendChild(clone);
   window.setTimeout(() => clone.remove(), tokenMs("--seed-duration-d4", 200) + 50);
 }
 
 function LiftedSnackbar({ className, variant, testId, children }: { className?: string; variant: "default" | "critical"; testId: string; children: ReactNode }) {
   const elRef = useRef<HTMLDivElement>(null);
-  // 태블릿(md ~) 여부 — 패널 · 창 안 메모 흐름의 아래 영역은 화면 아래가 아니라 떠 있다
-  const tablet = useBreakpointValue({ base: false, md: true }) ?? false;
-  const tabletRef = useRef(tablet);
-  tabletRef.current = tablet;
-  const { lift, inWin, dock } = useBarLift(testId === "already-in-library-toast", elRef, tabletRef);
+  const place = useToastPlace(elRef, testId === "already-in-library-toast");
   const alive = useRef(false);
   // 토스트가 사라질 때(시간 · 행동 · 교체) 사본으로 나가기를 보인다. 개발 모드의 effect 재실행(StrictMode)은 사라진 것이 아니므로 건너뛴다
   useLayoutEffect(() => {
@@ -156,7 +109,13 @@ function LiftedSnackbar({ className, variant, testId, children }: { className?: 
     };
   }, []);
   return (
-    <Snackbar.Root ref={elRef} variant={variant} className={className} data-testid={testId} style={{ ...(lift || dock ? { translate: `${dock?.dx ?? 0}px ${-lift}px` } : null), ...(dock ? (dock.fit ? { maxWidth: dock.w } : { width: dock.w, maxWidth: dock.w, minWidth: 0 }) : null), ...(inWin ? { width: "calc(100% - var(--seed-dimension-x4))" } : null) }}>
+    <Snackbar.Root
+      ref={elRef}
+      variant={variant}
+      className={className}
+      data-testid={testId}
+      style={place ? { translate: `${place.x}px ${-place.y}px`, ...(place.width !== undefined ? { width: place.width, minWidth: 0 } : null), ...(place.maxWidth !== undefined ? { maxWidth: place.maxWidth } : null) } : undefined}
+    >
       {children}
     </Snackbar.Root>
   );
@@ -238,7 +197,7 @@ function Bridge({ children }: { children: ReactNode }) {
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;
 }
 
-/** 토스트(되돌리기 · 등록 완료) — 탭바 위에 뜨고 4초 뒤 나간다 */
+/** 토스트(되돌리기 · 등록 완료) — 맨 앞 면의 아래 고정 영역 위에 뜨고 4초 뒤 나간다 */
 export function ToastProvider({ children }: { children: ReactNode }) {
   return (
     <Snackbar.RootProvider>

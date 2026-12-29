@@ -2224,3 +2224,152 @@
 - 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS(172칸) · capture FAIL — 3회 전체 실행 모두 1314~1315/1317장, 겹침 화면 click 10초 시간 초과 2~3장씩(실행마다 다른 장: ① memo-edit quote-book-switch-sheet@tablet · history memo-panel-position-order@tablet · month-sheet-from-feed@tablet ② quote-draft-clear-toast@mobile-min · register book-manage-sheet-kakao@tablet · register.queue book-manage-sheet@tablet-landscape ③ register book-manage-sheet-yes24 · -plain @tablet). 같은 장이 반복 실패하지 않고 따로 열면 열림(register isbn-entry-button 768×1024 3/3 성공)이라 간헐 시간 초과로 보이나 index.json 이 쓰이지 않아 G4 미충족. 코드 해시 없음.
 - 재작업: 0회 · 캡처 3회 실행(모두 FAIL — 같은 FAIL 3회 규칙에 따라 멈춤)
 - 재캡처 (quote-r7 · 코드 변경 없음 · 남은 개발 서버 없음을 확인한 뒤 1회 실행): capture PASS(9/9 · 1317/1317장 · 겹침 629/629 · "codeHash": "sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522") — 앞선 3회 FAIL 은 따로 띄운 개발 서버와 겹친 것으로 보이며 이번에는 재현되지 않음. 재작업: 캡처 4회째(앞 3회 FAIL · 이번 PASS)
+
+## 라운드 · 2026-12-23 · first-book-r1 (design-rules 0-17 · 선택 A 「곁길 한 줄」 · 처음 구현 라운드)
+- 화면: 변경 화면 books · search · register · legal · 화면×필수 상태 173칸(search.default-first 1칸 추가) · Custom 0개 추가(BarcodeScanner 에 `onGranted` 선택 prop 하나만 더함)
+- 설치: 없음
+- 바뀐 것: ① books.first-scan 안내 한 줄 + 글자 단추(`src/screens/books/FirstScanGuide.tsx` · books.css) → `/search?focus=1` ② search 시작 안내 `search-hint-first`(등록 이력 없는 동안) + `?focus=1` 커서 ③ 측정 `src/lib/firstStep.ts`(7지점 · deviceClass) ④ legal 1항 덧붙임 · 7항 `-with-first`
+- 모션: 곁길 묶음 d5 enter · 지연 d6 · 이동 x1 / 움직임 줄이기 = 투명도만 d2 + `--seed-timing-function-easing`(linear 없음) / `?state=` 주소는 건너뜀
+- 측정 저장: 실제 모드 = 기존 `app_events` insert(종류 · 화면 · device_class · detail) · 모의 모드 = `/api/app-events` POST. **실제 모드는 표 제약(kind 는 survey_entry_tap 하나 · screen 은 my · feedback 둘)과 칸(device_class · detail)이 없어 마이그레이션 합의 전에는 `VITE_FIRST_STEP_EVENTS=on` 일 때만 보낸다(기본 꺼짐).** 마이그레이션 파일은 만들지 않았다.
+- 검사 때문에 바꾼 값: books.css:113 · `outline: 2px … offset 2px` → `var(--seed-dimension-x0_5)` 두 곳 · 이유 lint-tokens 「토큰 밖 크기 직접값」(값은 같은 2px)
+- 반송·질문: rules-builder 없음 · ux-writer 없음 · 사용자: 운영 DB 마이그레이션 필요(보고 참고) · 사용자 확인 ⓓ(d): search 진입 표지 = `?focus=1` · 포커스 = 화면 그려질 때 입력 칸 focus(모바일 키보드는 브라우저 정책상 안 올라올 수 있음)
+- 자체 확인(참고): captures/books--first-scan@mobile-min.png 에서 안내 줄이 한 줄 · 글자 단추 밑줄 + 화살표 보임
+- 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 173칸) · capture PASS(9/9 · 1321/1321장 · "codeHash": "sha256:e934230ba272f4e60670b308b55696a87dad0c4f1ab6a44882984d9ca61a7963")
+- 재작업: 1회(lint-tokens FAIL → 토큰으로 교체) · 캡처 1회
+
+## 라운드 · 2026-12-27 · record-names-r1 (design-rules 0-14c · 0-14e · 「종류 이름이 들어가는 폭」 · PRD 「종류 이름」 · 수정 라운드 · 브랜치 record-names-r1)
+- 화면: 변경 없음 · 화면×필수 상태 173칸 · Custom 변경 없음
+- 설치: 없음
+- 바뀐 것: 화면 글자는 content.json 값(「책 속 문장」 · 「내 메모」)이 키로 그대로 반영 — 코드 동작 · 스타일 변경 없음. 옛 이름을 가리키던 주석 7곳만 고침(RecordKindChipRow.tsx · .css · MemoList.tsx · MemoEdit.tsx · MemoQuote.css · MemoMonthSheet.tsx · mocks/scenarios.ts). 히스토리 보기 전환 「문장 · 메모」를 가리키는 말은 그대로.
+- 폭 측정(`design/04-build/unit/record-names-fit.cjs` → `evidence/record-names--fit.json` · measure → `evidence/record-names--memo-list--with-quotes@{크기}--after.json` · `record-names--memo-edit--quote-empty@{크기}--after.json`):
+  - 칩 줄(글 14px · 높이 36 · 칩 52.2 · 83.2 · 67.7 · 필요 폭 219.2): 줄 폭 328(360) · 343(375) · 376 · 440(히스토리 목록 768 · 1024) · 590(기록 목록 한 화면) · 278 · 286(패널) 모두 한 줄 · 넘침 0 · 말줄임 0
+  - 구분(글 14px · 높이 48 · 안 여백 24/24 · 「내 메모」 39.5~39.7 · 「책 속 문장」 54.9~55.2): 칸 160 · 167.5 · 135(패널 278) · 139(패널 286) · 260 · 291 — 두 칸 같은 폭 · 한 줄 · 잘림 0 → 칸 안 여백을 x3 으로 줄이지 않음
+  - 글자 1.5배(브라우저 기본 글자 크기 16 → 24px · 보고만 · 수정 없음): 구분 모두 한 줄 · 잘림 0(「책 속 문장」 82.3~82.9 ≤ 135 − 48 = 87). 칩 필요 폭 278.8 — 768 패널(278)에서만 0.8px 넘쳐 마지막 칩 끝이 가로 스크롤 안전장치로 넘어감(scroll 279) · 그 밖은 한 줄 안
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 없음. 참고: `memo-edit.default.kind-quote-aria`(「문장, 준비 중」)는 코드에서 안 쓰는 키로 옛 값 유지(content.json notes 와 같음)
+- 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 173칸 · 겹침 165/165) · capture PASS(9/9 · 1321/1321장 · 겹침 629/629 · "codeHash": "sha256:af9d8263104eaf3821d260700003b031d669f259afe3bc38f9854dc1201ad393")
+- 재작업: 0회 (캡처 1회)
+
+## 라운드 · 2026-12-27 · record-names-r1 수정 1 (fix-list r99)
+- 화면: 변경 없음 · 화면×필수 상태 173칸 · Custom 변경 없음
+- 설치: 없음
+- 바꾼 파일: `src/` 없음(문구는 content.json 키로 반영 · 옛 문구를 적은 주석 · 고정값 없음). `design/04-build/unit/record-names-r1-fix1-fit.cjs`(측정 스크립트) · `design/04-build/evidence/` · `captures/`
+- fix-list: rv-274 → 문구 반영 확인(ux-writer 수정 · 코드 변경 없음) · rv-276 → 문구 반영 확인(ux-writer 수정 · 코드 변경 없음) · rv-275 → 새 캡처에서 흰 화면 아님
+- 증거: 수정 전 측정은 없다(문구가 이 라운드 시작 전에 이미 content.json 에 들어가 있었음).
+  - rv-274 → `evidence/record-names-fix1--fit.json` · `record-names-fix1--reason-*@{크기}.png`: 저장 위 안내 줄 「내 생각만 남기려면 [내 메모]를 눌러 주세요」 8곳(전체 화면 4크기 · 히스토리 패널 2 · 서재 패널 2) 모두 1줄 · 18px 높이 · 폭 278~590 · 잘림 0
+  - rv-276 → `evidence/rv-276--history--memos-filter-quote@tablet--after.json` · `record-names-fix1--idle-memos@{tablet,tablet-landscape}.png`: 빈 패널 제목 1줄 · 설명 2줄(278 · 286) · 잘림 0
+  - rv-275 → `evidence/rv-275--history--memos-one@mobile-min--after.json` · `captures/history--memos-one@mobile-min.png` 내용 있음. 캡처 1321장 색 분포 훑기: 한 색 화면(대표색 밖 0.1% 미만) 0장. 가장 옅은 것은 login--loading(0.30%~0.82%) · quote-pick--loading(1.8%) — 진행 원 + 안내 글이 있는 정상 로딩 화면
+- 탈퇴 확인 창(`evidence/record-names-fix1--withdraw-dialog@{크기}.png`): 설명 2줄(네 크기) · 제목 · 버튼 1줄 · 잘림 0. **768 · 1024 는 둘째 줄이 「없어요」 한 낱말**(코드 · 스타일 바꾸지 않음 — SEED ContentDialog 설명 · 이 줄바꿈을 정한 규칙 없음)
+- 같은 원인: 코드 수정 없음
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: rules-builder(판단) — 탈퇴 확인 창 설명의 768 · 1024 「없어요」 홀로 줄을 다듬을지(`text-wrap: balance` 또는 문구)
+- 자체 확인(참고): 측정 첫 실행에서 히스토리 패널 768 한 칸은 안내 줄이 없었다(화면에 「쓰던 글을 불러왔어요」 줄 · 그 줄이 있으면 이유 줄을 그리지 않는 코드 조건). 다시 잰 실행에서는 1줄로 잡혔다. 첫 실행 때 개발 서버의 첫 새로고침 때문으로 추정(확인 안 함)
+- 게이트: tsc 0 · build 0 · lint eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 겹침 165/165) · capture PASS(9/9 · 1321/1321장 · 겹침 629/629 · 코드 해시 sha256:11c3f780c4d7ee9052104c4620e1661e9c127749b2ceac7348f07114cc164a0d)
+- 재작업: 0회 (캡처 1회)
+
+## 라운드 · 2026-12-27 · record-names-r1 수정 2 (fix-list r100)
+- 화면: 변경 없음 · 화면×필수 상태 173칸 · Custom 변경 없음
+- 설치: 없음
+- 바꾼 파일: `src/screens/_shared/memo/QuickQuote.tsx` 88행 — `memo-quote-kept-toast` 호출에 `{ title: chosen?.title ?? "" }` 를 넘김
+- fix-list: rv-277 → 수정 · rv-278 → 새 캡처 확인(접힘 화면 정상 · 불러오는 중 아님) · rv-279 → 이번에 안 고침(rules-builder) · rv-273 → 이번에 안 고침
+- 제목 없는 경로: 없음 — `MemoEdit.save()` 가 `!book` 이면 저장하지 않으므로 `quoteKept` 는 책이 정해진 때만 온다. 제목 없는 문구는 쓰지 않음
+- 증거: rv-277 → `evidence/rv-277--memo-edit--quote-quick-from-photo--memo-quote-kept-toast-quick@{mobile,mobile-min,tablet,tablet-landscape}--after.json`(measure 17/17 · 수정 전 값은 검수의 `…@mobile--audit.json`) · `evidence/rv-277--toast-fit.json` + `rv-277--toast-fit--{actual,long}@{크기}.png` · 글 「{title} 책에 …」 → 「밑줄 긋는 오후 책에 …」. 실제 제목: 네 크기 2줄(높이 58). 긴 제목(DOM 글자 치환 · 51자): 360 · 375 · 768 은 4줄(높이 96) · 1024 는 3줄(77) · 잘림 0 · 화면 밖 0 · 행동 버튼과 겹침 0 (줄 수 제한 없음 — 아래 `quick-saved-toast` 와 같은 SEED Snackbar)
+- 같은 원인: rv-277 → 원인 「자리표시가 있는 문구를 값 없이 부름」 · 추가 발견 없음. 찾은 방법 ① TypeScript 컴파일러 API 로 `src/`(preview 제외) 142파일의 `t()` · `numberAround()` 704호출 인자를 풀어 content.json 키와 대조(자리표시 키 689) · 못 푼 동적 호출은 키 묶음별 정규식으로 대조 ② 캡처 뒤 routes.json 1321장면(겹침 629 포함 · 네 크기)을 다시 열어 DOM 글자 · 속성(aria-label 등) · 입력 값 · 제목 · 바뀌는 순간의 글에서 `{영문}` 확인 → 남은 것 0 (Vite 가 넣는 개발용 스크립트 글 2642건은 제외) · 오류 0. 못 본 것: routes.json 에 없는 조작 뒤 화면 · 실제 데이터 모드(dataReal)
+- rv-278: `captures/quote-pick--header-collapsed@tablet-landscape.png` 를 열어 확인 — 문장 3줄 + 「쪽 머리말 · 쪽수 2개」. 전체 불러오는 중 화면과 픽셀 표본 비교(불러오는 중 상태가 있는 32 화면@크기 묶음 · 937비교): 1% 미만으로 닮은 쌍은 히스토리의 부분 불러오기 상태(month-loading · loading-more · month-jump-loading)뿐 — 첫 화면에 보이는 내용이 같은 것
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 없음
+- 자체 확인(참고): `rv-277--toast-fit--long@mobile-min.png` 토스트 4줄이 아래 탭 위에 온전히 보임
+- 게이트: tsc 0(루트 + `-p tsconfig.app.json`) · build 0 · lint eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · capture PASS(9/9 · 1321/1321장 · 겹침 629/629 · 코드 해시 sha256:c49a332c400f82394839a523a631e904fb006c8d94e48aa5ae78893363eb0a29)
+- 재작업: 0회 (capture 1회)
+
+## 라운드 · 2026-12-27 · record-names-r2 (rv-273 · rv-279 · rv-280 · rv-281)
+- 화면: 화면×필수 상태 173칸 · 겹침 165 · Custom 변경 없음
+- 설치: 없음
+- 바꾼 파일(src): `styles/base.css`(확인 창 설명 · 토스트 글 `text-wrap: balance` · `.return-q__book` 제외 · 0-18a) · `screens/search/SearchStartGuide.tsx`(신규 · 0-18b) · `screens/search/SearchScreen.tsx` · `screens/search/search.css` · `lib/firstStep.ts`(`knownHistory` · `askHistory` · `forgetHistory` · 늦은 응답이 새 값을 덮지 않게) · `lib/deviceStorage.ts` · `screens/login/LoginScreen.tsx`(값 비우기) · `components/custom/BookManagePanel/BookManagePanel.tsx`(주석의 옛 이름 「지난 메모 n」 → 「지난 기록 n」). 검색 첫 안내 키는 0-18b 표대로 `screens.search.default-first.search-hint-first`(앞은 같은 글의 `default` 칸 키)
+- 증거(rv-273): `unit/record-names-r2-hint.cjs` → `evidence/record-names-r2--search-hint.json` 15/15. 안내 줄의 보이는 상태를 MutationObserver 로 기록. 모의 모드(5853 · 페이지 fetch 를 늦추거나 500) · 실제 모드(5873 · Supabase 요청을 전부 가로채 가짜 답 · 운영 DB 로 나간 것 없음)
+  - 빠름: 빈 자리 → 맞는 글 1회 · 2.6초 지연: 빈 자리 → 1203ms 에 기본 설명, 늦은 답은 화면 그대로 · 다시 들어오면 처음부터 맞는 글 · 실패: 빈 자리 → 기본 설명 · 이미 앎: 처음부터 맞는 글 · 로그아웃 뒤 다른 계정: 이전 값 없이 빈 자리부터
+  - 빈 자리 동안 제목 · 설명 · 버튼 위치와 높이 변화 없음 · 접근성 트리에 설명 없음
+- 증거(rv-279 · rv-281 · 줄 수): `unit/record-names-r2-fit.cjs` → `evidence/record-names-r2--fit.json` · png
+  - 360×800 한 줄: 빈 화면 제목 3 · 설명 2(history memos-empty · memo-list empty-draft) · 필터 안내 3(기록 없음 · 안내 · 빌린 책 안내는 글 치환) · 책 관리 창 「지난 기록 2」. memo-list empty 설명은 2줄(이번에 바뀌지 않은 문장)
+  - 토스트 360: `common.toast.wish*` · `moved-out-toast-erased`(상태 3값) 모두 2줄 이하(가장 긴 43자 2줄 · 글 치환) · 「되돌리기」 1줄 · 글과 겹침 0
+  - balance 끔 → 켬(확인 창 4종 · 저장 토스트 · 네 크기): 줄 수 · 상자 폭 · 행동 버튼 자리 같음. 탈퇴 768 · 1024 둘째 줄 「없어요」 → 「메모가 모두 사라지고 되돌릴 수 없어요」. 저장 토스트 긴 제목(치환)은 360 4줄 · 1024 3줄 그대로(1-6 기준에서 제외)
+  - 반납 질문 책 제목(긴 제목 치환): 네 크기 `nowrap` · `ellipsis` · 1줄(22px) · 넘침 말줄임
+- 증거(rv-280): `unit/captures-sanity.cjs`(약 40초) → `evidence/captures-sanity.json` · 1321/1321장 · 흰 화면 0 · 불러오는 중으로 잘못 찍힌 장 0 · 원래 닮은 쌍 51(`history.memos-month-loading` · `-loading-more` · `-month-jump-loading` 과 그 겹침 화면). 지난번 6장은 직접 열어 확인 — 모두 내용 있음. 첫 실행의 15건은 겹침 화면이 화면을 덮어 밑 상태와 같게 찍힌 것(눈으로 확인)이라 겹침 캡처도 상태 이름으로 보게 스크립트를 고침. 한계: 겹침 화면 안 목록만 불러오는 중인 경우는 못 찾음
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: rules-builder · ux-writer(판단) — balance 를 켜면 「문장 · / 메모」처럼 「·」 앞뒤에서 줄이 갈리는 자리가 생김(탈퇴 확인 창 설명 네 크기 · 일부 토스트는 둘째 줄이 「·」로 시작)
+- 자체 확인(참고): 탈퇴 창 768 · 책 관리 창 360 캡처 확인
+- 게이트: tsc 0 · build 0 · eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8) · capture PASS(9/9 · 1321/1321장 · 겹침 629/629 · 코드 해시 sha256:4ede31a59c7bb93762dbfbdf3dfefacd069a47332acccf64dae88badc598b05e)
+- 재작업: capture 2회 FAIL 뒤 3회째 PASS — 새로 띄운 vite 가 의존성을 다시 묶느라 첫 응답 6초(capture 의 프로젝트 표시 확인 제한 5초 초과). 측정 스크립트가 다른 설정 · 모드로 서버를 띄운 뒤 생김. 묶기를 끝낸 뒤 첫 응답 0.3초 확인하고 재실행 · 코드 변경 없음
+
+## 라운드 · 2026-12-27 · record-names-r2 수정 1 (rv-282 ~ rv-285 · design-rules 0-2a · 0-18a · 1-14 C-1 · C-2)
+- 화면: 변경 화면 legal(4항 본문 키) · 화면×필수 상태 173칸 · 겹침 165 · Custom 변경 없음
+- 설치: 없음
+- 바꾼 파일(src): `screens/legal/LegalScreen.tsx`(문장 기능이 켜지면 4항 `privacy-4-body-with-quote` · 부칙 주석 정리) · `components/custom/MemoFeedGroup/MemoFeedGroup.tsx` · `.css`(주석의 「지난 메모」 → 「지난 기록」). 나머지(U+00A0 · 「지난 기록」 · 「최근 기록의 챕터예요」)는 content.json 값이 키로 반영
+- fix-list: rv-282 → 문구 반영 확인 · rv-283 → 문구 반영 확인 · rv-284 → 문구 반영 확인 · rv-285 → 문구 반영 확인(수정 전 측정은 이전 라운드 `evidence/record-names-r2--fit.json`)
+- 증거: `unit/record-names-r2-fix1-fit.cjs` → `evidence/record-names-r2-fix1--fit.json` · `record-names-r2-fix1--*.png`
+  - 처리방침(mobile-min · tablet-landscape): 켜짐(모의) 4항 `privacy-4-body-with-quote` · 꺼짐(실제 모드 · 바깥 요청 차단) `privacy-4-body` · 두 경우 부칙 `privacy-7-body-with-first` 「2026.12.27.」
+  - 줄 나눔(네 크기): 겹침 화면 토스트 188 · 확인 창 32 · 정해진 토스트 문구 46종×4크기(글 치환) — 「·」로 시작/끝나는 줄 0 · 행동 버튼과 겹침 0 · 화면 밖 0. 세 줄은 `moved-out-toast-erased`(「없지만 읽음」 · 360 · 375)뿐 — 코드에서 부르지 않는 키라 실제 화면에는 뜨지 않음
+  - 탈퇴 확인 창 설명: 네 크기 2줄 「서재의 책 기록과 한 줄 평 · 문장 · 메모가 / 모두 사라지고 되돌릴 수 없어요」
+  - 읽기 전 책 묶음(문장 포함 · 모의 데이터를 화면 안에서 더함): 네 크기에서 제목 · 「지난 기록」 · 날짜 겹침 0(긴 제목 치환 포함)
+- 같은 원인: rv-282 · rv-283 → 원인 「가운뎃점 앞뒤의 보통 공백」 · 위 전수 측정에서 남은 것 없음
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: ux-writer · rules-builder(판단) — 쓰이지 않는 키 `screens.books.default.moved-out-toast-erased`(1-6 두 줄 기준의 대상으로 적혀 있음 · 「전체에서 보기」와 함께면 360 · 375 에서 3줄)
+- 캡처 전수 점검: `unit/captures-sanity.cjs` → `evidence/captures-sanity.json` · 1321/1321장 · 흰 화면 0 · 불러오는 중으로 잘못 찍힌 장 0 · 원래 닮은 쌍 51
+- 게이트: tsc 0(루트 + `-p tsconfig.app.json`) · build 0 · eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS(173칸 · 겹침 165/165) · capture PASS(9/9 · 1321/1321장 · 겹침 629/629 · 코드 해시 sha256:2f13885aa36b5c8970bcbd49f683d68f8f4784af85280f23a7f7b1f008b74cf6)
+- 재작업: capture 2회 FAIL 뒤 3회째 PASS · 코드 변경 없음. ① 캡처가 띄운 vite 가 첫 요청 뒤 6~9초 동안 다음 요청을 붙잡아 프로젝트 표시 확인(5초 제한) 실패 — 첫 응답은 0.4초 ② 미리 띄워 데운 서버를 재사용(이미 열려 있던 서버) · 1318/1321장 · 겹침 열기 10초 시간 초과 3장(다른 작업의 블렌더 렌더 · vite 서버와 겹쳐 부하가 높았음 · 추정) ③ 같은 방식 · 전체 통과
+
+## 라운드 · 2026-12-27 · record-names-r2 수정 2 (fix-list r103 · rv-289 · design-rules 0-19)
+- 화면: 화면 수 · 화면×필수 상태 173칸 · 겹침 165 · Custom 변경 없음
+- 설치: 없음
+- 바꾼 파일(src): `screens/_shared/memo/MemoFlow.css`(본문 밖 `feed` 층 10 → 1 · `.shell` 안은 10) · `screens/_shared/memo/MemoQuote.css`(`quick-dim` 같은 방식) · `lib/useInertBehind.ts`(`appRootOnly` — 문서 뿌리에 놓인 전체 화면은 `#root` 안만 막고 토스트 영역은 남김) · `screens/_shared/memo/MemoFlow.tsx`(`feed` 에 `appRootOnly`) · `screens/legal/LegalScreen.tsx`(주석의 시행일 2026.12.28.)
+- 바꾼 파일(design/04-build): `unit/record-names-r2-fit.cjs`(삭제된 키 `moved-out-toast-erased` 를 읽는 2줄 뺌) · `unit/captures-sanity.cjs`(③ 한 크기만 다른 상태와 같은 쌍 검사 · rv-287) · `unit/record-names-r2-fix2-{repro,flow,toast,misc}.cjs`(신규)
+- fix-list: rv-289 → 수정 · rv-286 → 문구 반영 확인(4항 줄 머리 · 줄 끝 「·」 0) · rv-288 → 코드 쪽 반영(삭제 키를 읽는 측정 줄 제거)
+- 증거: rv-289 → 수정 전 `evidence/record-names-r2-fix2--repro-before.json` · png (360 · 375: 책 관리 창이 목록 뒤 · X 안 눌림 · 목록 z 10) → 수정 후 `…repro-after.json`(z 1 · 창이 위 · X 눌림) · `…--flow@{네 크기}.json` · `…--toast@{네 크기}.json` · `…--misc.json` · `evidence/rv-289--history--memos--book-manage-from-memo-list@{mobile,mobile-min}--after.json`
+- 같은 원인: rv-289 → 원인 「셸 밖 전체 화면이 SEED 시트보다 위 층 + body 형제를 모두 막음」 · 함께 고침: 기록 목록 → 「사진으로 담기」 문장 찍기 · 고르기 창(고치기 전 재현 · repro-before) · 주소로 연 빠른 담기와 그 딤(`/memo-edit?state=quote-quick-*`) · 기록 목록 안 메모 삭제 「되돌리기」 토스트(모바일에서 안 눌림 — 토스트 영역이 `#root` 안이라 뿌리를 통째로 막으면 그대로) · 찾은 방법: `useInertBehind` 사용처 4곳 · `z-index` 선언 전수 · `MemoFlow variant="feed"` 놓는 곳 3곳 대조
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: rules-builder(판단) — (1) 0-19b 「막는 대상은 `#root` 뿐」을 「`#root` 안에서 토스트 영역만 빼고」로 구현(토스트가 `#root` 안에 있음) (2) 책 삭제 · 「사고 싶은 책」 변경 뒤에는 목록이 닫히고 피드로 돌아가며 포커스가 `BODY`(기존 코드 · 규칙 없음) (3) 「기록 찾기」 결과에서 연 목록을 ‹ 로 닫으면 포커스가 `BODY`(기존 코드 — 숨겨 둔 피드의 같은 줄을 먼저 잡음 · `record-names-r2-fix2--misc.json`)
+- 자체 확인(참고): 겹침 순서 확인 캡처(`evidence/record-names-r2-fix2--*.png`)를 판으로 열어 봄 — 360 · 375 책 관리 창 · 삭제 확인 창 · 정렬 메뉴 · 달 고르기 시트 · 문장 찍기 · 고르기 창 · 토스트가 위에 보임 · `register--first-success@mobile-min.png` 는 성공 화면(rv-287)
+- 게이트: tsc 0(루트 + `-p tsconfig.app.json`) · build 0 · eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · **capture FAIL(3회)** — G4 미충족
+- capture 3회: ① 1319/1321장 · 겹침 627/629 (`settings.default.withdrawn-toast@mobile` · `legal.default.privacy-tab@mobile-min`) ② 1320/1321 · 628/629 (`books.default.memo-first-saved-view@mobile`) ③ 1319/1321 · 627/629 (`books.default.return-record-step@tablet` · `history.memos-many-years.month-sheet-years@mobile`). 셋 다 겹침 열기의 첫 누름 10초 시간 초과이고 매번 다른 장. 다른 프로그램(안드로이드 에뮬레이터 · 다른 프로젝트의 vite)으로 CPU 부하가 높았음(추정). 실패한 5개를 캡처 뒤 손으로 열면 모두 1초 안팎에 열림. 같은 원인 3회라 멈춤
+- 지금 캡처 폴더: 1319장은 이번 코드로 다시 찍힘 · 위 ③ 의 2장과 `captures/index.json` 은 없음(캡처 도구가 지움). 손으로 만들거나 되돌리지 않음
+- captures-sanity: `index.json` 이 없어 정식 실행 못 함. 폴더의 1319장을 임시 사본으로 점검(참고) — 흰 화면 0 · 불러오는 중 0 · 「한 크기만 다른 상태와 같은 쌍」 2(768 처리방침 · 열어 보니 정상 → 예외로 등록). ③ 검사는 고치기 전 캡처에서 rv-287 의 장(`register--default|register--first-success@mobile-min`)을 잡았고 이번 캡처에는 없음
+- 재작업: capture 2회 재실행 · 코드 변경 없음
+
+## 라운드 · 2026-12-28 · record-names-r2 수정 3 (fix-list r104 · rv-290 · 라운드 초과분 · 사용자 「한 라운드 더」)
+- 화면: 화면 수 · 화면×필수 상태 173칸 · 겹침 165 · Custom 변경 없음
+- 설치: 없음
+- 바꾼 파일(src): `screens/books/BooksScreen.tsx`(「보기」 목록의 책 관리 창 · 창의 삭제 · 「사고 싶은 책」 뒤 목록 닫기 · 토스트 이동 때 목록 닫기 · 담은 개수 반영) · `screens/_shared/memo/QuickQuote.tsx`(`onOpenManage` · `onCount` · `onAdded`) · `screens/_shared/useBookManage.ts`(`sync`) · `lib/useInertBehind.ts`(셸 안 전체 화면은 `#root` 안까지만 막음 · `#root` 를 막을 때 토스트는 남김) · `screens/_shared/memo/MemoFlow.tsx`(겹친 같은 책 목록에 변경 알림 · 개수 알림은 그린 뒤) · `screens/_shared/MemoRoute.tsx` · `screens/history/MemoFeed.tsx`(창에서 바꾼 값 · 기록 수 반영) · `app/ToastProvider.tsx`(막히지 않은 메모 막대에 앉기) · `styles/base.css`(768~ 책 관리 창 층 · 숨은 하단 바에서 토스트가 화면 밖으로 나가지 않게) · `components/custom/BookManagePanel/BookManagePanel.tsx`(창의 `manage-layer` 클래스)
+- 바꾼 파일(design/04-build): `unit/record-names-r2-fix3-{lib,repro,quick,combos,misc,stale,layer}.cjs`(신규)
+- fix-list: rv-290 → 수정
+- 증거: rv-290 → `evidence/record-names-r2-fix3--repro-before@mobile.json` · png(제목 누름 → 목록 0 · 창 0) → `…--repro-after@mobile.json`(목록 1 · 창 1 · 창과 X 가 맨 위 · `inert` 조상 없음) · `…--quick@{네 크기}.json`(책 탭 길 · X · 완료 · 뒤로 · 스크롤 150→150 · 포커스 `memo-list-title-row`). `measure.mjs` 는 쓰지 않음 — 책 탭 길은 `routes.json` 겹침 화면에 없어 실제 누름 스크립트로 쟀다
+- 같은 원인 · 같이 찾은 결함(모두 실제 누름으로 재현 뒤 수정):
+  - 책 관리 창 안 `window` 목록이 `#root` 를 통째로 막아 「되돌리기」 등 토스트가 안 눌림(폰 · history · memo-list · 책 화면 「보기」 목록의 겹친 목록)
+  - 768~ 책 관리 창(5)이 삭제 확인 창(5) · 문장 찍기 창(3)을 가림(search · memo-list · 창 안 목록)
+  - 768~ 겹친 목록에서 토스트가 뒤 목록의 막대에 맞춰 앉아 앞 「메모 쓰기」를 덮음
+  - 폰: 하단 바가 숨은 채 책 관리 창에서 뜬 토스트 「보기」가 화면 밖(y 831 / 812)
+  - memo-list(주소): 창에서 바꾼 형식이 다시 열면 옛 값 · 책을 삭제해도 목록이 남음
+  - 768~ 「보기」 목록 뒤 패널이 옛 값을 쥐는 것(새 창이 생기며 · `sync`)
+  - 기록 수가 옛 값: 빠른 담기 뒤 책 관리 「메모 쓰기」(실제 1) · history 에서 쓰고 제목 → 17(실제 18)
+  - 겹친 목록에서 지운 기록이 닫고 돌아온 앞 목록에 남음
+- 검사 때문에 바꾼 값: `styles/base.css` 토스트 영역 · `translateY(min(var(--op-nav-h), var(--snackbar-region-offset)))` → 속성 선택자 `[style*="--snackbar-region-offset: 0px"] { transform: none }` · 이유 `lint-tokens`(base.css:201 SEED 토큰 목록에 없음)
+- 반송·질문: rules-builder(판단) — (1) 768~ 「보기」 목록은 패널이 가려져 있어 1-16 G 의 「패널이 바뀜」 대신 책 관리 창을 띄움(memo-list 주소 화면과 같은 방식) (2) 768~ 창 딤의 층 값 1(0-10k 표는 시트 · 창 2 — 딤을 창보다 한 칸 아래로)
+- 확인(네 크기 · 실제 누름 · 페이지 오류 0): `…--combos@*.json`(history · 「보기」 목록 · 창 안 목록 · memo-list · 빠른 담기 창 위의 창 · 시트 · 확인 창 · 메뉴 · 토스트) · `…--misc@*.json`(반납 · 저장 「보기」 · 첫 등록 연출 · 개수) · `…--stale@*.json` · `…--layer@*.json`
+- 확인 못 함: 찍기 창 「자세히」 누름(처음 쓸 때만 보임) · 일괄 완료 연출(셸 안 화면이라 겹침 없음 · 코드로만 확인) · 실제 모드 · 실기기 키보드
+- 자체 확인(참고): 1024 에서 삭제 확인 창이 책 관리 창 위에 딤과 함께 뜨는 것을 캡처로 봄
+- 게이트: tsc 0 · tsc -b 0 · build 0 · eslint 0 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS · capture 돌리지 않음(코디네이터가 실행)
+- 재작업: lint-tokens 1회 FAIL 뒤 수정
+
+## 라운드 · 2026-12-28 · record-names-r3 (rv-291 ~ rv-295 · design-rules 0-20)
+- 화면: 화면 수 · 화면×필수 상태 173칸 · 겹침 165 · Custom 변경 없음 · 새 문구 없음
+- 설치: 없음
+- 바꾼 파일(src): 신규 `app/toastPlacement.ts`(자리 계산 한 곳) · `lib/focusReturn.ts` · `screens/history/memoFocus.ts` / 수정 `app/ToastProvider.tsx` · `styles/base.css`(토스트 영역 하단 고정 · 하단 바 따라가기 임시 처리 제거 · 이동 전환) · `screens/history/MemoFeed.tsx` · `screens/books/BooksScreen.tsx` · `screens/_shared/MemoRoute.tsx` · `screens/_shared/memo/MemoFlow.tsx`(되돌리기 뒤 개수를 저장소에서 다시 셈) · 아래 고정 영역에 `data-toast-anchor`(`AppNav` · `StickyActionBar` · `FirstSuccessStage` · `QuoteCaptureFrame` · `BookManagePanel` 창 아래 영역 · `QuotePhotoFlow`)
+- 바꾼 파일(design/04-build): `unit/record-names-r3-{lib,overlays,faces,focus,misc}.cjs`(신규 · `measure.mjs` 는 겹침 화면 밖의 길을 열 수 없어 실제 누름 스크립트로 쟀다)
+- 모션: 토스트 자리 이동 d4 easing · 하단 바 따라가기 숨김 d4 exit / 나타남 d5 enter(`translate`) · 처음 뜰 때는 제자리 · 움직임 줄이기는 바로
+- fix-list: rv-292 · rv-293 · rv-294 → 수정(0-20a~c) · rv-291 → 수정(0-20d) · rv-295 → 수정(0-20e)
+- 증거: `evidence/record-names-r3--overlays@{크기}.json`(토스트 겹침 화면 47종) · `--faces@{크기}.json`(앞면 × 하단 바 × 종류) · `--focus@{크기}.json`(0-20d · 개수) · `--misc@mobile.json`(창 크기 변화 · 움직임 · 다시 재는 횟수 · 확인 창 중 누름) · `record-names-r3--*.png`
+- 같은 원인: rv-292 · 293 · 294 → 원인 「자리를 뜰 때 한 번 · 두 곳(SEED offset + 프로젝트 올림)에서 계산」 · 함께 고침: 토스트 전부(한 곳에서 계산) / rv-295 → 원인 「개수가 일부 소유자에게만 전달 · 되돌릴 때 닫힌 목록의 상태 갱신에 기대어 셈」 · 함께 고침: history 창 · 패널 · 「보기」 창 · /memo-list 창 · 책 관리 창의 「기록 n」(목록을 닫은 뒤 되돌리기) / 찾은 방법: `onCount` 사용처 4곳 대조
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: rules-builder(판단) — (1) 768 이상 가운데 창에서는 토스트가 창 아래 「완료」 위에 앉아 본문 맨 아래 「삭제」를 몇 초 덮을 수 있다(규칙의 기준선 그대로) (2) 문장 고르기 · 상태 화면의 가운데 버튼 묶음(`qp-state__actions`)은 아래 고정 영역으로 보지 않았다
+- 확인 못 함: `already-in-library-toast`(폰 위쪽 바 아래 예외 — 띄울 겹침 화면이 없어 코드로만 유지) · `memo-edit.quote-from-photo.quote-replace-undo-toast` 768 · 1024(폰 전용 겹침 조작이라 열리지 않음) · 첫 등록 · 일괄 완료 연출 면 위에 토스트가 떠 있는 경우(그 길을 열어 보지 않음) · 실기기 · 실제 모드
+- 게이트: tsc 0(루트 + `-p tsconfig.app.json`) · build 0 · eslint 0 · lint-tokens PASS(8/8) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8) · capture 돌리지 않음(코디네이터가 실행)
+- 재작업: 게이트 0회

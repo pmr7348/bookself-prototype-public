@@ -1,0 +1,61 @@
+{
+ "viewport": "mobile",
+ "at": "2026-12-27T17:24:26.614Z",
+ "cases": {
+  "quick-back": {
+   "url": "/books",
+   "what": "quote-quick-entry",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "quote-quick-entry",
+   "pass": true
+  },
+  "quick-delete": {
+   "url": "/books",
+   "what": "quote-quick-entry",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "quote-quick-entry",
+   "pass": true
+  },
+  "quick-wish": {
+   "url": "/books",
+   "what": "quote-quick-entry",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "quote-quick-entry",
+   "pass": true
+  },
+  "route-back": {
+   "url": "/books",
+   "what": "tab-own",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "/^(book-card|tab-)/",
+   "pass": true
+  },
+  "route-delete": {
+   "url": "/books",
+   "what": "tab-own",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "/^tab-/",
+   "pass": true
+  },
+  "route-wish": {
+   "url": "/books",
+   "what": "tab-own",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "/^tab-/",
+   "pass": true
+  }
+ },
+ "errors": []
+}

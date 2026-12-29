@@ -67,7 +67,7 @@ function ChapterText({ text, terms }: { text: string; terms: string[] }) {
 }
 
 /**
- * 모아 보기 묶음 한 면 — 머리(작은 표지 + 책 제목 + 오른쪽 끝 월.일 + 읽기 전이면 「지난 메모」) + 메모 줄들(옅은 선으로 갈림) + 5개 이상이면 앞 3개 + 「n개 더 보기 / 접기」 줄.
+ * 모아 보기 묶음 한 면 — 머리(작은 표지 + 책 제목 + 오른쪽 끝 월.일 + 읽기 전이면 「지난 기록」) + 메모 줄들(옅은 선으로 갈림) + 5개 이상이면 앞 3개 + 「n개 더 보기 / 접기」 줄.
  * 머리를 누르면 그 책의 메모 목록이 맨 위에서, 줄을 누르면 그 메모 위치에서 열린다 (design-rules 0-8b · 0-8c).
  */
 export function MemoFeedGroup({ group, expanded, onExpandedChange, selected, enterRows, enterGroup, moreAppear = false, leavingIds, leaving = false, marks, headTestId, multidayTestId, onOpenRow, onOpenBook, mode = "feed", terms = [], quiet = false }: Props) {

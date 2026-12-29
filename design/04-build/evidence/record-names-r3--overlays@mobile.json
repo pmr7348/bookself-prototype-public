@@ -1,0 +1,800 @@
+{
+ "viewport": "mobile",
+ "at": "2026-12-27T17:33:24.791Z",
+ "cases": {
+  "books.default.unread-return-toast": {
+   "toast": "unread-return-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "books.default.return-toast": {
+   "toast": "return-toast",
+   "box": [
+    8,
+    661,
+    359,
+    67
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "books.default.return-toast-view": {
+   "toast": "return-toast",
+   "box": [
+    8,
+    661,
+    359,
+    67
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "books.default.delete-done-toast": {
+   "toast": "delete-done-toast",
+   "box": [
+    8,
+    684,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-ebook",
+     "fixed": false,
+     "w": 359,
+     "h": 44
+    }
+   ]
+  },
+  "books.default.wish-undo-toast": {
+   "toast": "wish-undo-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-ebook",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "books.default.moved-out-toast": {
+   "toast": "moved-out-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-reading-draft-only",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "books.default.wish-undo-toast-memos": {
+   "toast": "wish-memo-keep-note",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-quotes",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "books.default.return-toast-by-close": {
+   "toast": "return-toast",
+   "box": [
+    8,
+    661,
+    359,
+    67
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "books.default.return-toast-after-record": {
+   "toast": "return-toast",
+   "box": [
+    8,
+    661,
+    359,
+    67
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "books.default.wish-undo-toast-draft": {
+   "toast": "wish-draft-keep-note",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "books.default.panel-memo-saved-toast": {
+   "toast": "memo-saved-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "3부에서 시간이 뒤섞이는 부분은 메모해 두고",
+     "fixed": false,
+     "w": 343,
+     "h": 9
+    },
+    {
+     "what": "걷는 속도로 읽으니 문장이 달라 보인다3장·",
+     "fixed": false,
+     "w": 343,
+     "h": 23
+    }
+   ]
+  },
+  "books.default.wish-undo-toast-memos-draft": {
+   "toast": "wish-memo-draft-keep-note",
+   "box": [
+    8,
+    670,
+    359,
+    58
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.typing.memo-saved-toast": {
+   "toast": "memo-saved-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "3부에서 시간이 뒤섞이는 부분은 메모해 두고",
+     "fixed": false,
+     "w": 343,
+     "h": 9
+    },
+    {
+     "what": "걷는 속도로 읽으니 문장이 달라 보인다3장·",
+     "fixed": false,
+     "w": 343,
+     "h": 23
+    }
+   ]
+  },
+  "books.default.memo-first-saved-toast": {
+   "toast": "memo-saved-toast",
+   "box": [
+    8,
+    676,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-row",
+     "fixed": false,
+     "w": 343,
+     "h": 48
+    }
+   ]
+  },
+  "books.reading-now.moved-out-toast": {
+   "toast": "moved-out-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-reading-draft-only",
+     "fixed": false,
+     "w": 359,
+     "h": 38
+    },
+    {
+     "what": "book-card-memos-draft",
+     "fixed": false,
+     "w": 359,
+     "h": 10
+    }
+   ]
+  },
+  "memo-edit.editing.memo-delete-undo-toast": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    679,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "작가의 말을 먼저 읽을 걸 그랬다프롤로그·2",
+     "fixed": false,
+     "w": 343,
+     "h": 13
+    },
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 343,
+     "h": 23
+    }
+   ]
+  },
+  "memo-edit.draft-loaded.memo-draft-clear-toast": {
+   "toast": "memo-draft-clear-toast",
+   "box": [
+    8,
+    679,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-input",
+     "fixed": false,
+     "w": 343,
+     "h": 22
+    }
+   ]
+  },
+  "memo-edit.typing.memo-draft-kept-toast": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "3부에서 시간이 뒤섞이는 부분은 메모해 두고",
+     "fixed": false,
+     "w": 343,
+     "h": 11
+    },
+    {
+     "what": "걷는 속도로 읽으니 문장이 달라 보인다3장·",
+     "fixed": false,
+     "w": 343,
+     "h": 21
+    }
+   ]
+  },
+  "memo-edit.quote-typing.quote-saved-toast": {
+   "toast": "quote-saved-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-typing.quote-draft-kept-toast": {
+   "toast": "quote-draft-kept-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-from-photo.quote-replace-undo-toast": {
+   "toast": "quote-replace-undo-toast",
+   "box": [
+    8,
+    679,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-editing.quote-delete-undo-toast": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    8,
+    679,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "3부에서 시간이 뒤섞이는 부분은 메모해 두고",
+     "fixed": false,
+     "w": 343,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-draft-loaded.quote-draft-clear-toast": {
+   "toast": "quote-draft-clear-toast",
+   "box": [
+    8,
+    653,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-from-photo.memo-quote-kept-toast": {
+   "toast": "memo-quote-kept-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-quick-from-photo.quote-quick-saved-toast": {
+   "toast": "quote-quick-saved-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-read-no-one-liner",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-quick-from-photo.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-read-no-one-liner",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-quick-from-photo.memo-quote-kept-toast-quick": {
+   "toast": "memo-quote-kept-toast",
+   "box": [
+    8,
+    670,
+    359,
+    58
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-past-one-liner",
+     "fixed": false,
+     "w": 359,
+     "h": 8
+    },
+    {
+     "what": "book-card-read-no-one-liner",
+     "fixed": false,
+     "w": 359,
+     "h": 50
+    }
+   ]
+  },
+  "memo-edit.quote-quick-no-book.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-read-no-one-liner",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-quick-book-has-draft.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-read-no-one-liner",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-quick-manual.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-read-no-one-liner",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.memo-with-hidden-quote.memo-quote-kept-toast": {
+   "toast": "memo-quote-kept-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-quick-held-loaded.quote-draft-clear-toast": {
+   "toast": "quote-draft-clear-toast",
+   "box": [
+    8,
+    653,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-quick-held-loaded.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-read-no-one-liner",
+     "fixed": false,
+     "w": 359,
+     "h": 48
+    }
+   ]
+  },
+  "search.results.wish-undo-toast": {
+   "toast": "wish-undo-toast",
+   "box": [
+    8,
+    670,
+    359,
+    58
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.default.register-toast": {
+   "toast": "register-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "search.results-not-owned.register-toast": {
+   "toast": "register-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.permission-denied.register-toast": {
+   "toast": "register-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.default.queue-added-toast": {
+   "toast": "queue-added-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.default.already-in-queue-toast": {
+   "toast": "already-in-queue-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.queue.queue-removed-toast": {
+   "toast": "queue-removed-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.queue.register-toast": {
+   "toast": "register-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.permission-denied.queue-added-toast": {
+   "toast": "queue-added-toast",
+   "box": [
+    8,
+    680,
+    359,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.bulk-done.bulk-undone-toast": {
+   "toast": "bulk-undone-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.bulk-done-partial.bulk-undone-toast": {
+   "toast": "bulk-undone-toast",
+   "box": [
+    8,
+    683,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.already-registered.wish-undo-toast": {
+   "toast": "wish-undo-toast",
+   "box": [
+    8,
+    533,
+    359,
+    58
+   ],
+   "gap": 9,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "settings.default.withdrawn-toast": {
+   "toast": "withdrawn-toast",
+   "box": [
+    8,
+    658,
+    359,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "history.date-selected.wish-undo-toast": {
+   "toast": "wish-undo-toast",
+   "box": [
+    8,
+    670,
+    359,
+    58
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "history-book-first",
+     "fixed": false,
+     "w": 343,
+     "h": 51
+    },
+    {
+     "what": "history-book-one-liner",
+     "fixed": false,
+     "w": 343,
+     "h": 3
+    }
+   ]
+  }
+ },
+ "errors": []
+}

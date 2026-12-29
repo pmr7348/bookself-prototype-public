@@ -72,3 +72,7 @@
   .search__list .book-card { align-items: flex-start; }
   .search__list .book-card .book-card__info { align-content: start; }
 }
+
+/* 시작 안내 설명 줄 — 어느 글인지 모르는 동안은 자리만(높이 = 기본 설명 · visibility 라 읽어 주지도 않는다) · 나타날 때 투명도만 (design-rules 0-18b) */
+.search__start--hint-wait > p + p { visibility: hidden; }
+.search__start--hint-in > p + p { animation: fade var(--seed-duration-d2) var(--seed-timing-function-enter) both; }

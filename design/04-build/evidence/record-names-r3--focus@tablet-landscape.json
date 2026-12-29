@@ -1,0 +1,189 @@
+{
+ "viewport": "tablet-landscape",
+ "at": "2026-12-27T17:25:43.218Z",
+ "cases": {
+  "feed-back-row": {
+   "url": "/history",
+   "what": "row:mf-031-1",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "row:mf-031-1",
+   "before": 0,
+   "pass": true
+  },
+  "feed-back-head": {
+   "url": "/history",
+   "what": "head:97911942110963|2026-11|mf-963-1",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "head:97911942110963|2026-11|mf-963-1",
+   "before": 0,
+   "pass": true
+  },
+  "feed-back-keyboard": {
+   "url": "/history",
+   "what": "row:mf-031-1",
+   "visible": true,
+   "ring": true,
+   "scroll": 0,
+   "expect": "row:mf-031-1",
+   "before": 0,
+   "pass": true
+  },
+  "feed-row-deleted-next": {
+   "url": "/history",
+   "what": "row:mf-031-2",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "row:mf-031-2",
+   "pass": true
+  },
+  "feed-group-gone": {
+   "url": "/history",
+   "what": "head:97911942105484|2026-11|mf-105-1",
+   "visible": true,
+   "ring": false,
+   "scroll": 1093,
+   "expect": "/^head:/",
+   "before": null,
+   "wantHead": "9788901000031|2026-11|mf-031-4",
+   "pass": true
+  },
+  "feed-delete": {
+   "url": "/history",
+   "what": "head:97911942110963|2026-11|mf-963-1",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "head:97911942110963|2026-11|mf-963-1",
+   "pass": true
+  },
+  "feed-wish": {
+   "url": "/history",
+   "what": "head:97911942110963|2026-11|mf-963-1",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "head:97911942110963|2026-11|mf-963-1",
+   "pass": true
+  },
+  "search-back": {
+   "url": "/history",
+   "what": "row:mf-031-1",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "row:mf-031-1",
+   "pass": true
+  },
+  "search-delete": {
+   "url": "/history",
+   "what": "head:97911942105484|2026-11|mf-105-1",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "head:97911942105484|2026-11|mf-105-1",
+   "pass": true
+  },
+  "quick-back": {
+   "url": "/books",
+   "what": "quote-quick-entry",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "quote-quick-entry",
+   "pass": true
+  },
+  "quick-delete": {
+   "url": "/books",
+   "what": "quote-quick-entry",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "quote-quick-entry",
+   "pass": true
+  },
+  "quick-wish": {
+   "url": "/books",
+   "what": "quote-quick-entry",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "quote-quick-entry",
+   "pass": true
+  },
+  "route-back": {
+   "url": "/books",
+   "what": "tab-own",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "/^(book-card|tab-)/",
+   "pass": true
+  },
+  "route-delete": {
+   "url": "/books",
+   "what": "tab-own",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "/^tab-/",
+   "pass": true
+  },
+  "route-wish": {
+   "url": "/books",
+   "what": "tab-own",
+   "visible": true,
+   "ring": false,
+   "scroll": 0,
+   "expect": "/^tab-/",
+   "pass": true
+  },
+  "history-window-open": {
+   "before": "17",
+   "deleted": "16",
+   "undone": "17",
+   "dialog": "17",
+   "pass": true
+  },
+  "history-list-closed": {
+   "before": "17",
+   "deleted": "16",
+   "undone": "17",
+   "dialog": "17",
+   "pass": true
+  },
+  "route-window-open": {
+   "before": "12",
+   "deleted": "11",
+   "undone": "12",
+   "dialog": "12",
+   "pass": true
+  },
+  "route-list-closed": {
+   "before": "12",
+   "deleted": "11",
+   "undone": "12",
+   "dialog": "12",
+   "pass": true
+  },
+  "quick-window-open": {
+   "before": "1",
+   "deleted": "0",
+   "undone": "1",
+   "dialog": "1",
+   "pass": true
+  },
+  "quick-list-closed": {
+   "before": "1",
+   "deleted": "0",
+   "undone": "1",
+   "dialog": "1",
+   "pass": true
+  }
+ },
+ "errors": []
+}

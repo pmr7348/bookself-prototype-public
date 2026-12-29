@@ -28,6 +28,7 @@ import { memoAccess } from "../../lib/memo";
 import { QUICK_BOOK, quoteEnabled } from "../../lib/quote";
 import { GlyphCamera } from "../../lib/glyphs";
 import { QuickQuote, QuickSavedList } from "../_shared/memo/QuickQuote";
+import { firstShown, focusWhenClear, inViewport, shown } from "../../lib/focusReturn";
 import { useToast } from "../../app/ToastProvider";
 import { PanelIdleBody, PanelSkeletonBody } from "../_shared/PanelSlots";
 import { useBookManage, type GoTarget, type ManageEvent } from "../_shared/useBookManage";
@@ -35,7 +36,8 @@ import { resetListToTop, scrollByApp, showNav, startNavHidden } from "../../lib/
 import "./books.css";
 import { ReadingComposition } from "./ReadingComposition";
 import { StateIllustration } from "../../components/custom/StateIllustration/StateIllustration";
-import { HeroVisual } from "../../components/custom/HeroVisual/HeroVisual";
+import { FirstScanGuide, EmptyTabSeen } from "./FirstScanGuide";
+import { setHistoryKnown } from "../../lib/firstStep";
 
 const SCROLLED_AT = 320;
 const EMPTY_ART = "/assets/2d-claude/book-list--empty.svg";
@@ -128,6 +130,11 @@ export default function BooksScreen() {
   // 빠른 입구로 열면 바로 찍기 창 · 「쓰던 글 이어 쓰기」로 열면 보관 글이 채워진 입력
   const [quickPhoto, setQuickPhoto] = useState(false);
   const [quickView, setQuickView] = useState<{ book: Book; memoId: string } | null>(null);
+  const quickViewRef = useRef(quickView);
+  quickViewRef.current = quickView;
+  // 책 관리 창은 「보기」 목록을 한 번 연 뒤부터 붙어 있다 — 목록이 닫혀도 창의 닫힘 · 토스트가 끊기지 않는다
+  const [listUsed, setListUsed] = useState(false);
+  if (quickView && !listUsed) setListUsed(true);
   // 목록에서 빠지는 카드 — 접히는 동안 자리를 지킨다(투명도 + scale · d4) · 방금 옮겨 간 책 강조
   const [ghosts, setGhosts] = useState<{ book: Book; index: number }[]>([]);
   // 방금 옮겨 온 책 강조 — hl: 강조해 달라는 요청(스크롤이 먼저) · lit: 지금 강조 중인 책(book-card-highlight · 1.4초 한 번 · 상태 주소 캡처는 유지 구간에 고정)
@@ -157,6 +164,7 @@ export default function BooksScreen() {
         booksRef.current = res.books;
         setBooks(res.books);
         setHadHistory(res.hadHistory);
+        setHistoryKnown(res.hadHistory);
         // 마이에서 온 진입 표지(?tab=)는 저장된 탭보다 우선한다 - 진입 때 한 번만 읽고(탭을 직접 바꾸면 버림 · 개발 모드 이중 실행에도 같은 값) · 저장값은 바꾸지 않으며 · 모르는 값은 무시 · 전체 0권이면 무시(화면 전체 빈 상태)
         const mark = entryTab.current;
         if (readingMode) {
@@ -220,6 +228,7 @@ export default function BooksScreen() {
   const gotoTarget = useCallback((tg: GoTarget) => {
     // 지금 읽는 중 목록에서는 그 탭 · 책 화면으로 나간다(강조는 책 화면이 한다)
     if (readingMode) {
+      setQuickView(null);
       readingMemory.clear();
       void api
         .saveView({ tab: tg.tab, filter: tg.filter })
@@ -230,6 +239,8 @@ export default function BooksScreen() {
         });
       return;
     }
+    // 옮겨 갈 책 목록이 「보기」 목록 뒤에 있으면 닫는다
+    setQuickView(null);
     entryTab.current = null;
     setTabRaw(tg.tab);
     setFilter(tg.filter);
@@ -248,6 +259,7 @@ export default function BooksScreen() {
   useEffect(() => {
     const h = (isbn: string) => {
       if (readingMode) {
+        setQuickView(null);
         readingMemory.clear();
         navigate(returnViewUrl(isbn), { replace: true });
         return;
@@ -289,6 +301,49 @@ export default function BooksScreen() {
     [applyBooks, gotoTarget, toast],
   );
   const manage = useBookManage({ onEvent, immediate: panelMode, goto: gotoTarget });
+  // 「보기」 목록의 책 제목 줄 「›」가 여는 책 관리 창 — 모든 크기에서 목록 위에 뜨는 창이다 (design-rules 1-16 G). 768~ 의 패널 인스턴스(`manage`)는 목록 뒤에 있어 따로 둔다
+  const onListEvent = useCallback(
+    (e: ManageEvent) => {
+      onEvent(e);
+      // 창에서 바꾼 값이 뒤의 패널에도 남게 — 옛 값이 새 값을 덮어 저장되지 않는다
+      if (e.type === "patched" || e.type === "restored") manage.sync(e.book);
+      // 책이 지워졌거나 「사고 싶은 책」이 되면 그 기록 목록은 남지 않는다 (히스토리 모아 보기와 같음)
+      if ((e.type === "removed" && e.id === quickViewRef.current?.book.id) || (e.type === "patched" && e.book.id === quickViewRef.current?.book.id && e.book.ownership === "wish")) closeQuickList(quickViewRef.current.book.id, true);
+    },
+    [onEvent, manage.sync],
+  );
+  /** 「보기」 목록을 닫고 포커스를 옮긴다 — 흐름을 시작한 「사진으로 문장 담기」 → 그 책(빠졌으면 다음 · 이전) 카드 → 「지금 읽는 중」 제목 (design-rules 0-20d) */
+  const closeQuickList = useCallback((bookId: string, gone: boolean) => {
+    const ids = Array.from(document.querySelectorAll<HTMLElement>(".books__list > li[data-card]")).map((li) => li.dataset.card!);
+    const at = ids.indexOf(bookId);
+    const order = !gone ? [bookId] : [...ids.slice(at + 1), ...ids.slice(0, Math.max(0, at)).reverse()];
+    setQuickView(null);
+    focusWhenClear(
+      () =>
+        firstShown('[data-testid="quote-quick-entry"]') ??
+        ((el) => (!el || inViewport(el) ? el : (Array.from(document.querySelectorAll<HTMLElement>(".books__list button.book-card")).find((c) => shown(c) && inViewport(c)) ?? el)))(
+          order.map((id) => firstShown(`li[data-card="${CSS.escape(id)}"] button.book-card`)).find((el) => !!el),
+        ) ??
+        firstShown('[data-testid="reading-title"]'),
+    );
+  }, []);
+  const listManage = useBookManage({ onEvent: onListEvent, goto: gotoTarget });
+  /** 「보기」 목록이 알려 주는 그 책의 기록 수 — 빠른 담기로 늘어난 수가 창 · 목록에 바로 보인다 */
+  const onListCount = useCallback(
+    (id: string, count: number) => {
+      applyBooks((l) => l.map((b) => (b.id === id && b.memoCount !== count ? { ...b, memoCount: count } : b)));
+      manage.memoChanged(id, count);
+      listManage.memoChanged(id, count);
+    },
+    [applyBooks, manage.memoChanged, listManage.memoChanged],
+  );
+  const onQuickAdded = useCallback(
+    (id: string) => {
+      const b = booksRef.current.find((x) => x.id === id);
+      if (b) onListCount(id, (b.memoCount ?? 0) + 1);
+    },
+    [onListCount],
+  );
   // 「자세히」 왕복 복원 — 지금 패널 · 시트의 책과 열려 있던 입력 단계를 알려 준다
   usePhotoReturnLayer("books", () => ({ books: { selectedId: panelModeRef.current ? selectedId : null, memoBookId: manage.memoStage?.book.id ?? null, editFirst: !!manage.memoStage?.editFirst } }));
   const memoRestore = useRef(fromPrivacy && !returnSnap?.quick && returnSnap?.flow && returnSnap.books?.memoBookId ? returnSnap : null);
@@ -736,11 +791,7 @@ export default function BooksScreen() {
     // 0권도 같은 바 — 숫자 0 · 진입점 없음 (design-rules 0-4d)
     head = <BookListHeader total={0} readingCount={0} onOpenReading={openReading} />;
     content = (
-      <EmptyState testId="first-scan-state" art={<HeroVisual src="books--first-scan" size="hero" />} title={t("screens.books.first-scan.title")} description={t("screens.books.first-scan.description")}>
-        <ActionButton variant="brandSolid" size="large" onClick={() => navigate("/register")} data-testid="start-first-scan">
-          {t("screens.books.first-scan.start-first-scan")}
-        </ActionButton>
-      </EmptyState>
+      <FirstScanGuide />
     );
   } else if (books.length === 0) {
     head = <BookListHeader total={0} readingCount={0} onOpenReading={openReading} />;
@@ -779,6 +830,7 @@ export default function BooksScreen() {
           onView={changeView}
         />
         <div ref={listRef} className="books__listwrap" data-morph={morph ? "" : undefined}>
+          {tabEmpty && (tab === "borrowed" || tab === "wish") && <EmptyTabSeen tab={tab} />}
           {tabEmpty ? (
             <EmptyState
               compact
@@ -866,8 +918,12 @@ export default function BooksScreen() {
         )}
       </div>
       {!panelMode && <ManageSheet ctl={manage} />}
-      {quickOpen && <QuickQuote variant="window" startPhoto={quickPhoto} restore={quickRestore} onExit={() => { setQuickRestore(undefined); setQuickOpen(false); }} onResume={() => { setQuickPhoto(false); setQuickOpen(true); }} onViewSaved={(b, memoId) => setQuickView({ book: b, memoId })} />}
-      {quickView && <QuickSavedList book={quickView.book} memoId={quickView.memoId} onExit={() => setQuickView(null)} />}
+      {quickOpen && <QuickQuote variant="window" startPhoto={quickPhoto} restore={quickRestore} onExit={() => { setQuickRestore(undefined); setQuickOpen(false); }} onResume={() => { setQuickPhoto(false); setQuickOpen(true); }} onViewSaved={(b, memoId) => setQuickView({ book: b, memoId })} onAdded={onQuickAdded} />}
+      {quickView && (() => {
+        const book = books.find((b) => b.id === quickView.book.id) ?? quickView.book;
+        return <QuickSavedList book={book} memoId={quickView.memoId} onExit={() => closeQuickList(book.id, false)} onOpenManage={() => listManage.open(book)} onCount={(n) => onListCount(book.id, n)} />;
+      })()}
+      {listUsed && <ManageSheet ctl={listManage} />}
     </AppShell>
   );
 }

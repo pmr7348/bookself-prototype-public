@@ -1,0 +1,48 @@
+{
+  "phase": "after",
+  "at": "2026-12-27T12:30:43.096Z",
+  "runs": [
+    {
+      "viewport": "mobile-min",
+      "manage": {
+        "found": true,
+        "coveredByList": false,
+        "topAtCenter": "cover__none",
+        "inertAncestor": false,
+        "listZ": "1",
+        "xTap": "눌림"
+      },
+      "quoteWindow": {
+        "found": true,
+        "coveredByList": false,
+        "topAtCenter": "qframe__box",
+        "inertAncestor": false,
+        "listZ": "1",
+        "visibleInputTap": "안 눌림: locator.tap: Timeout 2500ms exceeded.",
+        "firstButton": "quote-capture-back",
+        "firstButtonTap": "눌림"
+      }
+    },
+    {
+      "viewport": "mobile",
+      "manage": {
+        "found": true,
+        "coveredByList": false,
+        "topAtCenter": "cover__none",
+        "inertAncestor": false,
+        "listZ": "1",
+        "xTap": "눌림"
+      },
+      "quoteWindow": {
+        "found": true,
+        "coveredByList": false,
+        "topAtCenter": "qframe__box",
+        "inertAncestor": false,
+        "listZ": "1",
+        "visibleInputTap": "안 눌림: locator.tap: Timeout 2500ms exceeded.",
+        "firstButton": "quote-capture-back",
+        "firstButtonTap": "눌림"
+      }
+    }
+  ]
+}

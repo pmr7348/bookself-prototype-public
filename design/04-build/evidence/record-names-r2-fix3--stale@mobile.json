@@ -1,0 +1,32 @@
+{
+ "viewport": "mobile",
+ "at": "2026-12-27T15:51:58.847Z",
+ "cases": {
+  "route": {
+   "before": 12,
+   "deleteTap": "눌림",
+   "nestedAfter": 11,
+   "after": 11
+  },
+  "history": {
+   "before": 17,
+   "deleteTap": "눌림",
+   "nestedAfter": 16,
+   "after": 16,
+   "feedGone": [
+    "mf-031-1"
+   ],
+   "feedNew": []
+  },
+  "navHiddenToast": {
+   "navHidden": "true",
+   "toast": {
+    "toastBottom": 727,
+    "barTop": 735,
+    "vh": 812
+   },
+   "undo": "눌림"
+  }
+ },
+ "errors": []
+}

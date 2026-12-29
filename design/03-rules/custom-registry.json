@@ -217,7 +217,8 @@
           "전송 완료(feedback--sent — feedback.sent)",
           "탭 안(작은 높이)",
           "탭 안 0권(search 결과 탭 · 그림 없음 · 버튼 없음)",
-          "첫 책 스캔(books.first-scan — illustration 자리에 HeroVisual size=hero 200×140 · 제목 · 설명 · 주 행동 1개)"
+          "첫 책 스캔(books.first-scan — illustration 자리에 HeroVisual size=hero 200×140 · 제목 · 설명 · 주 행동 1개 + [first-book-r1 · 0-17b · 추천 A 기준] 그 아래 안내 줄(Text t3 연한 글자 · first-scan-title-hint) + 보조 행동(ActionButton ghost medium · 밑줄 · 뒤 화살표 Icon · start-title-register) — 모두 버튼 슬롯(children) 안에 둠. 새 Custom 아님)",
+          "검색 처음 안내(search.default-first — search.default 와 같은 틀 · 설명 줄 키만 search-hint-first · 0-17c)"
         ],
         "sources": [
           "public/assets/2d-claude/state--error.svg (draft · output 대기 · #cloud · #book · #alert)",
@@ -233,7 +234,12 @@
         "--seed-dimension-x6",
         "--seed-font-size-t5",
         "--seed-font-size-t6",
-        "--seed-font-weight-bold"
+        "--seed-font-weight-bold",
+        "--seed-font-size-t3",
+        "--seed-dimension-x1",
+        "--seed-duration-d5",
+        "--seed-duration-d6",
+        "--seed-timing-function-enter"
       ],
       "usedIn": [
         "books.empty",
@@ -257,7 +263,8 @@
         "history.memos-empty",
         "history.memos-error",
         "history.memo-search-empty",
-        "history.memo-search-error"
+        "history.memo-search-error",
+        "search.default-first"
       ]
     },
     {
@@ -2276,14 +2283,14 @@
     },
     {
       "name": "MemoFeedGroup",
-      "reason": "히스토리 「메모」 보기의 묶음 하나 — 같은 책 · 같은 날의 메모를 면 하나에 모으고(머리: 작은 표지 + 책 제목 + 오른쪽 끝 「월.일」 + 읽기 전 책이면 「지난 메모」 글자 표시) 아래 메모 줄들을 옅은 1px 선으로 가르며 5개 이상이면 앞 3개 + 「n개 더 보기 / 접기」 줄로 접는 SEED 부품이 없다. SEED List 는 한 줄 이동 행이고 Accordion 은 머리가 접는 단추라 머리가 책 이동 단추(누르면 그 책의 메모 목록)이고 접는 단추가 따로 아래에 있는 이 구조와 눌림 · 키보드 · 포커스가 갈린다. 기존 MemoCard 는 5줄 접힘 · 더보기 · 수정 연결이고 옛 MemoFeedCard 는 카드마다 표지 · 제목을 되풀이해 묶음을 줄이지 못한다(ux-30). 같은 메모 면(bg-neutral-weak · r3)을 따른다 (design-rules 0-8b · 0-8c).",
+      "reason": "히스토리 「메모」 보기의 묶음 하나 — 같은 책 · 같은 날의 메모를 면 하나에 모으고(머리: 작은 표지 + 책 제목 + 오른쪽 끝 「월.일」 + 읽기 전 책이면 「지난 기록」 글자 표시) 아래 메모 줄들을 옅은 1px 선으로 가르며 5개 이상이면 앞 3개 + 「n개 더 보기 / 접기」 줄로 접는 SEED 부품이 없다. SEED List 는 한 줄 이동 행이고 Accordion 은 머리가 접는 단추라 머리가 책 이동 단추(누르면 그 책의 메모 목록)이고 접는 단추가 따로 아래에 있는 이 구조와 눌림 · 키보드 · 포커스가 갈린다. 기존 MemoCard 는 5줄 접힘 · 더보기 · 수정 연결이고 옛 MemoFeedCard 는 카드마다 표지 · 제목을 되풀이해 묶음을 줄이지 못한다(ux-30). 같은 메모 면(bg-neutral-weak · r3)을 따른다 (design-rules 0-8b · 0-8c).",
       "spec": {
-        "structure": "section[role=group · 이름 = 책 제목 + 날짜](면 bg-neutral-weak · r3 · overflow hidden · 좌우 padding 0 · 아래 padding x1) > ① 머리 button(memo-feed-group-head · **한 줄 · 높이 52** · 좌우 x4 · 위 x2 · 아래 x1 · 표지 폭 x7(28) × 높이 x10(40) r1 + x3 + 글 칸(세로 가운데 · flex-wrap) = [책 제목 t4 Medium 1줄 말줄임 min-width x16 × 2 → (읽기 전 책이면) 제목 뒤 x2 Badge outline neutral medium 「지난 메모」 → 날짜 t3 muted tabular-nums nowrap margin-inline-start auto 오른쪽 끝] · 못 들어가면 날짜가 둘째 줄 오른쪽 끝) ② 메모 줄 button × n(memo-feed-card-* · 좌우 x4 · 위아래 x3 · 면 폭 전체 눌림 · 본문은 면 안 폭 전체 · 본문 t5 Regular 3줄 말줄임 → x2 → 위치 메타 t3 muted(없으면 메타 줄 없음) · 두 번째 줄부터 맨 위 1px 선 stroke-neutral-muted inset x4) ③ 더 보기 줄 button(memo-feed-group-more · 줄이 5개 이상일 때만 · min-height x10 + x1 = 44 · 위 1px 선 · 글자 t4 Medium muted 왼쪽 · 오른쪽 GlyphChevronDown x4 fg-neutral-subtle · aria-expanded). 4개까지는 모두 보이고 5개 이상이면 앞 3개만 보임. 월 머리는 StickyHead 를 재사용(이 부품 밖 · 월 구간 section 안) ‖ [메모 사용성 QA 수정 2026-11-30 · 0-9] ① 머리 날짜 = 한 날 「11.30」 · 여러 날 범위 「11.25–11.30」(t3 muted nowrap flex none · 안 잘림 · 범위 머리 제목 min-width x16 × 1.5) + 읽어 주는 이름 ② 여러 날 묶음만 줄 메타 끝에 날짜 ③ 더 보기 줄 = [글자 t4 Medium muted → GlyphChevronDown x4 muted → 힌트 t3 Regular muted 「…」 인용 1줄 말줄임] 한 덩어리 버튼 · aria-describedby=힌트 ④ 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기). ‖ [메모 찾기 2026-11-30 · 0-10] mode=\"search\" 한 가지가 더해진다: 더 보기 · 접기 줄 없음(전부 보임) · 찾은 낱말 <mark>(bg-warning-weak-pressed · yellow-200 · 글자색 그대로 · 가는 밑줄 1px stroke-neutral-solid · r0_5 · 좌우 여백 없음 · box-decoration-break clone) 본문 · 책 제목 · 챕터 · 본문 3줄 안에 없으면 렌더 뒤 판정으로 앞 「…」 + 낱말 앞 약 20자 조각(memo-search-snippet · 공백 경계 · 뒤 「…」 는 3줄 말줄임) · 챕터 · 제목은 걸린 낱말이 보이게 앞 「…」 줄임 · testid memo-search-group-head · memo-search-card-first · -long · -past · 지난 메모 Badge 자리 = 제목 바로 뒤 x2 · 제목 상자 flex 1 1 {최소 폭}; max-width: max-content; min-width: 0(rv-217 · 0-10i)",
+        "structure": "section[role=group · 이름 = 책 제목 + 날짜](면 bg-neutral-weak · r3 · overflow hidden · 좌우 padding 0 · 아래 padding x1) > ① 머리 button(memo-feed-group-head · **한 줄 · 높이 52** · 좌우 x4 · 위 x2 · 아래 x1 · 표지 폭 x7(28) × 높이 x10(40) r1 + x3 + 글 칸(세로 가운데 · flex-wrap) = [책 제목 t4 Medium 1줄 말줄임 min-width x16 × 2 → (읽기 전 책이면) 제목 뒤 x2 Badge outline neutral medium 「지난 기록」 → 날짜 t3 muted tabular-nums nowrap margin-inline-start auto 오른쪽 끝] · 못 들어가면 날짜가 둘째 줄 오른쪽 끝) ② 메모 줄 button × n(memo-feed-card-* · 좌우 x4 · 위아래 x3 · 면 폭 전체 눌림 · 본문은 면 안 폭 전체 · 본문 t5 Regular 3줄 말줄임 → x2 → 위치 메타 t3 muted(없으면 메타 줄 없음) · 두 번째 줄부터 맨 위 1px 선 stroke-neutral-muted inset x4) ③ 더 보기 줄 button(memo-feed-group-more · 줄이 5개 이상일 때만 · min-height x10 + x1 = 44 · 위 1px 선 · 글자 t4 Medium muted 왼쪽 · 오른쪽 GlyphChevronDown x4 fg-neutral-subtle · aria-expanded). 4개까지는 모두 보이고 5개 이상이면 앞 3개만 보임. 월 머리는 StickyHead 를 재사용(이 부품 밖 · 월 구간 section 안) ‖ [메모 사용성 QA 수정 2026-11-30 · 0-9] ① 머리 날짜 = 한 날 「11.30」 · 여러 날 범위 「11.25–11.30」(t3 muted nowrap flex none · 안 잘림 · 범위 머리 제목 min-width x16 × 1.5) + 읽어 주는 이름 ② 여러 날 묶음만 줄 메타 끝에 날짜 ③ 더 보기 줄 = [글자 t4 Medium muted → GlyphChevronDown x4 muted → 힌트 t3 Regular muted 「…」 인용 1줄 말줄임] 한 덩어리 버튼 · aria-describedby=힌트 ④ 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기). ‖ [메모 찾기 2026-11-30 · 0-10] mode=\"search\" 한 가지가 더해진다: 더 보기 · 접기 줄 없음(전부 보임) · 찾은 낱말 <mark>(bg-warning-weak-pressed · yellow-200 · 글자색 그대로 · 가는 밑줄 1px stroke-neutral-solid · r0_5 · 좌우 여백 없음 · box-decoration-break clone) 본문 · 책 제목 · 챕터 · 본문 3줄 안에 없으면 렌더 뒤 판정으로 앞 「…」 + 낱말 앞 약 20자 조각(memo-search-snippet · 공백 경계 · 뒤 「…」 는 3줄 말줄임) · 챕터 · 제목은 걸린 낱말이 보이게 앞 「…」 줄임 · testid memo-search-group-head · memo-search-card-first · -long · -past · 지난 기록 Badge 자리 = 제목 바로 뒤 x2 · 제목 상자 flex 1 1 {최소 폭}; max-width: max-content; min-width: 0(rv-217 · 0-10i)",
         "props": {
           "book": "{ id, title, coverUrl?, coverColor? }",
           "date": "string (월.일 · 묶음의 처음 쓴 날 — 기기 시간대)",
           "memos": "{ id, body, chapter?, page? }[] (최근 쓴 순)",
-          "isPast": "boolean (책이 읽기 전 — 묶음 전체가 지난 메모 · 눌림 = 읽기만 목록)",
+          "isPast": "boolean (책이 읽기 전 — 묶음 전체가 지난 기록 · 눌림 = 읽기만 목록)",
           "expanded": "boolean (이 화면에서 펼침 — 메모 목록에 갔다 와도 유지)",
           "selected": "{ kind: 'head' } | { kind: 'row', memoId } | null (태블릿 패널에 열린 것 · 안쪽 2px 둘레 선 + aria-current)",
           "onOpenMemo": "(memoId) => void (그 책의 메모 목록을 그 메모 위치로 · 펼침 · 강조)",
@@ -2297,7 +2304,7 @@
           "머리 눌림 · 줄 눌림 · 더 보기 줄 눌림(면 색만 · scale 없음 · d1 → d3)",
           "키보드 포커스(안쪽 링)",
           "선택됨 — 머리 또는 줄(태블릿)",
-          "지난 메모 묶음(머리에 글자 표시 · 눌림은 읽기만)",
+          "지난 기록 묶음(머리에 글자 표시 · 눌림은 읽기만)",
           "메모 1개 묶음(머리 + 줄 1 · 선 없음)",
           "표지 없는 책",
           "글자 크게 — 제목 128 을 못 지키면 날짜가 둘째 줄 오른쪽 끝",
@@ -2950,7 +2957,7 @@
     },
     {
       "name": "RecordKindChipRow",
-      "reason": "「전체 · 문장 · 메모」 3칩을 한 줄 · 한 번에 하나 선택 · 머리 줄 바로 위에 놓는 줄 — SEED Chip 은 낱개이고 ChipTabs 는 탭 내용 전환용이라 같은 목록 안 거름 칩 줄(선택 필수 · 건수 없음 · 종류가 0개여도 그대로)로 쓰면 의미가 다르다. BookFilterBar 는 책 목록 전용 StickyHead 구조라 메모 목록 · 히스토리 안에서 못 쓴다. 두 화면(memo-list · history)이 같은 줄을 써 모양 · 높이가 갈리지 않게 한다 (design-rules 0-14e).",
+      "reason": "「전체 · 책 속 문장 · 내 메모」 3칩을 한 줄 · 한 번에 하나 선택 · 머리 줄 바로 위에 놓는 줄 — SEED Chip 은 낱개이고 ChipTabs 는 탭 내용 전환용이라 같은 목록 안 거름 칩 줄(선택 필수 · 건수 없음 · 종류가 0개여도 그대로)로 쓰면 의미가 다르다. BookFilterBar 는 책 목록 전용 StickyHead 구조라 메모 목록 · 히스토리 안에서 못 쓴다. 두 화면(memo-list · history)이 같은 줄을 써 모양 · 높이가 갈리지 않게 한다 (design-rules 0-14e).",
       "spec": {
         "structure": "role=group + 이름 > 가로 flex 한 줄(칩 사이 x2 · 높이 x12 = 48 눌림 영역 · 좌우 본문 기준선) > SEED Chip(variant solid · size medium · selectedFill neutral · aria-pressed) 3개 · 고른 칩은 한 번 더 눌러도 해제되지 않고 「전체」로 돌아감 [가정 · 선택 필수]",
         "props": {

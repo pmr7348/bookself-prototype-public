@@ -290,7 +290,8 @@
           "kind": "seed",
           "internal": {
             "source": "ds-spec"
-          }
+          },
+          "note": "start-title-register 는 variant=ghost size=medium (밑줄 · 뒤 화살표 Icon · 눌림 영역 44 이상은 호출 쪽 배치 값 — 내부 덮어쓰기 아님)"
         },
         "Skeleton": {
           "kind": "seed",
@@ -1032,6 +1033,11 @@
               "slot": "description",
               "value": "--seed-font-size-t4 + --seed-color-fg-neutral-muted",
               "source": "ui-detail:A"
+            },
+            "3": {
+              "slot": "first-scan-title-hint (books.first-scan · 보조 행동 안내 줄)",
+              "value": "--seed-font-size-t3 + --seed-font-weight-regular + --seed-color-fg-neutral-muted",
+              "source": "ui-detail:F"
             }
           },
           "spacing": {
@@ -1050,11 +1056,23 @@
             "descriptionToCta": {
               "value": "--seed-dimension-x6",
               "source": "ui-detail:F"
+            },
+            "firstScanCtaToHint": {
+              "value": "--seed-dimension-x6 (주 행동 ↔ 안내 줄 · 설명 ↔ 주 행동과 같은 값)",
+              "source": "ui-detail:B"
+            },
+            "firstScanHintToLink": {
+              "value": "--seed-dimension-x1 (안내 줄 ↔ 보조 행동 · 한 묶음 · 근접)",
+              "source": "ui-detail:C"
             }
           },
           "motion": {
             "enter": {
               "value": "reading-now-empty: 그림 + 글 한 덩어리 투명도 0 → 1 + translateY --seed-dimension-x2 → 0 · --seed-duration-d5 · --seed-timing-function-enter · 지연 --seed-duration-d3 (카드 나가기 뒤) · ?state= 캡처는 모션 없음",
+              "source": "custom-spec"
+            },
+            "firstScanSide": {
+              "value": "안내 + 보조 행동 묶음: 투명도 0 → 1 + translateY --seed-dimension-x1 → 0 · --seed-duration-d5 · --seed-timing-function-enter · 지연 --seed-duration-d6 · 마운트 한 번 · 움직임 줄이기 = 투명도만 --seed-duration-d2 · ?state= 캡처는 모션 없음",
               "source": "custom-spec"
             }
           }
@@ -1379,7 +1397,7 @@
           "reason": "1-3f 의 이유 한 줄 방식과 다름 — 헛눌림이 보이면 이유 한 줄을 더한다. 사용자 확인 필요(10절 49번 g)"
         },
         {
-          "decision": "책 관리 창 「메모」 줄(메모 n · 메모 쓰기 · 쓰던 메모 · 지난 메모 n) = SEED List 항목 + 옅은 면 · 모서리 r3 · 높이 x13 · 한 줄 평 칸 아래 · 정보 줄 위 (1-15A)",
+          "decision": "책 관리 창 「메모」 줄(기록 n · 메모 쓰기 · 쓰던 메모 · 지난 기록 n) = SEED List 항목 + 옅은 면 · 모서리 r3 · 높이 x13 · 한 줄 평 칸 아래 · 정보 줄 위 (1-15A)",
           "reason": "입력 칸(흰 바탕 + 선)과 이동 줄(옅은 면 + ›)을 가름. 「기록 있음」 표시(record-mark)가 한 줄 평 표시를 대체하고 붙는 조건이 메모까지 넓어짐 (1-15H). 사용자 확인 필요 (10절 52번) · llm-inferred"
         },
         {
@@ -1441,6 +1459,14 @@
         {
           "decision": "빠른 입구(「사진으로 문장 담기」) = 지금 읽는 중 묶음 맨 위 · 윤곽 알약(neutralOutline medium) · 책 카드보다 낮은 위계",
           "reason": "계약 결정(books.purpose 2026-12-17) — 보조 위계라 책 카드 목록이 주인공(law:폰 레스토르프 효과) · 눌림 영역 44 이상 (prd)"
+        },
+        {
+          "decision": "first-scan 보조 행동 위계 = 추천 A 「곁길 한 줄」(안내 t3 연한 글자 + ghost 글자 단추 · 밑줄 · 오른쪽 화살표)로 적음 — 2안 선택은 사용자 몫(direction.md · 선택 미정)",
+          "reason": "사용자가 레퍼런스 보강을 건너뛰어 위계 근거가 P3 2안 비교뿐. B 「두 갈래 길」이 선택되면 FirstScanSideCard 행 카드로 바꾼다. 사용자 확인 필요"
+        },
+        {
+          "decision": "안내 줄 글자 크기 --seed-font-size-t3 · 보조 행동 밑줄 1px + 뒤 화살표 Icon",
+          "reason": "한 줄(360)을 지키려는 선택으로 EmptyState 위계 단계가 하나 늘고, SEED ghost 는 밑줄이 없어 「눌리는 글자」 표시를 덧붙임 — 카탈로그 밖. 사용자 확인 필요"
         }
       ],
       "gridLayout": {
@@ -1682,6 +1708,11 @@
             "3": {
               "slot": "description",
               "value": "--seed-font-size-t5 + --seed-color-fg-neutral-muted",
+              "source": "ui-detail:A"
+            },
+            "4": {
+              "slot": "description (default-first · search-hint-first)",
+              "value": "--seed-font-size-t4 + --seed-color-fg-neutral-muted",
               "source": "ui-detail:A"
             }
           },
@@ -2031,6 +2062,10 @@
         {
           "decision": "[md2-03 · 2026-11-28] 사용자가 정하지 않는 글(책 제목 · 저자 · 출판사 · 챕터) 줄바꿈 = keep-all + overflow-wrap:anywhere + 상자 min-width:0 (말줄임 자리 그대로)",
           "reason": "keep-all 이 띄어쓰기 없는 일본어 · 영어 · 한국어 제목을 한 낱말로 묶어 상자가 넘침(ui-detail:G · usability:정확성 · prd). 적용 자리 목록은 코드 훑어 확정 — 사용자 확인"
+        },
+        {
+          "decision": "default-first 의 설명 줄 크기를 search.default 와 같게(t4 · 한 줄) 두고 키만 search-hint-first 로 바꿈 — 새 레이아웃 없음",
+          "reason": "ux-precheck 회차 89~91 · 새 규칙이 없다는 판단이 llm-inferred 에 가까움 — 360 한 줄 여부는 캡처로 확인. 사용자 확인 필요"
         }
       ]
     },
@@ -3255,11 +3290,11 @@
               "source": "ui-detail:E"
             },
             "rangeDate": {
-              "value": "범위 「11.25–11.30」 약 80 · t3 Regular fg-neutral-muted · tabular-nums · nowrap · flex none(안 잘림) · 제목이 먼저 줄고 그다음 지난 메모 Badge · 날짜는 줄지 않음",
+              "value": "범위 「11.25–11.30」 약 80 · t3 Regular fg-neutral-muted · tabular-nums · nowrap · flex none(안 잘림) · 제목이 먼저 줄고 그다음 지난 기록 Badge · 날짜는 줄지 않음",
               "source": "ui-detail:G"
             },
             "rangeTitleMin": {
-              "value": "범위 머리 제목 min-width calc(--seed-dimension-x16 × 1.5) = 96(한글 약 6자 · 360 지난 메모 + 범위 98 여유 2) · 한 날 머리는 128 그대로",
+              "value": "범위 머리 제목 min-width calc(--seed-dimension-x16 × 1.5) = 96(한글 약 6자 · 360 지난 기록 + 범위 98 여유 2) · 한 날 머리는 128 그대로",
               "source": "ui-detail:G"
             },
             "rowMetaDate": {
@@ -3275,7 +3310,7 @@
               "source": "ui-detail:E"
             },
             "pastMarkPlacement": {
-              "value": "지난 메모 Badge = 모든 폭에서 제목 글자 바로 뒤 --seed-dimension-x2 · 제목 flex 0 1 auto · 날짜는 오른쪽 끝(rv-212 · 0-9k ③)",
+              "value": "지난 기록 Badge = 모든 폭에서 제목 글자 바로 뒤 --seed-dimension-x2 · 제목 flex 0 1 auto · 날짜는 오른쪽 끝(rv-212 · 0-9k ③)",
               "source": "ui-detail:D"
             },
             "searchMark": {
@@ -3727,7 +3762,7 @@
           "reason": "구조 계약은 「즉시(움직임 줄이기)」만 정함 · 먼 거리 처리는 llm-inferred — 사용자 확인 후보 (design-rules 10절 58번 e)"
         },
         {
-          "decision": "[2026-11-29 검수 71 · 0-8b] 묶음 머리 한 줄 52 · 표지 28 × 40 · 「지난 메모」 Badge 는 제목 뒤 · 머리 제목 t4 Medium 유지(월 머리 t4 Regular 와 한 단계 차이)",
+          "decision": "[2026-11-29 검수 71 · 0-8b] 묶음 머리 한 줄 52 · 표지 28 × 40 · 「지난 기록」 Badge 는 제목 뒤 · 머리 제목 t4 Medium 유지(월 머리 t4 Regular 와 한 단계 차이)",
           "reason": "사용자 결정 「작은 표지 + 한 줄 머리」(rv-208) · 카탈로그(ui-detail)에 한 줄 머리 위계가 없어 llm-inferred 로 Badge 자리 · 제목 최소 폭 128 을 정함 — 사용자 확인 후보 (design-rules 10절 58번 f)"
         },
         {
@@ -3736,7 +3771,7 @@
         },
         {
           "decision": "범위 머리 제목 최소 폭 calc(--seed-dimension-x16 × 1.5) = 96(약 6자)",
-          "reason": "날짜가 80 으로 늘어도 책 이름이 얼굴 구실을 하는 바닥. 360 지난 메모 + 범위 묶음은 여유 2 라 측정 뒤 날짜가 내려가면 값 조정 · llm-inferred"
+          "reason": "날짜가 80 으로 늘어도 책 이름이 얼굴 구실을 하는 바닥. 360 지난 기록 + 범위 묶음은 여유 2 라 측정 뒤 날짜가 내려가면 값 조정 · llm-inferred"
         },
         {
           "decision": "더 보기 줄 펼침 표시를 글자 바로 뒤로 옮기고 힌트를 그 뒤 낮은 무게 인용으로",
@@ -3763,7 +3798,7 @@
           "reason": "SEED 에 흐림 · 키보드 비율 토큰이 없어 직접 숫자(캡처 계약값) · 전환 시간은 --seed-duration-d3"
         },
         {
-          "decision": "앱 쌓임 순서 표(z-index 숫자 직접 + 주석 이름) list-head 1 · sticky 4 · sticky-top 5 · screen-overlay 10 · keyboard-pad 20 · 오버레이 동안 본문 inert",
+          "decision": "앱 쌓임 순서 표(z-index 숫자 직접 + 주석 이름) list-head 1 · sticky 4 · sticky-top 5 · screen-overlay 10(셸 · 시트 안) · keyboard-pad 20 · 오버레이 동안 본문 inert · 셸 밖 전체 화면(히스토리에서 연 기록 목록 · 주소로 연 빠른 담기)은 screen-page 1 · 기록 목록은 #root 자식 가운데 토스트를 빼고 inert (design-rules 0-19b)",
           "reason": "SEED 에 z 토큰이 없고 --op-* 변수는 SEED 토큰 · calc 만 허용돼 변수로 만들 수 없다(rv-218) · 숫자는 기존 값 유지 · 주석 이름으로 표와 잇는다 · llm-inferred"
         },
         {
@@ -3795,7 +3830,7 @@
           "reason": "사전 점검 79 pc-235 ① ② — 사용자 결정(히스토리 머리 고정)은 그대로 두고 고정 높이와 검색 중 바 처리를 정함. 대안(바를 따로 둠)은 1024×768 첫 결과 여유 82 → 26 · 150% 에서 첫 결과가 다 안 보임 — 사용자 확인 필요(design-rules 0-13g)"
         },
         {
-          "decision": "「전체 · 문장 · 메모」 칩 줄을 고정하지 않고 검색 칸과 함께 스크롤로 지나가게 한다",
+          "decision": "「전체 · 책 속 문장 · 내 메모」 칩 줄을 고정하지 않고 검색 칸과 함께 스크롤로 지나가게 한다",
           "reason": "머리 줄 스위치 + 붙는 월 머리가 이미 두 겹 고정이라 세 번째 고정 줄을 더하지 않음(law:선택적 주의 · 계약 [가정]) — P4 에서 measure 로 첫 화면 가림을 확인 (llm-inferred · 사용자 확인)"
         }
       ]
@@ -5596,7 +5631,7 @@
           "reason": "SEED 토큰이 아닌 앱 변수(값은 SEED 토큰). 구조 판단은 llm-inferred(예외 선택자를 없애 이중 여백을 막음) — 사용자 확인"
         },
         {
-          "decision": "[md2-06 · 2026-11-28] 768 이상 패널 안 메모 토스트 = 패널 아래 고정 영역 윗변 위 --seed-dimension-x2 · 패널 안쪽 폭",
+          "decision": "[md2-06 · 2026-11-28 · 0-20 2026-12-28] 토스트 = 맨 앞 면의 아래 고정 영역 윗변 위 --seed-dimension-x2 · 면 가로 가운데 · 떠 있는 동안 따라감 (768 이상 패널 안 메모 토스트는 패널 안쪽 폭)",
           "reason": "화면 가운데 아래 토스트가 「메모 쓰기」 버튼을 가림(ui-detail:F · law:피츠의 법칙). 간격 x2 는 review 제안값(llm-inferred) — 사용자 확인"
         },
         {
@@ -5612,7 +5647,7 @@
           "reason": "시간 제한이 막다른 길이 되지 않게(usability:사용자 주도권). SEED 기본이라 코드 변경 없음 · 사용자 확인 후보 · usability:대체성"
         },
         {
-          "decision": "문장 모드 칸 순서: 구분(메모 · 문장) → [빠른 담기: 담을 책] → 문장 칸 → 사진으로 담기 → 내 생각 → 위치 → 아래 저장",
+          "decision": "문장 모드 칸 순서: 구분(내 메모 · 책 속 문장) → [빠른 담기: 담을 책] → 문장 칸 → 사진으로 담기 → 내 생각 → 위치 → 아래 저장",
           "reason": "가장 중요한 입력(문장)을 위로, 사진은 문장 칸 곁의 보조 행동(law:힉스의 법칙 · law:목표 구배 효과) · 위치는 선택이라 아래 (design-rules 0-14c · llm-inferred · 사용자 확인)"
         },
         {

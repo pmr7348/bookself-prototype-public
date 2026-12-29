@@ -1,0 +1,450 @@
+{
+ "viewport": "tablet",
+ "at": "2026-12-27T17:38:06.638Z",
+ "cases": {
+  "screen-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "책날개의 작가 소개가 본문보다 길다서문·12",
+     "fixed": false,
+     "w": 464,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-col-N": {
+   "toast": "delete-done-toast",
+   "box": [
+    24,
+    896,
+    376,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-unread",
+     "fixed": false,
+     "w": 376,
+     "h": 44
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "screen-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "panel-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    445,
+    790,
+    278,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 278,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "return-dialog-A": {
+   "toast": "wish-undo-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "overlapDialog": false,
+   "dialogPress": "눌림",
+   "pass": true
+  },
+  "win---list-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    789,
+    464,
+    48
+   ],
+   "gap": 7.6,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 448,
+     "h": 15
+    },
+    {
+     "what": "2부 도입의 긴 독백은 한 번에 읽지 말고 ",
+     "fixed": false,
+     "w": 448,
+     "h": 21
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "panel-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win---list-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "body-col-A": {
+   "toast": "wish-undo-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-unread",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "screen-write-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-input",
+     "fixed": false,
+     "w": 464,
+     "h": 22
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-col-A-action": {
+   "action": "눌림",
+   "keep": null,
+   "pass": true
+  },
+  "quick-saved-body-A": {
+   "toast": "quote-quick-saved-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-memos-draft",
+     "fixed": false,
+     "w": 376,
+     "h": 21
+    },
+    {
+     "what": "book-card-quotes",
+     "fixed": false,
+     "w": 376,
+     "h": 28
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quote-window-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    624,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "panel-manage-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "표지 안쪽의 짧은 글을 먼저 읽고 시작했다1",
+     "fixed": false,
+     "w": 376,
+     "h": 14
+    },
+    {
+     "what": "읽다가 멈춘 문장들11.24",
+     "fixed": false,
+     "w": 376,
+     "h": 18
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---done-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    774,
+    464,
+    48
+   ],
+   "gap": 7.6,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "delete-button",
+     "fixed": false,
+     "w": 86,
+     "h": 34
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quote-window-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "panel-manage-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win---confirm-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    774,
+    464,
+    48
+   ],
+   "gap": 7.6,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true,
+   "overlapDialog": false,
+   "cancel": "눌림",
+   "winAfter": 1
+  },
+  "quick-list-A": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---done-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "quick-list-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "quick-window-A": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    152,
+    774,
+    464,
+    48
+   ],
+   "gap": 7.6,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-row-empty",
+     "fixed": false,
+     "w": 432,
+     "h": 16
+    },
+    {
+     "what": "delete-button",
+     "fixed": false,
+     "w": 86,
+     "h": 8
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---closed-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "책날개의 작가 소개가 본문보다 길다서문·12",
+     "fixed": false,
+     "w": 464,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quick-window-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win---reopened-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    774,
+    464,
+    48
+   ],
+   "gap": 7.6,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "delete-button",
+     "fixed": false,
+     "w": 86,
+     "h": 34
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---list-N": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    152,
+    793,
+    464,
+    44
+   ],
+   "gap": 7.6,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 448,
+     "h": 11
+    },
+    {
+     "what": "2부 도입의 긴 독백은 한 번에 읽지 말고 ",
+     "fixed": false,
+     "w": 448,
+     "h": 21
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "win---done-N": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    152,
+    778,
+    464,
+    44
+   ],
+   "gap": 7.6,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "delete-button",
+     "fixed": false,
+     "w": 86,
+     "h": 34
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  }
+ },
+ "errors": []
+}

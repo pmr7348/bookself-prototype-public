@@ -1,0 +1,456 @@
+[
+  {
+    "case": "idle-memos",
+    "viewport": "tablet",
+    "url": "/history?state=memos-filter-quote",
+    "elements": [
+      {
+        "sel": "[data-testid=\"panel-idle\"] p",
+        "width": 199.2,
+        "height": 24,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "기록을 고르면 여기서 읽어요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"panel-idle\"] p",
+        "width": 278,
+        "height": 44,
+        "fontSize": "16px",
+        "lines": 2,
+        "rows": [
+          "기록을 누르면 그 기록이, 책 제목을",
+          "누르면 그 책 기록 목록이 열려요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--idle-memos@tablet.png"
+  },
+  {
+    "case": "idle-memos",
+    "viewport": "tablet-landscape",
+    "url": "/history?state=memos-filter-quote",
+    "elements": [
+      {
+        "sel": "[data-testid=\"panel-idle\"] p",
+        "width": 199.2,
+        "height": 24,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "기록을 고르면 여기서 읽어요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"panel-idle\"] p",
+        "width": 286,
+        "height": 44,
+        "fontSize": "16px",
+        "lines": 2,
+        "rows": [
+          "기록을 누르면 그 기록이, 책 제목을",
+          "누르면 그 책 기록 목록이 열려요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--idle-memos@tablet-landscape.png"
+  },
+  {
+    "case": "reason-books-panel",
+    "viewport": "tablet",
+    "url": "/books?state=default",
+    "elements": [
+      {
+        "sel": "[data-testid=\"quote-save-reason\"]",
+        "width": 278,
+        "height": 18,
+        "fontSize": "13px",
+        "lines": 1,
+        "rows": [
+          "내 생각만 남기려면 [내 메모]를 눌러 주세요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--reason-books-panel@tablet.png"
+  },
+  {
+    "case": "reason-books-panel",
+    "viewport": "tablet-landscape",
+    "url": "/books?state=default",
+    "elements": [
+      {
+        "sel": "[data-testid=\"quote-save-reason\"]",
+        "width": 286,
+        "height": 18,
+        "fontSize": "13px",
+        "lines": 1,
+        "rows": [
+          "내 생각만 남기려면 [내 메모]를 눌러 주세요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--reason-books-panel@tablet-landscape.png"
+  },
+  {
+    "case": "reason-history-panel",
+    "viewport": "tablet",
+    "url": "/history?state=memos-with-quotes",
+    "elements": [
+      {
+        "sel": "[data-testid=\"quote-save-reason\"]",
+        "width": 278,
+        "height": 18,
+        "fontSize": "13px",
+        "lines": 1,
+        "rows": [
+          "내 생각만 남기려면 [내 메모]를 눌러 주세요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--reason-history-panel@tablet.png"
+  },
+  {
+    "case": "reason-history-panel",
+    "viewport": "tablet-landscape",
+    "url": "/history?state=memos-with-quotes",
+    "elements": [
+      {
+        "sel": "[data-testid=\"quote-save-reason\"]",
+        "width": 286,
+        "height": 18,
+        "fontSize": "13px",
+        "lines": 1,
+        "rows": [
+          "내 생각만 남기려면 [내 메모]를 눌러 주세요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--reason-history-panel@tablet-landscape.png"
+  },
+  {
+    "case": "reason-screen",
+    "viewport": "mobile",
+    "url": "/memo-edit?state=quote-empty",
+    "elements": [
+      {
+        "sel": "[data-testid=\"quote-save-reason\"]",
+        "width": 343,
+        "height": 18,
+        "fontSize": "13px",
+        "lines": 1,
+        "rows": [
+          "내 생각만 남기려면 [내 메모]를 눌러 주세요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--reason-screen@mobile.png"
+  },
+  {
+    "case": "reason-screen",
+    "viewport": "mobile-min",
+    "url": "/memo-edit?state=quote-empty",
+    "elements": [
+      {
+        "sel": "[data-testid=\"quote-save-reason\"]",
+        "width": 328,
+        "height": 18,
+        "fontSize": "13px",
+        "lines": 1,
+        "rows": [
+          "내 생각만 남기려면 [내 메모]를 눌러 주세요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--reason-screen@mobile-min.png"
+  },
+  {
+    "case": "reason-screen",
+    "viewport": "tablet",
+    "url": "/memo-edit?state=quote-empty",
+    "elements": [
+      {
+        "sel": "[data-testid=\"quote-save-reason\"]",
+        "width": 590,
+        "height": 18,
+        "fontSize": "13px",
+        "lines": 1,
+        "rows": [
+          "내 생각만 남기려면 [내 메모]를 눌러 주세요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--reason-screen@tablet.png"
+  },
+  {
+    "case": "reason-screen",
+    "viewport": "tablet-landscape",
+    "url": "/memo-edit?state=quote-empty",
+    "elements": [
+      {
+        "sel": "[data-testid=\"quote-save-reason\"]",
+        "width": 590,
+        "height": 18,
+        "fontSize": "13px",
+        "lines": 1,
+        "rows": [
+          "내 생각만 남기려면 [내 메모]를 눌러 주세요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--reason-screen@tablet-landscape.png"
+  },
+  {
+    "case": "withdraw-dialog",
+    "viewport": "mobile",
+    "url": "/settings?state=default",
+    "elements": [
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] h2",
+        "width": 289.5,
+        "height": 30,
+        "fontSize": "22px",
+        "lines": 1,
+        "rows": [
+          "회원탈퇴를 진행할까요?"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] p",
+        "width": 289.5,
+        "height": 44,
+        "fontSize": "16px",
+        "lines": 2,
+        "rows": [
+          "서재의 책 기록과 한 줄 평 · 문장 · 메모가 모두",
+          "사라지고 되돌릴 수 없어요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] button",
+        "width": 289.5,
+        "height": 52,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "취소"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] button",
+        "width": 289.5,
+        "height": 52,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "회원탈퇴"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--withdraw-dialog@mobile.png"
+  },
+  {
+    "case": "withdraw-dialog",
+    "viewport": "mobile-min",
+    "url": "/settings?state=default",
+    "elements": [
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] h2",
+        "width": 276,
+        "height": 30,
+        "fontSize": "22px",
+        "lines": 1,
+        "rows": [
+          "회원탈퇴를 진행할까요?"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] p",
+        "width": 276,
+        "height": 44,
+        "fontSize": "16px",
+        "lines": 2,
+        "rows": [
+          "서재의 책 기록과 한 줄 평 · 문장 · 메모가",
+          "모두 사라지고 되돌릴 수 없어요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] button",
+        "width": 276,
+        "height": 52,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "취소"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] button",
+        "width": 276,
+        "height": 52,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "회원탈퇴"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--withdraw-dialog@mobile-min.png"
+  },
+  {
+    "case": "withdraw-dialog",
+    "viewport": "tablet",
+    "url": "/settings?state=default",
+    "elements": [
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] h2",
+        "width": 432,
+        "height": 30,
+        "fontSize": "22px",
+        "lines": 1,
+        "rows": [
+          "회원탈퇴를 진행할까요?"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] p",
+        "width": 432,
+        "height": 44,
+        "fontSize": "16px",
+        "lines": 2,
+        "rows": [
+          "서재의 책 기록과 한 줄 평 · 문장 · 메모가 모두 사라지고 되돌릴 수",
+          "없어요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] button",
+        "width": 432,
+        "height": 52,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "취소"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] button",
+        "width": 432,
+        "height": 52,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "회원탈퇴"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--withdraw-dialog@tablet.png"
+  },
+  {
+    "case": "withdraw-dialog",
+    "viewport": "tablet-landscape",
+    "url": "/settings?state=default",
+    "elements": [
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] h2",
+        "width": 432,
+        "height": 30,
+        "fontSize": "22px",
+        "lines": 1,
+        "rows": [
+          "회원탈퇴를 진행할까요?"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] p",
+        "width": 432,
+        "height": 44,
+        "fontSize": "16px",
+        "lines": 2,
+        "rows": [
+          "서재의 책 기록과 한 줄 평 · 문장 · 메모가 모두 사라지고 되돌릴 수",
+          "없어요"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] button",
+        "width": 432,
+        "height": 52,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "취소"
+        ],
+        "clipped": false,
+        "inViewport": true
+      },
+      {
+        "sel": "[data-testid=\"withdraw-dialog\"] button",
+        "width": 432,
+        "height": 52,
+        "fontSize": "18px",
+        "lines": 1,
+        "rows": [
+          "회원탈퇴"
+        ],
+        "clipped": false,
+        "inViewport": true
+      }
+    ],
+    "shot": "record-names-fix1--withdraw-dialog@tablet-landscape.png"
+  }
+]

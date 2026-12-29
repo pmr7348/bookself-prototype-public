@@ -349,7 +349,7 @@ export function QuotePhotoFlow({ start, usage: usageProp, existing = "", held = 
           </p>
         )}
       </div>
-      <div className="qblock__foot">
+      <div className="qblock__foot" data-toast-anchor="">
         {blocked === "permission" && firstUse && privacy(captureState, true)}
         {blocked === "permission" && <FileButton label={t(`${C}.${captureState}.gallery`)} aria={t(`${C}.${captureState}.gallery-aria`)} onFile={(f) => void handleFile(f)} />}
         <ActionButton variant="brandSolid" size="large" aria-label={t(`${C}.${captureState}.manual-aria`)} onClick={manual} data-testid="quote-manual">
@@ -586,7 +586,7 @@ export function QuotePhotoFlow({ start, usage: usageProp, existing = "", held = 
             </div>
           </section>
         </div>
-        <footer className="qp-foot">
+        <footer className="qp-foot" data-toast-anchor="">
           <p className="qp-foot__status" data-over={over ? "" : undefined} role="status" aria-live="polite" data-testid="quote-pick-status" aria-label={count === 0 ? undefined : t(over ? `${P}.selected-too-long.status-over-aria` : `${pk}.status-aria`, { lines: count, chars, max: QUOTE_MAX })}>
             {count === 0 ? t(`${pk}.status-empty`) : t(`${P}.${overState}.status`, { lines: count, chars, max: QUOTE_MAX })}
           </p>

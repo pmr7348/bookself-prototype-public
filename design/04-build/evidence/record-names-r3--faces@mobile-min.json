@@ -1,0 +1,803 @@
+{
+ "viewport": "mobile-min",
+ "at": "2026-12-27T17:37:03.094Z",
+ "cases": {
+  "screen-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    667,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 328,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-shown-N": {
+   "toast": "delete-done-toast",
+   "box": [
+    8,
+    672,
+    344,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-read-no-one-liner",
+     "fixed": false,
+     "w": 344,
+     "h": 6
+    },
+    {
+     "what": "book-card-ebook",
+     "fixed": false,
+     "w": 344,
+     "h": 38
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-hidden-N": {
+   "toast": "delete-done-toast",
+   "box": [
+    8,
+    748,
+    344,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-reading-no-memo",
+     "fixed": false,
+     "w": 344,
+     "h": 16
+    },
+    {
+     "what": "book-card-reading-draft-only",
+     "fixed": false,
+     "w": 344,
+     "h": 28
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "body-hidden-A": {
+   "toast": "wish-undo-toast",
+   "box": [
+    8,
+    734,
+    344,
+    58
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-reading-no-memo",
+     "fixed": false,
+     "w": 344,
+     "h": 30
+    },
+    {
+     "what": "book-card-reading-draft-only",
+     "fixed": false,
+     "w": 344,
+     "h": 28
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "screen-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "feed-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    667,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "2부 도입의 긴 독백은 한 번에 읽지 말고 ",
+     "fixed": false,
+     "w": 328,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "win-shown-list-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    667,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 328,
+     "h": 48
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "body-hidden-then-shown-N": {
+   "toast": "delete-done-toast",
+   "box": [
+    8,
+    672,
+    344,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-ebook",
+     "fixed": false,
+     "w": 344,
+     "h": 3
+    },
+    {
+     "what": "오래된 별의 노래노유진은하시선 2018.09",
+     "fixed": false,
+     "w": 344,
+     "h": 41
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-hidden-A-action": {
+   "action": "눌림",
+   "keep": null,
+   "pass": true
+  },
+  "feed-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win-shown-list-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "return-dialog-A": {
+   "toast": "wish-undo-toast",
+   "box": [
+    8,
+    654,
+    344,
+    58
+   ],
+   "overlapDialog": false,
+   "dialogPress": "눌림",
+   "pass": true
+  },
+  "screen-write-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    667,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-input",
+     "fixed": false,
+     "w": 328,
+     "h": 22
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quick-saved-body-A": {
+   "toast": "quote-quick-saved-toast",
+   "box": [
+    8,
+    668,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-reading-no-memo",
+     "fixed": false,
+     "w": 344,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-shown-then-hidden-N": {
+   "toast": "delete-done-toast",
+   "box": [
+    8,
+    748,
+    344,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-reading-draft-only",
+     "fixed": false,
+     "w": 344,
+     "h": 16
+    },
+    {
+     "what": "book-card-memos-draft",
+     "fixed": false,
+     "w": 344,
+     "h": 28
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "feed-window-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    664,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-row",
+     "fixed": false,
+     "w": 328,
+     "h": 38
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quote-window-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    648,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "win-shown-done-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    664,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-row",
+     "fixed": false,
+     "w": 328,
+     "h": 44
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "quote-window-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win-shown-confirm-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    664,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": true,
+   "pass": true,
+   "overlapDialog": false,
+   "cancel": "눌림",
+   "winAfter": 1
+  },
+  "feed-closed-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    667,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "2부 도입의 긴 독백은 한 번에 읽지 말고 ",
+     "fixed": false,
+     "w": 328,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "body-shown-T": {
+   "toast": "return-toast",
+   "box": [
+    8,
+    649,
+    344,
+    67
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "history-body-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    668,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "마흔 가지 방법 중 첫 번째는 아침에 십 분",
+     "fixed": false,
+     "w": 328,
+     "h": 22
+    },
+    {
+     "what": "숨을 고르는 시간을 일정에 넣으라는 말이 오",
+     "fixed": false,
+     "w": 328,
+     "h": 26
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quick-list-A": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    8,
+    667,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "win-shown-done-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "body-hidden-T": {
+   "toast": "return-toast",
+   "box": [
+    8,
+    725,
+    344,
+    67
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "은하수 아래에서엄채아나루 2022.08대여중",
+     "fixed": false,
+     "w": 344,
+     "h": 39
+    },
+    {
+     "what": "고요를 걷는 사람구해인여백 2023.09대여",
+     "fixed": false,
+     "w": 344,
+     "h": 28
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "body-shown-T-action": {
+   "action": "눌림",
+   "keep": null,
+   "pass": true
+  },
+  "quick-list-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "quick-window-A": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    8,
+    664,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "format-paper",
+     "fixed": false,
+     "w": 160,
+     "h": 40
+    },
+    {
+     "what": "format-ebook",
+     "fixed": false,
+     "w": 160,
+     "h": 40
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "month-sheet-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    184,
+    344,
+    48
+   ],
+   "sheetTop": 240,
+   "gap": 8,
+   "pass": true
+  },
+  "win-shown-closed-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    744,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-memos-draft",
+     "fixed": false,
+     "w": 344,
+     "h": 6
+    },
+    {
+     "what": "book-card-quotes",
+     "fixed": false,
+     "w": 344,
+     "h": 42
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "quick-window-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "month-sheet-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win-shown-reopened-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    664,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-row",
+     "fixed": false,
+     "w": 328,
+     "h": 38
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "win-shown-list-N": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    8,
+    671,
+    344,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 328,
+     "h": 44
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "win-shown-done-N": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    8,
+    668,
+    344,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "이 책 정보 · 예스24",
+     "fixed": false,
+     "w": 115,
+     "h": 18
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "win-hidden-list-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    667,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": true,
+   "pass": true
+  },
+  "win-hidden-list-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win-hidden-done-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    664,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "이 책 정보 · 예스24",
+     "fixed": false,
+     "w": 115,
+     "h": 18
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "win-hidden-confirm-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    664,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": true,
+   "pass": true,
+   "overlapDialog": false,
+   "cancel": "눌림",
+   "winAfter": 1
+  },
+  "win-hidden-done-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "win-hidden-closed-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    744,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-memos-draft",
+     "fixed": false,
+     "w": 344,
+     "h": 6
+    },
+    {
+     "what": "book-card-quotes",
+     "fixed": false,
+     "w": 344,
+     "h": 42
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "win-hidden-reopened-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    8,
+    664,
+    344,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-row",
+     "fixed": false,
+     "w": 328,
+     "h": 38
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "win-hidden-list-N": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    8,
+    671,
+    344,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "걷는 속도로 읽으니 문장이 달라 보인다3장·",
+     "fixed": false,
+     "w": 328,
+     "h": 21
+    },
+    {
+     "what": "작가의 말을 먼저 읽을 걸 그랬다프롤로그·2",
+     "fixed": false,
+     "w": 328,
+     "h": 11
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  },
+  "win-hidden-done-N": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    8,
+    668,
+    344,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "이 책 정보 · 예스24",
+     "fixed": false,
+     "w": 115,
+     "h": 18
+    }
+   ],
+   "navHidden": true,
+   "pass": true
+  }
+ },
+ "errors": []
+}

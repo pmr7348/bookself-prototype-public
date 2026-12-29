@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "record-names",
+  "phase": "after",
+  "screen": "memo-edit",
+  "state": "quote-empty",
+  "overlay": null,
+  "url": "/memo-edit?state=quote-empty",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:af9d8263104eaf3821d260700003b031d669f259afe3bc38f9854dc1201ad393",
+  "measuredAt": "2026-12-27T06:00:44.847Z",
+  "screenshot": "design/04-build/evidence/record-names--memo-edit--quote-empty@tablet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-kind-segment]",
+      "index": 0,
+      "tag": "div.seed-segmented-control__root.memo-edit__kind",
+      "text": "내 메모 책 속 문장",
+      "disabled": false,
+      "rect": {
+        "x": 89,
+        "y": 72,
+        "width": 590,
+        "height": 56
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "label.seed-segmented-control__item",
+      "backgroundColor": "rgba(0, 0, 0, 0.047)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.memo-flow"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 95,
+            "y": 100
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 85,
+            "y": 100
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.09,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": "[data-testid=memo-kind-segment] .seed-segmented-control__item",
+      "index": 0,
+      "tag": "label.seed-segmented-control__item",
+      "text": "내 메모",
+      "disabled": false,
+      "rect": {
+        "x": 93,
+        "y": 76,
+        "width": 291,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "label.seed-segmented-control__item",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "from": "div.seed-segmented-control__root.memo-edit__kind"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 99,
+            "y": 100
+          },
+          "rgb": "rgb(243, 243, 243)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 89,
+            "y": 100
+          },
+          "rgb": "rgb(244, 244, 244)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.09,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": "[data-testid=memo-kind-segment] .seed-segmented-control__item",
+      "index": 1,
+      "tag": "label.seed-segmented-control__item",
+      "text": "책 속 문장",
+      "disabled": false,
+      "rect": {
+        "x": 384,
+        "y": 76,
+        "width": 291,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "label.seed-segmented-control__item",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "from": "div.seed-segmented-control__root.memo-edit__kind"
+      },
+      "surface": "rgb(243, 243, 243)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 390,
+            "y": 100
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 380,
+            "y": 100
+          },
+          "rgb": "rgb(243, 243, 243)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.38,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    }
+  ]
+}

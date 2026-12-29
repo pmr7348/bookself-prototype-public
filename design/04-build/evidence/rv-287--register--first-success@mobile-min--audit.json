@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-287",
+  "phase": "audit",
+  "screen": "register",
+  "state": "first-success",
+  "overlay": null,
+  "url": "/register?state=first-success",
+  "viewport": {
+    "name": "mobile-min",
+    "width": 360,
+    "height": 800,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:2f13885aa36b5c8970bcbd49f683d68f8f4784af85280f23a7f7b1f008b74cf6",
+  "measuredAt": "2026-12-27T12:09:02.394Z",
+  "screenshot": "design/04-build/evidence/rv-287--register--first-success@mobile-min--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=first-success-stage]",
+      "index": 0,
+      "tag": "div.success-stage",
+      "text": "서재의 첫 책이 생겼어요! 이어서 다음 책도 스캔해 보세요 계속 등록 목",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 800
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#success-stage-title.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.shell.shell--bare"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 400
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 364,
+            "y": 400
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

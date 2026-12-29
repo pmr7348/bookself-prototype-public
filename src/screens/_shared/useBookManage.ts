@@ -280,6 +280,15 @@ export function useBookManage({ onEvent, immediate = false, goto, onViewQueue }:
     event.current({ type: "patched", book: next });
   }, []);
 
+  /** 같은 화면의 다른 창에서 확정한 값을 받아 둔다 — 이 창이 옛 값으로 덮어 저장하지 않게 (메모 단계 · 창 열림은 그대로) */
+  const sync = useCallback((next: Book) => {
+    if (saved.current.has(next.id)) saved.current.set(next.id, next);
+    if (base.current?.id !== next.id) return;
+    base.current = next;
+    stash.current = next.ownership ? { ...stash.current, [next.ownership]: valuesOf(next) } : {};
+    setBook((cur) => (cur && cur.id === next.id ? next : cur));
+  }, []);
+
   /** 시트를 닫는다 — 닫기 = 확정 (완료 · X · 바깥 · 끌기 · 뒤로 · 다른 화면으로 이동이 모두 같다). 확정이 끝나면 풀린다 */
   const close = useCallback((): Promise<void> => {
     if (recordRef.current) return finishRef.current("close");
@@ -587,7 +596,7 @@ export function useBookManage({ onEvent, immediate = false, goto, onViewQueue }:
     [later, toast, failed, immediate, reset, showReturnToast],
   );
 
-  return { book, memoStage, openMemo, closeMemo, restoreMemo, viewMemo, memoChanged, record, setRecordDraft, finishRecord, commitOneLiner, open, close, reset, lock, patch, setOwnership, register, remove, returnBook, undoTo };
+  return { book, memoStage, openMemo, closeMemo, restoreMemo, viewMemo, memoChanged, record, setRecordDraft, finishRecord, commitOneLiner, open, close, reset, sync, lock, patch, setOwnership, register, remove, returnBook, undoTo };
 }
 
 export type BookManageCtl = ReturnType<typeof useBookManage>;

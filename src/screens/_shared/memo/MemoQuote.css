@@ -1,4 +1,4 @@
-/* 문장 입력 — 메모 · 문장 구분 · 문장 칸 · 사진 단추 · 내 생각 · 빠른 담기 책 줄 (design-rules 0-14c) */
+/* 문장 입력 — 「내 메모 · 책 속 문장」 구분 · 문장 칸 · 사진 단추 · 내 생각 · 빠른 담기 책 줄 (design-rules 0-14c) */
 .memo-edit__kind.seed-segmented-control__root { display: flex; width: 100%; height: auto; margin-bottom: var(--seed-dimension-x4); }
 .memo-edit__kind .seed-segmented-control__item { flex: 1; min-height: var(--seed-dimension-x12); font-size: var(--seed-font-size-t4); font-weight: var(--seed-font-weight-medium); }
 .memo-edit__kind .seed-segmented-control__item:is(:checked, [data-checked]) { color: var(--seed-color-fg-neutral); font-weight: var(--seed-font-weight-bold); }
@@ -53,7 +53,8 @@
 /* 빠른 담기 — 모바일은 전체 화면(feed 변형) · 768~ 가운데 창 (design-rules 0-14c) */
 .quick-dim { display: none; }
 @media (min-width: 768px) {
-  .quick-dim { display: block; position: fixed; inset: 0; z-index: 10; /* z: screen-overlay — design-rules 0-10k */ background: var(--seed-color-bg-overlay); animation: fade var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+  .quick-dim { display: block; position: fixed; inset: 0; z-index: 1; /* z: screen-page — design-rules 0-10k */ background: var(--seed-color-bg-overlay); animation: fade var(--seed-duration-d5) var(--seed-timing-function-enter) both; }
+  .shell .quick-dim { z-index: 10; /* z: screen-overlay — design-rules 0-10k */ }
   .memo-flow[data-variant][data-quick][data-stage] { inset: auto; top: 50%; left: 50%; width: calc(var(--seed-dimension-x16) * 8.75); height: min(calc(100dvh - var(--seed-dimension-x12)), calc(var(--seed-dimension-x16) * 12)); translate: -50% -50%; border-radius: var(--seed-radius-r5); box-shadow: var(--seed-shadow-s3); animation: quick-win-in var(--seed-duration-d6) var(--seed-timing-function-enter) both; }
   .memo-flow[data-variant][data-quick][data-stage][data-kb] { max-height: 100%; }
 }

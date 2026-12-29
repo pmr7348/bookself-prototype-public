@@ -35,6 +35,8 @@ import type { FlowRestore } from "../../lib/photoReturn";
 import { PanelIdleBody, PanelIdleSkeleton } from "../_shared/PanelSlots";
 import { useBookManage, type ManageEvent } from "../_shared/useBookManage";
 import { useMemoSearch } from "./useMemoSearch";
+import { pickMemoFocus, type MemoOpener } from "./memoFocus";
+import { focusWhenClear } from "../../lib/focusReturn";
 import { cssPx, scrollByApp, showNav, startNavHidden } from "../../lib/navScroll";
 import "./history.css";
 
@@ -127,7 +129,8 @@ export function MemoFeedView({ head, swapOut }: Props) {
   /** 모의 시나리오가 알려 준 시작 모습 — 스크롤 위치는 목록이 그려진 뒤 한 번 맞춘다 */
   const startScroll = useRef<"month2" | "expanded-group" | undefined>(undefined);
   const startJump = useRef<string | undefined>(undefined);
-  const opener = useRef<{ kind: "row" | "head"; key: string } | null>(null);
+  const opener = useRef<MemoOpener | null>(null);
+  const openedRef = useRef<Opened | null>(null);
 
   // ── 메모 찾기 ──
   const [searchPhase, setSearchPhase] = useState<SearchPhase>("closed");
@@ -247,6 +250,13 @@ export function MemoFeedView({ head, swapOut }: Props) {
 
   const onEvent = useCallback(
     (e: ManageEvent) => {
+      // 열려 있던 목록의 책이 지워지거나 「사고 싶은 책」이 되면 그 줄이 모두 빠진다 — 창이 닫힌 뒤 다음 책의 묶음 머리로 (design-rules 0-20d)
+      const goneBook = e.type === "removed" ? e.id : e.type === "patched" && e.book.ownership === "wish" ? e.book.id : null;
+      const o = opener.current;
+      if (goneBook && o && openedRef.current?.item.book.id === goneBook) {
+        openedRef.current = null;
+        focusWhenClear(() => pickMemoFocus(o, true));
+      }
       if (e.type === "patched") {
         // 사고 싶은 책으로 바뀌면 그 책의 메모는 숨겨 보관돼 모아 보기에서 빠진다
         if (e.book.ownership === "wish") {
@@ -390,8 +400,16 @@ export function MemoFeedView({ head, swapOut }: Props) {
 
   // 여러 날 묶음 중 첫 번째(맨 위 묶음이 아닌 것) — 측정이 읽는 표지 (screens.json history.purpose (a1))
   const multidayKey = useMemo(() => flat.slice(1).find((g) => g.multiday)?.key, [flat]);
+  /** 「연 자리」와 그때의 묶음 · 줄 차례 — 닫은 뒤 그 줄이 없으면 다음 줄 · 머리를 고른다 */
+  const openerOf = (kind: "row" | "head", key: string, groupKey: string, fromSearch: boolean): MemoOpener => ({
+    kind,
+    key,
+    groupKey,
+    scope: fromSearch ? "search" : "feed",
+    groups: (fromSearch ? sFlat : flat).map((g) => ({ key: g.key, bookId: g.rows[0].book.id, rows: g.rows.map((r) => r.id) })),
+  });
   const openRow = (item: FeedMemo, group: FeedGroup, fromSearch = false) => {
-    opener.current = { kind: "row", key: item.id };
+    opener.current = openerOf("row", item.id, group.key, fromSearch);
     clearSwap();
     if (fromSearch) {
       // 결과를 눌렀다 — 최근 검색어에 올리고(결과 1개 이상일 때만) 세고, 키보드는 내려간다
@@ -406,7 +424,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
   };
   /** 묶음 머리 — 그 책의 메모 목록이 맨 위에서 강조 없이 열린다 */
   const openHead = (group: FeedGroup, fromSearch = false) => {
-    opener.current = { kind: "head", key: group.key };
+    opener.current = openerOf("head", group.key, group.key, fromSearch);
     clearSwap();
     if (fromSearch) {
       search.saveCurrent();
@@ -427,9 +445,9 @@ export function MemoFeedView({ head, swapOut }: Props) {
     setManageShown(false);
     manage.reset();
     const o = opener.current;
-    if (o && !panelMode)
-      window.setTimeout(() => document.querySelector<HTMLElement>(o.kind === "row" ? `[data-memo-id="${o.key}"]` : `[data-group-head="${o.key}"]`)?.focus({ preventScroll: true }), 0);
+    if (o) focusWhenClear(() => pickMemoFocus(o, false));
   };
+  openedRef.current = opened;
   // 받은 목록이 그려지면 열려 있던 메모 목록을 다시 연다
   useEffect(() => {
     const r = histRestore.current;
@@ -446,6 +464,18 @@ export function MemoFeedView({ head, swapOut }: Props) {
   useEffect(() => {
     if (opened) flowRestore.current = undefined;
   }, [opened]);
+  /** 열린 기록 목록이 알려 주는 그 책의 기록 수 — 책 제목 줄로 여는 책 관리가 같은 수를 보인다 */
+  const onListCount = useCallback(
+    (bookId: string, n: number) => {
+      const set = <T extends FeedMemo>(x: T): T => (x.book.id === bookId && x.book.memoCount !== n ? { ...x, book: { ...x.book, memoCount: n } } : x);
+      setItems((l) => l.map(set));
+      search.mutate((l) => l.map(set));
+      setOpened((o) => (o && o.item.book.id === bookId && o.item.book.memoCount !== n ? { ...o, item: set(o.item) } : o));
+      // 열려 있는 책 관리 창 · 패널 · 확인 창에도 같은 수 (0-20e)
+      manage.memoChanged(bookId, n);
+    },
+    [search.mutate, manage.memoChanged],
+  );
   const openManage = () => {
     if (!opened) return;
     manage.open(opened.item.book);
@@ -1227,6 +1257,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
               onExit={closeOpened}
               onOpenManage={openManage}
               onChange={onChange}
+              onCount={(n) => onListCount(opened.item.book.id, n)}
             />
           </div>
           {manageShown && manage.book && (
@@ -1318,6 +1349,7 @@ export function MemoFeedView({ head, swapOut }: Props) {
             onExit={closeOpened}
             onOpenManage={openManage}
             onChange={onChange}
+            onCount={(n) => onListCount(opened.item.book.id, n)}
           />,
           document.body,
         )}

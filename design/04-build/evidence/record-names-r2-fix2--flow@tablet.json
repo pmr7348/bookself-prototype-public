@@ -1,0 +1,458 @@
+{
+ "viewport": "tablet",
+ "at": "2026-12-27T12:36:04.752Z",
+ "paths": {
+  "memos": {
+   "before": {
+    "list": true,
+    "listScroll": 150,
+    "expanded": 1,
+    "highlight": 0,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "memo-expand"
+   },
+   "back-row": {
+    "titleTap": "눌림",
+    "manage": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "close": "눌림",
+    "after": {
+     "list": true,
+     "listScroll": 150,
+     "expanded": 1,
+     "highlight": 0,
+     "feedScroll": 0,
+     "appInert": false,
+     "focus": "memo-bar__title"
+    },
+    "sheetGone": true,
+    "same": {
+     "list": true,
+     "scrollDiff": 0,
+     "expanded": true,
+     "highlight": true,
+     "focus": "memo-bar__title"
+    }
+   },
+   "browser-back": {
+    "titleTap": "눌림",
+    "manage": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "close": "뒤로",
+    "after": {
+     "list": true,
+     "listScroll": 150,
+     "expanded": 1,
+     "highlight": 0,
+     "feedScroll": 0,
+     "appInert": false,
+     "focus": "memo-bar__title"
+    },
+    "sheetGone": true,
+    "same": {
+     "list": true,
+     "scrollDiff": 0,
+     "expanded": true,
+     "highlight": true,
+     "focus": "memo-bar__title"
+    }
+   },
+   "backToFeed": "눌림",
+   "feed": {
+    "list": false,
+    "listScroll": null,
+    "expanded": null,
+    "highlight": null,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "BODY"
+   },
+   "feedScrollDiff": 0
+  },
+  "memos-long": {
+   "before": {
+    "list": true,
+    "listScroll": 150,
+    "expanded": 2,
+    "highlight": 0,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "memo-expand"
+   },
+   "back-row": {
+    "titleTap": "눌림",
+    "manage": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "close": "눌림",
+    "after": {
+     "list": true,
+     "listScroll": 150,
+     "expanded": 2,
+     "highlight": 0,
+     "feedScroll": 0,
+     "appInert": false,
+     "focus": "memo-bar__title"
+    },
+    "sheetGone": true,
+    "same": {
+     "list": true,
+     "scrollDiff": 0,
+     "expanded": true,
+     "highlight": true,
+     "focus": "memo-bar__title"
+    }
+   },
+   "browser-back": {
+    "titleTap": "눌림",
+    "manage": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "close": "뒤로",
+    "after": {
+     "list": true,
+     "listScroll": 150,
+     "expanded": 2,
+     "highlight": 0,
+     "feedScroll": 0,
+     "appInert": false,
+     "focus": "memo-bar__title"
+    },
+    "sheetGone": true,
+    "same": {
+     "list": true,
+     "scrollDiff": 0,
+     "expanded": true,
+     "highlight": true,
+     "focus": "memo-bar__title"
+    }
+   },
+   "backToFeed": "눌림",
+   "feed": {
+    "list": false,
+    "listScroll": null,
+    "expanded": null,
+    "highlight": null,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "BODY"
+   },
+   "feedScrollDiff": 0
+  },
+  "search": {
+   "before": {
+    "list": true,
+    "listScroll": 150,
+    "expanded": 1,
+    "highlight": 0,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "memo-expand"
+   },
+   "back-row": {
+    "titleTap": "눌림",
+    "manage": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "close": "눌림",
+    "after": {
+     "list": true,
+     "listScroll": 150,
+     "expanded": 1,
+     "highlight": 0,
+     "feedScroll": 0,
+     "appInert": false,
+     "focus": "memo-bar__title"
+    },
+    "sheetGone": true,
+    "same": {
+     "list": true,
+     "scrollDiff": 0,
+     "expanded": true,
+     "highlight": true,
+     "focus": "memo-bar__title"
+    }
+   },
+   "browser-back": {
+    "titleTap": "눌림",
+    "manage": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "close": "뒤로",
+    "after": {
+     "list": true,
+     "listScroll": 150,
+     "expanded": 1,
+     "highlight": 0,
+     "feedScroll": 0,
+     "appInert": false,
+     "focus": "memo-bar__title"
+    },
+    "sheetGone": true,
+    "same": {
+     "list": true,
+     "scrollDiff": 0,
+     "expanded": true,
+     "highlight": true,
+     "focus": "memo-bar__title"
+    }
+   },
+   "backToFeed": "눌림",
+   "feed": {
+    "list": false,
+    "listScroll": null,
+    "expanded": null,
+    "highlight": null,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "BODY"
+   },
+   "feedScrollDiff": 0
+  }
+ },
+ "extra": {
+  "sortTap": "눌림",
+  "sortItems": 2,
+  "sortItemTap": "눌림",
+  "sortAfter": "위치 순",
+  "deleteTap": "눌림",
+  "confirm": {
+   "found": true,
+   "onTop": true,
+   "inertAncestor": false
+  },
+  "cancelTap": "눌림",
+  "dialogGone": true,
+  "confirmDeleteTap": "눌림",
+  "afterDelete": {
+   "list": false,
+   "listScroll": null,
+   "expanded": null,
+   "highlight": null,
+   "feedScroll": 0,
+   "appInert": false,
+   "focus": "BODY",
+   "sheet": 0,
+   "cards": 1
+  },
+  "status-change": {
+   "chips": [
+    "status-own:true",
+    "status-borrowed:false",
+    "status-wish:false",
+    "status-before:false",
+    "status-reading:true",
+    "status-done:false",
+    "status-read-not-owned:false"
+   ],
+   "chipTap": "눌림",
+   "close": "눌림",
+   "after": {
+    "list": true,
+    "listScroll": 1567,
+    "expanded": 0,
+    "highlight": 0,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "memo-bar__title"
+   }
+  },
+  "to-wish": {
+   "chips": [
+    "status-own:true",
+    "status-borrowed:false",
+    "status-wish:false",
+    "status-before:false",
+    "status-reading:true",
+    "status-done:false",
+    "status-read-not-owned:false"
+   ],
+   "chipTap": "눌림",
+   "close": "안 눌림: locator.click: Timeout 2500ms exceeded. Call log: \u001b[2m  - waiting for locator('[data-testid=\"book-manage-back-to-memo-list\"]:visible').first()\u001b[22m",
+   "after": {
+    "list": false,
+    "listScroll": null,
+    "expanded": null,
+    "highlight": null,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "BODY"
+   },
+   "toast": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "toastActionTap": "눌림",
+   "afterUndo": {
+    "list": false,
+    "listScroll": null,
+    "expanded": null,
+    "highlight": null,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "BODY"
+   }
+  },
+  "quote": {
+   "open1": "눌림",
+   "window": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "closeTap": "눌림",
+   "afterClose": {
+    "list": true,
+    "listScroll": 0,
+    "expanded": 0,
+    "highlight": 0,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "quote-photo-button"
+   },
+   "afterCloseInput": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "open2": "눌림",
+   "pick": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "lineTap": "눌림",
+   "doneTap": "눌림",
+   "afterPick": {
+    "list": true,
+    "listScroll": 0,
+    "expanded": 0,
+    "highlight": 0,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "quote-input"
+   },
+   "inputValue": "비는 새벽에 그쳤고 길은 아직 젖어 있었다.",
+   "saveTap": "눌림",
+   "afterSave": {
+    "list": true,
+    "listScroll": 1273,
+    "expanded": 0,
+    "highlight": 1,
+    "feedScroll": 0,
+    "appInert": false,
+    "focus": "memo-write-button"
+   },
+   "savedToast": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   }
+  },
+  "monthSheet": {
+   "open": "눌림",
+   "sheet": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "rowTap": "눌림",
+   "after": {
+    "list": false,
+    "listScroll": null,
+    "expanded": null,
+    "highlight": null,
+    "feedScroll": 516,
+    "appInert": false,
+    "focus": "memo-month-open"
+   }
+  },
+  "route-quote-quick-manual": {
+   "quick": {
+    "z": "1",
+    "inShell": false,
+    "parent": "root"
+   },
+   "dim": {
+    "z": "1",
+    "display": "block"
+   },
+   "quickProbe": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "changeTap": "눌림",
+   "sheet": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "optionTap": "눌림",
+   "photoTap": "눌림",
+   "window": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "windowClose": "눌림",
+   "afterClose": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   }
+  },
+  "route-quote-quick-from-photo": {
+   "quick": {
+    "z": "1",
+    "inShell": false,
+    "parent": "root"
+   },
+   "dim": {
+    "z": "1",
+    "display": "block"
+   },
+   "quickProbe": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "changeTap": "눌림",
+   "sheet": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "optionTap": "눌림",
+   "photoTap": "눌림",
+   "window": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "windowClose": "눌림",
+   "afterClose": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   }
+  }
+ },
+ "errors": []
+}

@@ -15,6 +15,7 @@ import { NO_ALT } from "../../lib/decorative";
 import { fallbackWhenNoCamera } from "../../lib/dataSource";
 import { GlyphClose } from "../../lib/glyphs";
 import { motionOff, tokenMs, useFlip } from "../../lib/hooks";
+import { learnHistory, recordFirstStep, stopFirstSteps } from "../../lib/firstStep";
 import { ownershipLabel } from "../../lib/labels";
 import { navigate, useOverlayBack } from "../../lib/router";
 import { stagger } from "../../lib/stagger";
@@ -94,6 +95,13 @@ export default function RegisterScreen() {
   const undoBusyRef = useRef(false);
   const addedRef = useRef<string[]>([]);
   const toast = useToast();
+  // 측정(첫 등록 단계): 이 화면이 열릴 때 등록 이력 여부를 알아 둔다 · 마지막 입력 길(스캔 · 직접 입력)
+  const viaRef = useRef<"scan" | "isbn-manual">("scan");
+  useEffect(() => learnHistory(), []);
+  // 측정: 카메라를 못 써서 ISBN 직접 입력이 바로 열린 화면(permission-denied)
+  useEffect(() => {
+    if (camera === "denied") recordFirstStep("isbn_manual_open", "register", undefined, { oncePerSession: true });
+  }, [camera]);
   const queueRef = useRef<Book[]>([]);
   queueRef.current = queue;
   // 대기에서 빼는 중인 항목(오른쪽으로 밀리며 나간다) · 일괄 등록 전 모습(되돌리면 같은 선택 · 순서로 돌아온다)
@@ -113,7 +121,11 @@ export default function RegisterScreen() {
     (e: ManageEvent) => {
       if (e.type === "registered") {
         setQueue((q) => q.filter((b) => b.id !== e.book.id));
-        if (e.first) setPhase("first-success");
+        if (e.first) {
+          setPhase("first-success");
+          recordFirstStep("first_register_done", "register", viaRef.current);
+          stopFirstSteps();
+        }
       }
       // 이미 서재에 있는 책 창의 값이 바뀌면 안내 화면의 카드도 같은 값으로 — 옛 값으로 다시 열어 덮어쓰지 않게 (Q-02)
       if (e.type === "patched" || e.type === "restored") setLookup((l) => (l.status === "already" && l.book.id === e.book.id ? { status: "already", book: e.book } : l));
@@ -320,6 +332,11 @@ export default function RegisterScreen() {
         setBulkFailed(false);
         setQueue((q) => q.filter((b) => !ids.includes(b.id)));
         setPhase("bulk-done");
+        // 측정: 일괄 등록으로 첫 등록 — 1권 이상 들어갔을 때만(등록 이력이 없는 동안만 기록됨)
+        if (res.count > 0) {
+          recordFirstStep("first_register_done", "register", "bulk");
+          stopFirstSteps();
+        }
       } catch {
         // 선택 · 상태는 그대로 두고 안내와 다시 시도를 보인다 (Q-13)
         setBulkFailed(true);
@@ -513,12 +530,19 @@ export default function RegisterScreen() {
   // ── 스캔 · ISBN 직접 입력 · 조회 결과 ─────────────────
   const denied = camera === "denied";
   const looking = lookup.status === "loading";
-  const submit = (isbn: string) => startLookup(isbn);
+  const submit = (isbn: string) => {
+    viaRef.current = "isbn-manual";
+    startLookup(isbn);
+  };
 
   // 카메라가 보이는 상태(default · loading) = 바가 미리보기 위에 얹힌다 (design-rules 0-4d)
   const cameraOn = lookup.status !== "not-found" && lookup.status !== "error" && lookup.status !== "already" && !denied;
   const scanner = (
-    <BarcodeScanner hint={t("screens.register.default.scanner-guide")} detected={looking} resumeKey={rescan} onDetect={startLookup} onDenied={() => {
+    <BarcodeScanner hint={t("screens.register.default.scanner-guide")} detected={looking} resumeKey={rescan} onGranted={() => recordFirstStep("camera_permission_result", "register", "granted", { oncePerSession: true })} onDetect={(isbn) => {
+        viaRef.current = "scan";
+        startLookup(isbn);
+      }} onDenied={() => {
+        recordFirstStep("camera_permission_result", "register", "denied", { oncePerSession: true });
         setCameraCause("denied");
         setCamera("denied");
       }}
@@ -640,7 +664,10 @@ export default function RegisterScreen() {
         ) : isbnOpen ? (
           <IsbnForm autoFocus label={t("screens.register.default.isbn-label")} placeholder={t("screens.register.default.isbn-placeholder")} hint={t("screens.register.default.isbn-hint")} submitLabel={t("screens.register.default.isbn-submit")} onSubmit={submit} testIds={{ input: "isbn-input", submit: "isbn-submit" }} />
         ) : (
-          <ActionButton variant="neutralWeak" size="large" className="reg__direct" onClick={() => setIsbnOpen(true)} data-testid="isbn-entry-button">
+          <ActionButton variant="neutralWeak" size="large" className="reg__direct" onClick={() => {
+            recordFirstStep("isbn_manual_open", "register", undefined, { oncePerSession: true });
+            setIsbnOpen(true);
+          }} data-testid="isbn-entry-button">
             {t("screens.register.default.isbn-direct-button")}
           </ActionButton>
         )}

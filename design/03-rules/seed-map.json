@@ -5803,6 +5803,43 @@
           ]
         },
         {
+          "element": "first-scan-title-hint",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t3Regular",
+            "color": "fg.neutralMuted",
+            "note": "start-first-scan 아래 · 한 줄 · 보조 행동의 이유 · 선택 전 추천 A 기준 (design-rules 0-17b)"
+          },
+          "tokens": [
+            "--seed-font-size-t3",
+            "--seed-font-weight-regular",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x6"
+          ]
+        },
+        {
+          "element": "start-title-register",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "ghost",
+            "size": "medium",
+            "suffixIcon": "Icon(GlyphChevronRight)",
+            "note": "누르면 search · 입력 칸 커서 진입 · 밑줄 1px · 눌림 영역 44 이상 (design-rules 0-17b)"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral",
+            "--seed-dimension-x1",
+            "--seed-dimension-x10",
+            "--seed-color-stroke-focus-ring",
+            "--seed-duration-d5",
+            "--seed-duration-d6",
+            "--seed-timing-function-enter",
+            "--seed-duration-d2"
+          ]
+        },
+        {
           "element": "sticky-head",
           "kind": "custom",
           "component": "StickyHead",
@@ -19962,6 +19999,111 @@
             "aria": "common.one-liner.search-line-aria"
           }
         }
+      ],
+      "default-first": [
+        {
+          "element": "main-topbar",
+          "kind": "custom",
+          "component": "MainTopBar",
+          "props": {
+            "variant": "default",
+            "position": "static (스크롤로 사라짐 · 0-4c)",
+            "title": "screen-title",
+            "right": "비움"
+          },
+          "tokens": [
+            "--seed-dimension-x14",
+            "--seed-dimension-spacing-x-global-gutter",
+            "--seed-dimension-x6",
+            "--seed-font-size-t8",
+            "--seed-line-height-t8",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral",
+            "--seed-color-bg-layer-default"
+          ]
+        },
+        {
+          "element": "search-field",
+          "kind": "seed",
+          "component": "TextField",
+          "props": {
+            "note": "primary: focus-search-input · books 「제목으로 찾아 등록」에서 오면 커서 진입"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-fill",
+            "--seed-radius-full",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "scan-entry",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "medium",
+            "layout": "iconOnly"
+          },
+          "tokens": [
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "search-start-state",
+          "kind": "custom",
+          "component": "EmptyState",
+          "props": {
+            "note": "search.default 와 같은 틀 — 설명 줄 키만 search-hint-first (design-rules 0-17c)"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x6",
+            "--seed-dimension-x2",
+            "--seed-dimension-x12"
+          ]
+        },
+        {
+          "element": "search-hint-first",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular",
+            "color": "fg.neutralMuted"
+          },
+          "tokens": [
+            "--seed-font-size-t4",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "go-register-isbn",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "app-nav",
+          "kind": "custom",
+          "component": "AppNav",
+          "tokens": [
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-layer-default",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-dimension-x14",
+            "--seed-duration-d4",
+            "--seed-duration-d5",
+            "--seed-timing-function-enter",
+            "--seed-timing-function-exit"
+          ]
+        }
       ]
     },
     "register": {
@@ -24480,7 +24622,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -24621,7 +24763,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -25005,7 +25147,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -25092,7 +25234,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -25476,7 +25618,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -25617,7 +25759,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -26001,7 +26143,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -26142,7 +26284,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -26526,7 +26668,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -26667,7 +26809,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -27624,7 +27766,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -28119,7 +28261,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -31068,7 +31210,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -31209,7 +31351,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -31578,7 +31720,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -31977,7 +32119,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -32391,7 +32533,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -32801,7 +32943,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -33115,7 +33257,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -33256,7 +33398,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -34287,7 +34429,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -34374,7 +34516,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -34687,7 +34829,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -34774,7 +34916,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -35087,7 +35229,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -35174,7 +35316,7 @@
           "kind": "custom",
           "component": "MemoFeedGroup",
           "props": {
-            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 메모 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
+            "note": "묶음 면(bg-neutral-weak · r3 · 테두리 · 그림자 없음) = 한 줄 머리 52(표지 x7 × x10 + 제목 t4 Medium 1줄 + [지난 기록 Badge] + 오른쪽 끝 날짜: 한 날 「월.일」 · 여러 날 범위 「11.25–11.30」 t3 muted nowrap flex none) + 메모 줄들(본문 t5 Regular 3줄 · 위치 메타 t3 muted · 여러 날 묶음만 메타 끝에 날짜 · 두 번째 줄부터 위 1px 선 inset x4) + (5개 이상) 더 보기 줄 · 눌림 = 면 색 weak-pressed(scale 없음) · 선택(태블릿) = bg-transparent-selected 면 + 왼쪽 2px stroke-neutral-contrast 띠(옛 안쪽 둘레선 폐기 · 0-9c) · 범위 머리 제목 min-width x16 × 1.5(96) · 포커스 링 안쪽 · 줄 눌림 ≥ 46 · 머리 52 · 더 보기 줄 44 · 0-8b · 0-9a · 0-9c",
             "testids": [
               "memo-feed-group",
               "memo-feed-group-head",
@@ -35465,7 +35607,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -35665,7 +35807,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -38805,7 +38947,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -38834,7 +38976,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -39177,7 +39319,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -39280,7 +39422,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -39442,7 +39584,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -39616,7 +39758,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -39740,7 +39882,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -39769,7 +39911,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -39959,7 +40101,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -39988,7 +40130,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -40294,7 +40436,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -40323,7 +40465,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -40560,7 +40702,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -40589,7 +40731,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -40842,7 +40984,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -40871,7 +41013,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -41158,7 +41300,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -41187,7 +41329,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -41510,7 +41652,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -41539,7 +41681,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -41784,7 +41926,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -41813,7 +41955,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -42050,7 +42192,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -42079,7 +42221,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -42168,7 +42310,7 @@
           "props": {
             "variant": "neutralOutline",
             "size": "medium",
-            "note": "문장 칩이면 「문장 담기」 · 메모 칩이면 「메모 쓰기」 → 입력의 그 모드로"
+            "note": "「책 속 문장」 칩이면 「문장 담기」 · 「내 메모」 칩이면 「메모 쓰기」 → 입력의 그 모드로"
           },
           "tokens": [
             "--seed-dimension-x13",
@@ -42215,7 +42357,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -42244,7 +42386,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -42333,7 +42475,7 @@
           "props": {
             "variant": "neutralOutline",
             "size": "medium",
-            "note": "문장 칩이면 「문장 담기」 · 메모 칩이면 「메모 쓰기」 → 입력의 그 모드로"
+            "note": "「책 속 문장」 칩이면 「문장 담기」 · 「내 메모」 칩이면 「메모 쓰기」 → 입력의 그 모드로"
           },
           "tokens": [
             "--seed-dimension-x13",
@@ -42380,7 +42522,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -42409,7 +42551,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -42654,7 +42796,7 @@
           "component": "MemoScreenBar",
           "props": {
             "part": "title-row",
-            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 = 책 관리로 바뀜 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
+            "note": "바 가운데 제목(책 제목 t6Bold 한 줄 말줄임) + 오른쪽 「›」(GlyphChevronRight 16 · fg-neutral-subtle)이 한 묶음 button — 눌리면 그 책의 책 관리(모바일 = 책 관리 창이 아래에서 올라옴 · 태블릿 패널 안 목록 = 책 관리로 바뀜 · 화면 전체를 덮는 목록 = 768 이상도 가운데 창 · 책 관리에서 온 목록이면 뒤로와 같은 한 걸음) · 피드 · 책 관리 어디서 왔든 같은 모양 · 1-16 G",
             "pressed": "scale(0.98) + 면 --seed-color-bg-neutral-weak",
             "insetX": "--op-container-inset-x (1-1f · 패널 x5 · 높이 ≤ 820 x4 · 창 · 시트 안 열 래퍼(x16 × 7.5) · 컨테이너 좌우 padding 0)"
           },
@@ -42683,7 +42825,7 @@
           "kind": "custom",
           "component": "RecordKindChipRow",
           "props": {
-            "note": "전체 · 문장 · 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
+            "note": "전체 · 책 속 문장 · 내 메모 3칩 한 줄 · 머리 줄 바로 위 · 선택 필수(한 번 더 눌러도 「전체」로) · 건수 없음 · 기록 1개 이상일 때만 · 0-14e"
           },
           "tokens": [
             "--seed-dimension-x2",
@@ -42998,7 +43140,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -43297,7 +43439,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -43655,7 +43797,7 @@
             "text": "memo-edit.typing.saved-toast"
           },
           "props": {
-            "placement768": "패널 아래 고정 영역 윗변 위 --seed-dimension-x2 · 가로 = 패널 안쪽 폭(--op-container-inset-x 안) · 모바일은 화면 아래 막대 위 그대로 (md2-06 · 1-6 · 1-15 I)"
+            "placement768": "맨 앞 면의 아래 고정 영역 윗변 위 --seed-dimension-x2 · 면 가로 가운데 · 떠 있는 동안 따라감 — 패널이면 패널 안쪽 폭(--op-container-inset-x 안) (0-20a · md2-06 · 1-15 I)"
           }
         },
         {
@@ -43695,7 +43837,7 @@
             "text": "memo-edit.typing.draft-kept-toast"
           },
           "props": {
-            "placement768": "패널 아래 고정 영역 윗변 위 --seed-dimension-x2 · 가로 = 패널 안쪽 폭(--op-container-inset-x 안) · 모바일은 화면 아래 막대 위 그대로 (md2-06 · 1-6 · 1-15 I)"
+            "placement768": "맨 앞 면의 아래 고정 영역 윗변 위 --seed-dimension-x2 · 면 가로 가운데 · 떠 있는 동안 따라감 — 패널이면 패널 안쪽 폭(--op-container-inset-x 안) (0-20a · md2-06 · 1-15 I)"
           }
         }
       ],
@@ -43739,7 +43881,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -44143,7 +44285,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -44603,7 +44745,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -45040,7 +45182,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -45444,7 +45586,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -45841,7 +45983,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -46576,7 +46718,7 @@
             "action": "memo-edit.editing.delete-undo-action"
           },
           "props": {
-            "placement768": "패널 아래 고정 영역 윗변 위 --seed-dimension-x2 · 가로 = 패널 안쪽 폭(--op-container-inset-x 안) · 모바일은 화면 아래 막대 위 그대로 (md2-06 · 1-6 · 1-15 I)"
+            "placement768": "맨 앞 면의 아래 고정 영역 윗변 위 --seed-dimension-x2 · 면 가로 가운데 · 떠 있는 동안 따라감 — 패널이면 패널 안쪽 폭(--op-container-inset-x 안) (0-20a · md2-06 · 1-15 I)"
           }
         },
         {
@@ -46632,7 +46774,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -47046,7 +47188,7 @@
             "textEdit": "memo-edit.draft-loaded.draft-clear-toast-edit"
           },
           "props": {
-            "placement768": "패널 아래 고정 영역 윗변 위 --seed-dimension-x2 · 가로 = 패널 안쪽 폭(--op-container-inset-x 안) · 모바일은 화면 아래 막대 위 그대로 (md2-06 · 1-6 · 1-15 I)"
+            "placement768": "맨 앞 면의 아래 고정 영역 윗변 위 --seed-dimension-x2 · 면 가로 가운데 · 떠 있는 동안 따라감 — 패널이면 패널 안쪽 폭(--op-container-inset-x 안) (0-20a · md2-06 · 1-15 I)"
           }
         },
         {
@@ -47102,7 +47244,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -47504,7 +47646,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -47907,7 +48049,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -48343,7 +48485,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -48779,7 +48921,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -49183,7 +49325,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -49478,7 +49620,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -49792,7 +49934,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -50158,7 +50300,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -50489,7 +50631,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -51106,7 +51248,7 @@
             "action": "memo-edit.editing.delete-undo-action"
           },
           "props": {
-            "placement768": "패널 아래 고정 영역 윗변 위 --seed-dimension-x2 · 가로 = 패널 안쪽 폭(--op-container-inset-x 안) · 모바일은 화면 아래 막대 위 그대로 (md2-06 · 1-6 · 1-15 I)"
+            "placement768": "맨 앞 면의 아래 고정 영역 윗변 위 --seed-dimension-x2 · 면 가로 가운데 · 떠 있는 동안 따라감 — 패널이면 패널 안쪽 폭(--op-container-inset-x 안) (0-20a · md2-06 · 1-15 I)"
           }
         },
         {
@@ -51162,7 +51304,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -51527,7 +51669,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -51839,7 +51981,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -52286,7 +52428,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -52650,7 +52792,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -53063,7 +53205,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -53439,7 +53581,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",
@@ -53873,7 +54015,7 @@
           "kind": "seed",
           "component": "SegmentedControl",
           "props": {
-            "note": "전폭 2칸 · 「메모」 앞 · 「문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
+            "note": "전폭 2칸 · 「내 메모」 앞 · 「책 속 문장」 뒤 · 고른 칸 = 흰 면 + 진한 글(브랜드 초록 아님) · 눌림 영역 48 · 바꿀 때 쓴 글은 지우지 않고 메모 칸 · 문장 칸 따로 보관(PRD 3-2) · design-rules 0-14c"
           },
           "tokens": [
             "--seed-color-bg-neutral-weak",

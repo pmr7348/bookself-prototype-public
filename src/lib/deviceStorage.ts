@@ -1,4 +1,5 @@
 import { draftStore } from "./memoDraft";
+import { forgetHistory } from "./firstStep";
 import { clearSearchMemory } from "./searchMemory";
 import { recentSearches } from "./searchRecent";
 import { hintStore } from "./memoHint";
@@ -17,6 +18,7 @@ export function clearDeviceData() {
     // 저장소를 못 써도 로그아웃 · 탈퇴는 그대로 끝난다
   }
   clearSearchMemory();
+  forgetHistory();
   // 이 계정의 이 기기 메모 최근 검색어도 함께 (screens.json history.purpose (11) ⓔ)
   recentSearches.clearAccount();
   hintStore.clearAll();

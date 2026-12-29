@@ -91,7 +91,7 @@ export function QuoteCaptureFrame({ mode, onShutter, onPickFile, onCameraError, 
           </ActionButton>
           <div className="qframe__area-guide">{guide}</div>
         </div>
-        <ActionButton variant="ghost" size="medium" className="qframe__manual qframe__manual--area" aria-label={text.manualAria} onClick={onManual} data-testid="quote-manual">
+        <ActionButton variant="ghost" size="medium" className="qframe__manual qframe__manual--area" data-toast-anchor="" aria-label={text.manualAria} onClick={onManual} data-testid="quote-manual">
           {text.manual}
         </ActionButton>
       </div>
@@ -105,7 +105,7 @@ export function QuoteCaptureFrame({ mode, onShutter, onPickFile, onCameraError, 
         <div className="qframe__box" aria-hidden="true" />
       </div>
       <div className="qframe__guide">{guide}</div>
-      <div className="qframe__controls">
+      <div className="qframe__controls" data-toast-anchor="">
         <ActionButton variant="ghost" size="medium" className="qframe__side qframe__side--l" aria-label={text.galleryAria} onClick={() => fileRef.current?.click()} data-testid="quote-gallery">
           {text.gallery}
         </ActionButton>

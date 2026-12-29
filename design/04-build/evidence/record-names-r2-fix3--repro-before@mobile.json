@@ -1,0 +1,52 @@
+{
+ "viewport": "mobile",
+ "at": "2026-12-27T15:15:52.895Z",
+ "cases": {
+  "repro": {
+   "entry": "눌림",
+   "line": "눌림",
+   "done": "눌림",
+   "choose": "눌림",
+   "option": "눌림",
+   "save": "눌림",
+   "view": "눌림",
+   "before": {
+    "url": "/books?view=reading",
+    "lists": 1,
+    "title": "바다가 보이는 부엌",
+    "listScroll": 0,
+    "expanded": 0,
+    "cards": 4,
+    "sheet": 0,
+    "focus": "quote-card-highlight",
+    "inertLeft": [
+     "HEAD",
+     "books",
+     "app-nav",
+     "seed-bottom-sheet__positioner seed-bottom-sheet__positioner--headerAlign_left seed-bottom-sheet__positioner--skipAnimation_false manage-win-pos",
+     "seed-content-dialog__positioner seed-content-dialog__positioner--size_medium",
+     "seed-content-dialog__positioner seed-content-dialog__positioner--size_medium"
+    ]
+   },
+   "titleTap": "눌림",
+   "after": {
+    "url": "/books?view=reading",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "BODY",
+    "inertLeft": []
+   },
+   "sheet": {
+    "found": false
+   },
+   "x": {
+    "found": false
+   }
+  }
+ },
+ "errors": []
+}

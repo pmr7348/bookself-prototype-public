@@ -1,0 +1,91 @@
+{
+ "viewport": "mobile",
+ "at": "2026-12-27T17:32:08.283Z",
+ "cases": {
+  "resize": {
+   "before": {
+    "toast": "wish-undo-toast",
+    "box": [
+     8,
+     680,
+     359,
+     48
+    ],
+    "gap": 8,
+    "center": 0,
+    "out": false,
+    "covered": [
+     {
+      "what": "book-card-ebook",
+      "fixed": false,
+      "w": 359,
+      "h": 48
+     }
+    ]
+   },
+   "after": {
+    "toast": "wish-undo-toast",
+    "box": [
+     216,
+     712,
+     440,
+     48
+    ],
+    "gap": 8,
+    "center": 0,
+    "out": false,
+    "covered": [
+     {
+      "what": "book-card-ebook",
+      "fixed": false,
+      "w": 440,
+      "h": 48
+     }
+    ]
+   },
+   "pass": true
+  },
+  "idle": {
+   "rafIn1500ms": 91,
+   "pass": true
+  },
+  "enter": {
+   "tops": [
+    684,
+    684,
+    683,
+    682,
+    682,
+    681,
+    681,
+    681,
+    681,
+    680,
+    680,
+    680
+   ],
+   "pass": true
+  },
+  "motion-no-preference": {
+   "instant": false,
+   "property": "outline-color, translate",
+   "duration": "0.15s, 0.2s",
+   "region": "none",
+   "pass": true
+  },
+  "motion-reduce": {
+   "instant": false,
+   "property": "outline-color",
+   "duration": "0.1s",
+   "region": "none",
+   "pass": true
+  },
+  "confirm-press": {
+   "action": "눌림",
+   "windowAfter": 1,
+   "dialogAfter": 1,
+   "pass": true
+  }
+ },
+ "errors": []
+}

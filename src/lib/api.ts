@@ -4,6 +4,7 @@ import { dataReal, setUnauthorizedHandler } from "./dataReal";
 import { useSupabase } from "./dataSource";
 import { navigate } from "./router";
 import { recentSearches } from "./searchRecent";
+import type { FirstStepEvent } from "./firstStep";
 import { hintStore, HINT_AFTER_MS } from "./memoHint";
 import type { AuthSession, Book, BulkResult, Memo, MemoContext, MemoEventKind, MemoFeedPage, MemoSearchContext, MemoSearchPage, MonthRow, ExternalSearchResponse, FilterId, QuoteOcrResponse, QuoteUsage, HistoryResponse, LibraryResponse, Me, Ownership, RegisterSession, ShelfCounts, TabId } from "./types";
 
@@ -115,6 +116,11 @@ export const api = {
 
   /** 측정 — 설문 입구 누름(종류 survey_entry_tap · 누른 화면). 기다리지 않고 보내며 실패해도 사용자에게 알리지 않는다 (design-rules 0-12a) */
   surveyEntryTap: (screen: "my" | "feedback") => (useSupabase ? dataReal.appEvent("survey_entry_tap", screen) : call<void>("/api/app-events", { method: "POST", ...body({ kind: "survey_entry_tap", screen }) })).catch(() => undefined),
+
+  /** 등록 이력이 있는가(계정 기준 · 지운 뒤에도 남는 이력) — 첫 등록 단계 측정 · 검색 처음 안내가 「이력 없음」을 가르는 하나의 기준 (design-rules 0-17a) */
+  hadHistory: () => (useSupabase ? dataReal.hadHistory() : call<LibraryResponse>("/api/books").then((r) => r.hadHistory)),
+  /** 측정 — 첫 등록 단계(screens.json measurePoints). 종류 · 화면 · 기기 종류 · 짧은 구분값만 — 검색어 · ISBN · 책 정보 · 영상은 보내지 않는다. 호출 쪽(lib/firstStep.ts)이 실패를 삼킨다 */
+  firstStepEvent: (ev: FirstStepEvent) => (useSupabase ? dataReal.firstStepEvent(ev) : call<void>("/api/app-events", { method: "POST", ...body(ev) })),
 
   /** 측정 — 온보딩 장 도착(slide 1~4 · total 4). 로그인 전이라 실제 모드는 서버에 보내지 않는다(기기 안에서만 · 모의는 응답만 받는다) */
   onboardingEvent: (slide: number, total: number) => (useSupabase ? Promise.resolve() : call<void>("/api/onboarding-events", { method: "POST", ...body({ slide, total }) })).catch(() => undefined),

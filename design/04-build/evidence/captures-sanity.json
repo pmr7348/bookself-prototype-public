@@ -1,0 +1,345 @@
+{
+ "codeHash": "sha256:b1d2c814e1c0331d1fbf1cc6aab27ca673d52b43ed59f2550bcabab1bc5992b3",
+ "captures": 1321,
+ "missing": [],
+ "checked": 1321,
+ "comparedWithLoading": 937,
+ "lookalikeStates": [
+  "history.memos-month-loading",
+  "history.memos-loading-more",
+  "history.memos-month-jump-loading"
+ ],
+ "blank": [],
+ "wrongLoading": [],
+ "sameAtOneSizeOnly": [],
+ "expectedLookalikes": [
+  {
+   "name": "history--memos@mobile-min",
+   "state": "history.memos",
+   "ref": "history--memos-month-loading@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos@mobile-min",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--memo-list-from-feed@mobile-min",
+   "state": "history.memos",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos@mobile",
+   "state": "history.memos",
+   "ref": "history--memos-month-loading@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos@mobile",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--memo-list-from-feed@mobile",
+   "state": "history.memos",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--memo-list-from-feed-head@mobile-min",
+   "state": "history.memos",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--memo-list-from-feed-head-deep@mobile-min",
+   "state": "history.memos",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--memo-list-from-feed-head@mobile",
+   "state": "history.memos",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--memo-list-from-feed-head-deep@mobile",
+   "state": "history.memos",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--search-close-field@mobile-min",
+   "state": "history.memos",
+   "ref": "history--memos-month-loading@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--search-close-field@mobile-min",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--search-close-field@mobile",
+   "state": "history.memos",
+   "ref": "history--memos-month-loading@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--search-close-field@mobile",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos@tablet",
+   "state": "history.memos",
+   "ref": "history--memos-month-loading@tablet",
+   "diff": 0
+  },
+  {
+   "name": "history--memos@tablet",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading@tablet",
+   "diff": 0
+  },
+  {
+   "name": "history--memos@tablet-landscape",
+   "state": "history.memos",
+   "ref": "history--memos-month-loading@tablet-landscape",
+   "diff": 0
+  },
+  {
+   "name": "history--memos@tablet-landscape",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading@tablet-landscape",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-more-error--memo-list-from-feed@mobile-min",
+   "state": "history.memos-more-error",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-more-error--memo-list-from-feed@mobile",
+   "state": "history.memos-more-error",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-error@mobile-min",
+   "state": "history.memos-month-error",
+   "ref": "history--memos-month-loading@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-error@mobile-min",
+   "state": "history.memos-month-error",
+   "ref": "history--memos-month-jump-loading@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error@mobile-min",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-loading@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error@mobile-min",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-jump-loading@mobile-min",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-error@mobile",
+   "state": "history.memos-month-error",
+   "ref": "history--memos-month-loading@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-error@mobile",
+   "state": "history.memos-month-error",
+   "ref": "history--memos-month-jump-loading@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error--month-jump-error@mobile-min",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-jump-loading--month-jump-loading@mobile-min",
+   "diff": 0.00124
+  },
+  {
+   "name": "history--memos-month-jump-error@mobile",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-loading@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error@mobile",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-jump-loading@mobile",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error--month-jump-error@mobile",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-jump-loading--month-jump-loading@mobile",
+   "diff": 0.00117
+  },
+  {
+   "name": "history--memos--month-sheet-from-feed@tablet",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading--month-jump-loading@tablet",
+   "diff": 0.00045
+  },
+  {
+   "name": "history--memos--month-sheet-from-feed@tablet-landscape",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading--month-jump-loading@tablet-landscape",
+   "diff": 0.00045
+  },
+  {
+   "name": "history--memo-search-results--memo-list-from-search@mobile-min",
+   "state": "history.memo-search-results",
+   "ref": "history--memos-loading-more--memo-list-from-feed@mobile-min",
+   "diff": 0.00871
+  },
+  {
+   "name": "history--memos--search-close-field@tablet",
+   "state": "history.memos",
+   "ref": "history--memos-month-loading@tablet",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--search-close-field@tablet",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading@tablet",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--search-close-field@tablet-landscape",
+   "state": "history.memos",
+   "ref": "history--memos-month-loading@tablet-landscape",
+   "diff": 0
+  },
+  {
+   "name": "history--memos--search-close-field@tablet-landscape",
+   "state": "history.memos",
+   "ref": "history--memos-month-jump-loading@tablet-landscape",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-filter-memo@tablet",
+   "state": "history.memos-filter-memo",
+   "ref": "history--memos-month-loading@tablet",
+   "diff": 0.00481
+  },
+  {
+   "name": "history--memos-filter-memo@tablet",
+   "state": "history.memos-filter-memo",
+   "ref": "history--memos-month-jump-loading@tablet",
+   "diff": 0.00481
+  },
+  {
+   "name": "history--memos-filter-memo@tablet-landscape",
+   "state": "history.memos-filter-memo",
+   "ref": "history--memos-month-loading@tablet-landscape",
+   "diff": 0.00481
+  },
+  {
+   "name": "history--memos-filter-memo@tablet-landscape",
+   "state": "history.memos-filter-memo",
+   "ref": "history--memos-month-jump-loading@tablet-landscape",
+   "diff": 0.00481
+  },
+  {
+   "name": "history--memos-month-error@tablet",
+   "state": "history.memos-month-error",
+   "ref": "history--memos-month-loading@tablet",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-error@tablet",
+   "state": "history.memos-month-error",
+   "ref": "history--memos-month-jump-loading@tablet",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-error@tablet-landscape",
+   "state": "history.memos-month-error",
+   "ref": "history--memos-month-loading@tablet-landscape",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-error@tablet-landscape",
+   "state": "history.memos-month-error",
+   "ref": "history--memos-month-jump-loading@tablet-landscape",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error@tablet",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-loading@tablet",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error@tablet",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-jump-loading@tablet",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error@tablet-landscape",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-loading@tablet-landscape",
+   "diff": 0
+  },
+  {
+   "name": "history--memos-month-jump-error@tablet-landscape",
+   "state": "history.memos-month-jump-error",
+   "ref": "history--memos-month-jump-loading@tablet-landscape",
+   "diff": 0
+  }
+ ],
+ "faintest": [
+  {
+   "name": "login--loading@tablet",
+   "outside": 0.00178
+  },
+  {
+   "name": "login--loading@tablet-landscape",
+   "outside": 0.00179
+  },
+  {
+   "name": "settings--default@tablet",
+   "outside": 0.0027
+  },
+  {
+   "name": "settings--memo-drafts@tablet",
+   "outside": 0.0027
+  },
+  {
+   "name": "memo-list--loading@mobile",
+   "outside": 0.00275
+  },
+  {
+   "name": "memo-list--loading@mobile-min",
+   "outside": 0.00291
+  },
+  {
+   "name": "memo-list--loading@tablet-landscape",
+   "outside": 0.00302
+  },
+  {
+   "name": "memo-list--loading@tablet",
+   "outside": 0.00367
+  }
+ ]
+}

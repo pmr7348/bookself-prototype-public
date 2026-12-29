@@ -1,0 +1,520 @@
+{
+ "viewport": "mobile",
+ "at": "2026-12-27T15:48:01.713Z",
+ "cases": {
+  "close": {
+   "path": {
+    "entry": "눌림",
+    "line": "눌림",
+    "done": "눌림",
+    "choose": "눌림",
+    "option": "눌림",
+    "save": "눌림",
+    "view": "눌림"
+   },
+   "seed": "97911942102742",
+   "before": {
+    "url": "/books?view=reading",
+    "lists": 1,
+    "title": "바다가 보이는 부엌",
+    "listScroll": 150,
+    "expanded": 0,
+    "cards": 33,
+    "sheet": 0,
+    "focus": "quote-card__face",
+    "inertLeft": [
+     "books",
+     "app-nav"
+    ]
+   },
+   "x": {
+    "titleTap": "눌림",
+    "sheet": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "x": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "sheetTitle": "책 관리",
+    "memoRow": "기록\n11",
+    "close": "눌림",
+    "after": {
+     "lists": 1,
+     "sheet": 0,
+     "scroll": [
+      150,
+      150
+     ],
+     "expanded": [
+      0,
+      0
+     ],
+     "focus": "memo-list-title-row",
+     "url": "/books?view=reading"
+    }
+   },
+   "done": {
+    "titleTap": "눌림",
+    "sheet": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "x": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "sheetTitle": "책 관리",
+    "memoRow": "기록\n11",
+    "close": "눌림",
+    "after": {
+     "lists": 1,
+     "sheet": 0,
+     "scroll": [
+      150,
+      150
+     ],
+     "expanded": [
+      0,
+      0
+     ],
+     "focus": "memo-list-title-row",
+     "url": "/books?view=reading"
+    }
+   },
+   "browser-back": {
+    "titleTap": "눌림",
+    "sheet": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "x": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "sheetTitle": "책 관리",
+    "memoRow": "기록\n11",
+    "close": "뒤로",
+    "after": {
+     "lists": 1,
+     "sheet": 0,
+     "scroll": [
+      150,
+      150
+     ],
+     "expanded": [
+      0,
+      0
+     ],
+     "focus": "memo-list-title-row",
+     "url": "/books?view=reading"
+    }
+   },
+   "listBack": "눌림",
+   "end": {
+    "url": "/books?view=reading",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "BODY",
+    "inertLeft": []
+   }
+  },
+  "nested": {
+   "path": {
+    "entry": "눌림",
+    "line": "눌림",
+    "done": "눌림",
+    "choose": "눌림",
+    "option": "눌림",
+    "save": "눌림",
+    "view": "눌림"
+   },
+   "seed": "97911942102742",
+   "manage": {
+    "titleTap": "눌림",
+    "sheet": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "x": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "sheetTitle": "책 관리",
+    "memoRow": "기록\n11"
+   },
+   "rowTap": "눌림",
+   "nested": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "nestedState": {
+    "url": "/books?view=reading",
+    "lists": 2,
+    "title": "바다가 보이는 부엌",
+    "listScroll": 0,
+    "expanded": 0,
+    "cards": 33,
+    "sheet": 1,
+    "focus": "memo-bar__title",
+    "inertLeft": [
+     "HEAD",
+     "shell",
+     "books",
+     "app-nav",
+     "seed-bottom-sheet__positioner seed-bottom-sheet__positioner--headerAlign_left seed-bottom-sheet__positioner--skipAnimation_false manage-win-pos",
+     "seed-content-dialog__positioner seed-content-dialog__positioner--size_medium",
+     "seed-content-dialog__positioner seed-content-dialog__positioner--size_medium",
+     "manage-topbar"
+    ]
+   },
+   "nestedTitle": "눌림",
+   "afterNestedTitle": {
+    "url": "/books?view=reading",
+    "lists": 1,
+    "title": "바다가 보이는 부엌",
+    "listScroll": 0,
+    "expanded": 0,
+    "cards": 33,
+    "sheet": 1,
+    "focus": "memo-row",
+    "inertLeft": [
+     "books",
+     "app-nav"
+    ]
+   },
+   "x": "눌림",
+   "end": {
+    "url": "/books?view=reading",
+    "lists": 1,
+    "title": "바다가 보이는 부엌",
+    "listScroll": 0,
+    "expanded": 0,
+    "cards": 33,
+    "sheet": 0,
+    "focus": "memo-list-title-row",
+    "inertLeft": [
+     "books",
+     "app-nav"
+    ]
+   }
+  },
+  "rapidBack": {
+   "path": {
+    "entry": "눌림",
+    "line": "눌림",
+    "done": "눌림",
+    "choose": "눌림",
+    "option": "눌림",
+    "save": "눌림",
+    "view": "눌림"
+   },
+   "seed": "97911942102742",
+   "manage": {
+    "titleTap": "눌림",
+    "sheet": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "x": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "sheetTitle": "책 관리",
+    "memoRow": "기록\n11"
+   },
+   "two": {
+    "url": "/books?view=reading",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "BODY",
+    "inertLeft": []
+   },
+   "second": {
+    "path": {
+     "entry": "눌림",
+     "line": "눌림",
+     "done": "눌림",
+     "choose": "눌림",
+     "option": "눌림",
+     "save": "눌림",
+     "view": "눌림"
+    },
+    "seed": "97911942102742",
+    "manage": {
+     "titleTap": "눌림",
+     "sheet": {
+      "found": true,
+      "onTop": true,
+      "inertAncestor": false
+     },
+     "x": {
+      "found": true,
+      "onTop": true,
+      "inertAncestor": false
+     },
+     "sheetTitle": "책 관리",
+     "memoRow": "기록\n11"
+    },
+    "dialog": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "back1": {
+     "url": "/books?view=reading",
+     "lists": 1,
+     "title": "바다가 보이는 부엌",
+     "listScroll": 0,
+     "expanded": 0,
+     "cards": 33,
+     "sheet": 1,
+     "focus": "delete-button",
+     "inertLeft": [
+      "books",
+      "app-nav"
+     ]
+    },
+    "dialogGone": true,
+    "back2": {
+     "url": "/books?view=reading",
+     "lists": 1,
+     "title": "바다가 보이는 부엌",
+     "listScroll": 0,
+     "expanded": 0,
+     "cards": 33,
+     "sheet": 0,
+     "focus": "memo-list-title-row",
+     "inertLeft": [
+      "books",
+      "app-nav"
+     ]
+    },
+    "back3": {
+     "url": "/books?view=reading",
+     "lists": 0,
+     "title": null,
+     "listScroll": null,
+     "expanded": null,
+     "cards": null,
+     "sheet": 0,
+     "focus": "BODY",
+     "inertLeft": []
+    }
+   }
+  },
+  "remove": {
+   "path": {
+    "entry": "눌림",
+    "line": "눌림",
+    "done": "눌림",
+    "choose": "눌림",
+    "option": "눌림",
+    "save": "눌림",
+    "view": "눌림"
+   },
+   "seed": "97911942102742",
+   "manage": {
+    "titleTap": "눌림",
+    "sheet": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "x": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "sheetTitle": "책 관리",
+    "memoRow": "기록\n11"
+   },
+   "deleteTap": "눌림",
+   "confirm": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "confirmTap": "눌림",
+   "after": {
+    "url": "/books?view=reading",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "BODY",
+    "inertLeft": []
+   },
+   "toast": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "cardTap": "눌림",
+   "afterCard": {
+    "url": "/books?view=reading",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 1,
+    "focus": "book-manage-sheet",
+    "inertLeft": []
+   },
+   "afterCardBack": {
+    "url": "/books?view=reading",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "book-card-first",
+    "inertLeft": []
+   }
+  },
+  "wish": {
+   "path": {
+    "entry": "눌림",
+    "line": "눌림",
+    "done": "눌림",
+    "choose": "눌림",
+    "option": "눌림",
+    "save": "눌림",
+    "view": "눌림"
+   },
+   "seed": "97911942102742",
+   "manage": {
+    "titleTap": "눌림",
+    "sheet": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "x": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "sheetTitle": "책 관리",
+    "memoRow": "기록\n11"
+   },
+   "wishTap": "눌림",
+   "close": "눌림",
+   "after": {
+    "url": "/books?view=reading",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "BODY",
+    "inertLeft": []
+   },
+   "toast": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "undo": "눌림",
+   "afterUndo": {
+    "url": "/books?view=reading",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "BODY",
+    "inertLeft": [],
+    "titles": "바다가 보이는 부엌\n이수아\n내 책\n지난 평가 좋아요\n접어 둔 페이지의 지도\n한유진\n내 책\n지난 평가 어려워요\n밤의 도서관\n서윤하\n내 책\n느리게 걷는 법\n한도윤\n내 책\neBook\n밑줄 긋는 오후\n정서윤\n내 책\n아직 펼치지 않은 계절\n고민재\n내 책\n책갈피가 끼워진 자리\n윤세아\n내 책\n읽다가 멈춘 문장들\n임도윤\n내 책\n모모의 시간 도서관\n서해린\n내 책\n작은 습관의 과학\n정민재\n빌린 책\n여름의 끝에서\n윤채원\n빌린 책"
+   }
+  },
+  "status": {
+   "path": {
+    "entry": "눌림",
+    "line": "눌림",
+    "done": "눌림",
+    "choose": "눌림",
+    "option": "눌림",
+    "save": "눌림",
+    "view": "눌림"
+   },
+   "seed": "97911942102742",
+   "manage": {
+    "titleTap": "눌림",
+    "sheet": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "x": {
+     "found": true,
+     "onTop": true,
+     "inertAncestor": false
+    },
+    "sheetTitle": "책 관리",
+    "memoRow": "기록\n11"
+   },
+   "chipTap": "눌림",
+   "close": "눌림",
+   "after": {
+    "url": "/books?view=reading",
+    "lists": 1,
+    "title": "바다가 보이는 부엌",
+    "listScroll": 0,
+    "expanded": 0,
+    "cards": 33,
+    "sheet": 0,
+    "focus": "memo-list-title-row",
+    "inertLeft": [
+     "books",
+     "app-nav"
+    ]
+   },
+   "toast": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "actionTap": "눌림",
+   "afterAction": {
+    "url": "/books",
+    "lists": 0,
+    "title": null,
+    "listScroll": null,
+    "expanded": null,
+    "cards": null,
+    "sheet": 0,
+    "focus": "BODY",
+    "inertLeft": []
+   }
+  },
+  "panelSel": {}
+ },
+ "errors": []
+}

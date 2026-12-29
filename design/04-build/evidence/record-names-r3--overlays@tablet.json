@@ -1,0 +1,771 @@
+{
+ "viewport": "tablet",
+ "at": "2026-12-27T17:33:24.804Z",
+ "cases": {
+  "books.default.unread-return-toast": {
+   "toast": "unread-return-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "books.default.return-toast-view": {
+   "toast": "return-toast",
+   "box": [
+    24,
+    873,
+    376,
+    67
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "books.default.return-toast": {
+   "toast": "return-toast",
+   "box": [
+    24,
+    873,
+    376,
+    67
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "books.default.delete-done-toast": {
+   "toast": "delete-done-toast",
+   "box": [
+    24,
+    896,
+    376,
+    44
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-unread",
+     "fixed": false,
+     "w": 376,
+     "h": 44
+    }
+   ]
+  },
+  "books.default.wish-undo-toast": {
+   "toast": "wish-undo-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-unread",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ]
+  },
+  "books.default.moved-out-toast": {
+   "toast": "moved-out-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-quotes",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ]
+  },
+  "books.default.wish-undo-toast-memos": {
+   "toast": "wish-memo-keep-note",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "books.default.return-toast-by-close": {
+   "toast": "return-toast",
+   "box": [
+    24,
+    873,
+    376,
+    67
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "books.default.return-toast-after-record": {
+   "toast": "return-toast",
+   "box": [
+    24,
+    873,
+    376,
+    67
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "books.default.wish-undo-toast-draft": {
+   "toast": "wish-draft-keep-note",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "books.default.wish-undo-toast-memos-draft": {
+   "toast": "wish-memo-draft-keep-note",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "books.default.panel-memo-saved-toast": {
+   "toast": "memo-saved-toast",
+   "box": [
+    445,
+    794,
+    278,
+    44
+   ],
+   "gap": 8,
+   "center": 200,
+   "out": false,
+   "covered": [
+    {
+     "what": "걷는 속도로 읽으니 문장이 달라 보인다3장·",
+     "fixed": false,
+     "w": 278,
+     "h": 31
+    }
+   ]
+  },
+  "books.default.memo-first-saved-toast": {
+   "toast": "memo-saved-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.typing.memo-saved-toast": {
+   "toast": "memo-saved-toast",
+   "box": [
+    152,
+    895,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 464,
+     "h": 25
+    },
+    {
+     "what": "2부 도입의 긴 독백은 한 번에 읽지 말고 ",
+     "fixed": false,
+     "w": 464,
+     "h": 7
+    }
+   ]
+  },
+  "books.reading-now.moved-out-toast": {
+   "toast": "moved-out-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-quotes",
+     "fixed": false,
+     "w": 376,
+     "h": 21
+    },
+    {
+     "what": "작은 습관의 과학정민재매일북스 2021.11",
+     "fixed": false,
+     "w": 376,
+     "h": 28
+    }
+   ]
+  },
+  "memo-edit.editing.memo-delete-undo-toast": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "책날개의 작가 소개가 본문보다 길다서문·12",
+     "fixed": false,
+     "w": 464,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.draft-loaded.memo-draft-clear-toast": {
+   "toast": "memo-draft-clear-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-input",
+     "fixed": false,
+     "w": 464,
+     "h": 22
+    }
+   ]
+  },
+  "memo-edit.typing.memo-draft-kept-toast": {
+   "toast": "memo-draft-kept-toast",
+   "box": [
+    152,
+    895,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "친구에게 빌려주고 싶은 책. 돌려받으면 이 ",
+     "fixed": false,
+     "w": 464,
+     "h": 27
+    },
+    {
+     "what": "2부 도입의 긴 독백은 한 번에 읽지 말고 ",
+     "fixed": false,
+     "w": 464,
+     "h": 5
+    }
+   ]
+  },
+  "memo-edit.quote-typing.quote-saved-toast": {
+   "toast": "quote-saved-toast",
+   "box": [
+    152,
+    895,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-typing.quote-draft-kept-toast": {
+   "toast": "quote-draft-kept-toast",
+   "box": [
+    152,
+    895,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-from-photo.quote-replace-undo-toast": {
+   "fail": "locator.click: Timeout 4000ms exceeded."
+  },
+  "memo-edit.quote-editing.quote-delete-undo-toast": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "걷는 속도로 읽으니 문장이 달라 보인다3장·",
+     "fixed": false,
+     "w": 464,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-draft-loaded.quote-draft-clear-toast": {
+   "toast": "quote-draft-clear-toast",
+   "box": [
+    152,
+    865,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-from-photo.memo-quote-kept-toast": {
+   "toast": "memo-quote-kept-toast",
+   "box": [
+    152,
+    895,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-quick-from-photo.quote-quick-saved-toast": {
+   "toast": "quote-quick-saved-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "오래된 별의 노래노유진은하시선 2018.09",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-quick-from-photo.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "오래된 별의 노래노유진은하시선 2018.09",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-quick-from-photo.memo-quote-kept-toast-quick": {
+   "toast": "memo-quote-kept-toast",
+   "box": [
+    24,
+    882,
+    376,
+    58
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "오래된 별의 노래노유진은하시선 2018.09",
+     "fixed": false,
+     "w": 376,
+     "h": 58
+    }
+   ]
+  },
+  "memo-edit.quote-quick-no-book.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "오래된 별의 노래노유진은하시선 2018.09",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-quick-book-has-draft.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "오래된 별의 노래노유진은하시선 2018.09",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.quote-quick-manual.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "오래된 별의 노래노유진은하시선 2018.09",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ]
+  },
+  "memo-edit.memo-with-hidden-quote.memo-quote-kept-toast": {
+   "toast": "memo-quote-kept-toast",
+   "box": [
+    152,
+    895,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "memo-edit.quote-quick-held-loaded.quote-draft-clear-toast": {
+   "toast": "quote-draft-clear-toast",
+   "box": [
+    152,
+    737,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-chapter-input",
+     "fixed": false,
+     "w": 340,
+     "h": 29
+    },
+    {
+     "what": "memo-page-input",
+     "fixed": false,
+     "w": 72,
+     "h": 29
+    }
+   ]
+  },
+  "memo-edit.quote-quick-held-loaded.quote-quick-draft-kept-toast": {
+   "toast": "quote-quick-draft-kept-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "오래된 별의 노래노유진은하시선 2018.09",
+     "fixed": false,
+     "w": 376,
+     "h": 48
+    }
+   ]
+  },
+  "search.results-not-owned.register-toast": {
+   "toast": "register-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "search.results.wish-undo-toast": {
+   "toast": "wish-undo-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.default.register-toast": {
+   "toast": "register-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.permission-denied.register-toast": {
+   "toast": "register-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.default.queue-added-toast": {
+   "toast": "queue-added-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.default.already-in-queue-toast": {
+   "toast": "already-in-queue-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.permission-denied.queue-added-toast": {
+   "toast": "queue-added-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.queue.queue-removed-toast": {
+   "toast": "queue-removed-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.queue.register-toast": {
+   "toast": "register-toast",
+   "box": [
+    152,
+    892,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.bulk-done.bulk-undone-toast": {
+   "toast": "bulk-undone-toast",
+   "box": [
+    152,
+    895,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.bulk-done-partial.bulk-undone-toast": {
+   "toast": "bulk-undone-toast",
+   "box": [
+    152,
+    895,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "register.already-registered.wish-undo-toast": {
+   "toast": "wish-undo-toast",
+   "box": [
+    152,
+    755,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "settings.default.withdrawn-toast": {
+   "toast": "withdrawn-toast",
+   "box": [
+    152,
+    870,
+    464,
+    44
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": []
+  },
+  "history.date-selected.wish-undo-toast": {
+   "toast": "wish-undo-toast",
+   "box": [
+    24,
+    882,
+    376,
+    58
+   ],
+   "gap": 8,
+   "center": -172,
+   "out": false,
+   "covered": [
+    {
+     "what": "작은 습관의 과학정민재마지막 상태 대여중17",
+     "fixed": false,
+     "w": 376,
+     "h": 39
+    },
+    {
+     "what": "우주를 여행하는 아이문소희마지막 상태 사고 ",
+     "fixed": false,
+     "w": 376,
+     "h": 15
+    }
+   ]
+  }
+ },
+ "errors": []
+}

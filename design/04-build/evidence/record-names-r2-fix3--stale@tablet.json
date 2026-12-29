@@ -1,0 +1,13 @@
+{
+ "viewport": "tablet",
+ "at": "2026-12-27T15:56:55.615Z",
+ "cases": {
+  "route": {
+   "before": 12,
+   "deleteTap": "눌림",
+   "nestedAfter": 11,
+   "after": 11
+  }
+ },
+ "errors": []
+}

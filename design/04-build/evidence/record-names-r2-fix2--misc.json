@@ -1,0 +1,141 @@
+{
+ "at": "2026-12-27T12:38:52.996Z",
+ "viewports": {
+  "mobile-min": {
+   "legal": {
+    "privacy-1": {
+     "blocks": 3,
+     "lines": 20,
+     "dots": 5,
+     "bad": []
+    },
+    "privacy-4": {
+     "blocks": 2,
+     "lines": 6,
+     "dots": 1,
+     "bad": []
+    },
+    "addendum": "부칙\n\n이 방침은 2026.12.28.부터 시행합니다.",
+    "has1228": true
+   },
+   "expandBefore": [
+    "true"
+   ],
+   "expandAfter": [
+    "true"
+   ],
+   "searchCard": {
+    "id": "mf-031-1",
+    "matches": [
+     {
+      "testid": null,
+      "visible": false
+     },
+     {
+      "testid": "memo-search-card-first",
+      "visible": true
+     }
+    ]
+   }
+  },
+  "mobile": {
+   "legal": {
+    "privacy-1": {
+     "blocks": 3,
+     "lines": 19,
+     "dots": 5,
+     "bad": []
+    },
+    "privacy-4": {
+     "blocks": 2,
+     "lines": 6,
+     "dots": 1,
+     "bad": []
+    },
+    "addendum": "부칙\n\n이 방침은 2026.12.28.부터 시행합니다.",
+    "has1228": true
+   },
+   "expandBefore": [
+    "true"
+   ],
+   "expandAfter": [
+    "true"
+   ],
+   "searchCard": {
+    "id": "mf-031-1",
+    "matches": [
+     {
+      "testid": null,
+      "visible": false
+     },
+     {
+      "testid": "memo-search-card-first",
+      "visible": true
+     }
+    ]
+   }
+  },
+  "tablet": {
+   "legal": {
+    "privacy-1": {
+     "blocks": 3,
+     "lines": 12,
+     "dots": 4,
+     "bad": []
+    },
+    "privacy-4": {
+     "blocks": 2,
+     "lines": 4,
+     "dots": 1,
+     "bad": []
+    },
+    "addendum": "부칙\n\n이 방침은 2026.12.28.부터 시행합니다.",
+    "has1228": true
+   },
+   "searchCard": {
+    "id": "mf-031-1",
+    "matches": [
+     {
+      "testid": null,
+      "visible": false
+     },
+     {
+      "testid": "memo-search-card-first",
+      "visible": true
+     }
+    ]
+   }
+  },
+  "tablet-landscape": {
+   "legal": {
+    "privacy-1": {
+     "blocks": 3,
+     "lines": 12,
+     "dots": 4,
+     "bad": []
+    },
+    "privacy-4": {
+     "blocks": 2,
+     "lines": 4,
+     "dots": 1,
+     "bad": []
+    },
+    "addendum": "부칙\n\n이 방침은 2026.12.28.부터 시행합니다.",
+    "has1228": true
+   },
+   "searchCard": {
+    "id": "mf-031-1",
+    "matches": [
+     {
+      "testid": null,
+      "visible": false
+     },
+     {
+      "testid": "memo-search-card-first",
+      "visible": true
+     }
+    ]
+   }
+  }
+ }
+}

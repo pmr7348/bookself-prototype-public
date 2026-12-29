@@ -1,0 +1,157 @@
+{
+ "viewport": "tablet",
+ "at": "2026-12-27T17:13:56.821Z",
+ "cases": {
+  "screen-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "책날개의 작가 소개가 본문보다 길다서문·12",
+     "fixed": false,
+     "w": 464,
+     "h": 48
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "screen-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "screen-write-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-input",
+     "fixed": false,
+     "w": 464,
+     "h": 22
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quick-saved-body-A": {
+   "toast": "quote-quick-saved-toast",
+   "box": [
+    24,
+    892,
+    376,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "book-card-memos-draft",
+     "fixed": false,
+     "w": 376,
+     "h": 21
+    },
+    {
+     "what": "book-card-quotes",
+     "fixed": false,
+     "w": 376,
+     "h": 28
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quote-window-A": {
+   "toast": "memo-delete-undo-toast",
+   "box": [
+    152,
+    624,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "quote-window-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "quick-list-A": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    152,
+    891,
+    464,
+    48
+   ],
+   "gap": 8,
+   "center": 0,
+   "out": false,
+   "covered": [],
+   "navHidden": false,
+   "pass": true
+  },
+  "quick-list-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  },
+  "quick-window-A": {
+   "toast": "quote-delete-undo-toast",
+   "box": [
+    152,
+    774,
+    464,
+    48
+   ],
+   "gap": 7.6,
+   "center": 0,
+   "out": false,
+   "covered": [
+    {
+     "what": "memo-row-empty",
+     "fixed": false,
+     "w": 432,
+     "h": 16
+    },
+    {
+     "what": "delete-button",
+     "fixed": false,
+     "w": 86,
+     "h": 8
+    }
+   ],
+   "navHidden": false,
+   "pass": true
+  },
+  "quick-window-A-undo": {
+   "action": "눌림",
+   "keep": "1→1",
+   "pass": true
+  }
+ },
+ "errors": []
+}

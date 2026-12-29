@@ -1,0 +1,239 @@
+{
+ "codeHash": "sha256:c49a332c400f82394839a523a631e904fb006c8d94e48aa5ae78893363eb0a29",
+ "note": "long 은 토스트 글의 책 제목을 DOM 에서 긴 제목으로 바꿔 잰 값(데이터는 그대로)",
+ "longTitle": "느리게 읽는 사람들의 첫 번째 장에서 이야기한 마흔 가지 방법 가운데 아침에 일찍 일어나기",
+ "results": [
+  {
+   "viewport": "mobile",
+   "kind": "actual",
+   "text": "밑줄 긋는 오후 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요",
+   "lines": 2,
+   "messageBox": {
+    "x": 24,
+    "y": 680,
+    "w": 216.6,
+    "h": 38
+   },
+   "toast": {
+    "x": 8,
+    "y": 670,
+    "w": 359,
+    "h": 58
+   },
+   "action": {
+    "x": 246.6,
+    "y": 675,
+    "w": 110.4,
+    "h": 48
+   },
+   "clipped": false,
+   "overflowStyle": "visible clip clamp=none",
+   "inViewport": true,
+   "textOverlapsAction": false,
+   "screenshot": "design/04-build/evidence/rv-277--toast-fit--actual@mobile.png"
+  },
+  {
+   "viewport": "mobile",
+   "kind": "long",
+   "text": "느리게 읽는 사람들의 첫 번째 장에서 이야기한 마흔 가지 방법 가운데 아침에 일찍 일어나기 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요",
+   "lines": 4,
+   "messageBox": {
+    "x": 24,
+    "y": 642,
+    "w": 216.6,
+    "h": 76
+   },
+   "toast": {
+    "x": 8,
+    "y": 632,
+    "w": 359,
+    "h": 96
+   },
+   "action": {
+    "x": 246.6,
+    "y": 656,
+    "w": 110.4,
+    "h": 48
+   },
+   "clipped": false,
+   "overflowStyle": "visible clip clamp=none",
+   "inViewport": true,
+   "textOverlapsAction": false,
+   "screenshot": "design/04-build/evidence/rv-277--toast-fit--long@mobile.png"
+  },
+  {
+   "viewport": "mobile-min",
+   "kind": "actual",
+   "text": "밑줄 긋는 오후 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요",
+   "lines": 2,
+   "messageBox": {
+    "x": 24,
+    "y": 668,
+    "w": 201.6,
+    "h": 38
+   },
+   "toast": {
+    "x": 8,
+    "y": 658,
+    "w": 344,
+    "h": 58
+   },
+   "action": {
+    "x": 231.6,
+    "y": 663,
+    "w": 110.4,
+    "h": 48
+   },
+   "clipped": false,
+   "overflowStyle": "visible clip clamp=none",
+   "inViewport": true,
+   "textOverlapsAction": false,
+   "screenshot": "design/04-build/evidence/rv-277--toast-fit--actual@mobile-min.png"
+  },
+  {
+   "viewport": "mobile-min",
+   "kind": "long",
+   "text": "느리게 읽는 사람들의 첫 번째 장에서 이야기한 마흔 가지 방법 가운데 아침에 일찍 일어나기 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요",
+   "lines": 4,
+   "messageBox": {
+    "x": 24,
+    "y": 630,
+    "w": 201.6,
+    "h": 76
+   },
+   "toast": {
+    "x": 8,
+    "y": 620,
+    "w": 344,
+    "h": 96
+   },
+   "action": {
+    "x": 231.6,
+    "y": 644,
+    "w": 110.4,
+    "h": 48
+   },
+   "clipped": false,
+   "overflowStyle": "visible clip clamp=none",
+   "inViewport": true,
+   "textOverlapsAction": false,
+   "screenshot": "design/04-build/evidence/rv-277--toast-fit--long@mobile-min.png"
+  },
+  {
+   "viewport": "tablet",
+   "kind": "actual",
+   "text": "밑줄 긋는 오후 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요",
+   "lines": 2,
+   "messageBox": {
+    "x": 40,
+    "y": 892,
+    "w": 233.6,
+    "h": 38
+   },
+   "toast": {
+    "x": 24,
+    "y": 882,
+    "w": 376,
+    "h": 58
+   },
+   "action": {
+    "x": 279.6,
+    "y": 887,
+    "w": 110.4,
+    "h": 48
+   },
+   "clipped": false,
+   "overflowStyle": "visible clip clamp=none",
+   "inViewport": true,
+   "textOverlapsAction": false,
+   "screenshot": "design/04-build/evidence/rv-277--toast-fit--actual@tablet.png"
+  },
+  {
+   "viewport": "tablet",
+   "kind": "long",
+   "text": "느리게 읽는 사람들의 첫 번째 장에서 이야기한 마흔 가지 방법 가운데 아침에 일찍 일어나기 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요",
+   "lines": 4,
+   "messageBox": {
+    "x": 40,
+    "y": 854,
+    "w": 233.6,
+    "h": 76
+   },
+   "toast": {
+    "x": 24,
+    "y": 844,
+    "w": 376,
+    "h": 96
+   },
+   "action": {
+    "x": 279.6,
+    "y": 868,
+    "w": 110.4,
+    "h": 48
+   },
+   "clipped": false,
+   "overflowStyle": "visible clip clamp=none",
+   "inViewport": true,
+   "textOverlapsAction": false,
+   "screenshot": "design/04-build/evidence/rv-277--toast-fit--long@tablet.png"
+  },
+  {
+   "viewport": "tablet-landscape",
+   "kind": "actual",
+   "text": "밑줄 긋는 오후 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요",
+   "lines": 2,
+   "messageBox": {
+    "x": 232,
+    "y": 712,
+    "w": 297.6,
+    "h": 38
+   },
+   "toast": {
+    "x": 216,
+    "y": 702,
+    "w": 440,
+    "h": 58
+   },
+   "action": {
+    "x": 535.6,
+    "y": 707,
+    "w": 110.4,
+    "h": 48
+   },
+   "clipped": false,
+   "overflowStyle": "visible clip clamp=none",
+   "inViewport": true,
+   "textOverlapsAction": false,
+   "screenshot": "design/04-build/evidence/rv-277--toast-fit--actual@tablet-landscape.png"
+  },
+  {
+   "viewport": "tablet-landscape",
+   "kind": "long",
+   "text": "느리게 읽는 사람들의 첫 번째 장에서 이야기한 마흔 가지 방법 가운데 아침에 일찍 일어나기 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요",
+   "lines": 3,
+   "messageBox": {
+    "x": 232,
+    "y": 693,
+    "w": 297.6,
+    "h": 57
+   },
+   "toast": {
+    "x": 216,
+    "y": 683,
+    "w": 440,
+    "h": 77
+   },
+   "action": {
+    "x": 535.6,
+    "y": 697.5,
+    "w": 110.4,
+    "h": 48
+   },
+   "clipped": false,
+   "overflowStyle": "visible clip clamp=none",
+   "inViewport": true,
+   "textOverlapsAction": false,
+   "screenshot": "design/04-build/evidence/rv-277--toast-fit--long@tablet-landscape.png"
+  }
+ ]
+}

@@ -21,6 +21,14 @@ import "./MemoFlow.css";
 /** 이 틀 안에서 메모가 바뀌었다 — 모아 보기가 카드를 그 자리에서 고친다 (design-rules 1-16 F) */
 export type MemoChange = { type: "saved"; memo: Memo; created: boolean } | { type: "deleted"; memo: Memo } | { type: "restored"; memo: Memo };
 
+/** 같은 책의 기록 목록이 둘 겹쳐 있을 수 있다(목록 → 책 제목 → 책 관리 → 「기록 n」) — 앞 목록에서 바뀐 것을 뒤 목록도 그대로 받는다. 닫고 돌아온 목록이 지운 기록을 보이지 않게 */
+const peers = new Set<(bookId: string, e: MemoChange) => void>();
+const applyChange = (list: Memo[], e: MemoChange): Memo[] => {
+  if (e.type === "deleted") return list.filter((m) => m.id !== e.memo.id);
+  if (list.some((m) => m.id === e.memo.id)) return list.map((m) => (m.id === e.memo.id ? e.memo : m));
+  return [...list, e.memo];
+};
+
 export type MemoFlowStart = { stage: "list" } | { stage: "edit"; target: string };
 
 type Props = {
@@ -81,7 +89,7 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
   const writeRef = useRef<HTMLButtonElement>(null);
   const rootRef = useRef<HTMLDivElement>(null);
   // 전체 덮는 변형(창 · 피드)이 떠 있는 동안 뒤 본문 · 탭바는 inert (design-rules 0-10k ②)
-  useInertBehind(rootRef, variant === "feed" || variant === "window");
+  useInertBehind(rootRef, variant === "feed" || variant === "window", { appRootOnly: variant === "feed" });
   const titleRef = useRef<HTMLHeadingElement>(null);
   const undone = useRef(new Set<string>());
   const past = memoAccess(book) === "past";
@@ -102,6 +110,25 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
       aside.style.maxHeight = "";
     };
   }, [variant, kb]);
+
+  const peer = useRef<(bookId: string, e: MemoChange) => void>(() => {});
+  peer.current = (bookId, e) => {
+    if (bookId !== book.id) return;
+    setMemos((cur) => applyChange(cur, e));
+    onChange?.(e);
+  };
+  const mine = useRef((bookId: string, e: MemoChange) => peer.current(bookId, e)).current;
+  useEffect(() => {
+    peers.add(mine);
+    return () => {
+      peers.delete(mine);
+    };
+  }, [mine]);
+  /** 이 목록에서 바뀌었다 — 호스트와 뒤에 겹친 같은 책 목록에 알린다 */
+  const changed = (e: MemoChange) => {
+    onChange?.(e);
+    peers.forEach((p) => p !== mine && p(book.id, e));
+  };
 
   const load = useCallback(() => {
     setStatus("loading");
@@ -162,7 +189,7 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
     const next = created ? [...memos, memo] : memos.map((m) => (m.id === memo.id ? memo : m));
     setMemos(next);
     onCount?.(next.length);
-    onChange?.({ type: "saved", memo, created });
+    changed({ type: "saved", memo, created });
     // 저장 뒤: 목록으로 돌아오고 토스트 + 방금 쓴 카드 강조 (확인 창 없음)
     if (editFromList) setStage("list");
     else exit();
@@ -193,7 +220,7 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
     const next = memos.filter((m) => m.id !== memo.id);
     setMemos(next);
     onCount?.(next.length);
-    onChange?.({ type: "deleted", memo });
+    changed({ type: "deleted", memo });
     if (editFromList) setStage("list");
     else exit();
     undone.current.delete(memo.id);
@@ -213,12 +240,10 @@ export function MemoFlow({ book, variant, start, editFirst = false, ctx, onExit,
           api
             .restoreMemo(memo)
             .then((m) => {
-              onChange?.({ type: "restored", memo: m });
-              setMemos((cur) => {
-                const list = cur.some((x) => x.id === m.id) ? cur : [...cur, m];
-                onCount?.(list.length);
-                return list;
-              });
+              changed({ type: "restored", memo: m });
+              setMemos((cur) => (cur.some((x) => x.id === m.id) ? cur : [...cur, m]));
+              // 개수는 저장소에서 다시 센다 — 되돌릴 때 이 목록이 이미 닫혔어도 열려 있는 창 · 패널 · 카드가 같은 수를 보인다 (design-rules 0-20e)
+              void api.memos(book.id).then((all) => onCount?.(all.length)).catch(() => {});
               setStatus("ok");
               settle(m.id, true);
             })

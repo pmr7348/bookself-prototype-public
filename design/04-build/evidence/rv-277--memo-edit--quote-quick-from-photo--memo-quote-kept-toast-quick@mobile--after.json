@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-277",
+  "phase": "after",
+  "screen": "memo-edit",
+  "state": "quote-quick-from-photo",
+  "overlay": "memo-quote-kept-toast-quick",
+  "url": "/memo-edit?state=quote-quick-from-photo",
+  "viewport": {
+    "name": "mobile",
+    "width": 375,
+    "height": 812,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:c49a332c400f82394839a523a631e904fb006c8d94e48aa5ae78893363eb0a29",
+  "measuredAt": "2026-12-27T08:19:03.389Z",
+  "screenshot": "design/04-build/evidence/rv-277--memo-edit--quote-quick-from-photo--memo-quote-kept-toast-quick@mobile--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=memo-quote-kept-toast]",
+      "index": 0,
+      "tag": "div.seed-snackbar__root.seed-snackbar__root--variant_default",
+      "text": "밑줄 긋는 오후 책에 메모를 저장하고 문장은 쓰던 글로 남겼어요 쓰던 글",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 670,
+        "width": 359,
+        "height": 58
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-snackbar__message.seed-snackbar__message--variant_default",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "body"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 699
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 699
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=memo-quote-kept-action]",
+      "index": 0,
+      "tag": "button.seed-snackbar__actionButton.seed-snackbar__actionButton--variant_default",
+      "text": "쓰던 글 이어 쓰기",
+      "disabled": false,
+      "rect": {
+        "x": 246.6,
+        "y": 675,
+        "width": 110.4,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-snackbar__actionButton.seed-snackbar__actionButton--variant_default",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "div.seed-snackbar__root.seed-snackbar__root--variant_default"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 252.6,
+            "y": 699
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 242.6,
+            "y": 699
+          },
+          "rgb": "rgb(42, 48, 56)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

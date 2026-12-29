@@ -103,3 +103,16 @@
 .books__quick-btn .glyph { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
 .books__quick-resume { flex: none; min-width: 0; }
 @media (prefers-reduced-motion: reduce) { .books__quick { animation: fade var(--seed-duration-d2) both; } }
+
+/* 첫 책 스캔 안내의 곁길(books.first-scan · design-rules 0-17b) — 주 행동 ↔ 안내 줄 x6 · 안내 줄 ↔ 글자 단추 x1 */
+.first-scan .empty-state__action { display: flex; flex-direction: column; align-items: center; margin-top: var(--seed-dimension-x6); }
+.first-scan__side { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x1); margin-top: var(--seed-dimension-x6); animation: first-scan-side-in var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d6) backwards; }
+.first-scan__hint { margin: 0; max-width: calc(var(--seed-dimension-x16) * 5); text-wrap: balance; word-break: keep-all; }
+.first-scan__link { min-height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); min-width: calc(var(--seed-dimension-x16) * 2); }
+.first-scan__link-label { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--seed-dimension-x1); }
+.first-scan__link:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+@keyframes first-scan-side-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+/* 움직임 줄이기: 이동 없이 투명도만 d2 */
+@media (prefers-reduced-motion: reduce) { .first-scan__side { animation: fade var(--seed-duration-d2) var(--seed-timing-function-easing) backwards; } }
+/* 상태 주소(?state=)로 연 화면은 건너뛴다 */
+html[data-instant] .first-scan__side { animation: none; }

@@ -12,14 +12,15 @@ import { FirstSuccessStage } from "../../components/custom/FirstSuccessStage/Fir
 import { api } from "../../lib/api";
 import { motionOff, tokenMs, useFlip } from "../../lib/hooks";
 import { readSearchMemory, writeSearchMemory, type ExternalState, type ResultTab } from "../../lib/searchMemory";
-import { PeakArt } from "../../lib/PeakArt";
 import { t } from "../../lib/content";
 import { GlyphScanFrame, GlyphSearch } from "../../lib/glyphs";
 import { currentOneLiner, ownershipLabel } from "../../lib/labels";
-import { navigate } from "../../lib/router";
+import { navigate, useRoute } from "../../lib/router";
+import { askHistory, recordFirstStep, stopFirstSteps } from "../../lib/firstStep";
 import type { Book, Ownership, SearchResponse } from "../../lib/types";
 import { ManageSheet } from "../_shared/BookManage";
 import { useBookManage, type ManageEvent } from "../_shared/useBookManage";
+import { SearchStartGuide } from "./SearchStartGuide";
 import "./search.css";
 import { StateIllustration } from "../../components/custom/StateIllustration/StateIllustration";
 
@@ -30,6 +31,9 @@ const badgeOf = (b: Book) => (b.status === "read_not_owned" ? t("screens.search.
 export default function SearchScreen() {
   // 돌아왔으면 마지막 검색어 · 결과 · 탭 · 스크롤을 그대로 연다(로딩 자리표시 없이) — 뒤에서 조용히 갱신한다 (ft-18)
   const mem = useRef(readSearchMemory()).current;
+  const route = useRoute();
+  // 결과를 되살려 시작 안내가 안 뜨는 때에도 이력은 알아 둔다 (첫 등록 측정 · 다음 안내)
+  useEffect(() => void askHistory().catch(() => undefined), []);
   const [query, setQuery] = useState(mem?.query ?? "");
   const [phase, setPhase] = useState<Phase>(mem ? "results" : "idle");
   const [data, setData] = useState<SearchResponse>(mem?.data ?? { registered: [], unregistered: [] });
@@ -51,6 +55,16 @@ export default function SearchScreen() {
   const scrolls = useRef<Record<ResultTab, number>>(mem?.scrolls ?? { owned: 0, "not-owned": 0 });
   const doneQ = useRef<string | null>(mem?.query ?? null);
   const mainRef = useRef<HTMLElement>(null);
+  // 첫 책 스캔 안내의 「제목으로 찾아 등록」으로 들어왔다 — 입력 칸에 커서(?focus=1 · 한 번만 읽고 주소에서 지운다)
+  const wantFocus = useRef(route.search.get("focus") === "1").current;
+  useLayoutEffect(() => {
+    if (!wantFocus) return;
+    mainRef.current?.querySelector<HTMLInputElement>('[data-testid="search-input"]')?.focus({ preventScroll: true });
+    const q = new URLSearchParams(location.search);
+    q.delete("focus");
+    const rest = q.toString();
+    history.replaceState(history.state, "", `${location.pathname}${rest ? `?${rest}` : ""}${location.hash}`);
+  }, [wantFocus]);
   // 검색을 시작하면 시작 안내가 d4 로 페이드아웃한 뒤 사라진다 (design-rules 검색 시작 모션)
   const [leaving, setLeaving] = useState(false);
   const wasIdle = useRef(!mem);
@@ -219,7 +233,12 @@ export default function SearchScreen() {
       setFresh(e.book.id);
       // 현재 탭이 0권이 되면 「서재에 있는 책」 탭으로 넘어가 방금 카드를 보인다 — 빈 안내로 끝나지 않는다
       if (remaining === 0 && tabRef.current === "not-owned") window.setTimeout(() => setTab("owned"), d4);
-      if (e.first) setStage(e.book.ownership);
+      if (e.first) {
+        setStage(e.book.ownership);
+        // 측정: 첫 등록 성공 연출이 뜸(제목 찾기로 들어온 길) — 기록한 뒤 이 세션의 기록을 멈춘다
+        recordFirstStep("first_register_done", "search", "title-search");
+        stopFirstSteps();
+      }
       return;
     }
     setData((d) => {
@@ -414,11 +433,7 @@ export default function SearchScreen() {
 
         {(phase === "idle" || leaving) && (
           <div className="search__start-wrap" data-leaving={phase === "idle" ? undefined : ""} onAnimationEnd={() => phase !== "idle" && setLeaving(false)}>
-            <EmptyState className="search__start" testId="search-start" art={<PeakArt art="start" />} title={t("screens.search.default.start-title")} description={t("screens.search.default.search-hint")}>
-              <ActionButton variant="neutralWeak" size="medium" onClick={() => navigate("/register")} data-testid="go-register-isbn">
-                {t("screens.search.empty.go-register-isbn")}
-              </ActionButton>
-            </EmptyState>
+            <SearchStartGuide />
           </div>
         )}
 

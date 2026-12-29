@@ -1,0 +1,85 @@
+{
+ "viewport": "mobile-min",
+ "at": "2026-12-27T12:36:04.648Z",
+ "errors": [],
+ "listUndoToast": {
+  "cardTap": "눌림",
+  "deleteTap": "눌림",
+  "toast": {
+   "text": "메모를 삭제했어요되돌리기",
+   "onTop": true,
+   "inertAncestor": false,
+   "inRoot": true
+  },
+  "actionCount": 1,
+  "actionTap": "눌림"
+ },
+ "wishUndo": {
+  "close": "눌림",
+  "listOpen": 0,
+  "toast": {
+   "text": "형식을 지우고 문장 · 메모는 보관했어요되돌리기",
+   "onTop": true,
+   "inertAncestor": false,
+   "inRoot": true
+  },
+  "actionTap": "눌림",
+  "booksBack": true
+ },
+ "backAfterDelete": {
+  "historyBefore": 2,
+  "url": "http://localhost:5853/history?state=memos",
+  "feedCardTap": "눌림",
+  "listOpensAgain": 1,
+  "listAfterBack": 0,
+  "urlAfterBack": "http://localhost:5853/history?state=memos"
+ },
+ "shellQuick": {
+  "quick": {
+   "z": "10",
+   "display": "flex",
+   "inShell": true
+  },
+  "dim": {
+   "z": "auto",
+   "display": "none",
+   "inShell": true
+  },
+  "choose": "눌림",
+  "option": "눌림",
+  "photo": "눌림",
+  "photoClose": "눌림",
+  "save": "눌림",
+  "toast": {
+   "text": "바다가 보이는 부엌 책에 문장을 저장했어요보기",
+   "onTop": true,
+   "inertAncestor": false,
+   "inRoot": true
+  },
+  "view": "눌림",
+  "savedList": {
+   "z": "10",
+   "display": "flex",
+   "inShell": true
+  },
+  "navCovered": true
+ },
+ "firstSuccessOverlay": {
+  "z": "10",
+  "overlay": true,
+  "inShell": true,
+  "onTop": [
+   true,
+   true,
+   true
+  ],
+  "inert": [
+   "HEAD#.null",
+   "DIV#.screen screen--bar search",
+   "NAV#.app-nav",
+   "DIV#.seed-bottom-sheet__positioner ",
+   "DIV#.seed-content-dialog__positione",
+   "DIV#.seed-content-dialog__positione"
+  ]
+ }
+}

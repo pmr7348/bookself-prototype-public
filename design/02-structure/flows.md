@@ -328,7 +328,7 @@
 | 5 | login | terms | 동의할 약관의 「보기」를 눌러 전문을 읽는다 | legal |
 | 6 | legal | default | 약관(이용약관 · 개인정보 처리방침)을 읽고 뒤로 돌아온다(로그인 전에 legal 을 주소로 바로 열었으면 ‹ 는 login 으로, 약관 동의 단계에서 연 경우는 그 동의 화면으로 — pc-48). 돌아오면 체크 상태와 로그인 진행 상태가 그대로 유지된다 | login |
 | 7 | login | terms | 필수 약관에 전체 동의하고 가입을 끝낸다. 새 계정은 빈 서재로 시작한다 | books |
-| 8 | books | first-scan | 가입 직후 빈 서재(등록 이력 없음)에서 「첫 책 스캔」 안내(스캔 방법 한 줄)를 읽고 주 행동 「첫 책 스캔하기」(start-first-scan)를 누른다 | register |
+| 8 | books | first-scan | 가입 직후 빈 서재(등록 이력 없음)에서 「첫 책 스캔」 안내(스캔 방법 한 줄)를 읽고 주 행동 「첫 책 스캔하기」(start-first-scan)를 누른다. 안내에는 보조 행동 「제목으로 찾아 등록」(start-title-register → F7b)이 함께 있다 | register |
 | 9 | register | default | 스캐너가 열리고(첫 열기에 카메라 권한 요청) 첫 책을 스캔해 소유 상태를 고르면 등록이 끝난다 | register |
 | 10 | register | first-success | 첫 등록 성공 연출을 보고 주 행동 「계속 등록」을 눌러 다음 책을 스캔한다. 이 순간부터 books.first-scan 은 다시 나오지 않는다 | register |
 | 10a | register | first-success | (분기) 보조 행동 「목록에서 보기」를 누른다 | books |
@@ -340,6 +340,25 @@
 > - 그대로: 소개 다시 보기(F7a · 로그인된 상태)의 마지막 장은 카카오 버튼 없이 「다 봤어요」(close-replay) → about. 본 기록(PQ-16) · 진입 규칙 · 1 · 2장 건너뛰기 = 닫기 의미(다시 보기).
 > - 상태 정책: onboarding.slide-4 주 행동 single `continue-with-kakao`(옛 `start-onboarding` 폐기). onboarding 의 loading · error 는 제외 유지 — 그 상태가 login.loading · login.error 에 있다.
 > - 시각 값(버튼 높이 · 글자 크기 · 굵기 · 여백)은 구조 몫이 아니다 → P3 rules(카카오 가이드 범위 안에서 한 단계 가볍게).
+
+## F7b · 책이 손에 없을 때 제목으로 첫 책 등록 (prd: 핵심 과업 7 · 책 · 도서 검색 / 사용자 합의 2026-12-23 · 첫 등록 보완 — design/00-prd/changes/2026-12-23-first-book.md)
+| 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |
+|---|---|---|---|---|
+| 1 | books | first-scan | 가입 직후 빈 서재에서 「첫 책 스캔」 안내를 본다. 주 행동은 「첫 책 스캔하기」(채운 버튼)이고, 책이 지금 손에 없어 안내 한 줄(「제목으로도 찾을 수 있어요」 뜻)을 읽고 보조 행동 「제목으로 찾아 등록」(start-title-register · 글자 또는 옅은 버튼)을 누른다 | search |
+| 2 | search | default-first | 검색 화면이 입력 칸에 커서가 놓인 채 열린다. 책 제목을 입력한다(주 행동 focus-search-input) | search |
+| 3 | search | results-not-owned | 새 서재라 「서재에 없는 책」 탭이 열려 있다. 결과에서 책 카드를 눌러 책 관리 창을 열고 소유 상태 칩 하나를 눌러 등록한다 | search |
+| 4 | search | results-first-register | 첫 등록이면 토스트 대신 검색 위 연출(first-success-stage)이 뜨고 주 행동 「계속 등록」(continue-register)으로 검색을 이어 간다. 이 순간부터 books.first-scan 은 다시 나오지 않는다 | search |
+| 4a | search | results-first-register | (분기) 연출의 보조 「목록에서 보기」(view-in-books)를 누른다 | books |
+| 1a | books | first-scan | (분기) 스캔을 택하면 기존 F7 8 ~ 10 단계 그대로다 — 「첫 책 스캔하기」(start-first-scan) | register |
+
+> 측정 지점 (화면 변화 없음 · 목록은 screens.json 최상위 measurePoints): 등록 이력이 없는 동안만 · 종류 · 화면 · 시각 · 사용자 · 기기 종류(폰 · 태블릿 · PC)만 남김 · 검색어 · ISBN · 책 정보 · 카메라 영상 없음 · 기록 실패는 동작을 막지 않음.
+> - 이 흐름에서: 첫 안내 봄(books.first-scan 1 단계) → 제목 찾기 시작(1 단계 행동) → 첫 등록 완료 · 들어온 길 「제목 찾기」(4 단계).
+> - F7 에서: 스캔 시작(8 단계) → 카메라 권한 결과 · ISBN 직접 입력 열기(9 단계 register) → 첫 등록 완료 · 들어온 길 「스캔」 또는 「직접 입력」(10 단계). 일괄 등록으로 첫 등록이 일어나면 들어온 길 「일괄」.
+> - 빈 탭 봄: 등록 이력 없는 사람이 빌린 책 · 사고 싶은 책 탭(books.tab-empty)을 열 때 기록만 한다 — 안내 문구 · 행동은 지금 그대로(탭별 첫 안내는 다음 라운드).
+> - 기기 종류 경계 · 잴 시점: 768 미만 = 폰 · 1280 이상 = PC · 그 사이 = 태블릿(1024 ~ 1279 노트북 창은 태블릿으로 세어짐) · 세션 첫 기록 때 창 폭 1번(screens.json measurePoints.deviceClass). 일괄 등록이 일부만 성공해도 1권 이상이면 첫 등록 완료(들어온 길 「일괄」)를 남긴다(register.bulk-done-partial 포함 · pc-277).
+> - 판정 때 따로 보는 숫자: 「빈 탭 봄 뒤 첫 등록 없이 떠난 사람 수」. 다시 열 조건: 새 가입 10명 중 그 사람이 절반 이상이면 탭별 첫 안내를 다음 라운드 첫 안으로 올린다(pc-278).
+> - 문구 분기(pc-275): 2 단계 search.default-first(등록 이력 없는 데이터의 default · pc-281) 의 안내 한 줄은 등록 이력이 없는 동안 「찾은 책을 눌러 서재에 등록할 수 있어요」 뜻(search.default.search-hint-first)이고, 이력이 생기면 기존 「가진 책 확인」 안내(search-hint)로 돌아간다(그 화면은 기존 default 칸).
+> - 가입 경로(?from= 채널 기록)는 보류 — 다음 라운드로 미룸(사용자 결정 2026-12-23).
 
 ## F7a · 소개 다시 보기 (prd: 핵심 과업 7 · 온보딩 · 마이·설정 / 사용자 결정 2026-11-17)
 | 단계 | 화면 id | 상태 | 사용자 행동 | 다음 화면 id |

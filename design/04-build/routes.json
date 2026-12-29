@@ -2781,6 +2781,18 @@
     },
     {
       "screen": "search",
+      "state": "default-first",
+      "url": "/search?state=default-first",
+      "scenario": "search.default-first",
+      "viewport": [
+        "mobile",
+        "mobile-min",
+        "tablet",
+        "tablet-landscape"
+      ]
+    },
+    {
+      "screen": "search",
       "state": "loading",
       "url": "/search?state=loading",
       "scenario": "search.loading",

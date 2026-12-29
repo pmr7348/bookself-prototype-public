@@ -60,7 +60,7 @@ export function FirstSuccessStage({ variant, title, description, primaryLabel, o
         </div>
       </div>
       <Snackbar.AvoidOverlap>
-        <div className="success-stage__actions">
+        <div className="success-stage__actions" data-toast-anchor="">
         <ActionButton variant="brandSolid" size="large" onClick={onPrimary} data-testid="stage-primary">
           {primaryLabel}
         </ActionButton>

@@ -1,0 +1,9 @@
+/* 시안 A 「곁길 한 줄」 — 값은 SEED 토큰만 · 모션 절제(투명도 + 아주 작은 이동) */
+.fsa .empty-state__action { display: flex; flex-direction: column; align-items: center; }
+/* 주 행동 ↔ 안내 x6 · 안내 ↔ 글자 단추 x1 (안내와 단추는 한 묶음 — 근접) */
+.fsa__side { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x1); margin-top: var(--seed-dimension-x6); max-width: calc(var(--seed-dimension-x16) * 5); text-wrap: balance; }
+.fsa__link { min-height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); min-width: calc(var(--seed-dimension-x16) * 2); text-decoration: underline; text-underline-offset: var(--seed-dimension-x1); text-decoration-thickness: 1px; }
+.fsa__link:focus-visible { outline: 2px solid var(--seed-color-stroke-focus-ring); outline-offset: 2px; }
+.fsa__side { animation: fsa-in var(--seed-duration-d5) var(--seed-timing-function-enter) var(--seed-duration-d6) both; }
+@keyframes fsa-in { from { opacity: 0; transform: translateY(var(--seed-dimension-x1)); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .fsa__side { animation: fsa-fade var(--seed-duration-d2) linear both; } @keyframes fsa-fade { from { opacity: 0; } to { opacity: 1; } } }

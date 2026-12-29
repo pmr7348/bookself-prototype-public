@@ -9,6 +9,8 @@ type Props = {
   onDenied: () => void;
   /** 카메라를 열 수 없을 때(없음 · 다른 앱이 사용 중 · 조건 불충족 · 모든 시도 실패) — 검은 화면으로 두지 않고 ISBN 직접 입력으로 넘기는 자리 */
   onUnavailable?: () => void;
+  /** 카메라 영상을 받았을 때(권한 허용) — 측정용 · 영상 자체는 넘기지 않는다 */
+  onGranted?: () => void;
   hint: string;
   /** 인식 순간 — 프레임이 펄스로 반응한다 */
   detected?: boolean;
@@ -106,12 +108,12 @@ function stretchLevels(ctx: CanvasRenderingContext2D, w: number, h: number) {
 }
 
 /** 카메라 미리보기 위에 꺾쇠 프레임 · 안내문 · 인식 펄스를 겹치는 스캐너 */
-export function BarcodeScanner({ onDetect, onDenied, onUnavailable, hint, detected = false, resumeKey = 0 }: Props) {
+export function BarcodeScanner({ onDetect, onDenied, onUnavailable, onGranted, hint, detected = false, resumeKey = 0 }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [mirrored, setMirrored] = useState(false);
   const [live, setLive] = useState(false);
-  const cbs = useRef({ onDetect, onDenied, onUnavailable });
-  cbs.current = { onDetect, onDenied, onUnavailable };
+  const cbs = useRef({ onDetect, onDenied, onUnavailable, onGranted });
+  cbs.current = { onDetect, onDenied, onUnavailable, onGranted };
   /** 인식하고 멈춘 뒤 다시 시작하는 함수 — 인식 순환이 멈춰 있을 때만 일한다 */
   const resume = useRef<(() => void) | null>(null);
 
@@ -145,6 +147,7 @@ export function BarcodeScanner({ onDetect, onDenied, onUnavailable, hint, detect
         cbs.current.onUnavailable?.();
         return;
       }
+      cbs.current.onGranted?.();
       // 후면 카메라(environment)만 그대로 — 전면 · 웹캠(facingMode 없음 포함)은 거울처럼 보이게 미리보기만 좌우 반전. 인식은 원본 프레임으로 한다
       const facing = stream.getVideoTracks()[0]?.getSettings().facingMode;
       setMirrored(facing !== "environment");

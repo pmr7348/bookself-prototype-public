@@ -1,0 +1,208 @@
+{
+  "first": "찾은 책을 눌러 서재에 등록할 수 있어요",
+  "basic": "서점에서 이미 가진 책인지 바로 확인해 보세요",
+  "results": [
+    {
+      "id": "mock/1-fast/no-history",
+      "ok": true,
+      "seen": [
+        "blank",
+        "찾은 책을 눌러 서재에 등록할 수 있어요"
+      ],
+      "end": {
+        "visibility": "visible",
+        "animation": "fade 0s cubic-bezier(0, 0, 0.15, 1)",
+        "title": {
+          "top": 324,
+          "height": 24
+        },
+        "hint": {
+          "top": 356,
+          "height": 19
+        },
+        "button": {
+          "top": 399,
+          "height": 40
+        }
+      }
+    },
+    {
+      "id": "mock/1-fast/has-history",
+      "ok": true,
+      "seen": [
+        "blank",
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ],
+      "end": {
+        "visibility": "visible",
+        "animation": "fade 0s cubic-bezier(0, 0, 0.15, 1)",
+        "title": {
+          "top": 324,
+          "height": 24
+        },
+        "hint": {
+          "top": 356,
+          "height": 19
+        },
+        "button": {
+          "top": 399,
+          "height": 40
+        }
+      }
+    },
+    {
+      "id": "mock/2-slow/default-after-1200ms",
+      "ok": true,
+      "seen": [
+        "blank",
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ],
+      "waitedMs": 1203,
+      "calls": [
+        {
+          "askedAt": 579,
+          "answeredAt": 3246,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "mock/2-slow/blank-not-spoken-and-no-move",
+      "ok": true,
+      "waiting": {
+        "visibility": "hidden",
+        "animation": "none 0s ease",
+        "title": {
+          "top": 324,
+          "height": 24
+        },
+        "hint": {
+          "top": 356,
+          "height": 19
+        },
+        "button": {
+          "top": 399,
+          "height": 40
+        }
+      },
+      "end": {
+        "visibility": "visible",
+        "animation": "fade 0s cubic-bezier(0, 0, 0.15, 1)",
+        "title": {
+          "top": 324,
+          "height": 24
+        },
+        "hint": {
+          "top": 356,
+          "height": 19
+        },
+        "button": {
+          "top": 399,
+          "height": 40
+        }
+      },
+      "waitingSpoken": "- paragraph: 찾는 책을 검색해 보세요\n- button \"ISBN으로 등록\""
+    },
+    {
+      "id": "mock/2-slow/remembered-for-next",
+      "ok": true,
+      "seen": [
+        "찾은 책을 눌러 서재에 등록할 수 있어요"
+      ]
+    },
+    {
+      "id": "mock/3-fail",
+      "ok": true,
+      "seen": [
+        "blank",
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ],
+      "calls": [
+        {
+          "askedAt": 539,
+          "answeredAt": 539,
+          "status": 500
+        }
+      ]
+    },
+    {
+      "id": "mock/4-known/no-history",
+      "ok": true,
+      "seen": [
+        "찾은 책을 눌러 서재에 등록할 수 있어요"
+      ]
+    },
+    {
+      "id": "mock/4-known/has-history",
+      "ok": true,
+      "seen": [
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ]
+    },
+    {
+      "id": "mock/5-logout-other-account",
+      "ok": true,
+      "seen": [
+        "blank",
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ],
+      "note": "이전 계정 값이 남았다면 처음부터 「찾은 책을 눌러 서재에 등록할 수 있어요」"
+    },
+    {
+      "id": "real/1-fast/no-history",
+      "ok": true,
+      "seen": [
+        "blank",
+        "찾은 책을 눌러 서재에 등록할 수 있어요"
+      ],
+      "asked": 1
+    },
+    {
+      "id": "real/1-fast/has-history",
+      "ok": true,
+      "seen": [
+        "blank",
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ],
+      "asked": 1
+    },
+    {
+      "id": "real/2-slow",
+      "ok": true,
+      "seen": [
+        "blank",
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ],
+      "asked": 1
+    },
+    {
+      "id": "real/4-known",
+      "ok": true,
+      "seen": [
+        "찾은 책을 눌러 서재에 등록할 수 있어요"
+      ]
+    },
+    {
+      "id": "real/3-fail",
+      "ok": true,
+      "seen": [
+        "blank",
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ],
+      "asked": 1
+    },
+    {
+      "id": "real/5-logout-other-account",
+      "ok": true,
+      "before": [
+        "blank",
+        "찾은 책을 눌러 서재에 등록할 수 있어요"
+      ],
+      "seen": [
+        "blank",
+        "서점에서 이미 가진 책인지 바로 확인해 보세요"
+      ],
+      "signedOut": true
+    }
+  ]
+}

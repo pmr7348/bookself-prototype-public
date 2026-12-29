@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-279",
+  "phase": "audit",
+  "screen": "settings",
+  "state": "default",
+  "overlay": "withdraw-dialog",
+  "url": "/settings?state=default",
+  "viewport": {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:11c3f780c4d7ee9052104c4620e1661e9c127749b2ceac7348f07114cc164a0d",
+  "measuredAt": "2026-12-27T07:30:53.260Z",
+  "screenshot": "design/04-build/evidence/rv-279--settings--default--withdraw-dialog@tablet--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=withdraw-dialog] p",
+      "index": 0,
+      "tag": "p#_r_1_-description.seed-content-dialog__description.seed-content-dialog__description--size_medium",
+      "text": "서재의 책 기록과 한 줄 평 · 문장 · 메모가 모두 사라지고 되돌릴 수",
+      "disabled": false,
+      "rect": {
+        "x": 168,
+        "y": 436,
+        "width": 432,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p#_r_1_-description.seed-content-dialog__description.seed-content-dialog__description--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-content-dialog__content.seed-content-dialog__content--size_medium"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 174,
+            "y": 458
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 164,
+            "y": 458
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

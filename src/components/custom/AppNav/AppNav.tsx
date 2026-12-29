@@ -39,7 +39,7 @@ export function AppNav({ current, onSelect, sub = false }: Props) {
   const navHidden = useNavHidden();
   return (
     <Snackbar.AvoidOverlap>
-      <nav className="app-nav" data-sub={sub ? "" : undefined} data-nav-hidden={navHidden ? "true" : "false"} data-testid="app-nav">
+      <nav data-toast-anchor="" className="app-nav" data-sub={sub ? "" : undefined} data-nav-hidden={navHidden ? "true" : "false"} data-testid="app-nav">
         {ITEMS.map((id) => {
           const cur = id === current;
           return (

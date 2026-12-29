@@ -78,6 +78,8 @@ export const scenarios = {
   },
   search: {
     default: [searchIdle, searchLibStrict, searchExtStrict],
+    // 등록 이력이 없는 동안의 시작 안내 한 줄(search-hint-first) — 데이터는 default 와 같고 이력만 없다(seeds)
+    "default-first": [searchIdle, searchLibStrict, searchExtStrict],
     loading: [lastQuery("고전"), searchLibPending, searchExtPending],
     results: [lastQuery("고전"), searchLibStore, searchExtStore],
     "results-not-owned": [lastQuery("고전"), searchLibStore, searchExtStore],
@@ -408,6 +410,8 @@ export const seeds: Record<string, () => void> = {
   "search.results-not-owned": () => resetDb({ library: withoutIds(WISH_IDS), searchPick: [], lastQuery: "고전" }),
   // 서재 결과 3권 · 외부 조회 실패 — 서재에 있는 책 탭이 열린다
   "search.results-partial-error": () => resetDb({ library: withoutIds(WISH_IDS), searchPick: ["97911942100009", "97911942101372", "97911942104111"], lastQuery: "고전" }),
+  // 등록 이력 없음(계정 기준) — 검색 시작 안내가 「찾은 책을 눌러 서재에 등록할 수 있어요」로 바뀐다
+  "search.default-first": () => resetDb({ library: [], hadHistory: false, lastQuery: "" }),
   // 등록 0권 사용자
   "search.results-first-register": () => resetDb({ library: [], hadHistory: false, lastQuery: "첫등록" }),
 
@@ -519,7 +523,7 @@ export const seeds: Record<string, () => void> = {
   "memo-list.with-quotes": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "recent" } }),
   "memo-list.filter-quote": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", kind: "quote" } }),
   "memo-list.filter-memo": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "recent", kind: "memo" } }),
-  // 메모만 있는 책에서 문장 칩 · 문장만 있는 책에서 메모 칩 — 칩은 그대로 두고 본문에 이유 한 줄
+  // 메모만 있는 책에서 「책 속 문장」 칩 · 문장만 있는 책에서 「내 메모」 칩 — 칩은 그대로 두고 본문에 이유 한 줄
   "memo-list.filter-quote-empty": () => resetDb({ memoContext: { bookId: MEMO_BOOK.borrowed, sort: "recent", kind: "quote" } }),
   "memo-list.filter-memo-empty": () => resetDb({ memos: initialMemos().filter((m) => m.bookId !== MEMO_BOOK.quotes || m.kind === "quote"), memoContext: { bookId: MEMO_BOOK.quotes, sort: "recent", kind: "memo" } }),
   "memo-list.long-quote": () => resetDb({ memos: withQuotes(), memoContext: { bookId: MEMO_BOOK.memos, sort: "position", kind: "quote" } }),

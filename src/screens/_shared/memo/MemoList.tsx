@@ -48,7 +48,7 @@ type Props = {
   /** 메모 찾기에서 열었다 — 그 메모(markId)의 찾은 낱말에 강조를 칠한다 */
   markTerms?: string[];
   markId?: string;
-  /** 기록 종류 칩 — 전체 · 문장 · 메모 (design-rules 0-14e) */
+  /** 기록 종류 칩 — 전체 · 책 속 문장 · 내 메모 (design-rules 0-14e) */
   kind?: RecordKind;
   onKind?: (k: RecordKind) => void;
   /** 「문장 담기」 — 문장 모드로 입력을 연다 */

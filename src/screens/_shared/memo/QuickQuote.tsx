@@ -30,6 +30,8 @@ type Props = {
   restore?: { entry: boolean };
   /** 저장 토스트의 「보기」 — 호스트가 그 책의 목록(방금 담은 문장 강조)을 연다 */
   onViewSaved?: (book: Book, memoId: string) => void;
+  /** 그 책에 기록이 하나 담겼다 — 책 화면의 개수(「기록 n」)가 따라온다 */
+  onAdded?: (bookId: string) => void;
   /** 떠난 뒤 토스트의 「쓰던 글 이어 쓰기」 */
   onResume?: () => void;
 };
@@ -38,7 +40,7 @@ type Props = {
  * 빠른 담기 — 책을 거치지 않고 책 화면에서 곧장 문장을 담는다 (design-rules 0-14c · 0-14f).
  * 모바일은 전체 화면 · 768~ 가운데 창. 쓰던 글은 어느 책의 쓰던 글과도 섞이지 않는 자기 칸(빠른 담기 보관 칸)에 둔다.
  */
-export function QuickQuote({ variant, ctx, onExit, startPhoto = false, restore, onResume, onViewSaved }: Props) {
+export function QuickQuote({ variant, ctx, onExit, startPhoto = false, restore, onResume, onViewSaved, onAdded }: Props) {
   const toast = useToast();
   const rootRef = useRef<HTMLDivElement>(null);
   const [books, setBooks] = useState<Book[] | null>(null);
@@ -85,7 +87,8 @@ export function QuickQuote({ variant, ctx, onExit, startPhoto = false, restore, 
             ctx={ctx}
             onBack={onExit}
             onSaved={(memo, _created, extra) => {
-              if (extra?.quoteKept) toast.show({ message: t(`${QK}.memo-quote-kept-toast`), action: t(`${QK}.memo-quote-kept-action`), actionAria: t(`${QK}.memo-quote-kept-action-aria`), actionTestId: "memo-quote-kept-action", testId: "memo-quote-kept-toast", onAction: onResume });
+              onAdded?.(memo.bookId);
+              if (extra?.quoteKept) toast.show({ message: t(`${QK}.memo-quote-kept-toast`, { title: chosen?.title ?? "" }), action: t(`${QK}.memo-quote-kept-action`), actionAria: t(`${QK}.memo-quote-kept-action-aria`), actionTestId: "memo-quote-kept-action", testId: "memo-quote-kept-toast", onAction: onResume });
               else if (memo.kind !== "quote") toast.show({ message: t("screens.memo-edit.typing.saved-toast"), testId: "memo-saved-toast" });
               else toast.show({
                 message: t(`${QK}.quick-saved-toast`, { title: chosen?.title ?? "" }),
@@ -104,6 +107,6 @@ export function QuickQuote({ variant, ctx, onExit, startPhoto = false, restore, 
 }
 
 /** 「보기」로 여는 목록 — 그 책의 문장 · 메모 목록, 방금 담은 문장이 맨 위에서 강조된다 */
-export function QuickSavedList({ book, memoId, onExit }: { book: Book; memoId: string; onExit: () => void }) {
-  return <MemoFlow book={book} variant="feed" start={{ stage: "list" }} focusMemoId={memoId} onExit={onExit} />;
+export function QuickSavedList({ book, memoId, onExit, onOpenManage, onCount }: { book: Book; memoId: string; onExit: () => void; /** 책 제목 줄 「›」 — 그 책의 책 관리 창 (design-rules 1-16 G) */ onOpenManage: () => void; onCount: (count: number) => void }) {
+  return <MemoFlow book={book} variant="feed" start={{ stage: "list" }} focusMemoId={memoId} onExit={onExit} onOpenManage={onOpenManage} onCount={onCount} />;
 }

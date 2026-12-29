@@ -86,11 +86,18 @@ html[data-instant] .books__panel, html[data-instant] .hist__panel { animation-du
 /* 시트 · 대화상자 · 딤이 본문(탭바 · 고정 막대 · 검색창)을 모두 덮고, 대화상자는 그 아래 시트도 덮는다 (rv-02) */
 :root .seed-content-dialog__backdrop { z-index: 4; /* z: SEED 포털 층 — design-rules 0-10k */ }
 :root .seed-content-dialog__positioner { z-index: 5; /* z: SEED 포털 층 — design-rules 0-10k */ }
+/* 768~ 의 책 관리 창은 「창」 층(시트와 같은 2)이다 — 확인 창(4 · 5) · 문장 찍기 창(3)이 그 위에 뜬다 (design-rules 0-10k · 1-3c) */
+/* 딤은 창보다 한 칸 아래 — 창 크기에 따라 부품이 바뀌며 딤이 창 뒤에 붙을 수 있어, 같은 값이면 딤이 창을 덮는다 */
+:root .seed-content-dialog__backdrop.manage-layer { z-index: 1; /* z: SEED 포털 층 — design-rules 0-10k */ }
+:root .seed-content-dialog__positioner.manage-layer { z-index: 2; /* z: SEED 포털 층 — design-rules 0-10k */ }
 /* SEED 시트 본문이 글자 단위로 줄을 바꿔 한국어 단어가 끊긴다 — 어절 단위로 (rv-05) */
 :root .seed-bottom-sheet__content, :root .seed-content-dialog__content, :root .seed-inline-banner__root, :root .seed-help-bubble__content {  word-break: keep-all; overflow-wrap: break-word; }
 .seed-bottom-sheet__content, .seed-content-dialog__content, .seed-inline-banner__root, .seed-help-bubble__content { word-break: keep-all; overflow-wrap: break-word; }
 /* 취소 · 삭제처럼 되돌릴 수 없는 버튼 사이에 간격 (rv-14) */
 :root .seed-content-dialog__footer { gap: var(--seed-dimension-x2); }
+/* 확인 창 설명 · 토스트 글은 두 줄이 될 때 줄 길이를 고르게 — 둘째 줄에 한 낱말만 남지 않게 (rv-279 · rv-281 · design-rules 0-18a). 반납 질문의 책 제목은 한 줄 말줄임이라 뺀다(balance 가 줄바꿈까지 켠다) */
+:root .seed-content-dialog__description:not(.return-q__book) { text-wrap: balance; }
+:root .seed-snackbar__message { text-wrap: balance; }
 
 /* 선택 시트 공통 틀(rv-03): 손잡이 · 위 여백 x6 · 제목 ↔ 내용 x4 · 닫기(우상단) — 일괄 상태 · 설정 제공자 선택이 같이 쓴다 */
 .sheet-frame { padding-top: 0; }
@@ -188,12 +195,15 @@ aside.panel-idle, .panel-idle-sk, .panel-sk { padding-inline: var(--op-container
   .shell__main--navbar { padding-bottom: calc(var(--op-nav-h) + var(--seed-dimension-x6)); scroll-padding-bottom: calc(var(--op-nav-h) + var(--seed-dimension-x4)); }
   /* 아래 고정 막대가 마지막이면 본문 끝 여백은 막대가 맡는다 */
   .shell__main--navbar:has(> .sticky-action[data-above-nav]) { padding-bottom: 0; }
-  /* 토스트 영역은 하단 바를 따라 위치만 움직인다(transform · 숨김 d4 exit · 나타남 d5 enter) — 영역 offset 은 SEED 가 바 높이로 정한다 */
-  :root .seed-snackbar-region { transition-property: bottom, transform; transition-duration: var(--seed-duration-d4), var(--seed-duration-d5); transition-timing-function: var(--seed-timing-function-easing), var(--seed-timing-function-enter); }
-  :root[data-nav-hidden="true"] .seed-snackbar-region { transform: translateY(var(--op-nav-h)); transition-duration: var(--seed-duration-d4), var(--seed-duration-d4); transition-timing-function: var(--seed-timing-function-easing), var(--seed-timing-function-exit); }
 }
+/* 토스트 자리(design-rules 0-20) — 영역은 화면 아래(안전 영역)에 고정하고 자리는 ToastProvider 가 토스트의 translate 로만 옮긴다(SEED 영역 offset 은 쓰지 않는다).
+   떠 있는 동안 자리가 바뀌면 d4 easing · 하단 바를 따라갈 때는 바와 같은 값(숨김 d4 exit · 나타남 d5 enter) · 움직임 줄이기는 바로. SEED 의 outline-color 전환은 남긴다 */
+:root .seed-snackbar-region { bottom: var(--seed-safe-area-bottom); transition: none; }
+:root .seed-snackbar__root[data-placed] { transition: outline-color var(--seed-duration-d3) var(--seed-timing-function-easing), translate var(--seed-duration-d4) var(--seed-timing-function-easing); }
+:root .seed-snackbar__root[data-placed][data-move="nav-hide"] { transition-timing-function: var(--seed-timing-function-easing), var(--seed-timing-function-exit); }
+:root .seed-snackbar__root[data-placed][data-move="nav-show"] { transition-duration: var(--seed-duration-d3), var(--seed-duration-d5); transition-timing-function: var(--seed-timing-function-easing), var(--seed-timing-function-enter); }
 @media (prefers-reduced-motion: reduce) {
-  :root .seed-snackbar-region { transition: none !important; }
+  :root .seed-snackbar__root[data-placed] { transition: outline-color var(--seed-duration-d3) var(--seed-timing-function-easing); }
 }
 @media (max-width: 767px) {
   .shell__main--navbar > :has(+ .sticky-action[data-above-nav]) { padding-bottom: calc(var(--op-nav-h) + var(--seed-dimension-x6)); }

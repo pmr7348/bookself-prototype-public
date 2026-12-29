@@ -4,6 +4,7 @@
  * DB 규칙: user_books(내 기록 · RLS) ⨝ books(공유) · 서버 함수는 supabase.functions.invoke 로 호출만 한다.
  */
 import { ApiError } from "./apiError";
+import type { FirstStepEvent } from "./firstStep";
 import { photoSent, quoteEnabled } from "./quote";
 import { normalizeOneLiner, shelfCountsOf, shelfPriceOf } from "./labels";
 import { supabase } from "./supabase";
@@ -458,6 +459,17 @@ export const dataReal = {
   async appEvent(kind: "survey_entry_tap", screen: "my" | "feedback"): Promise<void> {
     const userId = await uid();
     must(await supabase().from("app_events").insert({ user_id: userId, kind, screen }));
+  },
+
+  /** 첫 등록 단계 측정 — app_events 에 넣는다. 종류 · 화면 · 기기 종류 · 짧은 구분값만(검색어 · ISBN · 책 정보 없음). 표 제약이 아직 이 값들을 받지 않으면 넣기가 실패하고 호출 쪽이 삼킨다 */
+  async firstStepEvent(ev: FirstStepEvent): Promise<void> {
+    const userId = await uid();
+    must(await supabase().from("app_events").insert({ user_id: userId, kind: ev.kind, screen: ev.screen, device_class: ev.deviceClass, detail: ev.detail ?? null }));
+  },
+  /** 등록 이력이 있는가 — 이력 표(트리거가 쌓음 · 지운 뒤에도 남는다) 한 번 세기. 읽기만 */
+  async hadHistory(): Promise<boolean> {
+    await uid();
+    return (await countHistory()) > 0;
   },
 
   // ── 서재 · 책 관리 ──

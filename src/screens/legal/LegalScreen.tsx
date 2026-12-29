@@ -18,11 +18,12 @@ const SECTIONS: Record<DocId, { prefix: string; count: number }> = {
 function sectionKeys(doc: DocId, count: number, prefix: string) {
   const base = Array.from({ length: count }, (_, i) => `${prefix}-${i + 1}`);
   const ids = doc === "privacy" ? [...base.slice(0, 6), "privacy-event", base[6]] : base;
-  // 문장 담기가 켜졌을 때만 3항 본문 교체(→ 5항을 가리킴) · 5항 추가 · 부칙 7(시행일)을 같은 조건으로 함께 바꾼다 (design-rules 1-14 C-1)
+  // 문장 담기가 켜졌을 때만 3항 본문 교체(→ 5항을 가리킴) · 4항 본문 교체(작성 기록에 문장 포함) · 1 · 5항 문장 덧붙임 (design-rules 1-14 C-2)
   return ids.map((id) => ({
     id,
     titleKey: `screens.legal.default.${id}-title`,
-    bodyKey: `screens.legal.default.${id}-body${doc === "privacy" && quoteEnabled && (id === "privacy-3" || id === "privacy-7") ? "-with-quote" : ""}`,
+    // 부칙(시행일)은 문장 담기 켜짐과 상관없이 -with-first 본문(2026.12.28.)을 쓴다 (design-rules 1-14 C-1)
+    bodyKey: `screens.legal.default.${id}-body${doc === "privacy" && id === "privacy-7" ? "-with-first" : doc === "privacy" && quoteEnabled && (id === "privacy-3" || id === "privacy-4") ? "-with-quote" : ""}`,
   }));
 }
 
@@ -86,6 +87,7 @@ export default function LegalScreen() {
                 {doc === "privacy" && (id === "privacy-1" || id === "privacy-5") && (
                   <span data-testid={`${id}-survey-body`}> {t(`screens.legal.default.${id}-survey-body`)}</span>
                 )}
+                {doc === "privacy" && id === "privacy-1" && <span data-testid="privacy-1-first-body"> {t("screens.legal.default.privacy-1-first-body")}</span>}
               </Text>
               {doc === "privacy" && quoteEnabled && (id === "privacy-1" || id === "privacy-5") && (
                 <Text as="p" textStyle="articleBody" color="fg.neutral" data-testid={`${id}-quote-body`}>

@@ -1,0 +1,27 @@
+/* 시안 B 「두 갈래 길」 — 값은 SEED 토큰만 · 모션 표현적(카드가 아래에서 튀어 오르고 돋보기가 살짝 기울어짐) */
+.fsb .empty-state__action { width: 100%; }
+.fsb__col { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); width: 100%; max-width: calc(var(--seed-dimension-x16) * 5); margin-inline: auto; }
+.fsb .empty-state__action > .fsb__col > .fsb__main { width: 100%; }
+.fsb__card {
+  display: flex; align-items: center; gap: var(--seed-dimension-x3); width: 100%; box-sizing: border-box; min-height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x2));
+  padding: var(--seed-dimension-x3) var(--seed-dimension-x4); border: 1px solid var(--seed-color-stroke-neutral-muted); border-radius: var(--seed-radius-r3);
+  background: var(--seed-color-bg-layer-default); text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing), transform var(--seed-duration-d3) var(--seed-timing-function-pressed-scale);
+  animation: fsb-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) var(--seed-duration-d6) both;
+}
+.fsb__card:active { background: var(--seed-color-bg-neutral-weak-pressed); transform: scale(0.97); }
+.fsb__card:focus-visible { outline: 2px solid var(--seed-color-stroke-focus-ring); outline-offset: 2px; }
+.fsb__chip { flex: none; display: grid; place-items: center; width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); border-radius: 50%; background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); }
+.fsb__chip svg { width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); transition: transform var(--seed-duration-d5) var(--seed-timing-function-enter-expressive); }
+.fsb__card:active .fsb__chip svg { transform: rotate(-12deg) scale(1.1); }
+.fsb__txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--seed-dimension-x0_5); text-wrap: balance; }
+.fsb__go { flex: none; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); color: var(--seed-color-fg-neutral-subtle); }
+.fsb__chip svg { animation: fsb-tilt var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) calc(var(--seed-duration-d6) * 2) both; }
+@keyframes fsb-pop { from { opacity: 0; transform: translateY(var(--seed-dimension-x4)) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes fsb-tilt { from { transform: rotate(-24deg) scale(0.7); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .fsb__card { animation: fsb-fade var(--seed-duration-d2) linear both; }
+  .fsb__chip svg { animation: none; }
+  .fsb__card:active { transform: none; }
+  @keyframes fsb-fade { from { opacity: 0; } to { opacity: 1; } }
+}

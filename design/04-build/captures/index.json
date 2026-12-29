@@ -1,6 +1,6 @@
 {
-  "codeHash": "sha256:c4e77ccf12bcfc82e365ff586574996193f5d69bd9f008ab7d80a940eec57522",
-  "capturedAt": "2026-12-22T16:20:36.171Z",
+  "codeHash": "sha256:b1d2c814e1c0331d1fbf1cc6aab27ca673d52b43ed59f2550bcabab1bc5992b3",
+  "capturedAt": "2026-12-27T18:04:53.061Z",
   "viewports": {
     "mobile": {
       "width": 375,
@@ -5836,6 +5836,34 @@
       "state": "default",
       "url": "/search?state=default",
       "file": "design/04-build/captures/search--default@tablet-landscape.png",
+      "viewport": "tablet-landscape"
+    },
+    {
+      "screen": "search",
+      "state": "default-first",
+      "url": "/search?state=default-first",
+      "file": "design/04-build/captures/search--default-first@mobile.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "search",
+      "state": "default-first",
+      "url": "/search?state=default-first",
+      "file": "design/04-build/captures/search--default-first@mobile-min.png",
+      "viewport": "mobile-min"
+    },
+    {
+      "screen": "search",
+      "state": "default-first",
+      "url": "/search?state=default-first",
+      "file": "design/04-build/captures/search--default-first@tablet.png",
+      "viewport": "tablet"
+    },
+    {
+      "screen": "search",
+      "state": "default-first",
+      "url": "/search?state=default-first",
+      "file": "design/04-build/captures/search--default-first@tablet-landscape.png",
       "viewport": "tablet-landscape"
     },
     {

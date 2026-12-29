@@ -1,0 +1,55 @@
+{
+ "viewport": "tablet",
+ "at": "2026-12-27T15:57:07.230Z",
+ "cases": {
+  "search": {
+   "name": "search",
+   "sheet": 1,
+   "dialog": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "photo": "눌림",
+   "qwl": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "qwlPress": "눌림"
+  },
+  "register": {
+   "name": "register",
+   "sheet": 1,
+   "dialog": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "photo": "눌림",
+   "qwl": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "qwlPress": "눌림"
+  },
+  "route": {
+   "name": "route",
+   "sheet": 1,
+   "dialog": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "photo": "눌림",
+   "qwl": {
+    "found": true,
+    "onTop": true,
+    "inertAncestor": false
+   },
+   "qwlPress": "눌림"
+  }
+ },
+ "errors": []
+}
